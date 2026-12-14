@@ -1,0 +1,5 @@
+work/
+output/
+test_footage.json
+__pycache__/
+*.pyc

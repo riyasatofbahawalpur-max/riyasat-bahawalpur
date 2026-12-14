@@ -1,0 +1,6 @@
+pillow>=11
+fonttools
+requests
+google-genai
+edge-tts>=7
+yt-dlp
