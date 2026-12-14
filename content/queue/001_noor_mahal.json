@@ -1,0 +1,30 @@
+{
+  "episode": "Tareekh #1 — Noor Mahal",
+  "topic": "Noor Mahal",
+  "theme": "tareekh",
+  "scenes": [
+    {"n": 1, "vo": "ایک محل… جس میں بیگم نے صرف ایک رات گزاری۔", "on_screen": "صرف ایک رات",
+     "visual": "Noor Mahal palace exterior at night, lit up", "search_queries": ["Noor Mahal Bahawalpur night", "Noor Mahal Bahawalpur light show"], "instagram_hashtags": ["noormahal", "noormahalbahawalpur"]},
+    {"n": 2, "vo": "یہ ہے بہاولپور کا نور محل۔", "on_screen": "نور محل · بہاولپور",
+     "visual": "Wide front view of Noor Mahal in daytime with gardens", "search_queries": ["Noor Mahal Bahawalpur tour", "Noor Mahal Bahawalpur drone"], "instagram_hashtags": ["noormahal"]},
+    {"n": 3, "vo": "1872 میں نواب صادق محمد خان چہارم نے اس کی بنیاد رکھی، اور تین سال میں یہ مکمل ہوا۔", "on_screen": "1872 سے 1875",
+     "visual": "Noor Mahal facade, front entrance and porch", "search_queries": ["Noor Mahal Bahawalpur history documentary", "Noor Mahal Bahawalpur vlog"], "instagram_hashtags": ["noormahal"]},
+    {"n": 4, "vo": "اسے انگریز انجینئر ہینن نے اطالوی طرز پر ڈیزائن کیا، اور اُس وقت اس پر تقریباً بارہ لاکھ روپے لاگت آئی۔", "on_screen": "12 لاکھ روپے",
+     "visual": "Close-up of Noor Mahal domes and columns", "search_queries": ["Noor Mahal Bahawalpur architecture", "Noor Mahal Bahawalpur domes"], "instagram_hashtags": ["noormahal"]},
+    {"n": 5, "vo": "بتیس کمرے، پانچ گنبد، اور اندر شاندار فانوس۔", "on_screen": "32 کمرے · 5 گنبد",
+     "visual": "Interior of Noor Mahal: durbar hall with chandeliers", "search_queries": ["Noor Mahal Bahawalpur inside", "Noor Mahal Bahawalpur interior"], "instagram_hashtags": ["noormahal"]},
+    {"n": 6, "vo": "کہا جاتا ہے کہ نواب نے یہ محل اپنی بیگم کے لیے بنوایا۔ مگر پہلی ہی رات بالکونی سے انہیں ساتھ والا قبرستان نظر آیا… اور وہ پھر کبھی یہاں نہیں رہیں۔", "on_screen": "ایک رات… اور بس",
+     "visual": "Noor Mahal upper floor balcony or view looking out from the palace", "search_queries": ["Noor Mahal Bahawalpur story", "Noor Mahal Bahawalpur balcony"], "instagram_hashtags": ["noormahal"]},
+    {"n": 7, "vo": "آج نور محل بہاولپور کی شان ہے، اور ہر شام یہاں لائٹ اینڈ ساؤنڈ شو ہوتا ہے۔", "on_screen": "ہر شام · لائٹ اینڈ ساؤنڈ شو",
+     "visual": "Noor Mahal evening light and sound show with colourful lights on the palace", "search_queries": ["Noor Mahal light and sound show", "Noor Mahal Bahawalpur evening"], "instagram_hashtags": ["noormahal"]},
+    {"n": 8, "vo": "اگلا محل کون سا ہو؟ کمنٹ میں بتائیں۔", "on_screen": "اگلا محل؟",
+     "visual": "Noor Mahal exterior wide shot, golden hour", "search_queries": ["Noor Mahal Bahawalpur sunset"], "instagram_hashtags": ["noormahal"]}
+  ],
+  "caption": "ایک محل جس میں بیگم نے صرف ایک رات گزاری 🏛️\nNoor Mahal, Bahawalpur — 1872 mein buniyad, 32 kamray, 5 gumbad.\nAgla mahal kaun sa ho? Comment mein batayein 👇\n\n#RiyasatBahawalpur #Bahawalpur #NoorMahal #بہاولپور #نور_محل #Tareekh #Pakistan",
+  "sources": [
+    "Wikipedia — Noor Mahal: foundation 1872, designed by state engineer Heennan, cost about Rs 1.2 million",
+    "Arab News (2025): 32 rooms, one-night legend (graveyard seen from balcony), evening light and sound show",
+    "Express Tribune: five domes",
+    "Zameen.com blog: completed 1875"
+  ]
+}

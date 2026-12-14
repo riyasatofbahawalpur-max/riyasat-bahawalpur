@@ -1,0 +1,139 @@
+"""Riyasat Bahawalpur daily run: plan -> voice -> footage -> edit -> QA (+auto-fix) -> package -> deliver.
+
+python -m pipeline.main                 # normal daily run
+python -m pipeline.main --theme tareekh # force a theme
+python -m pipeline.main --test          # local test: silent voice + footage from test_footage.json, no AI/delivery
+"""
+import argparse, csv, datetime, json, os, re, shutil
+from pathlib import Path
+from . import config, plan, voice, footage, render, qa, deliver
+
+C = config
+
+
+def slug(s):
+    s = re.sub(r"[^A-Za-z0-9]+", "-", s or "reel").strip("-").lower()
+    return s[:40] or "reel"
+
+
+def fmt(t):
+    return f"{int(t // 60)}:{int(t % 60):02d}"
+
+
+def credits_md(script):
+    lines, seen = ["CREATOR CREDITS — ask permission before posting", ""], {}
+    for sc in script["scenes"]:
+        for sh in sc.get("used", []):
+            cr = sh["credit"]
+            key = cr.get("url")
+            seen.setdefault(key, {"cr": cr, "parts": []})
+            if sh["type"] == "video":
+                seen[key]["parts"].append(f"{fmt(sh['t'])}–{fmt(sh['t'] + sh['dur'])}")
+    for i, v in enumerate(seen.values(), 1):
+        cr = v["cr"]
+        parts = ", ".join(v["parts"]) or "photo"
+        lines += [f"{i}. {cr.get('creator')} ({cr.get('platform')})", f"   {cr.get('url')}", f"   used: {parts}"]
+        if cr.get("platform") == "wikimedia":
+            lines += [f"   licence: {cr.get('license', '')} — free to use with credit, no message needed", ""]
+            continue
+        lines += ["   Message to send:",
+                  f"   Assalam o Alaikum {cr.get('creator')}! Main Riyasat Bahawalpur page chalata hoon. "
+                  f"Aap ki video ka ek chhota hissa ({parts}) humari \"{script.get('episode', '')}\" reel mein use hua hai, "
+                  "screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to "
+                  "hum ise hata denge. Shukriya!", ""]
+    if script.get("pending_downloads"):
+        lines += ["COULD NOT DOWNLOAD (grab with your downloader if needed):"]
+        lines += [f" - {p['creator']}: {p['url']}" for p in script["pending_downloads"]]
+    return "\n".join(lines), list(seen.values())
+
+
+def run(theme=None, test=False):
+    today = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5)).strftime("%Y-%m-%d")
+    script = plan.get_script(theme)
+    name = f"{today}_{slug(script.get('topic') or script.get('episode'))}"
+    work = C.WORK / name
+    outdir = C.OUT / name
+    outdir.mkdir(parents=True, exist_ok=True)
+    print(f"[main] episode: {script.get('episode')} -> {outdir}")
+
+    voice.narrate(script["scenes"], work / "voice")
+
+    if test:
+        tf = json.loads((C.ROOT / "test_footage.json").read_text())
+        for i, sc in enumerate(script["scenes"]):
+            sc["shots"] = tf[i % len(tf)]
+        script["pending_downloads"] = []
+    else:
+        footage.gather(script, work)
+
+    issues = []
+    for sc in script["scenes"]:
+        render.render_scene(sc, work / "render", issues)
+
+    # ---- QA with one automatic fix round ----
+    layout_issues = {sc["n"]: qa.layout(sc) for sc in script["scenes"]}
+    vis = {} if test else qa.visual(script)
+    fixed = []
+    for sc in script["scenes"]:
+        v = vis.get(sc["n"])
+        if v and not v.get("footage_match", True):
+            usable = [s for s in sc["shots"] if s.get("type") in ("video", "image")]
+            if len(usable) > 1:
+                sc["shots"] = usable[1:] + usable[:1]
+                render.render_scene(sc, work / "render", issues)
+                fixed.append(f"scene {sc['n']}: footage swapped ({v.get('notes', '')})")
+    if fixed:
+        vis = qa.visual(script)
+
+    final = outdir / "reel.mp4"
+    render.assemble(script, work / "render", final)
+    tech = qa.technical(final)
+    sheet = qa.contact_sheet(script, outdir / "preview_frames.jpg")
+
+    problems = list(tech["issues"]) + issues
+    for n, li in layout_issues.items():
+        problems += [f"scene {n}: {x}" for x in li]
+    for n, v in vis.items():
+        bad = [k for k in ("footage_match", "text_ok", "clean") if v.get(k) is False]
+        if bad:
+            problems.append(f"scene {n}: {', '.join(bad)} — {v.get('notes', '')}")
+    qa_report = {"technical": tech, "fixed": fixed, "problems": problems, "visual": vis}
+    (outdir / "qa_report.json").write_text(json.dumps(qa_report, ensure_ascii=False, indent=1))
+    summary = "PASS" if not problems else f"{len(problems)} note(s): " + " | ".join(problems[:4])
+
+    (outdir / "caption.txt").write_text(script.get("caption", ""))
+    cmd_text, sources = credits_md(script)
+    (outdir / "credits.md").write_text(cmd_text + "\n\nFACT SOURCES:\n" + "\n".join(f"- {s}" for s in script.get("sources", [])))
+    (outdir / "script.json").write_text(json.dumps(
+        {k: v for k, v in script.items() if k != "_queue_file"}, ensure_ascii=False, indent=1, default=str))
+
+    # ---- bookkeeping ----
+    cpath = C.DATA / "credits.csv"
+    new = not cpath.exists()
+    with open(cpath, "a", newline="") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["date", "episode", "creator", "platform", "url", "status"])
+        for s in sources:
+            cr = s["cr"]
+            w.writerow([today, script.get("episode"), cr.get("creator"), cr.get("platform"), cr.get("url"),
+                        "free licence" if cr.get("platform") == "wikimedia" else "permission pending"])
+    if not test:
+        plan.save_history({"date": today, "topic": script.get("topic"), "episode": script.get("episode"),
+                           "theme": script.get("theme")})
+        if script.get("_queue_file"):
+            q = Path(script["_queue_file"])
+            shutil.move(str(q), str(C.DONE / q.name))
+        deliver.send(outdir, script, summary)
+    print(f"[main] done: {final}  QA: {summary}")
+    return outdir
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--theme")
+    ap.add_argument("--test", action="store_true")
+    a = ap.parse_args()
+    if a.test:
+        os.environ["SILENT_VOICE"] = "1"
+    run(a.theme, a.test)
