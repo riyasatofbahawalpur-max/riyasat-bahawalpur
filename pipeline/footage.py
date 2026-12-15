@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 from . import config, gemini, research
 
 SAMPLE_EVERY = 2          # seconds between sampled frames
-MAX_FRAMES_PER_VIDEO = 90
+MAX_FRAMES_PER_VIDEO = 24
 MAX_VIDEOS = 8
 LETTERS = string.ascii_uppercase
 
@@ -135,7 +135,7 @@ def sample_frames(video, letter, folder):
     return [{"label": f"{letter}{i:03d}", "t": i * step + step / 2, "path": p} for i, p in enumerate(frames)]
 
 
-def contact_sheets(frames, cols=5, rows=4):
+def contact_sheets(frames, cols=6, rows=6):
     font = ImageFont.truetype(str(config.FONT_LATIN), 22)
     sheets = []
     for k in range(0, len(frames), cols * rows):
@@ -192,6 +192,23 @@ def describe_frames(sheets_with_labels, topic, budget_sec=600):
         except Exception as e:
             print(f"[footage] describe sheet {i} failed: {e!s:.200}", flush=True)
         print(f"[footage] described sheet {i + 1}/{len(sheets_with_labels)}", flush=True)
+    return out
+
+
+def heuristic_describe(frames):
+    """No-AI backup: score frames by sharpness and exposure so a reel can still be made."""
+    import numpy as np
+    out = {}
+    for f in frames:
+        try:
+            im = np.asarray(Image.open(f["path"]).convert("L"), dtype=np.float32)
+        except Exception:
+            continue
+        lap = np.abs(im[1:-1, 1:-1] * 4 - im[:-2, 1:-1] - im[2:, 1:-1] - im[1:-1, :-2] - im[1:-1, 2:]).mean()
+        mean = im.mean()
+        q = min(10, lap / 2.5) * (1.0 if 45 < mean < 210 else 0.5)
+        out[f["label"]] = {"label": f["label"], "desc": "footage of the place", "quality": round(q, 1),
+                           "subject_x": 0.5, "rotated": 0}
     return out
 
 
@@ -272,9 +289,27 @@ def gather(script, workdir):
         sheets = contact_sheets(frames)
         print(f"[footage] {len(vids)} videos downloaded, {len(frames)} frames, {len(sheets)} sheets")
         desc = describe_frames(sheets, topic)
-        print(f"[footage] described {len(desc)} frames")
+        print(f"[footage] described {len(desc)} frames", flush=True)
         if desc:
-            picks, general = choose_moments(scenes, desc, topic)
+            try:
+                picks, general = choose_moments(scenes, desc, topic)
+            except Exception as e:
+                print(f"[footage] matching failed ({e!s:.120}); using best-quality shots", flush=True)
+        if not desc or not picks:
+            if not desc:
+                print("[footage] AI unavailable — picking sharpest, best-lit frames instead", flush=True)
+                desc = heuristic_describe(frames)
+            ranked = sorted(desc, key=lambda l: -(desc[l].get("quality") or 0))
+            # spread across videos: round-robin by video letter
+            byv = {}
+            for l in ranked:
+                byv.setdefault(l[0], []).append(l)
+            general = []
+            while any(byv.values()):
+                for k in list(byv):
+                    if byv[k]:
+                        general.append(byv[k].pop(0))
+            general = general[:len(scenes) * 3]
     # rotation per video = most common rotation flag among its frames
     rot = {}
     for lab, f in desc.items():
@@ -292,6 +327,8 @@ def gather(script, workdir):
 
     def ok(label):
         d = desc.get(label, {})
+        if d.get("desc") == "footage of the place":      # backup picker: already ranked by quality
+            return True
         return not d.get("text_overlay") and not d.get("people_close") and (d.get("quality") or 6) >= 5
 
     used, used_urls = set(), set()
