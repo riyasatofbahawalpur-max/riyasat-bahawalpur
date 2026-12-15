@@ -1,15 +1,88 @@
 {
  "technical": {
-  "duration": 54.126,
-  "mean_volume_db": -17.0,
+  "duration": 54.095,
+  "mean_volume_db": -16.8,
   "issues": []
  },
  "fixed": [
-  "scene 1: footage swapped (Footage shows jewelry display instead of Noor Mahal palace at night; contains external creator handle watermark.)",
-  "scene 2: footage swapped (Footage shows painted ceilings/walls instead of Noor Mahal front view; contains external creator watermark.)",
-  "scene 3: footage swapped (Footage shows interior wall with a person instead of Noor Mahal entrance porch; contains external creator watermark.)",
-  "scene 4: footage swapped (Footage shows a food street stall instead of Noor Mahal architecture details; contains external creator watermark.)"
+  "scene 1: footage swapped (Footage shows a couple in black and white inside a modern staircase, completely unrelated to Noor Mahal at night.)",
+  "scene 2: footage swapped (Footage shows a jewelry store/display case instead of the front view of Noor Mahal.)",
+  "scene 3: footage swapped (Footage shows an ornate indoor ceiling and wall decoration, not the Noor Mahal entrance porch.)"
  ],
- "problems": [],
- "visual": {}
+ "problems": [
+  "scene 1: footage_match — Shows a couple walking on a night street instead of Noor Mahal exterior lit up.",
+  "scene 2: footage_match — Shows Jalaluddin Bukhari Mosque instead of Noor Mahal front view.",
+  "scene 3: footage_match — Shows interior floral wall art of a mosque instead of Noor Mahal entrance facade.",
+  "scene 4: footage_match, clean — Solid maroon background with missing video footage.",
+  "scene 5: footage_match, clean — Solid maroon background without footage of Noor Mahal interior.",
+  "scene 6: footage_match — Shows ground-level front lawn with people sitting instead of upper floor balcony view.",
+  "scene 7: footage_match — Shows full exterior front facade instead of empty interior corridors.",
+  "scene 8: footage_match — Daytime close-up of a pillar and doors instead of evening light and sound show.",
+  "scene 9: footage_match — Close-up shot of brick steps and entrance doors instead of wide sunset exterior."
+ ],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows a couple walking on a night street instead of Noor Mahal exterior lit up."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows Jalaluddin Bukhari Mosque instead of Noor Mahal front view."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows interior floral wall art of a mosque instead of Noor Mahal entrance facade."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": false,
+   "notes": "Solid maroon background with missing video footage."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": false,
+   "notes": "Solid maroon background without footage of Noor Mahal interior."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows ground-level front lawn with people sitting instead of upper floor balcony view."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows full exterior front facade instead of empty interior corridors."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Daytime close-up of a pillar and doors instead of evening light and sound show."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Close-up shot of brick steps and entrance doors instead of wide sunset exterior."
+  }
+ }
 }
