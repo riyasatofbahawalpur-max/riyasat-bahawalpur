@@ -176,9 +176,13 @@ FRAMES:
 {frames}"""
 
 
-def describe_frames(sheets_with_labels, topic):
-    out = {}
+def describe_frames(sheets_with_labels, topic, budget_sec=600):
+    import time
+    out, t0 = {}, time.time()
     for i, (sheet, labels) in enumerate(sheets_with_labels):
+        if time.time() - t0 > budget_sec:
+            print(f"[footage] describe time budget used, continuing with {len(out)} frames", flush=True)
+            break
         try:
             res = gemini.ask_json(DESCRIBE_PROMPT.format(topic=topic), images=[(sheet, "image/jpeg")],
                                   temperature=0.1, model=config.GEMINI_VISION_MODEL)
@@ -186,7 +190,8 @@ def describe_frames(sheets_with_labels, topic):
                 if f.get("label") in labels:
                     out[f["label"]] = f
         except Exception as e:
-            print(f"[footage] describe sheet {i} failed: {e!s:.200}")
+            print(f"[footage] describe sheet {i} failed: {e!s:.200}", flush=True)
+        print(f"[footage] described sheet {i + 1}/{len(sheets_with_labels)}", flush=True)
     return out
 
 

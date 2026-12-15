@@ -44,6 +44,7 @@ jobs:
           python -c "from PIL import features; assert features.check('raqm'), 'Urdu shaping (raqm) missing'"
 
       - name: Make today's reel
+        timeout-minutes: 40
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -57,9 +58,9 @@ jobs:
         run: |
           if [ -z "$GEMINI_MODEL" ]; then unset GEMINI_MODEL; fi
           if [ -n "${{ github.event.inputs.theme }}" ]; then
-            python -m pipeline.main --theme "${{ github.event.inputs.theme }}"
+            python -u -m pipeline.main --theme "${{ github.event.inputs.theme }}"
           else
-            python -m pipeline.main
+            python -u -m pipeline.main
           fi
 
       - name: Upload reel, caption, credits and QA report

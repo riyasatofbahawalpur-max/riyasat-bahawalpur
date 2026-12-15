@@ -11,7 +11,9 @@ def client():
         if not config.GEMINI_KEY:
             raise RuntimeError("GEMINI_API_KEY secret is missing")
         from google import genai
-        _client = genai.Client(api_key=config.GEMINI_KEY)
+        from google.genai import types
+        # hard 90s limit per request so a busy model can never hang the run
+        _client = genai.Client(api_key=config.GEMINI_KEY, http_options=types.HttpOptions(timeout=90_000))
     return _client
 
 
@@ -27,7 +29,7 @@ def _models(preferred):
     return out
 
 
-def ask_json(prompt, images=None, temperature=0.4, retries=4, model=None):
+def ask_json(prompt, images=None, temperature=0.4, retries=3, model=None):
     """Send a prompt (+ optional list of (bytes, mime)) and parse a JSON reply.
     Tries the preferred model; if Google has retired it (404), moves to the next one automatically."""
     from google.genai import types
@@ -57,7 +59,11 @@ def ask_json(prompt, images=None, temperature=0.4, retries=4, model=None):
                 if isinstance(e, json.JSONDecodeError):
                     print("[gemini] reply was not valid JSON, asking again")
                     continue
-                wait = 20 * (attempt + 1)
-                print(f"[gemini] {m} attempt {attempt + 1} failed: {e!s:.200} — waiting {wait}s")
+                busy = "503" in msg or "UNAVAILABLE" in msg or "overloaded" in msg.lower() or "timed out" in msg.lower()
+                if busy and attempt >= 1:
+                    print(f"[gemini] {m} busy, switching model")
+                    break
+                wait = 10 * (attempt + 1) if busy else 20 * (attempt + 1)
+                print(f"[gemini] {m} attempt {attempt + 1} failed: {e!s:.200} — waiting {wait}s", flush=True)
                 time.sleep(wait)
     raise RuntimeError(f"Gemini failed on all models: {last}")
