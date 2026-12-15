@@ -1,0 +1,68 @@
+"""Central settings for Riyasat Bahawalpur."""
+import os
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "assets"
+FONTS = ASSETS / "fonts"
+BRAND = ASSETS / "brand"
+MUSIC = ASSETS / "music"
+DATA = ROOT / "data"
+QUEUE = ROOT / "content" / "queue"
+DONE = ROOT / "content" / "done"
+WORK = ROOT / "work"          # scratch, not committed
+OUT = ROOT / "output"         # finished videos, not committed
+
+# Video
+W, H, FPS = 1080, 1920, 30
+END_CARD_SEC = 2.5
+# Reels/TikTok UI covers bottom ~330px and right ~120px. Keep all text inside this box.
+SAFE = {"left": 70, "top": 140, "right": W - 120, "bottom": H - 340}
+
+# Brand colours
+MAROON = (0x6B, 0x1F, 0x2A)
+CREAM = (0xF3, 0xEB, 0xDD)
+INK = (0x1B, 0x16, 0x16)
+GOLD = (0xB0, 0x8D, 0x57)
+
+FONT_URDU = FONTS / "NotoNastaliqUrdu.ttf"
+FONT_LATIN = FONTS / "Inter.ttf"
+FONT_SERIF = FONTS / "PlayfairDisplay.ttf"
+
+# Voice (free Microsoft neural voices)
+VOICE = os.getenv("VOICE", "ur-PK-UzmaNeural")
+VOICE_RATE = os.getenv("VOICE_RATE", "-4%")
+
+# AI brain (free Gemini tier)
+GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+
+# Optional services
+APIFY_TOKEN = os.getenv("APIFY_TOKEN", "")
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHAT = os.getenv("TELEGRAM_CHAT_ID", "")
+GMAIL_USER = os.getenv("GMAIL_USER", "")
+GMAIL_APP_PASSWORD = os.getenv("GMAIL_APP_PASSWORD", "")
+DELIVER_TO = os.getenv("DELIVER_TO", GMAIL_USER)
+
+HANDLE = "@riyasat.bahawalpur"
+
+# Weekly themes (Mon=0)
+THEMES = {
+    0: "khabar",    # local news explained
+    1: "khana",     # food spot
+    2: "tareekh",   # history
+    3: "pride",     # Bahawalpur pride: local people/creators
+    4: "sair",      # places & culture
+    5: "property_students",
+    6: "then_now",  # then vs now
+}
+
+# Topics the page never touches (legal safety in Pakistan)
+BLOCKED_TOPICS = [
+    "politics", "political parties", "elections", "religion", "sectarian", "blasphemy",
+    "army", "military", "courts", "crime", "murder", "rape", "terror", "protest",
+]
+
+for p in (WORK, OUT, DONE, DATA):
+    p.mkdir(parents=True, exist_ok=True)
