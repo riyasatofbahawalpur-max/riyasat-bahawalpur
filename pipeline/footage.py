@@ -53,7 +53,7 @@ def youtube_candidates(queries, per_query=6):
     return sorted(found.values(), key=lambda c: -c["hits"])
 
 
-def instagram_candidates(hashtags, per_tag=8):
+def instagram_candidates(hashtags, per_tag=12):
     if not config.APIFY_TOKEN or not hashtags:
         return []
     url = ("https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/run-sync-get-dataset-items"
@@ -196,15 +196,21 @@ def gather(script, workdir):
     queries = list(dict.fromkeys(q for q in queries if q))[:8]
     tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:3]
 
-    cands = youtube_candidates(queries)[:MAX_VIDEOS] + instagram_candidates(tags)[:4]
+    cands = instagram_candidates(tags)[:8] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
+    yt_blocked = 0
     for c in cands:
+        if c["platform"] == "youtube" and yt_blocked >= 2:
+            pending.append(c)          # YouTube is blocking this server today; skip the rest quickly
+            continue
         if len(vids) >= len(LETTERS):
             break
         path = download(c, workdir / "src")
         if not path:
             pending.append(c)
+            if c["platform"] == "youtube":
+                yt_blocked += 1
             continue
         letter = LETTERS[len(vids)]
         c.update({"path": str(path), "letter": letter})

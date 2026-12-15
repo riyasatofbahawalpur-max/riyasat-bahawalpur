@@ -35,7 +35,7 @@ VOICE_RATE = os.getenv("VOICE_RATE", "-4%")
 
 # AI brain (free Gemini tier)
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
 
 # Optional services
 APIFY_TOKEN = os.getenv("APIFY_TOKEN", "")
