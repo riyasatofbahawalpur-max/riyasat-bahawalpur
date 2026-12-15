@@ -1,14 +1,18 @@
-"""Edit the reel: real footage + Riyasat brand layers + Urdu subtitles + narration -> 1080x1920 MP4."""
-import json, random, subprocess
+"""Edit the reel (v2): fast cuts with slow zooms, word-by-word Urdu subtitles, headline cards,
+creator credits, generated music bed + transition whooshes, end card. Output 1080x1920 MP4."""
+import math, random, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from fontTools.ttLib import TTFont
-from . import config
+from . import config, audio
 
 C = config
 URDU_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+SHOT_LEN = 2.3          # target seconds per shot (fast reel pacing)
 _cmaps = {}
 
+
+# ---------------- text helpers ----------------
 
 def cmap(font_path):
     if font_path not in _cmaps:
@@ -27,8 +31,8 @@ def font(path, size, wght=None):
 
 
 def prep_urdu(text, issues, where):
-    """Urdu digits + check every character exists in the Nastaliq font (QA)."""
-    t = text.translate(URDU_DIGITS).replace("→", "–").replace("->", "–").replace(" · ", "، ").replace("·", "،")
+    t = (text.translate(URDU_DIGITS).replace("→", "–").replace("->", "–")
+         .replace(" · ", "، ").replace("·", "،"))
     have = cmap(C.FONT_URDU)
     missing = sorted({ch for ch in t if not ch.isspace() and ord(ch) not in have})
     if missing:
@@ -37,206 +41,239 @@ def prep_urdu(text, issues, where):
     return t
 
 
-def wrap(draw, text, f, max_w):
-    words, lines, cur = text.split(), [], ""
+def _shadow(layer, radius=10, opacity=120, dy=6):
+    a = layer.split()[-1].filter(ImageFilter.GaussianBlur(radius))
+    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    sh.putalpha(a.point(lambda v: v * opacity // 255))
+    out = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+    out.alpha_composite(sh, (0, dy))
+    out.alpha_composite(layer)
+    return out
+
+
+def blank():
+    return Image.new("RGBA", (C.W, C.H), (0, 0, 0, 0))
+
+
+# ---------------- layers ----------------
+
+def logo_layer(boxes):
+    img = blank()
+    logo = Image.open(C.BRAND / "logo_horizontal_cream.png").convert("RGBA")
+    logo = logo.resize((380, int(380 * logo.height / logo.width)), Image.LANCZOS)
+    lx, ly = C.SAFE["left"], C.SAFE["top"]
+    img.alpha_composite(logo, (lx, ly))
+    boxes.append(("logo", (lx, ly, lx + logo.width, ly + logo.height)))
+    return _shadow(img, 6, 140, 3)
+
+
+def credit_layer(credit, boxes):
+    img = blank()
+    d = ImageDraw.Draw(img)
+    label = ("Photo: " if credit.get("platform") == "wikimedia" else "Video: ") + str(credit.get("creator", ""))[:36]
+    f = font(C.FONT_LATIN, 26, 500)
+    tw = d.textlength(label, font=f)
+    x1 = C.SAFE["right"]
+    x0, y0 = int(x1 - tw - 28), C.SAFE["top"] + 10
+    d.rectangle([x0, y0, x1, y0 + 46], fill=C.INK + (170,))
+    d.text((x0 + 14, y0 + 23), label, font=f, fill=C.CREAM, anchor="lm")
+    boxes.append(("credit", (x0, y0, x1, y0 + 46)))
+    return img
+
+
+def headline_layer(text, card, boxes, issues, n):
+    img = blank()
+    d = ImageDraw.Draw(img)
+    head = prep_urdu(text, issues, f"scene {n} headline")
+    if not head:
+        return None
+    size = 120 if card else 92
+    max_w = C.SAFE["right"] - C.SAFE["left"] - 60
+    f = font(C.FONT_URDU, size)
+    while d.textlength(head, font=f) > max_w - 60 and size > 50:
+        size -= 4
+        f = font(C.FONT_URDU, size)
+    tw = d.textlength(head, font=f)
+    lh = int(size * 1.9)
+    cx = (C.SAFE["left"] + C.SAFE["right"]) // 2
+    cy = 900 if card else 520
+    bw, bh = tw + 80, lh
+    x0, y0 = int(cx - bw / 2), int(cy - bh / 2)
+    hl = blank()
+    hd = ImageDraw.Draw(hl)
+    if not card:
+        hd.rectangle([x0, y0, x0 + bw, y0 + bh], fill=C.MAROON + (235,))
+        hd.rectangle([x0, y0 + bh - 6, x0 + bw, y0 + bh], fill=C.GOLD + (255,))
+    else:
+        hd.line([(cx - tw / 2, y0 + bh + 6), (cx + tw / 2, y0 + bh + 6)], fill=C.GOLD + (255,), width=4)
+    hd.text((cx, y0 + bh / 2), head, font=f, fill=C.CREAM, anchor="mm")
+    boxes.append(("headline", (x0, y0, x0 + bw, y0 + bh + 10)))
+    return _shadow(hl, 14, 120, 8)
+
+
+def karaoke_layers(words_line, boxes, issues, n):
+    """One image per word: the whole line, with the spoken word in gold (Urdu, right-to-left)."""
+    f = font(C.FONT_URDU, 58)
+    probe = ImageDraw.Draw(blank())
+    toks = [prep_urdu(w["text"], issues, f"scene {n} subtitle") for w in words_line]
+    widths = [probe.textlength(t, font=f) for t in toks]
+    space = probe.textlength(" ", font=f) * 1.1
+    total = sum(widths) + space * (len(toks) - 1)
+    cx = (C.SAFE["left"] + C.SAFE["right"]) // 2
+    y_mid = C.SAFE["bottom"] - 95
+    pad_x, bh = 34, 128
+    x0, x1 = int(cx - total / 2 - pad_x), int(cx + total / 2 + pad_x)
+    y0, y1 = int(y_mid - bh / 2), int(y_mid + bh / 2)
+    boxes.append(("subtitle", (x0, y0, x1, y1)))
+    out = []
+    for active in range(len(toks)):
+        img = blank()
+        d = ImageDraw.Draw(img)
+        d.rectangle([x0, y0, x1, y1], fill=C.INK + (205,))
+        x = cx + total / 2           # start at the right edge (RTL)
+        for i, (t, w) in enumerate(zip(toks, widths)):
+            col = C.GOLD if i == active else C.CREAM
+            d.text((x - w / 2, y_mid), t, font=f, fill=col, anchor="mm")
+            x -= w + space
+        out.append(img)
+    return out
+
+
+def word_lines(scene, max_words=5):
+    words = [w for w in (scene.get("words") or []) if w.get("text", "").strip()]
+    if not words:
+        ws = scene["vo"].split()
+        step = scene["audio_dur"] / max(1, len(ws))
+        words = [{"text": w, "start": i * step, "end": (i + 1) * step} for i, w in enumerate(ws)]
+    lines, cur = [], []
     for w in words:
-        test = (cur + " " + w).strip()
-        if draw.textlength(test, font=f) <= max_w or not cur:
-            cur = test
-        else:
+        cur.append(w)
+        if len(cur) >= max_words or w["text"].endswith(("۔", "،", "؟", ".", ",", "?", "…")):
             lines.append(cur)
-            cur = w
+            cur = []
     if cur:
         lines.append(cur)
     return lines
 
 
-def _shadow(layer, radius=8, opacity=110):
-    a = layer.split()[-1].filter(ImageFilter.GaussianBlur(radius))
-    sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-    sh.putalpha(a.point(lambda v: v * opacity // 255))
-    out = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-    out.alpha_composite(sh, (0, 6))
-    out.alpha_composite(layer)
-    return out
+# ---------------- shots ----------------
+
+def plan_shots(scene):
+    """Split the scene into ~2.3s shots. Reuse a clip at a later moment if there aren't enough picks."""
+    usable = [s for s in scene["shots"] if s.get("type") in ("video", "image")]
+    if not usable:
+        return []
+    n = max(1, math.ceil(scene["dur"] / SHOT_LEN - 0.25))
+    d = scene["dur"] / n
+    seq = []
+    for i in range(n):
+        base = dict(usable[i % len(usable)])
+        rep = i // len(usable)
+        if base["type"] == "video" and rep:
+            base["t"] = base["t"] + rep * (d + 0.6)
+            if base["t"] + d > base.get("src_dur", 1e9) - 0.2:
+                base["t"] = max(0.0, base.get("src_dur", d) - d - 0.3)
+        base["dur"] = d
+        seq.append(base)
+    return seq
 
 
-def static_layer(scene, credit, card, boxes, issues):
-    """Logo bug, credit and the on-screen headline (whole scene)."""
-    img = Image.new("RGBA", (C.W, C.H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    logo = Image.open(C.BRAND / "logo_horizontal_cream.png").convert("RGBA")
-    logo = logo.resize((380, int(380 * logo.height / logo.width)), Image.LANCZOS)
-    lx, ly = C.SAFE["left"], C.SAFE["top"]
-    img.alpha_composite(_shadow(_pad(logo, img.size, (lx, ly))))
-    boxes.append(("logo", (lx, ly, lx + logo.width, ly + logo.height)))
-
-
-    head = prep_urdu(scene.get("on_screen", ""), issues, f"scene {scene['n']} headline")
-    if head:
-        size = 104 if card else 80
-        max_w = C.SAFE["right"] - C.SAFE["left"] - 80
-        f = font(C.FONT_URDU, size)
-        while d.textlength(head, font=f) > max_w and size > 46:
-            size -= 4
-            f = font(C.FONT_URDU, size)
-        lines = wrap(d, head, f, max_w)
-        lh = int(size * 1.75)
-        bw = max(d.textlength(l, font=f) for l in lines) + 70
-        bh = lh * len(lines) + 30
-        cx = (C.SAFE["left"] + C.SAFE["right"]) // 2
-        cy = 880 if card else 470
-        x0, y0 = int(cx - bw / 2), int(cy - bh / 2)
-        hl = Image.new("RGBA", img.size, (0, 0, 0, 0))
-        hd = ImageDraw.Draw(hl)
-        if not card:
-            hd.rectangle([x0, y0, x0 + bw, y0 + bh], fill=C.MAROON + (240,))
-        hd.line([(x0 + 30, y0 + bh + 10), (x0 + bw - 30, y0 + bh + 10)], fill=C.GOLD + (255,), width=4)
-        for i, l in enumerate(lines):
-            hd.text((cx, y0 + 15 + lh * i + lh / 2), l, font=f, fill=C.CREAM, anchor="mm")
-        img.alpha_composite(_shadow(hl, 10, 90) if not card else hl)
-        boxes.append(("headline", (x0, y0, x0 + bw, y0 + bh + 14)))
-    return img
-
-
-def credit_layer(credit, boxes):
-    img = Image.new("RGBA", (C.W, C.H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    label = ("Photo: " if credit.get("platform") == "wikimedia" else "Video: ") + str(credit.get("creator", ""))[:38]
-    f = font(C.FONT_LATIN, 28, 500)
-    tw = d.textlength(label, font=f)
-    x1 = C.SAFE["right"]
-    x0, y0 = int(x1 - tw - 30), C.SAFE["top"] + 8
-    d.rectangle([x0, y0, x1, y0 + 50], fill=C.INK + (190,))
-    d.text((x0 + 15, y0 + 25), label, font=f, fill=C.CREAM, anchor="lm")
-    boxes.append(("credit", (x0, y0, x1, y0 + 50)))
-    return img
-
-
-def _pad(im, size, pos):
-    out = Image.new("RGBA", size, (0, 0, 0, 0))
-    out.alpha_composite(im, pos)
-    return out
-
-
-def subtitle_layer(text, boxes, issues, n):
-    img = Image.new("RGBA", (C.W, C.H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(img)
-    t = prep_urdu(text, issues, f"scene {n} subtitle")
-    f = font(C.FONT_URDU, 50)
-    max_w = C.SAFE["right"] - C.SAFE["left"] - 60
-    lines = wrap(d, t, f, max_w)[:2]
-    lh = 92
-    bw = max(d.textlength(l, font=f) for l in lines) + 56
-    bh = lh * len(lines) + 24
-    cx = (C.SAFE["left"] + C.SAFE["right"]) // 2
-    y1 = C.SAFE["bottom"] - 20
-    x0, y0 = int(cx - bw / 2), int(y1 - bh)
-    d.rectangle([x0, y0, x0 + bw, y1], fill=C.INK + (200,))
-    for i, l in enumerate(lines):
-        d.text((cx, y0 + 12 + lh * i + lh / 2), l, font=f, fill=C.CREAM, anchor="mm")
-    boxes.append(("subtitle", (x0, y0, x0 + bw, y1)))
-    return img
-
-
-def subtitle_chunks(scene, max_words=6):
-    words = scene.get("words") or []
-    if not words:
-        ws = scene["vo"].split()
-        step = scene["audio_dur"] / max(1, len(ws))
-        words = [{"text": w, "start": i * step, "end": (i + 1) * step} for i, w in enumerate(ws)]
-    chunks, cur = [], []
-    for w in words:
-        cur.append(w)
-        if len(cur) >= max_words or w["text"].endswith(("۔", "،", "؟", ".", ",", "?")):
-            chunks.append(cur)
-            cur = []
-    if cur:
-        chunks.append(cur)
-    out = []
-    for i, ch in enumerate(chunks):
-        start = ch[0]["start"]
-        end = chunks[i + 1][0]["start"] if i + 1 < len(chunks) else scene["dur"]
-        out.append({"text": " ".join(w["text"] for w in ch), "start": start, "end": end})
-    return out
-
-
-def _shot_filter(idx, shot, dur, direction):
-    """Scale/crop a shot to 9:16 with a slow drift, centred on the subject."""
+def _shot_filter(idx, shot, d, zoom_in):
     fx = min(1.0, max(0.0, shot.get("focus_x", 0.5)))
-    drift = 14 * direction
+    z0, z1 = (1.0, 1.09) if zoom_in else (1.09, 1.0)
+    zexpr = f"({z0}+({z1}-{z0})*t/{d:.3f})"
     return (f"[{idx}:v]setsar=1,"
-            f"scale='if(gt(a,{C.W}/{C.H}),-2,{int(C.W * 1.1)})':'if(gt(a,{C.W}/{C.H}),{int(C.H * 1.1)},-2)',"
-            f"crop={C.W}:{C.H}:'max(0,min(iw-ow,(iw-ow)*{fx:.3f}+{drift}*t))':'(ih-oh)/2',"
-            f"setsar=1,eq=contrast=1.04:saturation=0.96,fps={C.FPS},trim=duration={dur:.3f},setpts=PTS-STARTPTS[v{idx}]")
+            f"scale='if(gt(a,{C.W}/{C.H}),-2,{C.W})':'if(gt(a,{C.W}/{C.H}),{C.H},-2)',"
+            f"crop={C.W}:{C.H}:'(iw-ow)*{fx:.3f}':'(ih-oh)/2',setsar=1,fps={C.FPS},"
+            f"trim=duration={d:.3f},setpts=PTS-STARTPTS,"
+            f"scale=w='trunc({C.W}*{zexpr}/2)*2':h=-2:eval=frame,"
+            f"crop={C.W}:{C.H}:'(iw-{C.W})/2':'(ih-{C.H})/2',setsar=1,"
+            f"eq=contrast=1.05:saturation=1.02:brightness=0.01[v{idx}]")
 
 
 def render_scene(scene, workdir, issues):
     workdir.mkdir(parents=True, exist_ok=True)
     n = scene["n"]
-    scene["dur"] = round(scene["audio_dur"] + 0.35, 3)
-    usable = [s for s in scene["shots"] if s.get("type") in ("video", "image")]
-    want = 1 if scene["dur"] < 5.5 else (2 if scene["dur"] < 9.5 else 3)
-    shots = usable[:want]
+    scene["dur"] = round(scene["audio_dur"] + 0.25, 3)
+    shots = plan_shots(scene)
     card = not shots
-    durs = [scene["dur"] / len(shots)] * len(shots) if shots else [scene["dur"]]
-    scene["used"] = [{"credit": sh["credit"], "type": sh["type"], "t": sh.get("t", 0), "dur": d}
-                     for sh, d in zip(shots, durs)]
+    scene["used"] = [{"credit": s["credit"], "type": s["type"], "t": s.get("t", 0), "dur": s["dur"]} for s in shots]
     boxes = []
-    static = static_layer(scene, None, card, boxes, issues)
-    sp = workdir / f"static_{n:02d}.png"
-    static.save(sp)
-    subs = subtitle_chunks(scene)
-    sub_paths = []
-    for i, ch in enumerate(subs):
-        p = workdir / f"sub_{n:02d}_{i:02d}.png"
-        subtitle_layer(ch["text"], boxes if i == 0 else [], issues, n).save(p)
-        sub_paths.append((p, ch))
+
+    overlays = []   # (png path, start, end, fade_in)
+    lp = workdir / "logo.png"
+    logo_layer(boxes).save(lp)
+    overlays.append((lp, 0, scene["dur"], False))
+    if scene.get("on_screen"):
+        hl = headline_layer(scene["on_screen"], card, boxes, issues, n)
+        if hl:
+            hp = workdir / f"head_{n:02d}.png"
+            hl.save(hp)
+            overlays.append((hp, 0.05, scene["dur"], True))
+    t0 = 0.0
+    last_credit = None
+    for k, sh in enumerate(shots):
+        cr = sh["credit"]
+        key = cr.get("creator")
+        if key != last_credit:
+            cp = workdir / f"credit_{n:02d}_{k}.png"
+            credit_layer(cr, boxes if k == 0 else []).save(cp)
+            end = t0
+            for sh2 in shots[k:]:
+                if sh2["credit"].get("creator") != key:
+                    break
+                end += sh2["dur"]
+            overlays.append((cp, t0, end + 0.05, False))
+            last_credit = key
+        t0 += sh["dur"]
+    lines = word_lines(scene)
+    for li, line in enumerate(lines):
+        imgs = karaoke_layers(line, boxes if li == 0 else [], issues, n)
+        line_end = lines[li + 1][0]["start"] if li + 1 < len(lines) else scene["dur"]
+        for wi, (w, im) in enumerate(zip(line, imgs)):
+            p = workdir / f"sub_{n:02d}_{li:02d}_{wi:02d}.png"
+            im.save(p)
+            start = w["start"]
+            end = line[wi + 1]["start"] if wi + 1 < len(line) else line_end
+            overlays.append((p, start, end, False))
     scene["boxes"] = boxes
 
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     filters, labels = [], []
-    for i, (shot, d) in enumerate(zip(shots, durs)):
-        if shot["type"] == "video":
-            start = min(shot["t"], max(0, shot.get("src_dur", 9999) - d - 0.2))
-            cmd += ["-ss", f"{start:.2f}", "-t", f"{d + 0.5:.2f}", "-i", shot["path"]]
+    for i, sh in enumerate(shots):
+        d = sh["dur"]
+        if sh["type"] == "video":
+            start = min(sh["t"], max(0, sh.get("src_dur", 9999) - d - 0.2))
+            cmd += ["-ss", f"{start:.2f}", "-t", f"{d + 0.4:.2f}", "-i", sh["path"]]
         else:
-            cmd += ["-loop", "1", "-t", f"{d + 0.5:.2f}", "-i", shot["path"]]
-        filters.append(_shot_filter(i, shot, d, 1 if (n + i) % 2 else -1))
+            cmd += ["-loop", "1", "-framerate", str(C.FPS), "-t", f"{d + 0.4:.2f}", "-i", sh["path"]]
+        filters.append(_shot_filter(i, sh, d, (n + i) % 2 == 0))
         labels.append(f"[v{i}]")
     if card:
         cmd += ["-f", "lavfi", "-t", f"{scene['dur']:.2f}",
                 "-i", f"color=c=0x{'%02X%02X%02X' % C.MAROON}:s={C.W}x{C.H}:r={C.FPS}"]
-        filters.append(f"[0:v]setsar=1[v0]")
+        filters.append("[0:v]setsar=1[v0]")
         labels = ["[v0]"]
     k = len(labels)
     filters.append("".join(labels) + f"concat=n={k}:v=1:a=0,format=yuv420p[base]")
-    i_static = k
-    cmd += ["-loop", "1", "-t", f"{scene['dur']:.2f}", "-i", str(sp)]
-    filters.append(f"[{i_static}:v]format=rgba,fade=in:st=0:d=0.35:alpha=1[st]")
-    filters.append("[base][st]overlay=0:0[o0]")
-    last = "o0"
-    timed = []
-    t0 = 0.0
-    for k2, (sh, d) in enumerate(zip(shots, durs)):
-        cp = workdir / f"credit_{n:02d}_{k2}.png"
-        credit_layer(sh["credit"], boxes if k2 == 0 else []).save(cp)
-        timed.append((cp, t0, t0 + d + (0.5 if k2 == len(shots) - 1 else 0)))
-        t0 += d
-    timed += [(p, ch["start"], ch["end"]) for p, ch in sub_paths]
-    for j, (p, a, b) in enumerate(timed):
-        idx = i_static + 1 + j
-        cmd += ["-loop", "1", "-t", f"{scene['dur']:.2f}", "-i", str(p)]
-        nxt = f"o{j + 1}"
-        filters.append(f"[{last}][{idx}:v]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[{nxt}]")
+    last = "base"
+    for j, (p, a, b, fade) in enumerate(overlays):
+        idx = k + j
+        cmd += ["-loop", "1", "-framerate", str(C.FPS), "-t", f"{scene['dur']:.2f}", "-i", str(p)]
+        src = f"[{idx}:v]"
+        if fade:
+            filters.append(f"{src}format=rgba,fade=in:st={a:.2f}:d=0.3:alpha=1[f{j}]")
+            src = f"[f{j}]"
+        nxt = f"o{j}"
+        filters.append(f"[{last}]{src}overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[{nxt}]")
         last = nxt
-    ia = i_static + 1 + len(timed)
+    ia = k + len(overlays)
     cmd += ["-i", scene["audio"]]
     filters.append(f"[{ia}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=duration={scene['dur']:.3f}[a]")
     out = workdir / f"scene_{n:02d}.mp4"
     cmd += ["-filter_complex", ";".join(filters), "-map", f"[{last}]", "-map", "[a]",
             "-t", f"{scene['dur']:.3f}", "-r", str(C.FPS), "-c:v", "libx264", "-preset", "veryfast",
-            "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", str(out)]
+            "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(out)]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError(f"scene {n} render failed: {r.stderr[-1500:]}")
@@ -246,11 +283,11 @@ def render_scene(scene, workdir, issues):
 
 def end_card(workdir):
     out = workdir / "end_card.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(C.END_CARD_SEC),
-                    "-i", str(C.BRAND / "end_card.png"), "-f", "lavfi", "-t", str(C.END_CARD_SEC),
-                    "-i", "anullsrc=r=48000:cl=stereo", "-vf",
-                    f"scale={C.W}:{C.H},setsar=1,fps={C.FPS},fade=in:st=0:d=0.3,format=yuv420p",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(C.FPS),
+                    "-t", str(C.END_CARD_SEC), "-i", str(C.BRAND / "end_card.png"), "-f", "lavfi",
+                    "-t", str(C.END_CARD_SEC), "-i", "anullsrc=r=48000:cl=stereo", "-vf",
+                    f"scale={C.W}:{C.H},setsar=1,fps={C.FPS},fade=in:st=0:d=0.25,format=yuv420p",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "192k",
                     "-shortest", str(out)], check=True)
     return out
 
@@ -262,17 +299,35 @@ def assemble(script, workdir, out_path):
     joined = workdir / "joined.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", str(joined)], check=True)
-    music = sorted(C.MUSIC.glob("*.mp3")) + sorted(C.MUSIC.glob("*.m4a"))
+    total = sum(s["dur"] for s in script["scenes"]) + C.END_CARD_SEC
+    cuts, t = [], 0.0
+    for s in script["scenes"]:
+        t += s["dur"]
+        cuts.append(t)          # scene boundaries (last one = start of end card)
+    music = sorted(C.MUSIC.glob("*.mp3")) + sorted(C.MUSIC.glob("*.m4a")) + sorted(C.MUSIC.glob("*.wav"))
     if music:
         track = random.choice(music)
-        script["music"] = track.name
-        af = ("[1:a]volume=0.13,afade=t=in:d=1[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
-              "loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-stream_loop", "-1", "-i", str(track),
-               "-filter_complex", af, "-map", "0:v", "-map", "[a]"]
     else:
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-               "-map", "0:v", "-map", "0:a"]
-    cmd += ["-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", str(out_path)]
-    subprocess.run(cmd, check=True)
+        track = audio.make_music(workdir / "music.wav", total + 1.0, seed=sum(map(ord, script.get("episode", ""))))
+    script["music"] = Path(track).name
+    whoosh = audio.make_whoosh(workdir / "whoosh.wav")
+    w_inputs, w_filters = [], []
+    for i, c in enumerate(cuts):
+        w_inputs += ["-i", str(whoosh)]
+        ms = max(0, int((c - 0.22) * 1000))
+        w_filters.append(f"[{2 + i}:a]adelay={ms}|{ms},volume=0.30[w{i}]")
+    nw = len(cuts)
+    af = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.28,afade=t=in:d=1.0,"
+          f"afade=t=out:st={max(0, total - 1.6):.2f}:d=1.6,atrim=duration={total:.2f}[m];"
+          f"[0:a]asplit=2[v1][v2];"
+          f"[m][v1]sidechaincompress=threshold=0.03:ratio=5:attack=25:release=400[md];"
+          + "".join(x + ";" for x in w_filters)
+          + "[v2][md]" + "".join(f"[w{i}]" for i in range(nw))
+          + f"amix=inputs={2 + nw}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    cmd = (["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-stream_loop", "-1", "-i", str(track)]
+           + w_inputs + ["-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+                         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out_path)])
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError("final mix failed: " + r.stderr[-1200:])
     return out_path

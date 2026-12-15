@@ -70,6 +70,25 @@ jobs:
           path: output/
           retention-days: 30
 
+      - name: Publish reel to the "reels" branch
+        if: success()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub && cd /tmp/pub
+          git init -q && git checkout -q -b reels
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin reels; then git reset -q --hard origin/reels; fi
+          cp -r "$GITHUB_WORKSPACE"/output/* .
+          # keep only the 10 newest reels so the branch stays small
+          ls -1d 20*/ 2>/dev/null | sort | head -n -10 | xargs -r rm -rf
+          ls -1d 20*/ | sort | tail -1 > LATEST.txt
+          git add -A
+          git -c user.name=riyasat-bot -c user.email=riyasat-bot@users.noreply.github.com commit -qm "Reel #${{ github.run_number }}" || true
+          git push -q origin reels
+
       - name: Save history and credits log
         if: success()
         run: |

@@ -4,3 +4,4 @@ requests
 google-genai
 edge-tts>=7
 yt-dlp
+numpy

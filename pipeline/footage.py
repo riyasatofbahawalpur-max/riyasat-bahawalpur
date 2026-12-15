@@ -9,9 +9,9 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 from . import config, gemini, research
 
-SAMPLE_EVERY = 4          # seconds between sampled frames
-MAX_FRAMES_PER_VIDEO = 120
-MAX_VIDEOS = 7
+SAMPLE_EVERY = 2          # seconds between sampled frames
+MAX_FRAMES_PER_VIDEO = 90
+MAX_VIDEOS = 8
 LETTERS = string.ascii_uppercase
 
 
@@ -53,24 +53,39 @@ def youtube_candidates(queries, per_query=6):
     return sorted(found.values(), key=lambda c: -c["hits"])
 
 
-def instagram_candidates(hashtags, per_tag=12):
-    if not config.APIFY_TOKEN or not hashtags:
-        return []
+def _apify_ig(payload):
     url = ("https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/run-sync-get-dataset-items"
            f"?token={config.APIFY_TOKEN}&timeout=240")
     try:
-        items = requests.post(url, json={"hashtags": hashtags[:3], "resultsType": "reels",
-                                         "resultsLimit": per_tag}, timeout=300).json()
+        items = requests.post(url, json=payload, timeout=300).json()
+        return items if isinstance(items, list) else []
     except Exception as e:
         print("[footage] apify instagram failed:", e)
         return []
-    out = []
-    for it in items if isinstance(items, list) else []:
-        if it.get("videoUrl"):
-            out.append({"platform": "instagram", "id": it.get("shortCode") or it.get("id"),
-                        "url": it.get("url"), "video_url": it["videoUrl"],
-                        "title": (it.get("caption") or "")[:120],
-                        "creator": "@" + (it.get("ownerUsername") or "instagram"), "hits": 1})
+
+
+def instagram_candidates(hashtags, keywords=(), per_tag=12):
+    """Instagram reels by hashtag and by keyword search (Apify, no login needed)."""
+    if not config.APIFY_TOKEN:
+        return []
+    items = []
+    if hashtags:
+        items += _apify_ig({"hashtags": hashtags[:3], "resultsType": "reels", "resultsLimit": per_tag})
+    if keywords:
+        items += _apify_ig({"hashtags": list(keywords)[:2], "keywordSearch": True,
+                            "resultsType": "reels", "resultsLimit": per_tag})
+    out, seen = [], set()
+    for it in items:
+        vid = it.get("shortCode") or it.get("id")
+        if not it.get("videoUrl") or vid in seen:
+            continue
+        seen.add(vid)
+        score = (it.get("videoViewCount") or it.get("videoPlayCount") or 0) + 20 * (it.get("likesCount") or 0)
+        out.append({"platform": "instagram", "id": vid, "url": it.get("url"), "video_url": it["videoUrl"],
+                    "title": (it.get("caption") or "")[:160], "creator": "@" + (it.get("ownerUsername") or "instagram"),
+                    "hits": 1, "pop": score, "dur": it.get("videoDuration") or 0})
+    # popular, longer reels first (more usable B-roll)
+    out.sort(key=lambda c: -(c["pop"] + 2000 * min(c["dur"] or 0, 60)))
     return out
 
 
@@ -148,8 +163,9 @@ Rules:
 - Avoid frames where a person talks to camera, frames with big burned-in text, logos/watermarks, black or blurry frames.
 - Prefer steady, beautiful, well-lit shots. Use different frames for different scenes; do not reuse a frame.
 - For each pick give focus_x (0..1): horizontal position of the main subject, used to crop to vertical.
-Return JSON: {"scenes": [{"n": int, "picks": [{"label": str, "focus_x": float, "why": str}]}]}
-Give up to 3 picks per scene, best first. Empty picks if nothing truly matches.
+- Score each pick 1-10 for (match x beauty). Only return picks scoring 6 or more.
+Return JSON: {"scenes": [{"n": int, "picks": [{"label": str, "score": int, "focus_x": float, "why": str}]}]}
+Give up to 5 picks per scene (different moments, ideally different videos), best first. Empty picks if nothing truly matches.
 SCENES:
 """
 
@@ -157,10 +173,10 @@ SCENES:
 def choose_moments(scenes, frames_by_label, sheets):
     desc = "\n".join(f"{s['n']}. {s['visual']}  (needs ~{s.get('audio_dur', 4):.0f}s)" for s in scenes)
     imgs = [(b, "image/jpeg") for b in sheets]
-    res = gemini.ask_json(PICK_PROMPT + desc, images=imgs, temperature=0.2)
+    res = gemini.ask_json(PICK_PROMPT + desc, images=imgs, temperature=0.2, model=config.GEMINI_VISION_MODEL)
     out = {}
     for sc in res.get("scenes", []):
-        picks = [p for p in sc.get("picks", []) if p.get("label") in frames_by_label]
+        picks = [p for p in sc.get("picks", []) if p.get("label") in frames_by_label and (p.get("score") or 7) >= 6]
         out[int(sc["n"])] = picks
     return out
 
@@ -196,7 +212,8 @@ def gather(script, workdir):
     queries = list(dict.fromkeys(q for q in queries if q))[:8]
     tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:3]
 
-    cands = instagram_candidates(tags)[:8] + youtube_candidates(queries)[:MAX_VIDEOS]
+    kw = [script.get("topic", "") + " Bahawalpur"] if script.get("topic") else []
+    cands = instagram_candidates(tags, kw)[:10] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
     yt_blocked = 0
@@ -204,7 +221,7 @@ def gather(script, workdir):
         if c["platform"] == "youtube" and yt_blocked >= 2:
             pending.append(c)          # YouTube is blocking this server today; skip the rest quickly
             continue
-        if len(vids) >= len(LETTERS):
+        if len(vids) >= 12:
             break
         path = download(c, workdir / "src")
         if not path:
