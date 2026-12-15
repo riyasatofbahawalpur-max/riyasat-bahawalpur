@@ -64,7 +64,14 @@ def _apify_ig(payload):
         return []
 
 
-def instagram_candidates(hashtags, keywords=(), per_tag=12):
+def _mentions(text, topic):
+    t = (text or "").lower().replace("#", " ")
+    words = [w for w in topic.lower().split() if len(w) > 2]
+    joined = "".join(words)
+    return bool(words) and (all(w in t for w in words) or joined in t.replace(" ", ""))
+
+
+def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
     """Instagram reels by hashtag and by keyword search (Apify, no login needed)."""
     if not config.APIFY_TOKEN:
         return []
@@ -81,6 +88,9 @@ def instagram_candidates(hashtags, keywords=(), per_tag=12):
             continue
         seen.add(vid)
         score = (it.get("videoViewCount") or it.get("videoPlayCount") or 0) + 20 * (it.get("likesCount") or 0)
+        cap = (it.get("caption") or "") + " " + " ".join(it.get("hashtags") or [])
+        if topic and not _mentions(cap, topic):
+            continue          # only reels that are really about this place
         out.append({"platform": "instagram", "id": vid, "url": it.get("url"), "video_url": it["videoUrl"],
                     "title": (it.get("caption") or "")[:160], "creator": "@" + (it.get("ownerUsername") or "instagram"),
                     "hits": 1, "pop": score, "dur": it.get("videoDuration") or 0})
@@ -259,8 +269,12 @@ def gather(script, workdir):
     queries = list(dict.fromkeys(q for q in queries if q))[:8]
     tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:3]
 
-    kw = [script.get("topic", "") + " Bahawalpur"] if script.get("topic") else []
-    cands = instagram_candidates(tags, kw)[:10] + youtube_candidates(queries)[:MAX_VIDEOS]
+    topic_name = script.get("topic", "")
+    tags = [t for t in tags if t.lower() not in ("bahawalpur", "pakistan", "punjab")] or tags
+    kw = [topic_name + " Bahawalpur", topic_name] if topic_name else []
+    ig = instagram_candidates(tags, kw, topic=topic_name)
+    print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
+    cands = ig[:12] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
     yt_blocked = 0
@@ -296,9 +310,11 @@ def gather(script, workdir):
             except Exception as e:
                 print(f"[footage] matching failed ({e!s:.120}); using best-quality shots", flush=True)
         if not desc or not picks:
-            if not desc:
-                print("[footage] AI unavailable — picking sharpest, best-lit frames instead", flush=True)
-                desc = heuristic_describe(frames)
+            print("[footage] AI matching unavailable — ranking frames by sharpness and light", flush=True)
+            h = heuristic_describe(frames)
+            h.update({k: v for k, v in desc.items()})
+            desc = {k: v for k, v in h.items()
+                    if not (v.get("people_close") or v.get("text_overlay"))}
             ranked = sorted(desc, key=lambda l: -(desc[l].get("quality") or 0))
             # spread across videos: round-robin by video letter
             byv = {}
