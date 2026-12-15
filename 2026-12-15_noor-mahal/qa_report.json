@@ -1,81 +1,15 @@
 {
  "technical": {
-  "duration": 54.095,
-  "mean_volume_db": -16.9,
+  "duration": 54.126,
+  "mean_volume_db": -17.0,
   "issues": []
  },
- "fixed": [],
- "problems": [
-  "scene 1: clean — Footage matches nighttime palace exterior, but has a crowd of people in front and external creator credit watermark top-right.",
-  "scene 5: footage_match — Text card instead of interior grand hall footage.",
-  "scene 6: footage_match — Footage shows exterior ground view instead of upper floor balcony/terrace.",
-  "scene 7: footage_match — Text card on maroon background instead of empty corridors.",
-  "scene 8: footage_match — Text card instead of light and sound show footage.",
-  "scene 9: footage_match — Text card instead of exterior wide shot at sunset."
+ "fixed": [
+  "scene 1: footage swapped (Footage shows jewelry display instead of Noor Mahal palace at night; contains external creator handle watermark.)",
+  "scene 2: footage swapped (Footage shows painted ceilings/walls instead of Noor Mahal front view; contains external creator watermark.)",
+  "scene 3: footage swapped (Footage shows interior wall with a person instead of Noor Mahal entrance porch; contains external creator watermark.)",
+  "scene 4: footage swapped (Footage shows a food street stall instead of Noor Mahal architecture details; contains external creator watermark.)"
  ],
- "visual": {
-  "1": {
-   "n": 1,
-   "footage_match": true,
-   "text_ok": true,
-   "clean": false,
-   "notes": "Footage matches nighttime palace exterior, but has a crowd of people in front and external creator credit watermark top-right."
-  },
-  "2": {
-   "n": 2,
-   "footage_match": true,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Good daytime view of Noor Mahal, clean branding."
-  },
-  "3": {
-   "n": 3,
-   "footage_match": true,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Matches facade and entrance porch view."
-  },
-  "4": {
-   "n": 4,
-   "footage_match": true,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Nice close-up details of domes and architecture."
-  },
-  "5": {
-   "n": 5,
-   "footage_match": false,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Text card instead of interior grand hall footage."
-  },
-  "6": {
-   "n": 6,
-   "footage_match": false,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Footage shows exterior ground view instead of upper floor balcony/terrace."
-  },
-  "7": {
-   "n": 7,
-   "footage_match": false,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Text card on maroon background instead of empty corridors."
-  },
-  "8": {
-   "n": 8,
-   "footage_match": false,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Text card instead of light and sound show footage."
-  },
-  "9": {
-   "n": 9,
-   "footage_match": false,
-   "text_ok": true,
-   "clean": true,
-   "notes": "Text card instead of exterior wide shot at sunset."
-  }
- }
+ "problems": [],
+ "visual": {}
 }
