@@ -70,7 +70,7 @@ VISUAL_PROMPT = """You are the QA editor for "Riyasat Bahawalpur" reels (brand: 
 For each numbered frame, check against its scene:
 1. footage_match: does the footage really show what the scene describes (right place/thing)?
 2. text_ok: is all on-screen Urdu text readable, correctly joined (not broken letters or boxes), not cut off, not covering the main subject badly?
-3. clean: no other page's big logo/watermark, no person talking to camera filling the frame, not blurry/dark.
+3. clean: footage is upright (not sideways or upside down), no other page's big logo/watermark, no person talking to camera filling the frame, not blurry/dark.
 Return JSON {"scenes":[{"n":int,"footage_match":bool,"text_ok":bool,"clean":bool,"notes":str}]}
 SCENES:
 """
@@ -84,7 +84,8 @@ def visual(script):
             imgs.append((data, "image/jpeg"))
             desc.append(f"frame {len(imgs)} = scene {sc['n']}: {sc['visual']} | headline: {sc.get('on_screen','')}")
     try:
-        res = gemini.ask_json(VISUAL_PROMPT + "\n".join(desc), images=imgs, temperature=0.1)
+        res = gemini.ask_json(VISUAL_PROMPT + "\n".join(desc), images=imgs, temperature=0.1,
+                              model=config.GEMINI_VISION_MODEL)
         return {int(s["n"]): s for s in res.get("scenes", [])}
     except Exception as e:
         print("[qa] visual review unavailable:", e)

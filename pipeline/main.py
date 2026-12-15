@@ -76,10 +76,10 @@ def run(theme=None, test=False):
     fixed = []
     for sc in script["scenes"]:
         v = vis.get(sc["n"])
-        if v and not v.get("footage_match", True):
+        if v and (v.get("footage_match") is False or v.get("clean") is False):
             usable = [s for s in sc["shots"] if s.get("type") in ("video", "image")]
             if len(usable) > 1:
-                sc["shots"] = usable[1:] + usable[:1]
+                sc["shots"] = usable[1:]
                 render.render_scene(sc, work / "render", issues)
                 fixed.append(f"scene {sc['n']}: footage swapped ({v.get('notes', '')})")
     if fixed:

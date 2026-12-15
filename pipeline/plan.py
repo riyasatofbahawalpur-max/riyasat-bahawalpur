@@ -24,7 +24,9 @@ You write short vertical-video (Reels/TikTok/Shorts) scripts for "Riyasat Bahawa
 Voice: warm, proud, simple Urdu (a little Saraiki flavour is fine). Never tabloid, never "breaking news" style.
 Length: 35–50 seconds of narration in total, 6–8 scenes, each scene 1–2 short sentences.
 Scene 1 is a hook that creates curiosity in under 3 seconds. Last scene asks viewers a question to drive comments.
-Only state facts that appear in the SOURCES below. If a fact is not in the sources, leave it out. Never invent numbers or names.
+Only state facts that appear in the SOURCES below. If a fact is not in the sources, leave it out. Never invent numbers, dates, prices or names.
+For food, places and culture you MAY describe general, widely known sights, tastes and atmosphere (e.g. busy evening streets, sweet smell of halwa, colourful khussas) without specific claims — the real footage carries these scenes.
+Only skip if the sources show nothing at all connecting the topic to Bahawalpur.
 Never touch: {", ".join(config.BLOCKED_TOPICS)}. If the topic would need these, return {{"skip": true, "reason": "..."}}.
 "on_screen" is 2–5 words of Urdu shown big on screen. Use Urdu digits (۱۸۷۲) and Urdu words only, no English letters.
 "visual" describes in English exactly what real footage this scene needs (e.g. "interior of Noor Mahal durbar hall with chandeliers").
@@ -67,10 +69,7 @@ def write_news_script():
 
 def write_topic_script(theme):
     topic = pick_topic(theme)
-    wiki = research.wikipedia(topic + " Bahawalpur") or {}
-    news = research.google_news(topic)[:5]
-    src = f"TOPIC: {topic}\nWIKIPEDIA ({wiki.get('url','')}):\n{wiki.get('text','')}\n\nRECENT NEWS:\n"
-    src += "\n".join(f"- {n['title']} ({n['source']})" for n in news)
+    src = f"TOPIC: {topic}\n\n" + research.gather_sources(topic)
     s = gemini.ask_json(SCRIPT_RULES + f"\nTHEME: {theme}\n\nSOURCES:\n{src}")
     s["topic"] = topic
     return s
@@ -88,12 +87,16 @@ def get_script(theme_override=None):
         return s
     theme = theme_override or config.THEMES[today_pk().weekday()]
     print(f"[plan] theme today: {theme}")
-    for attempt in range(3):
-        s = write_news_script() if theme == "khabar" else write_topic_script(theme)
+    # try today's theme twice, then fall back to themes with rich sources, so a day is never skipped
+    order = [theme, theme, "sair", "tareekh", "tareekh"]
+    for th in order:
+        try:
+            s = write_news_script() if th == "khabar" else write_topic_script(th)
+        except Exception as e:
+            print("[plan] error:", e)
+            s = None
         if s and not s.get("skip") and s.get("scenes"):
-            s.setdefault("theme", theme)
+            s.setdefault("theme", th)
             return s
-        print("[plan] script skipped/empty, trying another topic", (s or {}).get("reason"))
-        if theme == "khabar":
-            theme = "tareekh"
+        print(f"[plan] {th}: skipped ({(s or {}).get('reason')}), trying another")
     raise RuntimeError("Could not write a script today")

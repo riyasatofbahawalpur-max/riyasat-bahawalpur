@@ -150,49 +150,74 @@ def contact_sheets(frames, cols=5, rows=4):
             sheet.paste(im, (x + (tw - im.width) // 2, y + 26 + (th - im.height) // 2))
             d.text((x + 6, y + 2), fr["label"], font=font, fill=(255, 230, 120))
         buf = io.BytesIO()
-        sheet.save(buf, "JPEG", quality=80)
-        sheets.append(buf.getvalue())
+        sheet.save(buf, "JPEG", quality=82)
+        sheets.append((buf.getvalue(), {f["label"] for f in batch}))
     return sheets
 
 
-PICK_PROMPT = """You are the footage editor for "Riyasat Bahawalpur" vertical reels.
-The images are contact sheets of frames from real videos by other creators. Each frame has a yellow label (e.g. B017).
-For each scene below, choose frames that show EXACTLY what the scene needs, in Bahawalpur.
-Rules:
-- Must clearly match the scene's visual (the right building/place/food). If unsure it is the right place, do not pick it.
-- Avoid frames where a person talks to camera, frames with big burned-in text, logos/watermarks, black or blurry frames.
-- Prefer steady, beautiful, well-lit shots. Use different frames for different scenes; do not reuse a frame.
-- For each pick give focus_x (0..1): horizontal position of the main subject, used to crop to vertical.
-- Score each pick 1-10 for (match x beauty). Only return picks scoring 6 or more.
-Return JSON: {"scenes": [{"n": int, "picks": [{"label": str, "score": int, "focus_x": float, "why": str}]}]}
-Give up to 5 picks per scene (different moments, ideally different videos), best first. Empty picks if nothing truly matches.
+DESCRIBE_PROMPT = """These are contact sheets of frames from real videos about {topic}, Bahawalpur. Each frame has a yellow label (e.g. B017).
+For EVERY labelled frame return a short factual description and flags. Be precise about place and camera view.
+Return JSON {{"frames": [{{"label": str, "desc": str (max 12 words, e.g. "interior hall with chandeliers, red carpet"),
+ "inside": bool, "night": bool, "people_close": bool (a person's face/body fills much of the frame),
+ "text_overlay": bool (big burned-in text, logos or watermarks), "rotated": 0|90|270 (degrees clockwise the image must be turned to be upright),
+ "subject_x": float 0..1 (horizontal position of the main subject), "quality": int 1..10 (sharp, well lit, beautiful)}}]}}"""
+
+MATCH_PROMPT = """You are the footage editor for "Riyasat Bahawalpur" reels about {topic}.
+Below: SCENES (what each needs) and FRAMES (descriptions of real footage). Choose frames for each scene.
+Rules: must genuinely fit the scene; prefer quality >= 6, no people_close, no text_overlay; different scenes get different frames;
+prefer variety (different videos). If a scene's exact need isn't available, pick the closest beautiful shot of {topic}
+that still makes sense with the narration (e.g. any exterior for a general line) and set "exact": false.
+Also return "general": up to 12 more beautiful, clean frames of {topic} usable as backup B-roll.
+Return JSON {{"scenes": [{{"n": int, "picks": [{{"label": str, "exact": bool}}]}}], "general": [str]}}
+Give 3-5 picks per scene, best first.
 SCENES:
-"""
+{scenes}
+FRAMES:
+{frames}"""
 
 
-def choose_moments(scenes, frames_by_label, sheets):
-    desc = "\n".join(f"{s['n']}. {s['visual']}  (needs ~{s.get('audio_dur', 4):.0f}s)" for s in scenes)
-    imgs = [(b, "image/jpeg") for b in sheets]
-    res = gemini.ask_json(PICK_PROMPT + desc, images=imgs, temperature=0.2, model=config.GEMINI_VISION_MODEL)
+def describe_frames(sheets_with_labels, topic):
     out = {}
-    for sc in res.get("scenes", []):
-        picks = [p for p in sc.get("picks", []) if p.get("label") in frames_by_label and (p.get("score") or 7) >= 6]
-        out[int(sc["n"])] = picks
+    for i, (sheet, labels) in enumerate(sheets_with_labels):
+        try:
+            res = gemini.ask_json(DESCRIBE_PROMPT.format(topic=topic), images=[(sheet, "image/jpeg")],
+                                  temperature=0.1, model=config.GEMINI_VISION_MODEL)
+            for f in res.get("frames", []):
+                if f.get("label") in labels:
+                    out[f["label"]] = f
+        except Exception as e:
+            print(f"[footage] describe sheet {i} failed: {e!s:.200}")
     return out
+
+
+def choose_moments(scenes, desc, topic):
+    lines = []
+    for lab, f in sorted(desc.items()):
+        flags = [k for k in ("inside", "night", "people_close", "text_overlay") if f.get(k)]
+        lines.append(f"{lab}: {f.get('desc','')} | q{f.get('quality', 5)} {' '.join(flags)}")
+    sc = "\n".join(f"{s['n']}. {s['visual']}  — narration: {s['vo']}" for s in scenes)
+    res = gemini.ask_json(MATCH_PROMPT.format(topic=topic, scenes=sc, frames="\n".join(lines)), temperature=0.2)
+    picks = {int(x["n"]): [p["label"] for p in x.get("picks", []) if p.get("label") in desc] for x in res.get("scenes", [])}
+    general = [l for l in res.get("general", []) if l in desc]
+    return picks, general
 
 
 # ---------- 4. fallbacks ----------
 
-def commons_fallback(scene, folder):
+def commons_fallback(scene, folder, topic="", used_urls=None):
     folder.mkdir(parents=True, exist_ok=True)
-    for q in [scene["visual"]] + scene.get("search_queries", []):
-        for img in research.commons_images(q + " Bahawalpur", limit=5):
+    used_urls = used_urls if used_urls is not None else set()
+    for q in [scene["visual"] + " Bahawalpur", f"{topic} Bahawalpur", topic]:
+        for img in research.commons_images(q, limit=8):
+            if img.get("url") in used_urls:
+                continue
             if not img.get("url"):
                 continue
             try:
                 data = requests.get(img["url"], timeout=60, headers=research.UA).content
                 p = folder / f"commons_{scene['n']:02d}.jpg"
                 Image.open(io.BytesIO(data)).convert("RGB").save(p, quality=92)
+                used_urls.add(img["url"])
                 return {"type": "image", "path": str(p),
                         "credit": {"platform": "wikimedia", "creator": img["author"], "url": img["page"],
                                    "license": img.get("license", "")}}
@@ -236,28 +261,51 @@ def gather(script, workdir):
         frames += [dict(f, video=c) for f in sample_frames(path, letter, workdir / "frames")]
     by_label = {f["label"]: f for f in frames}
 
-    picks = {}
+    topic = script.get("topic") or "the place"
+    picks, general, desc = {}, [], {}
     if frames:
         sheets = contact_sheets(frames)
         print(f"[footage] {len(vids)} videos downloaded, {len(frames)} frames, {len(sheets)} sheets")
-        picks = choose_moments(scenes, by_label, sheets)
+        desc = describe_frames(sheets, topic)
+        print(f"[footage] described {len(desc)} frames")
+        if desc:
+            picks, general = choose_moments(scenes, desc, topic)
+    # rotation per video = most common rotation flag among its frames
+    rot = {}
+    for lab, f in desc.items():
+        rot.setdefault(lab[0], []).append(int(f.get("rotated") or 0))
+    rot = {k: max(set(v), key=v.count) for k, v in rot.items()}
 
-    used = set()
+    def shot_for(label):
+        f = by_label[label]
+        v = f["video"]
+        d = desc.get(label, {})
+        return {"type": "video", "path": v["path"], "t": max(0.0, f["t"] - 1.0), "src_dur": v["dur"],
+                "focus_x": float(d.get("subject_x", 0.5) or 0.5), "rotate": rot.get(label[0], 0),
+                "credit": {"platform": v["platform"], "creator": v["creator"], "url": v["url"],
+                           "title": v.get("title", "")}}
+
+    def ok(label):
+        d = desc.get(label, {})
+        return not d.get("text_overlay") and not d.get("people_close") and (d.get("quality") or 6) >= 5
+
+    used, used_urls = set(), set()
+    pool = [l for l in general if ok(l)]
     for s in scenes:
+        labs = [l for l in picks.get(s["n"], []) if l not in used]
+        good = [l for l in labs if ok(l)] or labs
         shots = []
-        for p in picks.get(s["n"], []):
-            f = by_label[p["label"]]
-            if p["label"] in used:
-                continue
-            used.add(p["label"])
-            v = f["video"]
-            shots.append({"type": "video", "path": v["path"], "t": max(0.0, f["t"] - 1.0),
-                          "src_dur": v["dur"], "focus_x": float(p.get("focus_x", 0.5) or 0.5),
-                          "credit": {"platform": v["platform"], "creator": v["creator"], "url": v["url"],
-                                     "title": v.get("title", "")}})
+        for l in good[:4]:
+            used.add(l)
+            shots.append(shot_for(l))
+        while len(shots) < 2 and pool:               # backup B-roll of the same place
+            l = pool.pop(0)
+            if l not in used:
+                used.add(l)
+                shots.append(shot_for(l))
         if not shots:
-            fb = commons_fallback(s, workdir / "img")
+            fb = commons_fallback(s, workdir / "img", topic, used_urls)
             shots = [fb] if fb else [{"type": "card"}]
-        s["shots"] = shots   # renderer uses the first 1-2; QA can rotate to the next ones
+        s["shots"] = shots
     script["pending_downloads"] = [{"url": c.get("url"), "creator": c.get("creator")} for c in pending]
     return script

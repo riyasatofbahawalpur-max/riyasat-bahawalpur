@@ -182,7 +182,8 @@ def _shot_filter(idx, shot, d, zoom_in):
     fx = min(1.0, max(0.0, shot.get("focus_x", 0.5)))
     z0, z1 = (1.0, 1.09) if zoom_in else (1.09, 1.0)
     zexpr = f"({z0}+({z1}-{z0})*t/{d:.3f})"
-    return (f"[{idx}:v]setsar=1,"
+    rot = {90: "transpose=1,", 270: "transpose=2,", 180: "transpose=1,transpose=1,"}.get(int(shot.get("rotate") or 0), "")
+    return (f"[{idx}:v]{rot}setsar=1,"
             f"scale='if(gt(a,{C.W}/{C.H}),-2,{C.W})':'if(gt(a,{C.W}/{C.H}),{C.H},-2)',"
             f"crop={C.W}:{C.H}:'(iw-ow)*{fx:.3f}':'(ih-oh)/2',setsar=1,fps={C.FPS},"
             f"trim=duration={d:.3f},setpts=PTS-STARTPTS,"

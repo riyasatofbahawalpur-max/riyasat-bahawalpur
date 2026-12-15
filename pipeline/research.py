@@ -95,3 +95,42 @@ def commons_images(query, limit=8):
                     "title": p.get("title"), "author": artist[:60] or "Wikimedia Commons",
                     "license": meta.get("LicenseShortName", {}).get("value", "")})
     return out
+
+
+def web_search(query, limit=6):
+    """Free web search (DuckDuckGo HTML) -> [{title, url, snippet}]."""
+    try:
+        r = requests.post("https://html.duckduckgo.com/html/", data={"q": query, "kl": "pk-en"},
+                          headers=UA, timeout=30)
+    except Exception as e:
+        print("[research] web search failed:", e)
+        return []
+    out = []
+    for m in re.finditer(r'class="result__a" href="([^"]+)"[^>]*>(.*?)</a>.*?class="result__snippet"[^>]*>(.*?)</a>',
+                         r.text, re.S):
+        url = m.group(1)
+        if "uddg=" in url:
+            url = urllib.parse.unquote(url.split("uddg=")[1].split("&")[0])
+        clean = lambda x: html.unescape(re.sub("<[^>]+>", "", x)).strip()
+        out.append({"title": clean(m.group(2)), "url": url, "snippet": clean(m.group(3))})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def gather_sources(topic, pages=3):
+    """Wikipedia + web search snippets + text of the top pages, as one SOURCES block."""
+    parts = []
+    wiki = wikipedia(topic + " Bahawalpur")
+    if wiki and "bahawalpur" in wiki.get("text", "").lower():
+        parts.append(f"WIKIPEDIA ({wiki['url']}):\n{wiki['text'][:4000]}")
+    hits = web_search(topic + " Bahawalpur")
+    for h in hits:
+        parts.append(f"SEARCH RESULT: {h['title']} ({h['url']})\n{h['snippet']}")
+    for h in hits[:pages]:
+        t = page_text(h["url"], 3500)
+        if "bahawalpur" in t.lower():
+            parts.append(f"PAGE ({h['url']}):\n{t}")
+    for n in google_news(topic + " Bahawalpur")[:5]:
+        parts.append(f"NEWS: {n['title']} ({n['source']})")
+    return "\n\n".join(parts)
