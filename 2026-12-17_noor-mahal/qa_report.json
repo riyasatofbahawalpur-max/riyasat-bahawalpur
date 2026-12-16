@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 54.126,
+  "mean_volume_db": -16.8,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Noor Mahal exterior at night, lit up. Brand colors and logo present."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Wide front daytime view with lawn and fountain."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Facade and entrance columns visible."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Close-up of architecture details."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Interior grand hall view."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Indoor corridor/hallway view."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Night exterior shot."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Evening projection light show on palace."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": "true",
+   "notes": "Exterior wide shot at night."
+  }
+ }
+}

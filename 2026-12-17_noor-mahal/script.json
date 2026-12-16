@@ -1,0 +1,1689 @@
+{
+ "episode": "Tareekh #1 — Noor Mahal",
+ "topic": "Noor Mahal",
+ "theme": "tareekh",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "یہ محل ایک بیگم کے لیے بنا… مگر وہ یہاں صرف ایک رات رہیں۔",
+   "on_screen": "صرف ایک رات",
+   "visual": "Noor Mahal palace exterior at night, fully lit up, white palace with domes",
+   "search_queries": [
+    "Noor Mahal Bahawalpur night",
+    "Noor Mahal Bahawalpur lights"
+   ],
+   "instagram_hashtags": [
+    "noormahal",
+    "noormahalbahawalpur",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_01.mp3",
+   "audio_dur": 5.544,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.21875,
+     "end": 0.348958
+    },
+    {
+     "text": "محل",
+     "start": 0.348958,
+     "end": 0.648458
+    },
+    {
+     "text": "ایک",
+     "start": 0.648458,
+     "end": 0.830749
+    },
+    {
+     "text": "بیگم",
+     "start": 0.908875,
+     "end": 1.221375
+    },
+    {
+     "text": "کے",
+     "start": 1.247416,
+     "end": 1.338582
+    },
+    {
+     "text": "لیے",
+     "start": 1.351583,
+     "end": 1.520874
+    },
+    {
+     "text": "بنا",
+     "start": 1.572916,
+     "end": 1.807291
+    },
+    {
+     "text": "مگر",
+     "start": 2.851041,
+     "end": 2.994291
+    },
+    {
+     "text": "وہ",
+     "start": 3.1375,
+     "end": 3.241666
+    },
+    {
+     "text": "یہاں",
+     "start": 3.267708,
+     "end": 3.554166
+    },
+    {
+     "text": "صرف",
+     "start": 3.580208,
+     "end": 3.866666
+    },
+    {
+     "text": "ایک",
+     "start": 3.892708,
+     "end": 4.114083
+    },
+    {
+     "text": "رات",
+     "start": 4.140125,
+     "end": 4.3615
+    },
+    {
+     "text": "رہیں",
+     "start": 4.400541,
+     "end": 4.647957
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 2.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/R.mp4",
+     "t": 2.2,
+     "src_dur": 8.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chsaadmasood_official",
+      "url": "https://www.instagram.com/p/Dg-PdqNMQd8/"
+     }
+    }
+   ],
+   "dur": 5.794,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 2.2,
+     "dur": 1.9313333333333331
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chsaadmasood_official",
+      "url": "https://www.instagram.com/p/Dg-PdqNMQd8/"
+     },
+     "type": "video",
+     "t": 2.2,
+     "dur": 1.9313333333333331
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 4.731333333333334,
+     "dur": 1.9313333333333331
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      200,
+      433,
+      829.328125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      682,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      286,
+      1421,
+      743,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "بہاولپور کا نور محل… اور اس کے پیچھے ایک عجیب کہانی۔",
+   "on_screen": "",
+   "visual": "Wide front view of Noor Mahal in daytime with lawns and fountain",
+   "search_queries": [
+    "Noor Mahal Bahawalpur tour",
+    "Noor Mahal Bahawalpur drone"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_02.mp3",
+   "audio_dur": 5.376,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.244791,
+     "end": 0.700541
+    },
+    {
+     "text": "کا",
+     "start": 0.908875,
+     "end": 1.026083
+    },
+    {
+     "text": "نور",
+     "start": 1.078125,
+     "end": 1.286458
+    },
+    {
+     "text": "محل",
+     "start": 1.338541,
+     "end": 1.664082
+    },
+    {
+     "text": "اور",
+     "start": 2.681791,
+     "end": 2.694832
+    },
+    {
+     "text": "اس",
+     "start": 2.812,
+     "end": 2.95525
+    },
+    {
+     "text": "کے",
+     "start": 2.994291,
+     "end": 3.098457
+    },
+    {
+     "text": "پیچھے",
+     "start": 3.163541,
+     "end": 3.436999
+    },
+    {
+     "text": "ایک",
+     "start": 3.437,
+     "end": 3.645333
+    },
+    {
+     "text": "عجیب",
+     "start": 3.658333,
+     "end": 3.957833
+    },
+    {
+     "text": "کہانی",
+     "start": 4.022916,
+     "end": 4.439582
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/F.mp4",
+     "t": 4.2,
+     "src_dur": 22.48,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/F.mp4",
+     "t": 10.2,
+     "src_dur": 22.48,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     }
+    }
+   ],
+   "dur": 5.626,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 4.2,
+     "dur": 1.8753333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 10.2,
+     "dur": 1.8753333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 6.675333333333334,
+     "dur": 1.8753333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "credit",
+     [
+      681,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      268,
+      1421,
+      761,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "1872 میں نواب صادق محمد خان چہارم نے اس کی بنیاد رکھی۔",
+   "on_screen": "1872",
+   "visual": "Noor Mahal front facade and entrance porch with columns",
+   "search_queries": [
+    "Noor Mahal Bahawalpur vlog"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_03.mp3",
+   "audio_dur": 5.784,
+   "words": [
+    {
+     "text": "1872",
+     "start": 0.20625,
+     "end": 1.586499
+    },
+    {
+     "text": "میں",
+     "start": 1.6125,
+     "end": 1.729708
+    },
+    {
+     "text": "نواب",
+     "start": 1.75575,
+     "end": 2.094291
+    },
+    {
+     "text": "صادق",
+     "start": 2.159375,
+     "end": 2.458875
+    },
+    {
+     "text": "محمد",
+     "start": 2.510958,
+     "end": 2.914624
+    },
+    {
+     "text": "خان",
+     "start": 2.940625,
+     "end": 3.188041
+    },
+    {
+     "text": "چہارم",
+     "start": 3.214083,
+     "end": 3.630749
+    },
+    {
+     "text": "نے",
+     "start": 3.656791,
+     "end": 3.813041
+    },
+    {
+     "text": "اس",
+     "start": 3.826041,
+     "end": 3.956249
+    },
+    {
+     "text": "کی",
+     "start": 3.995333,
+     "end": 4.086499
+    },
+    {
+     "text": "بنیاد",
+     "start": 4.138541,
+     "end": 4.516166
+    },
+    {
+     "text": "رکھی",
+     "start": 4.542208,
+     "end": 4.867749
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/P.mp4",
+     "t": 8.2,
+     "src_dur": 20.38,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.2,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@muhammad.ejaz.official",
+      "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/P.mp4",
+     "t": 10.2,
+     "src_dur": 20.38,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.2,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@muhammad.ejaz.official",
+      "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
+     }
+    }
+   ],
+   "dur": 6.034,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@muhammad.ejaz.official",
+      "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
+     },
+     "type": "video",
+     "t": 8.2,
+     "dur": 2.0113333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@muhammad.ejaz.official",
+      "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
+     },
+     "type": "video",
+     "t": 10.2,
+     "dur": 2.0113333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@muhammad.ejaz.official",
+      "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
+     },
+     "type": "video",
+     "t": 10.811333333333334,
+     "dur": 2.0113333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      555,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      205,
+      1421,
+      824,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "انگریز انجینئر ہینن نے اسے اطالوی طرز پر ڈیزائن کیا۔",
+   "on_screen": "",
+   "visual": "Close-up of Noor Mahal domes, arches and columns, architecture details",
+   "search_queries": [
+    "Noor Mahal Bahawalpur architecture"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_04.mp3",
+   "audio_dur": 4.608,
+   "words": [
+    {
+     "text": "انگریز",
+     "start": 0.232291,
+     "end": 0.479707
+    },
+    {
+     "text": "انجینئر",
+     "start": 0.596875,
+     "end": 1.13075
+    },
+    {
+     "text": "ہینن",
+     "start": 1.14375,
+     "end": 1.521375
+    },
+    {
+     "text": "نے",
+     "start": 1.521375,
+     "end": 1.651583
+    },
+    {
+     "text": "اسے",
+     "start": 1.664583,
+     "end": 1.885958
+    },
+    {
+     "text": "اطالوی",
+     "start": 1.885958,
+     "end": 2.354708
+    },
+    {
+     "text": "طرز",
+     "start": 2.406791,
+     "end": 2.641166
+    },
+    {
+     "text": "پر",
+     "start": 2.70625,
+     "end": 2.823458
+    },
+    {
+     "text": "ڈیزائن",
+     "start": 2.875541,
+     "end": 3.357332
+    },
+    {
+     "text": "کیا",
+     "start": 3.370333,
+     "end": 3.643791
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/F.mp4",
+     "t": 6.2,
+     "src_dur": 22.48,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/F.mp4",
+     "t": 18.2,
+     "src_dur": 22.48,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     }
+    }
+   ],
+   "dur": 4.858,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 6.2,
+     "dur": 2.429
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 18.2,
+     "dur": 2.429
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "credit",
+     [
+      681,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      216,
+      1421,
+      813,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "بتیس کمرے، پانچ گنبد، اور اُس زمانے میں تقریباً بارہ لاکھ روپے لاگت۔",
+   "on_screen": "32 کمرے، 5 گنبد",
+   "visual": "Inside Noor Mahal: grand hall with chandeliers, royal furniture, painted ceilings",
+   "search_queries": [
+    "Noor Mahal Bahawalpur inside",
+    "Noor Mahal Bahawalpur interior"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_05.mp3",
+   "audio_dur": 5.352,
+   "words": [
+    {
+     "text": "بتیس",
+     "start": 0.257833,
+     "end": 0.492208
+    },
+    {
+     "text": "کمرے",
+     "start": 0.700541,
+     "end": 1.000041
+    },
+    {
+     "text": "پانچ",
+     "start": 1.078125,
+     "end": 1.325541
+    },
+    {
+     "text": "گنبد",
+     "start": 1.390625,
+     "end": 1.716166
+    },
+    {
+     "text": "اور",
+     "start": 1.807291,
+     "end": 1.976582
+    },
+    {
+     "text": "اُس",
+     "start": 1.976583,
+     "end": 2.119833
+    },
+    {
+     "text": "زمانے",
+     "start": 2.132833,
+     "end": 2.523458
+    },
+    {
+     "text": "میں",
+     "start": 2.5495,
+     "end": 2.666708
+    },
+    {
+     "text": "تقریباً",
+     "start": 2.731791,
+     "end": 3.174499
+    },
+    {
+     "text": "بارہ",
+     "start": 3.239583,
+     "end": 3.486999
+    },
+    {
+     "text": "لاکھ",
+     "start": 3.526041,
+     "end": 3.773457
+    },
+    {
+     "text": "روپے",
+     "start": 3.773458,
+     "end": 4.033874
+    },
+    {
+     "text": "لاگت",
+     "start": 4.059916,
+     "end": 4.398457
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 12.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 20.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/K.mp4",
+     "t": 2.2,
+     "src_dur": 23.15,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@_mahamshakoor",
+      "url": "https://www.instagram.com/p/DPL4BCMjKT2/"
+     }
+    }
+   ],
+   "dur": 5.602,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 12.2,
+     "dur": 1.8673333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 20.2,
+     "dur": 1.8673333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@_mahamshakoor",
+      "url": "https://www.instagram.com/p/DPL4BCMjKT2/"
+     },
+     "type": "video",
+     "t": 2.2,
+     "dur": 1.8673333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      193,
+      433,
+      836.828125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      682,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      238,
+      1421,
+      791,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "کہا جاتا ہے، پہلی ہی رات بیگم نے بالکونی سے باہر دیکھا… ساتھ ہی ایک قبرستان تھا۔",
+   "on_screen": "ساتھ میں قبرستان",
+   "visual": "Noor Mahal upper floor balcony or terrace, view looking out from the palace",
+   "search_queries": [
+    "Noor Mahal Bahawalpur balcony",
+    "Noor Mahal Bahawalpur story"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_06.mp3",
+   "audio_dur": 6.984,
+   "words": [
+    {
+     "text": "کہا",
+     "start": 0.232291,
+     "end": 0.284374
+    },
+    {
+     "text": "جاتا",
+     "start": 0.427625,
+     "end": 0.727125
+    },
+    {
+     "text": "ہے",
+     "start": 0.740125,
+     "end": 0.922416
+    },
+    {
+     "text": "پہلی",
+     "start": 1.000541,
+     "end": 1.286999
+    },
+    {
+     "text": "ہی",
+     "start": 1.287,
+     "end": 1.43025
+    },
+    {
+     "text": "رات",
+     "start": 1.44325,
+     "end": 1.651583
+    },
+    {
+     "text": "بیگم",
+     "start": 1.75575,
+     "end": 2.029208
+    },
+    {
+     "text": "نے",
+     "start": 2.042208,
+     "end": 2.159416
+    },
+    {
+     "text": "بالکونی",
+     "start": 2.2245,
+     "end": 2.719291
+    },
+    {
+     "text": "سے",
+     "start": 2.784375,
+     "end": 2.888541
+    },
+    {
+     "text": "باہر",
+     "start": 2.953666,
+     "end": 3.201082
+    },
+    {
+     "text": "دیکھا",
+     "start": 3.279166,
+     "end": 3.591666
+    },
+    {
+     "text": "ساتھ",
+     "start": 4.634916,
+     "end": 4.739082
+    },
+    {
+     "text": "ہی",
+     "start": 4.869291,
+     "end": 5.025541
+    },
+    {
+     "text": "ایک",
+     "start": 5.025541,
+     "end": 5.181791
+    },
+    {
+     "text": "قبرستان",
+     "start": 5.272916,
+     "end": 5.819791
+    },
+    {
+     "text": "تھا",
+     "start": 5.858875,
+     "end": 6.028166
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 22.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 10.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    }
+   ],
+   "dur": 7.234,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 22.2,
+     "dur": 2.4113333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 10.2,
+     "dur": 2.4113333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 25.211333333333332,
+     "dur": 2.4113333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      197,
+      433,
+      832.0625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      682,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      293,
+      1421,
+      737,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "انہوں نے اسے بدشگونی سمجھا… اور پھر کبھی یہاں نہیں رہیں۔",
+   "on_screen": "",
+   "visual": "Empty corridors and quiet halls of Noor Mahal, moody, no people",
+   "search_queries": [
+    "Noor Mahal Bahawalpur corridor"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_07.mp3",
+   "audio_dur": 5.304,
+   "words": [
+    {
+     "text": "انہوں",
+     "start": 0.232291,
+     "end": 0.323457
+    },
+    {
+     "text": "نے",
+     "start": 0.466666,
+     "end": 0.596874
+    },
+    {
+     "text": "اسے",
+     "start": 0.596875,
+     "end": 0.805208
+    },
+    {
+     "text": "بدشگونی",
+     "start": 0.870333,
+     "end": 1.508374
+    },
+    {
+     "text": "سمجھا",
+     "start": 1.573458,
+     "end": 1.925041
+    },
+    {
+     "text": "اور",
+     "start": 2.98125,
+     "end": 2.98125
+    },
+    {
+     "text": "پھر",
+     "start": 3.176583,
+     "end": 3.371916
+    },
+    {
+     "text": "کبھی",
+     "start": 3.437,
+     "end": 3.671375
+    },
+    {
+     "text": "یہاں",
+     "start": 3.671375,
+     "end": 3.918791
+    },
+    {
+     "text": "نہیں",
+     "start": 3.944791,
+     "end": 4.140124
+    },
+    {
+     "text": "رہیں",
+     "start": 4.153125,
+     "end": 4.400541
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 24.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/K.mp4",
+     "t": 20.2,
+     "src_dur": 23.15,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@_mahamshakoor",
+      "url": "https://www.instagram.com/p/DPL4BCMjKT2/"
+     }
+    }
+   ],
+   "dur": 5.554,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 24.2,
+     "dur": 1.8513333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@_mahamshakoor",
+      "url": "https://www.instagram.com/p/DPL4BCMjKT2/"
+     },
+     "type": "video",
+     "t": 20.2,
+     "dur": 1.8513333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 26.651333333333334,
+     "dur": 1.8513333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "credit",
+     [
+      682,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      190,
+      1421,
+      839,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "آج یہی محل بہاولپور کی پہچان ہے، اور ہر شام یہاں لائٹ اینڈ ساؤنڈ شو ہوتا ہے۔",
+   "on_screen": "ہر شام لائٹ شو",
+   "visual": "Noor Mahal evening light and sound show, colourful lights projected on the palace",
+   "search_queries": [
+    "Noor Mahal light and sound show"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_08.mp3",
+   "audio_dur": 6.072,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.232291,
+     "end": 0.245332
+    },
+    {
+     "text": "یہی",
+     "start": 0.388541,
+     "end": 0.648957
+    },
+    {
+     "text": "محل",
+     "start": 0.675,
+     "end": 0.948458
+    },
+    {
+     "text": "بہاولپور",
+     "start": 1.000541,
+     "end": 1.586499
+    },
+    {
+     "text": "کی",
+     "start": 1.651583,
+     "end": 1.742749
+    },
+    {
+     "text": "پہچان",
+     "start": 1.794791,
+     "end": 2.224499
+    },
+    {
+     "text": "ہے",
+     "start": 2.263541,
+     "end": 2.536999
+    },
+    {
+     "text": "اور",
+     "start": 2.70625,
+     "end": 2.810416
+    },
+    {
+     "text": "ہر",
+     "start": 2.836458,
+     "end": 3.005749
+    },
+    {
+     "text": "شام",
+     "start": 3.01875,
+     "end": 3.344291
+    },
+    {
+     "text": "یہاں",
+     "start": 3.344291,
+     "end": 3.617749
+    },
+    {
+     "text": "لائٹ",
+     "start": 3.64375,
+     "end": 3.917208
+    },
+    {
+     "text": "اینڈ",
+     "start": 3.930208,
+     "end": 4.099499
+    },
+    {
+     "text": "ساؤنڈ",
+     "start": 4.164583,
+     "end": 4.464083
+    },
+    {
+     "text": "شو",
+     "start": 4.464083,
+     "end": 4.646374
+    },
+    {
+     "text": "ہوتا",
+     "start": 4.646375,
+     "end": 5.010958
+    },
+    {
+     "text": "ہے",
+     "start": 5.010958,
+     "end": 5.141166
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/I.mp4",
+     "t": 4.78,
+     "src_dur": 89.21,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.43,
+      0.72
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C32IotfChdA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/I.mp4",
+     "t": 34.51,
+     "src_dur": 89.21,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.43,
+      0.72
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C32IotfChdA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/I.mp4",
+     "t": 19.64,
+     "src_dur": 89.21,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.43,
+      0.72
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C32IotfChdA/"
+     }
+    }
+   ],
+   "dur": 6.322,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C32IotfChdA/"
+     },
+     "type": "video",
+     "t": 4.78,
+     "dur": 2.1073333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C32IotfChdA/"
+     },
+     "type": "video",
+     "t": 34.51,
+     "dur": 2.1073333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C32IotfChdA/"
+     },
+     "type": "video",
+     "t": 19.64,
+     "dur": 2.1073333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      230,
+      433,
+      799.53125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      569,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      254,
+      1421,
+      775,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "آپ نور محل گئے ہیں؟ کمنٹ میں بتائیں۔",
+   "on_screen": "آپ گئے ہیں؟",
+   "visual": "Noor Mahal exterior wide shot at sunset or golden hour",
+   "search_queries": [
+    "Noor Mahal Bahawalpur sunset"
+   ],
+   "instagram_hashtags": [
+    "noormahal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_09.mp3",
+   "audio_dur": 4.152,
+   "words": [
+    {
+     "text": "آپ",
+     "start": 0.257833,
+     "end": 0.401041
+    },
+    {
+     "text": "نور",
+     "start": 0.401041,
+     "end": 0.609374
+    },
+    {
+     "text": "محل",
+     "start": 0.661458,
+     "end": 0.921874
+    },
+    {
+     "text": "گئے",
+     "start": 0.947916,
+     "end": 1.117207
+    },
+    {
+     "text": "ہیں",
+     "start": 1.130208,
+     "end": 1.377624
+    },
+    {
+     "text": "کمنٹ",
+     "start": 2.382833,
+     "end": 2.552124
+    },
+    {
+     "text": "میں",
+     "start": 2.708333,
+     "end": 2.838541
+    },
+    {
+     "text": "بتائیں",
+     "start": 2.877625,
+     "end": 3.242208
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/R.mp4",
+     "t": 4.2,
+     "src_dur": 8.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chsaadmasood_official",
+      "url": "https://www.instagram.com/p/Dg-PdqNMQd8/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/noor-mahal/M.mp4",
+     "t": 28.2,
+     "src_dur": 34.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.33,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     }
+    }
+   ],
+   "dur": 4.402,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chsaadmasood_official",
+      "url": "https://www.instagram.com/p/Dg-PdqNMQd8/"
+     },
+     "type": "video",
+     "t": 4.2,
+     "dur": 2.201
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 28.2,
+     "dur": 2.201
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      258,
+      433,
+      771.578125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      563,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      280,
+      1421,
+      749,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_09.mp4"
+  }
+ ],
+ "caption": "یہ محل ایک بیگم کے لیے بنا… مگر وہ یہاں صرف ایک رات رہیں 🏛️\nNoor Mahal, Bahawalpur — 1872 mein buniyad, 32 kamray, 5 gumbad, aur ek ajeeb kahani.\nAap Noor Mahal gaye hain? Comment mein batayein 👇\n\n#RiyasatBahawalpur #Bahawalpur #NoorMahal #بہاولپور #نور_محل #Tareekh #Pakistan #History",
+ "sources": [
+  "Wikipedia — Noor Mahal: foundation 1872, designed by state engineer Heennan, cost about Rs 1.2 million",
+  "Arab News (2025): 32 rooms, one-night legend (graveyard seen from balcony, considered a bad omen), evening light and sound show",
+  "Express Tribune: Italian style, five domes",
+  "Zameen.com blog: completed 1875"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
