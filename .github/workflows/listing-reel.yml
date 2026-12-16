@@ -73,7 +73,7 @@ jobs:
         run: |
           sudo apt-get update -qq -o Acquire::Retries=3
           sudo apt-get install -y -qq --no-install-recommends ffmpeg
-          pip install -q "pillow>=11" numpy requests kaggle google-genai librosa soundfile
+          pip install -q "pillow>=11" numpy requests kaggle six python-dateutil tqdm google-genai librosa soundfile
 
       - name: Make the reel
         id: make

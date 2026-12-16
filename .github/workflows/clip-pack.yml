@@ -34,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q "pillow>=11" "kaggle>=2.0"
+      - run: pip install -q "pillow>=11" "kaggle>=2.0" six python-dateutil tqdm requests
       - name: Make the clips on Kaggle
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
