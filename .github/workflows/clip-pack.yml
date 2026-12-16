@@ -1,0 +1,71 @@
+name: AI clip pack (photos to 10-12 clips on Kaggle)
+
+# Turns up to 12 listing photos into short 9:16 AI motion clips on Kaggle's free GPU, for editing by hand.
+# Needs the KAGGLE_USERNAME and KAGGLE_KEY secrets. Clips are saved encrypted, never in public.
+
+on:
+  workflow_dispatch:
+    inputs:
+      photo_urls:
+        description: "Photo links, space or comma separated (first one should be the front of the house)"
+        required: true
+      moves:
+        description: "Optional camera moves per photo, e.g. 3: slow pan left; 6: pull back. Empty = automatic"
+        required: false
+        default: ""
+      name:
+        description: "Short name for this pack, e.g. 1209-modena-dr"
+        required: false
+        default: "clips"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clip-pack
+  cancel-in-progress: false
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "pillow>=11" kaggle
+      - name: Make the clips on Kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          IN_PHOTOS: ${{ github.event.inputs.photo_urls }}
+          IN_MOVES: ${{ github.event.inputs.moves }}
+        run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then echo "Add the KAGGLE_USERNAME and KAGGLE_KEY secrets first"; exit 1; fi
+          python -u -m listing_reels.clip_pack --photos "$IN_PHOTOS" --moves "$IN_MOVES" --out out/pack
+      - name: Save an encrypted copy
+        if: always() && hashFiles('listing_reels/outbox.pub.pem') != ''
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          IN_NAME: ${{ github.event.inputs.name }}
+        run: |
+          set -e
+          [ -d out/pack ] || exit 0
+          rm -rf out/pack/kaggle/kernel
+          NAME="clips-$(echo "$IN_NAME" | tr -cd 'A-Za-z0-9-' | cut -c1-40)-${{ github.run_number }}"
+          mv out/pack "out/$NAME"
+          mkdir -p /tmp/box && cd /tmp/box
+          git init -q && git checkout -q -b listing-reels-out
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin listing-reels-out; then git reset -q --hard origin/listing-reels-out; fi
+          mkdir -p encrypted && cd encrypted
+          tar -C "$GITHUB_WORKSPACE/out" -cf /tmp/out.tar "$NAME"
+          openssl rand -out /tmp/k 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:/tmp/k -in /tmp/out.tar -out "$NAME.tar.enc"
+          openssl pkeyutl -encrypt -pubin -inkey "$GITHUB_WORKSPACE/listing_reels/outbox.pub.pem" -in /tmp/k -out "$NAME.key.enc"
+          rm -f /tmp/k
+          cd .. && git add -A
+          git -c user.name=listing-bot -c user.email=listing-bot@users.noreply.github.com commit -qm "Encrypted clip pack #${{ github.run_number }}" || true
+          git push -q origin listing-reels-out

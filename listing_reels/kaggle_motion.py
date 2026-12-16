@@ -23,16 +23,17 @@ def kaggle(*args, check=True):
     return r.stdout + r.stderr
 
 
-def run(jobs, outdir, wait_min=70):
-    """jobs: {photo_index: (photo_path, motion_prompt)} -> {photo_index: clip_path}. Never fails the reel."""
+def run(jobs, outdir, wait_min=70, slug=SLUG):
+    """jobs: {photo_index: (photo_path or https link, motion_prompt)} -> {photo_index: clip_path}. Never fails the reel."""
     outdir = Path(outdir); outdir.mkdir(parents=True, exist_ok=True)
     user = os.environ["KAGGLE_USERNAME"]
     kdir = outdir / "kernel"; kdir.mkdir(exist_ok=True)
-    payload = [{"index": k, "prompt": p, "image": _b64(f)} for k, (f, p) in sorted(jobs.items())]
+    payload = [{"index": k, "prompt": p, **({"url": f} if str(f).startswith("http") else {"image": _b64(f)})}
+               for k, (f, p) in sorted(jobs.items())]
     code = (HERE / "kaggle" / "hero_motion.py").read_text().replace("JOBS = []  # __JOBS__", "JOBS = " + json.dumps(payload))
     (kdir / "hero_motion.py").write_text(code)
     (kdir / "kernel-metadata.json").write_text(json.dumps({
-        "id": f"{user}/{SLUG}", "title": SLUG, "code_file": "hero_motion.py", "language": "python",
+        "id": f"{user}/{slug}", "title": slug, "code_file": "hero_motion.py", "language": "python",
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "machine_shape": "NvidiaTeslaT4", "dataset_sources": [], "competition_sources": [], "kernel_sources": []}))
     try:
@@ -40,16 +41,16 @@ def run(jobs, outdir, wait_min=70):
         start = time.time()
         while time.time() - start < wait_min * 60:
             time.sleep(45)
-            st = kaggle("kernels", "status", f"{user}/{SLUG}", check=False).lower()
+            st = kaggle("kernels", "status", f"{user}/{slug}", check=False).lower()
             print(f"[hero] {int((time.time() - start) / 60)} min: {st.strip()[-120:]}")
             if "complete" in st:
                 break
             if "error" in st or "cancel" in st:
-                print(kaggle("kernels", "output", f"{user}/{SLUG}", "-p", str(outdir), check=False)[-2000:])
+                print(kaggle("kernels", "output", f"{user}/{slug}", "-p", str(outdir), check=False)[-2000:])
                 raise RuntimeError("Kaggle run failed; see its log on kaggle.com/code")
         else:
             raise RuntimeError("Kaggle took too long")
-        kaggle("kernels", "output", f"{user}/{SLUG}", "-p", str(outdir))
+        kaggle("kernels", "output", f"{user}/{slug}", "-p", str(outdir))
     except Exception as e:
         print("[hero] AI motion skipped, using camera moves instead:", e)
         return {}

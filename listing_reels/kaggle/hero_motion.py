@@ -1,7 +1,7 @@
 # Runs on Kaggle's free GPU. Turns 1-3 listing photos into short portrait (9:16) clips using the open-source
 # LTX-Video model. Camera moves only by default: the room and everything in it must stay as it is.
 # JOBS is filled in automatically by listing_reels/kaggle_motion.py before upload.
-import base64, io, json, os, subprocess, sys
+import base64, io, json, os, subprocess, sys, urllib.request
 JOBS = []  # __JOBS__
 MODEL = os.getenv("LTX_MODEL", "Lightricks/LTX-Video")
 W, H, FRAMES, FPS, STEPS = 512, 896, 97, 24, 40   # 9:16, about 4 seconds
@@ -37,8 +37,19 @@ except Exception as e:
     pipe = load_pipe(dtype)
 
 os.makedirs("/kaggle/working", exist_ok=True)
+def load(job):
+    if job.get("url"):
+        req = urllib.request.Request(job["url"], headers={"User-Agent": "Mozilla/5.0"})
+        return Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=60).read()))
+    return Image.open(io.BytesIO(base64.b64decode(job["image"])))
+
+
 for job in JOBS:
-    img = portrait(Image.open(io.BytesIO(base64.b64decode(job["image"]))))
+    try:
+        img = portrait(load(job))
+    except Exception as e:
+        print("Skipping", job["index"], "- could not load photo:", e, flush=True)
+        continue
     prompt = (f"{job['prompt']}. Real estate listing video of this exact room. Only the camera moves; every wall, "
               f"window, piece of furniture and object stays exactly the same, nothing appears, disappears or changes. "
               f"Photorealistic, natural light, sharp detail, steady smooth motion.")
