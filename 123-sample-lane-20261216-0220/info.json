@@ -1,0 +1,14 @@
+{
+  "facts": {
+    "price": "485000",
+    "beds": "4",
+    "baths": "3",
+    "sqft": "2650",
+    "street": "123 Sample Lane",
+    "city_line": "Houston, TX 77002"
+  },
+  "photos": 5,
+  "hero_clips": [],
+  "music": "bed.wav",
+  "seconds": 17.0
+}
