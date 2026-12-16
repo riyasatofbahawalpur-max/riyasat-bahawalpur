@@ -10,7 +10,7 @@ Hero AI motion: --hero "1: ceiling fan slowly spinning; 4: pendant lights switch
 import argparse, json, os, re, shutil, time
 from pathlib import Path
 from PIL import Image
-from . import photos as P, render as R, music as M, tagging as T, portrait as PT, beats as B, reel as RV, voice as V
+from . import photos as P, render as R, music as M, tagging as T, portrait as PT, beats as B, reel as RV, voice as V, cinematic as CI
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -76,7 +76,7 @@ def main():
     ap.add_argument("--voice-sample", default="", help="link to the agent's own 10-20 s recording")
     ap.add_argument("--voice-consent", default="no")
     ap.add_argument("--voice-script", default="")
-    ap.add_argument("--style", default="beat", help="beat (default) or classic (the first version)")
+    ap.add_argument("--style", default="beat", help="beat (default), cinematic (slow luxury edit) or classic (the first version)")
     ap.add_argument("--out", default=str(ROOT / "output" / "listing"))
     a = ap.parse_args()
 
@@ -94,10 +94,12 @@ def main():
             raise SystemExit("An address needs APIFY_TOKEN (repo secret). Or pass photo links instead.")
         facts, urls = P.from_zillow(a.address, tok)
         print(f"[photos] Zillow: {len(urls)} photos for {facts['street']}")
-        files = P.download(urls[: a.max_photos + 6], work / "photos")
+        files = P.download(urls if a.style == "cinematic" else urls[: a.max_photos + 6], work / "photos")
     if not files:
         raise SystemExit("No photos found.")
-    files = files[: a.max_photos + 6]
+    if a.style != "cinematic":                     # the cinematic edit looks at every photo
+        files = files[: a.max_photos + 6]
+    print(f"[photos] using {len(files)} photos")
     if a.details:
         keys = ["price", "beds", "baths", "sqft", "street", "city_line"]
         for k, v in zip(keys, [x.strip() for x in a.details.split("|")]):
@@ -118,7 +120,15 @@ def main():
     agent = {"name": a.agent_name or ag[0], "line": a.agent_line or ag[1], "brokerage": a.brokerage or ag[2],
              "cta": a.cta.strip() or 'Comment "TOUR" for a private showing'}
 
-    if a.style == "classic":
+    if a.style == "cinematic":
+        tags = T.tag(files)
+        name = slug(facts.get("street") or a.address or "listing") + "-" + time.strftime("%Y%m%d-%H%M")
+        outdir = Path(a.out) / name
+        tracks = [p for p in M.HERE.glob("*") if p.suffix.lower() in {".mp3", ".m4a", ".wav", ".aac"}]
+        reel, secs, extra = CI.render(files, tags, facts, agent, agent["cta"], outdir / "reel.mp4", work,
+                                      music=tracks[0] if tracks else None)
+        info = {"facts": facts, "style": "cinematic", "seconds": round(secs, 1), "tags": tags, **extra}
+    elif a.style == "classic":
         images = [R.load(p) for p in files[: a.max_photos]]
         name = slug(facts.get("street") or a.address or "listing") + "-" + time.strftime("%Y%m%d-%H%M")
         outdir = Path(a.out) / name

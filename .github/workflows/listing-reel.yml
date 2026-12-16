@@ -27,11 +27,15 @@ on:
         description: "Optional AI motion rooms (needs Kaggle keys), e.g. 3: slow push in; 6: slow pan left. Empty = best 2 rooms"
         required: false
         default: ""
-      ai_fill:
-        description: "Make wide photos portrait with Gemini Nano Banana (free tier only; plain ceiling and floor only)"
-        type: boolean
+      style:
+        description: "Look: cinematic (slow luxury edit, every photo), beat (fast beat-synced cuts), or beat with Nano Banana portrait fill (free tier only)"
+        type: choice
         required: false
-        default: true
+        default: cinematic
+        options:
+          - cinematic
+          - beat
+          - beat with AI fill
       voice_sample:
         description: "Optional voiceover: link to a 10-20 second recording the agent made themselves"
         required: false
@@ -84,12 +88,14 @@ jobs:
           IN_AGENT: ${{ github.event.inputs.agent }}
           IN_CTA: ${{ github.event.inputs.cta }}
           IN_HERO: ${{ github.event.inputs.hero }}
-          IN_FILL: ${{ github.event.inputs.ai_fill }}
+          IN_STYLE: ${{ github.event.inputs.style }}
           IN_VOICE: ${{ github.event.inputs.voice_sample }}
           IN_CONSENT: ${{ github.event.inputs.voice_consent }}
         run: |
+          STYLE="${IN_STYLE:-cinematic}"; FILL=no
+          if [ "$STYLE" = "beat with AI fill" ]; then STYLE=beat; FILL=yes; fi
           python -u -m listing_reels.make_reel --address "$IN_ADDRESS" --photo-urls "$IN_URLS" --details "$IN_DETAILS" \
-            --agent "$IN_AGENT" --cta "$IN_CTA" --hero "$IN_HERO" --ai-fill "${IN_FILL:-true}" \
+            --agent "$IN_AGENT" --cta "$IN_CTA" --hero "$IN_HERO" --style "$STYLE" --ai-fill "$FILL" \
             --voice-sample "$IN_VOICE" --voice-consent "${IN_CONSENT:-false}"
 
       - name: Upload reel
