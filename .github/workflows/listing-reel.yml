@@ -11,6 +11,10 @@ on:
         description: "Or paste photo links instead (space or comma separated; Google Drive 'anyone with the link' files work)"
         required: false
         default: ""
+      details:
+        description: "Only with photo links: price | beds | baths | sqft | street | city, state zip"
+        required: false
+        default: ""
       hero:
         description: "Optional AI motion shots, e.g. 3: ceiling fan slowly spinning; 6: pendant lights switch on"
         required: false
@@ -70,12 +74,13 @@ jobs:
           IN_ADDRESS: ${{ github.event.inputs.address }}
           IN_URLS: ${{ github.event.inputs.photo_urls }}
           IN_HERO: ${{ github.event.inputs.hero }}
+          IN_DETAILS: ${{ github.event.inputs.details }}
           IN_AGENT: ${{ github.event.inputs.agent_name }}
           IN_LINE: ${{ github.event.inputs.agent_line }}
           IN_BROKER: ${{ github.event.inputs.brokerage }}
           IN_MAX: ${{ github.event.inputs.max_photos }}
         run: |
-          python -u -m listing_reels.make_reel --address "$IN_ADDRESS" --photo-urls "$IN_URLS" --hero "$IN_HERO" \
+          python -u -m listing_reels.make_reel --address "$IN_ADDRESS" --photo-urls "$IN_URLS" --hero "$IN_HERO" --details "$IN_DETAILS" \
             --agent-name "$IN_AGENT" --agent-line "$IN_LINE" --brokerage "$IN_BROKER" --max-photos "${IN_MAX:-12}"
 
       - name: Upload reel

@@ -53,6 +53,7 @@ def main():
     ap.add_argument("--price", default=""); ap.add_argument("--beds", default=""); ap.add_argument("--baths", default="")
     ap.add_argument("--sqft", default=""); ap.add_argument("--street", default=""); ap.add_argument("--city-line", default="")
     ap.add_argument("--agent-name", default=""); ap.add_argument("--agent-line", default=""); ap.add_argument("--brokerage", default="")
+    ap.add_argument("--details", default="", help="price | beds | baths | sqft | street | city, state zip")
     ap.add_argument("--out", default=str(ROOT / "output" / "listing"))
     a = ap.parse_args()
 
@@ -74,6 +75,10 @@ def main():
     if not files:
         raise SystemExit("No photos found.")
     files = files[: a.max_photos]
+    if a.details:
+        keys = ["price", "beds", "baths", "sqft", "street", "city_line"]
+        for k, v in zip(keys, [x.strip() for x in a.details.split("|")]):
+            if v and not getattr(a, k): setattr(a, k, v.replace("$", "").replace(",", "") if k in ("price", "sqft") else v)
     # typed values win over Zillow's
     for k in ["price", "beds", "baths", "sqft", "street", "city_line"]:
         v = getattr(a, k)
