@@ -62,7 +62,7 @@ def gemini_tts(text, path, voice_name):
             try:
                 try:
                     r = client().interactions.create(
-                        model=model, input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
+                        model=model, api_version="v1beta", input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
                         generation_config={"speech_config": {"voice": voice_name, "language": "ur-PK"}})
                     a = r.output_audio
                     if not a or not a.data:
@@ -199,6 +199,8 @@ def speak(text, path, voice_name=None):
 
 def narrate(scenes, workdir):
     workdir.mkdir(parents=True, exist_ok=True)
+    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
+        discover_tts_models()
     engines = set()
     for sc in scenes:
         path = workdir / f"vo_{sc['n']:02d}.mp3"
@@ -216,8 +218,23 @@ SAMPLE = ("ذرا سوچیے… آپ کسی کے لیے ایک محل بنوائ
           "یہ کہانی ہے بہاولپور کے نور محل کی۔")
 
 
+def discover_tts_models():
+    """Ask Google which speech models this key can use, and try those first."""
+    try:
+        from .gemini import client
+        names = [m.name.split("/")[-1] for m in client().models.list()]
+        tts = [n for n in names if "tts" in n.lower() or "speech" in n.lower() or "audio" in n.lower()]
+        print(f"[voice] speech-capable models for this key: {tts}", flush=True)
+        for n in sorted(tts, key=lambda n: ("pro" in n, "native-audio" in n)):
+            if n not in TTS_MODELS:
+                TTS_MODELS.insert(0, n)
+    except Exception as e:
+        print(f"[voice] could not list models: {e!s:.150}", flush=True)
+
+
 def samples(outdir, voices=("Kore", "Aoede", "Sulafat", "Charon", "Orus")):
     outdir.mkdir(parents=True, exist_ok=True)
+    discover_tts_models()
     for v in voices:
         try:
             _, engine = speak(SAMPLE, outdir / f"voice_{v}.mp3", v)
