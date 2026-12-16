@@ -44,9 +44,14 @@ def tag(files):
         return plain
     try:
         from pipeline import gemini, config
-        r = gemini.ask_json(PROMPT.format(n=n, rooms=", ".join(ORDER)),
-                            images=[(_thumb(f), "image/jpeg") for f in files],
-                            temperature=0.3, model=config.GEMINI_VISION_MODEL)
+        import time
+        args = dict(images=[(_thumb(f), "image/jpeg") for f in files], temperature=0.3, model=config.GEMINI_VISION_MODEL)
+        try:
+            r = gemini.ask_json(PROMPT.format(n=n, rooms=", ".join(ORDER)), **args)
+        except Exception as e:                       # Gemini busy: one more try a minute later
+            print(f"[tags] Gemini busy ({e!s:.60}), trying again in 60s")
+            time.sleep(60)
+            r = gemini.ask_json(PROMPT.format(n=n, rooms=", ".join(ORDER)), **args)
         by = {int(p.get("i", 0)): p for p in r.get("photos", []) if isinstance(p, dict)}
         out = []
         for k in range(n):

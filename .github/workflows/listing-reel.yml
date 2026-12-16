@@ -149,15 +149,16 @@ jobs:
         run: |
           set -e
           mkdir -p /tmp/box && cd /tmp/box
-          git init -q && git checkout -q -b listing-reels-outbox
+          git init -q && git checkout -q -b listing-reels-out
           git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
-          if git fetch -q --depth 1 origin listing-reels-outbox; then git reset -q --hard origin/listing-reels-outbox; fi
+          if git fetch -q --depth 1 origin listing-reels-out; then git reset -q --hard origin/listing-reels-out; fi
+          mkdir -p encrypted && cd encrypted
           tar -C "$(dirname "$OUTDIR")" -cf /tmp/out.tar "$NAME"
           openssl rand -out /tmp/k 32
           openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:/tmp/k -in /tmp/out.tar -out "$NAME.tar.enc"
           openssl pkeyutl -encrypt -pubin -inkey "$GITHUB_WORKSPACE/listing_reels/outbox.pub.pem" -in /tmp/k -out "$NAME.key.enc"
           rm -f /tmp/k
           ls -1t *.tar.enc | tail -n +6 | while read f; do rm -f "$f" "${f%.tar.enc}.key.enc"; done
-          git add -A
+          cd .. && git add -A
           git -c user.name=listing-bot -c user.email=listing-bot@users.noreply.github.com commit -qm "Encrypted listing reel #${{ github.run_number }}" || true
-          git push -q origin listing-reels-outbox
+          git push -q origin listing-reels-out
