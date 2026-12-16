@@ -275,8 +275,10 @@ def commons_fallback(scene, folder, topic="", used_urls=None):
 
 # ---------- main ----------
 
-def gather(script, workdir):
+def collect(script, workdir, max_videos=None):
+    """Search, download and sample frames from candidate videos."""
     scenes = script["scenes"]
+    max_videos = max_videos or 12
     queries, tags = [], []
     for s in scenes:
         queries += s.get("search_queries", [])
@@ -289,7 +291,7 @@ def gather(script, workdir):
     kw = [topic_name + " Bahawalpur", topic_name] if topic_name else []
     ig = instagram_candidates(tags, kw, topic=topic_name)
     print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
-    cands = ig[:12] + youtube_candidates(queries)[:MAX_VIDEOS]
+    cands = ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
     yt_blocked = 0
@@ -297,7 +299,7 @@ def gather(script, workdir):
         if c["platform"] == "youtube" and yt_blocked >= 2:
             pending.append(c)          # YouTube is blocking this server today; skip the rest quickly
             continue
-        if len(vids) >= 12:
+        if len(vids) >= max_videos:
             break
         path = download(c, workdir / "src")
         if not path:
@@ -310,6 +312,14 @@ def gather(script, workdir):
         c["dur"], c["w"], c["h"] = probe(path)
         vids.append(c)
         frames += [dict(f, video=c) for f in sample_frames(path, letter, workdir / "frames")]
+    return vids, frames, pending
+
+
+def gather(script, workdir):
+    scenes = script["scenes"]
+    if use_library(script):
+        return script
+    vids, frames, pending = collect(script, workdir)
     by_label = {f["label"]: f for f in frames}
 
     topic = script.get("topic") or "the place"
@@ -405,3 +415,74 @@ def gather(script, workdir):
         s["shots"] = shots
     script["pending_downloads"] = [{"url": c.get("url"), "creator": c.get("creator")} for c in pending]
     return script
+
+
+
+# ---------- approved footage library ----------
+
+def _slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-")
+
+
+def library_dir(topic):
+    return config.ROOT / "assets" / "library" / _slug(topic)
+
+
+def use_library(script):
+    """If shots for this place were approved before, use them (no AI picking needed)."""
+    d = library_dir(script.get("topic", ""))
+    f = d / "library.json"
+    if not f.exists():
+        return False
+    lib = json.loads(f.read_text())
+    clips = {c["id"]: c for c in lib["clips"]}
+
+    def shot(c):
+        return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
+                "focus_x": float(c.get("focus_x", 0.5)), "rotate": int(c.get("rotate", 0)),
+                "credit": {"platform": c["platform"], "creator": c["creator"], "url": c["url"]}}
+    general = list(lib.get("general", []))
+    gi = 0
+    for sc in script["scenes"]:
+        ids = [i for i in lib.get("scenes", {}).get(str(sc["n"]), []) if i in clips]
+        while len(ids) < 2 and general:
+            ids.append(general[gi % len(general)])
+            gi += 1
+        sc["shots"] = [shot(clips[i]) for i in ids] or [{"type": "card"}]
+    script["pending_downloads"] = []
+    print(f"[footage] using approved library for '{script.get('topic')}' ({len(clips)} clips)", flush=True)
+    return True
+
+
+def scout(script, workdir, outdir):
+    """Collect candidates and publish big contact sheets + sources so a human (or Claude) can approve shots."""
+    import shutil
+    outdir.mkdir(parents=True, exist_ok=True)
+    (outdir / "src").mkdir(exist_ok=True)
+    vids, frames, pending = collect(script, workdir, max_videos=20)
+    font = ImageFont.truetype(str(config.FONT_LATIN), 26)
+    cols, rows, tw, th = 6, 3, 240, 426
+    index = {}
+    for k in range(0, len(frames), cols * rows):
+        batch = frames[k:k + cols * rows]
+        sheet = Image.new("RGB", (cols * tw, rows * (th + 34)), (18, 18, 18))
+        d = ImageDraw.Draw(sheet)
+        for j, fr in enumerate(batch):
+            im = Image.open(fr["path"]).convert("RGB")
+            im.thumbnail((tw, th))
+            x, y = (j % cols) * tw, (j // cols) * (th + 34)
+            sheet.paste(im, (x + (tw - im.width) // 2, y + 34 + (th - im.height) // 2))
+            d.text((x + 8, y + 4), fr["label"], font=font, fill=(255, 225, 90))
+            v = fr["video"]
+            index[fr["label"]] = {"video": v["letter"], "t": round(fr["t"], 2), "creator": v["creator"],
+                                  "url": v["url"], "platform": v["platform"], "src_dur": round(v["dur"], 2)}
+        sheet.save(outdir / f"sheet_{k // (cols * rows):02d}.jpg", quality=80)
+    for v in vids:
+        dst = outdir / "src" / f"{v['letter']}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["path"], "-an", "-vf",
+                        "scale='min(1080,iw)':-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                        str(dst)], timeout=600)
+    (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
+        "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"]} for v in vids}},
+        ensure_ascii=False, indent=1))
+    print(f"[scout] {len(vids)} videos, {len(frames)} frames -> {outdir}", flush=True)

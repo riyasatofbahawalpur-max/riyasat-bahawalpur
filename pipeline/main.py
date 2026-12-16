@@ -129,11 +129,25 @@ def run(theme=None, test=False):
     return outdir
 
 
+def run_scout():
+    """Collect footage candidates for the next queued script and publish them for approval."""
+    queued = sorted(C.QUEUE.glob("*.json"))
+    if not queued:
+        raise SystemExit("[scout] nothing in content/queue to scout for")
+    script = json.loads(queued[0].read_text())
+    name = f"scout_{slug(script.get('topic') or script.get('episode'))}"
+    footage.scout(script, C.WORK / name, C.OUT / name)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--theme")
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--scout", action="store_true")
     a = ap.parse_args()
     if a.test:
         os.environ["SILENT_VOICE"] = "1"
-    run(a.theme, a.test)
+    if a.scout:
+        run_scout()
+    else:
+        run(a.theme, a.test)

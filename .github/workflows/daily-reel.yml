@@ -9,6 +9,10 @@ on:
         description: "Force a theme (khabar, khana, tareekh, pride, sair, property_students, then_now). Leave empty for today's theme."
         required: false
         default: ""
+      mode:
+        description: "reel (default) or scout (collect footage candidates for approval)"
+        required: false
+        default: "reel"
 
 permissions:
   contents: write
@@ -57,7 +61,9 @@ jobs:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           if [ -z "$GEMINI_MODEL" ]; then unset GEMINI_MODEL; fi
-          if [ -n "${{ github.event.inputs.theme }}" ]; then
+          if [ "${{ github.event.inputs.mode }}" = "scout" ]; then
+            python -u -m pipeline.main --scout
+          elif [ -n "${{ github.event.inputs.theme }}" ]; then
             python -u -m pipeline.main --theme "${{ github.event.inputs.theme }}"
           else
             python -u -m pipeline.main
