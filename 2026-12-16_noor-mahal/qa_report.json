@@ -5,90 +5,86 @@
   "issues": []
  },
  "fixed": [
-  "scene 1: footage swapped (Shows Noor Mahal at night, but people are blocking the front talking to camera.)",
-  "scene 2: footage swapped (Scene calls for daytime view, but footage is at night with a group of people talking.)",
-  "scene 3: footage swapped (Palace exterior matches, but people talking to camera fill the foreground.)",
-  "scene 4: footage swapped (Scene calls for close-up of architecture details, but shows same wide shot with people talking.)",
-  "scene 5: footage swapped (Scene calls for interior grand hall, but shows exterior night view with people talking.)",
-  "scene 6: footage swapped (Scene calls for upper floor balcony, but shows exterior night view with people.)",
-  "scene 7: footage swapped (Scene calls for empty corridors, but shows outdoor night scene with a crowd.)",
-  "scene 8: footage swapped (Palace at night matches, but has a group of people filling the frame talking.)",
-  "scene 9: footage swapped (Scene calls for golden hour/sunset, but shows night shot with people.)"
+  "scene 1: footage swapped (Footage shows a blurry abstract/music overlay, not Noor Mahal at night.)",
+  "scene 3: footage swapped (Footage is music UI overlay instead of Noor Mahal architecture.)",
+  "scene 4: footage swapped (Shows a red lamp instead of domes and architectural details.)",
+  "scene 5: footage swapped (Footage shows a music player interface, not the grand hall.)",
+  "scene 6: footage swapped (Footage shows a car driving on an empty road/mountain pass, completely mismatched with cemetery/balcony.)"
  ],
  "problems": [
-  "scene 1: clean — Footage matches night exterior, but includes a person talking to camera filling the foreground.",
-  "scene 2: footage_match, clean — Scene calls for wide front view in daytime, but footage shows night view with a group of people.",
-  "scene 3: clean — Shows palace exterior matching scene, but with people talking in the foreground.",
-  "scene 4: footage_match, clean — Scene calls for close-up of architectural details, but footage shows wide night shot with people.",
-  "scene 5: footage_match, clean — Scene calls for inside Noor Mahal grand hall, but footage shows night exterior with a person speaking close to the camera.",
-  "scene 6: footage_match, clean — Scene calls for upper floor balcony, but footage shows night exterior with people.",
-  "scene 7: footage_match, clean — Scene calls for empty corridors, but footage shows outdoor night scene with a group of people.",
-  "scene 8: clean — Matches evening lit palace, but contains people talking to camera in the foreground.",
-  "scene 9: clean — Matches exterior shot, though at night rather than golden hour, with people in foreground."
+  "scene 1: footage_match, clean — Footage shows a lantern/lamp close-up, not the palace exterior at night.",
+  "scene 2: footage_match, clean — Footage shows a night street/moon scene with Punjabi/English text, not Noor Mahal daytime view.",
+  "scene 3: footage_match, clean — Footage shows the same abstract overlay / text template, not the palace facade.",
+  "scene 4: footage_match, clean — Footage shows an outdoor road/mountain-like clip with a white car, completely unrelated to dome/arch details.",
+  "scene 5: footage_match, clean — Footage shows the palace exterior in daytime, not the grand hall interior with chandeliers.",
+  "scene 6: footage_match, clean — Footage shows daytime exterior view from a distance with people on the lawn, not an upper floor balcony.",
+  "scene 7: footage_match, clean — Footage shows daytime exterior facade, not empty indoor corridors.",
+  "scene 8: footage_match, clean — Footage shows museum display of swords/artifacts on a wall, not an evening light and sound show.",
+  "scene 9: footage_match, clean — Footage shows museum artifact display (swords), not a sunset exterior wide shot."
  ],
  "visual": {
   "1": {
    "n": 1,
-   "footage_match": true,
+   "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Footage matches night exterior, but includes a person talking to camera filling the foreground."
+   "notes": "Footage shows a lantern/lamp close-up, not the palace exterior at night."
   },
   "2": {
    "n": 2,
    "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Scene calls for wide front view in daytime, but footage shows night view with a group of people."
+   "notes": "Footage shows a night street/moon scene with Punjabi/English text, not Noor Mahal daytime view."
   },
   "3": {
    "n": 3,
-   "footage_match": true,
+   "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Shows palace exterior matching scene, but with people talking in the foreground."
+   "notes": "Footage shows the same abstract overlay / text template, not the palace facade."
   },
   "4": {
    "n": 4,
    "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Scene calls for close-up of architectural details, but footage shows wide night shot with people."
+   "notes": "Footage shows an outdoor road/mountain-like clip with a white car, completely unrelated to dome/arch details."
   },
   "5": {
    "n": 5,
    "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Scene calls for inside Noor Mahal grand hall, but footage shows night exterior with a person speaking close to the camera."
+   "notes": "Footage shows the palace exterior in daytime, not the grand hall interior with chandeliers."
   },
   "6": {
    "n": 6,
    "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Scene calls for upper floor balcony, but footage shows night exterior with people."
+   "notes": "Footage shows daytime exterior view from a distance with people on the lawn, not an upper floor balcony."
   },
   "7": {
    "n": 7,
    "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Scene calls for empty corridors, but footage shows outdoor night scene with a group of people."
+   "notes": "Footage shows daytime exterior facade, not empty indoor corridors."
   },
   "8": {
    "n": 8,
-   "footage_match": true,
+   "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Matches evening lit palace, but contains people talking to camera in the foreground."
+   "notes": "Footage shows museum display of swords/artifacts on a wall, not an evening light and sound show."
   },
   "9": {
    "n": 9,
-   "footage_match": true,
+   "footage_match": false,
    "text_ok": true,
    "clean": false,
-   "notes": "Matches exterior shot, though at night rather than golden hour, with people in foreground."
+   "notes": "Footage shows museum artifact display (swords), not a sunset exterior wide shot."
   }
  }
 }
