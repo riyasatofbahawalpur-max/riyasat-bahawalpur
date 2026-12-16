@@ -8,11 +8,14 @@ SR = 44100
 HERE = Path(__file__).resolve().parent / "music"
 
 
+BED_BPM = 100
+
+
 def pick(workdir, seconds, seed=1):
     tracks = [p for p in HERE.glob("*") if p.suffix.lower() in {".mp3", ".m4a", ".wav", ".aac"}]
     if tracks:
         return random.Random(seed).choice(tracks)
-    return make_bed(Path(workdir) / "bed.wav", seconds + 1, seed)
+    return make_bed(Path(workdir) / "bed.wav", seconds + 2, seed)
 
 
 def _ep(freq, dur):
@@ -24,11 +27,11 @@ def _ep(freq, dur):
     return tone * env
 
 
-def make_bed(path, seconds, seed=1):
+def make_bed(path, seconds, seed=1, bpm=BED_BPM):
+    """Beats land exactly on a 60/bpm grid starting at 0 s (beats.py relies on this)."""
     rng = np.random.default_rng(seed)
     n = int(seconds * SR)
     mix = np.zeros(n)
-    bpm = 88
     beat = 60 / bpm
     bar = beat * 4
     # Cmaj9 – Am9 – Fmaj7 – G6 (warm, "home tour" feel)
@@ -58,7 +61,7 @@ def make_bed(path, seconds, seed=1):
     tb, i = bar, 0                                      # drums come in after the first bar
     while tb < seconds - 0.5:                           # 8th-note grid
         a = int(tb * SR)
-        hits = [sh] + ([kick] if i % 8 in (0, 4) else [])
+        hits = [sh] + ([kick] if i % 8 in (0, 3, 4) else [])
         for snd in hits:
             b = min(n, a + len(snd)); mix[a:b] += snd[: b - a]
         tb += beat / 2
@@ -67,6 +70,7 @@ def make_bed(path, seconds, seed=1):
     mix *= 0.8
     d = int(0.012 * SR)
     st = np.stack([mix, np.concatenate([np.zeros(d), mix[:-d]])], axis=1)
+    Path(str(path) + ".bpm").write_text(str(bpm))
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(st, -1, 1) * 32767).astype(np.int16).tobytes())

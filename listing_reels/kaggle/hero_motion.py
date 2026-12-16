@@ -1,5 +1,5 @@
-# Runs on Kaggle's free GPU. Turns 1-3 listing photos into short portrait (9:16) clips with real motion
-# (ceiling fan turning, lights switching on, water moving) using the open-source LTX-Video model.
+# Runs on Kaggle's free GPU. Turns 1-3 listing photos into short portrait (9:16) clips using the open-source
+# LTX-Video model. Camera moves only by default: the room and everything in it must stay as it is.
 # JOBS is filled in automatically by listing_reels/kaggle_motion.py before upload.
 import base64, io, json, os, subprocess, sys
 JOBS = []  # __JOBS__
@@ -26,7 +26,8 @@ def load_pipe(dtype):
     return pipe
 
 
-NEG = "worst quality, blurry, jittery, distorted, warped walls, morphing furniture, people, text, watermark"
+NEG = ("worst quality, blurry, jittery, shaky, distorted, warped walls, morphing furniture, objects changing, "
+       "new objects, moving objects, people, animals, text, watermark")
 dtype = torch.bfloat16
 try:
     pipe = load_pipe(dtype)
@@ -38,8 +39,9 @@ except Exception as e:
 os.makedirs("/kaggle/working", exist_ok=True)
 for job in JOBS:
     img = portrait(Image.open(io.BytesIO(base64.b64decode(job["image"]))))
-    prompt = (f"{job['prompt']}. Interior of a beautiful home for sale, the camera stays almost still with a slow gentle "
-              f"push in, photorealistic, natural light, sharp detail, smooth motion.")
+    prompt = (f"{job['prompt']}. Real estate listing video of this exact room. Only the camera moves; every wall, "
+              f"window, piece of furniture and object stays exactly the same, nothing appears, disappears or changes. "
+              f"Photorealistic, natural light, sharp detail, steady smooth motion.")
     print("Generating", job["index"], "-", job["prompt"], flush=True)
     frames = pipe(image=img, prompt=prompt, negative_prompt=NEG, width=W, height=H, num_frames=FRAMES,
                   num_inference_steps=STEPS, guidance_scale=3.0,

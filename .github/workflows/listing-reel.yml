@@ -15,26 +15,32 @@ on:
         description: "Only with photo links: price | beds | baths | sqft | street | city, state zip"
         required: false
         default: ""
+      agent:
+        description: "End card: agent name | phone or @handle | brokerage | listing courtesy (if not your listing)"
+        required: false
+        default: ""
+      cta:
+        description: "Call to action on the end card (default: DM me for a private tour)"
+        required: false
+        default: ""
       hero:
-        description: "Optional AI motion shots, e.g. 3: ceiling fan slowly spinning; 6: pendant lights switch on"
+        description: "Optional AI motion rooms (needs Kaggle keys), e.g. 3: slow push in; 6: slow pan left. Empty = best 2 rooms"
         required: false
         default: ""
-      agent_name:
-        description: "Agent name for the end card"
+      ai_fill:
+        description: "Make wide photos portrait with Gemini Nano Banana (free tier only; plain ceiling and floor only)"
+        type: boolean
+        required: false
+        default: true
+      voice_sample:
+        description: "Optional voiceover: link to a 10-20 second recording the agent made themselves"
         required: false
         default: ""
-      agent_line:
-        description: "Phone or @handle for the end card"
+      voice_consent:
+        description: "I have the agent's written OK to clone their voice from this recording for their listing videos"
+        type: boolean
         required: false
-        default: ""
-      brokerage:
-        description: "Brokerage for the end card"
-        required: false
-        default: ""
-      max_photos:
-        description: "How many photos to use (each is about 2.8 seconds)"
-        required: false
-        default: "12"
+        default: false
       publish:
         description: "Also save the reel to the public listing-reels-out branch"
         type: boolean
@@ -63,25 +69,28 @@ jobs:
         run: |
           sudo apt-get update -qq -o Acquire::Retries=3
           sudo apt-get install -y -qq --no-install-recommends ffmpeg
-          pip install -q "pillow>=11" numpy requests kaggle
+          pip install -q "pillow>=11" numpy requests kaggle google-genai librosa soundfile
 
       - name: Make the reel
         id: make
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
           IN_ADDRESS: ${{ github.event.inputs.address }}
           IN_URLS: ${{ github.event.inputs.photo_urls }}
-          IN_HERO: ${{ github.event.inputs.hero }}
           IN_DETAILS: ${{ github.event.inputs.details }}
-          IN_AGENT: ${{ github.event.inputs.agent_name }}
-          IN_LINE: ${{ github.event.inputs.agent_line }}
-          IN_BROKER: ${{ github.event.inputs.brokerage }}
-          IN_MAX: ${{ github.event.inputs.max_photos }}
+          IN_AGENT: ${{ github.event.inputs.agent }}
+          IN_CTA: ${{ github.event.inputs.cta }}
+          IN_HERO: ${{ github.event.inputs.hero }}
+          IN_FILL: ${{ github.event.inputs.ai_fill }}
+          IN_VOICE: ${{ github.event.inputs.voice_sample }}
+          IN_CONSENT: ${{ github.event.inputs.voice_consent }}
         run: |
-          python -u -m listing_reels.make_reel --address "$IN_ADDRESS" --photo-urls "$IN_URLS" --hero "$IN_HERO" --details "$IN_DETAILS" \
-            --agent-name "$IN_AGENT" --agent-line "$IN_LINE" --brokerage "$IN_BROKER" --max-photos "${IN_MAX:-12}"
+          python -u -m listing_reels.make_reel --address "$IN_ADDRESS" --photo-urls "$IN_URLS" --details "$IN_DETAILS" \
+            --agent "$IN_AGENT" --cta "$IN_CTA" --hero "$IN_HERO" --ai-fill "${IN_FILL:-true}" \
+            --voice-sample "$IN_VOICE" --voice-consent "${IN_CONSENT:-false}"
 
       - name: Upload reel
         if: always()
