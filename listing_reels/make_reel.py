@@ -161,7 +161,7 @@ def main():
             best = sorted([k for k in order if ph[k]["room"] not in ("exterior", "other")], key=lambda k: -ph[k]["score"])[:2]
             hero = {k: CAMERA_ONLY for k in best}
         clips = {}
-        if os.getenv("KAGGLE_USERNAME") and os.getenv("KAGGLE_KEY"):
+        if os.getenv("KAGGLE_KEY"):
             from . import kaggle_motion
             jobs = {k: ((work / f"filled_{k + 1}.jpg") if k in filled else files[k], v) for k, v in hero.items()}
             clips = kaggle_motion.run(jobs, work / "hero")

@@ -34,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q "pillow>=11" kaggle
+      - run: pip install -q "pillow>=11" "kaggle>=2.0"
       - name: Make the clips on Kaggle
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
@@ -42,7 +42,7 @@ jobs:
           IN_PHOTOS: ${{ github.event.inputs.photo_urls }}
           IN_MOVES: ${{ github.event.inputs.moves }}
         run: |
-          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then echo "Add the KAGGLE_USERNAME and KAGGLE_KEY secrets first"; exit 1; fi
+          if [ -z "$KAGGLE_KEY" ]; then echo "Add the KAGGLE_KEY secret (your Kaggle API token) first"; exit 1; fi
           python -u -m listing_reels.clip_pack --photos "$IN_PHOTOS" --moves "$IN_MOVES" --out out/pack
       - name: Save an encrypted copy
         if: always() && hashFiles('listing_reels/outbox.pub.pem') != ''
