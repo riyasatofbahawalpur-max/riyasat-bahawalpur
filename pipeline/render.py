@@ -183,13 +183,25 @@ def _shot_filter(idx, shot, d, zoom_in):
     z0, z1 = (1.0, 1.09) if zoom_in else (1.09, 1.0)
     zexpr = f"({z0}+({z1}-{z0})*t/{d:.3f})"
     rot = {90: "transpose=1,", 270: "transpose=2,", 180: "transpose=1,transpose=1,"}.get(int(shot.get("rotate") or 0), "")
-    return (f"[{idx}:v]{rot}setsar=1,"
-            f"scale='if(gt(a,{C.W}/{C.H}),-2,{C.W})':'if(gt(a,{C.W}/{C.H}),{C.H},-2)',"
-            f"crop={C.W}:{C.H}:'(iw-ow)*{fx:.3f}':'(ih-oh)/2',setsar=1,fps={C.FPS},"
-            f"trim=duration={d:.3f},setpts=PTS-STARTPTS,"
+    head = f"[{idx}:v]{rot}setsar=1,"
+    band = shot.get("band")
+    if band:                                   # keep only the picture band of a letterboxed video
+        y0, y1 = float(band[0]), float(band[1])
+        head += f"crop=iw:'trunc(ih*{y1 - y0:.3f}/2)*2':0:'trunc(ih*{y0:.3f})',"
+    tail = (f"fps={C.FPS},trim=duration={d:.3f},setpts=PTS-STARTPTS,"
             f"scale=w='trunc({C.W}*{zexpr}/2)*2':h=-2:eval=frame,"
             f"crop={C.W}:{C.H}:'(iw-{C.W})/2':'(ih-{C.H})/2',setsar=1,"
             f"eq=contrast=1.05:saturation=1.02:brightness=0.01[v{idx}]")
+    if shot.get("fit") == "blur":
+        # whole landscape picture in the middle, over a blurred, darkened copy of itself
+        return (head + f"split[bg{idx}][fg{idx}];"
+                f"[bg{idx}]scale={C.W}:{C.H}:force_original_aspect_ratio=increase,crop={C.W}:{C.H},"
+                f"boxblur=24:3,eq=brightness=-0.10:saturation=0.9[bgb{idx}];"
+                f"[fg{idx}]scale={C.W}:-2,eq=brightness=0.04:contrast=1.12:saturation=1.15[fgs{idx}];"
+                f"[bgb{idx}][fgs{idx}]overlay=0:'(H-h)/2',setsar=1," + tail)
+    return (head +
+            f"scale='if(gt(a,{C.W}/{C.H}),-2,{C.W})':'if(gt(a,{C.W}/{C.H}),{C.H},-2)',"
+            f"crop={C.W}:{C.H}:'(iw-ow)*{fx:.3f}':'(ih-oh)/2',setsar=1," + tail)
 
 
 def render_scene(scene, workdir, issues):
