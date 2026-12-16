@@ -63,7 +63,7 @@ def gemini_tts(text, path, voice_name):
                 try:
                     r = client().interactions.create(
                         model=model, api_version="v1beta", input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
-                        generation_config={"speech_config": {"voice": voice_name, "language": "ur-PK"}})
+                        generation_config={"speech_config": [{"voice": voice_name, "language": "ur-PK"}]})
                     a = r.output_audio
                     if not a or not a.data:
                         raise RuntimeError("no audio in reply")
