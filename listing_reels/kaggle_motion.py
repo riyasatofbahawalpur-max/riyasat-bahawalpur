@@ -41,6 +41,8 @@ def _auth():
 
 def _explain(text):
     t = text.lower()
+    if "too new" in t:
+        return "Kaggle says the account is too new to run notebooks yet; it lifts this after a while (verifying your phone can help)."
     if "phone" in t or "verif" in t:
         return "Kaggle needs your phone verified before it lends a GPU (Kaggle > Settings > Phone verification)."
     if "401" in t or "unauthorized" in t or "invalid" in t:
@@ -66,7 +68,10 @@ def run(jobs, outdir, wait_min=70, slug=SLUG):
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "machine_shape": "NvidiaTeslaT4", "dataset_sources": [], "competition_sources": [], "kernel_sources": []}))
     try:
-        print("[hero] uploading to Kaggle:", kaggle("kernels", "push", "-p", str(kdir)).strip()[-300:])
+        pushed = kaggle("kernels", "push", "-p", str(kdir)).strip()
+        print("[hero] uploading to Kaggle:", pushed[-300:])
+        if "error" in pushed.lower():
+            raise RuntimeError(pushed[-300:])
         start = time.time()
         while time.time() - start < wait_min * 60:
             time.sleep(45)
