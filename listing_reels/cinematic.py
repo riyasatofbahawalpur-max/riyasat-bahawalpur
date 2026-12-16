@@ -31,7 +31,7 @@ Return JSON with:
   start, a calm invitation, e.g. ["COME", "ON", "IN"], ["WELCOME", "HOME"]. Not a sentence about price.
 - "line": one quiet, poetic line of 12 to 16 words in lowercase, with a comma or two and a full stop at the
   end, about how the home feels, using only things that are in the room list (light, rooms, kitchen,
-  patio, yard). It is shown one word at a time.
+  patio, yard). Plain, natural words a person would say; nothing odd or vague. It is shown one word at a time.
 Rules (US Fair Housing): never mention who the home suits, ages, families, couples, religion, schools,
 safety, the neighbourhood or the people in it. No claims like new, renovated or luxury. No price, no address."""
 
@@ -82,6 +82,11 @@ def choose(tags, n_montage_max=14):
         depth += 1
         if not added:
             break
+    # few photos kept (Gemini drops near-duplicates): top up with the rest so every photo gets a chance
+    rest = sorted([p for p in ph if p["i"] - 1 not in used], key=lambda p: -p["score"])
+    while len(montage) < 12 and rest:
+        montage.append(rest.pop(0)["i"] - 1)
+        used.add(montage[-1])
     rank = {r: j for j, r in enumerate(ORDER)}
     room = {p["i"] - 1: p["room"] for p in ph}
     montage.sort(key=lambda k: (rank.get(room[k], 99), k))
@@ -379,6 +384,7 @@ def render(files, tags, facts, agent, cta, out_path, work, music=None):
             frame = grade(gimbal(obj, u, fast=(kind == "fast")))
             if kind == "final":
                 t = f - a
+                frame = Image.blend(frame, black, 0.45 * ease((t - bf * 0.5) / 12))   # dim so the words read
                 y = H * 0.36
                 for j, lay in enumerate(end_l):
                     al = ease((t - bf - j * 4) / 10)
