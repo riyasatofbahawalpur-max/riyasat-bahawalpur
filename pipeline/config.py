@@ -30,7 +30,9 @@ FONT_LATIN = FONTS / "Inter.ttf"
 FONT_SERIF = FONTS / "PlayfairDisplay.ttf"
 
 # Voice (free Microsoft neural voices)
-VOICE = os.getenv("VOICE", "ur-PK-UzmaNeural")
+VOICE = os.getenv("VOICE", "ur-PK-UzmaNeural")          # Microsoft backup voice
+VOICE_ENGINE = os.getenv("VOICE_ENGINE") or "gemini"     # gemini | edge
+GEMINI_VOICE = os.getenv("GEMINI_VOICE") or "Kore"
 VOICE_RATE = os.getenv("VOICE_RATE", "-4%")
 
 # AI brain (free Gemini tier)

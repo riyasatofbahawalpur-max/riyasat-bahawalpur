@@ -52,6 +52,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_VOICE: ${{ vars.GEMINI_VOICE }}
+          VOICE_ENGINE: ${{ vars.VOICE_ENGINE }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -61,7 +63,9 @@ jobs:
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           if [ -z "$GEMINI_MODEL" ]; then unset GEMINI_MODEL; fi
-          if [ "${{ github.event.inputs.mode }}" = "scout" ]; then
+          if [ "${{ github.event.inputs.mode }}" = "voices" ]; then
+            python -u -m pipeline.main --voices
+          elif [ "${{ github.event.inputs.mode }}" = "scout" ]; then
             python -u -m pipeline.main --scout
           elif [ -n "${{ github.event.inputs.theme }}" ]; then
             python -u -m pipeline.main --theme "${{ github.event.inputs.theme }}"

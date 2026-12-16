@@ -120,7 +120,7 @@ def run(theme=None, test=False):
                         "free licence" if cr.get("platform") == "wikimedia" else "permission pending"])
     if not test:
         plan.save_history({"date": today, "topic": script.get("topic"), "episode": script.get("episode"),
-                           "theme": script.get("theme")})
+                           "theme": script.get("theme"), "format": script.get("format")})
         if script.get("_queue_file"):
             q = Path(script["_queue_file"])
             shutil.move(str(q), str(C.DONE / q.name))
@@ -144,7 +144,11 @@ if __name__ == "__main__":
     ap.add_argument("--theme")
     ap.add_argument("--test", action="store_true")
     ap.add_argument("--scout", action="store_true")
+    ap.add_argument("--voices", action="store_true")
     a = ap.parse_args()
+    if a.voices:
+        voice.samples(C.OUT / "voice_samples")
+        raise SystemExit(0)
     if a.test:
         os.environ["SILENT_VOICE"] = "1"
     if a.scout:

@@ -1,6 +1,21 @@
-"""Urdu narration with the free Microsoft neural voice (edge-tts), with word timings for subtitles."""
-import asyncio, os, json, subprocess
+"""Urdu narration.
+
+Default engine: Gemini speech (free with the Gemini key), directed to sound like a native Pakistani storyteller.
+Backup engine: Microsoft edge-tts (used automatically if Gemini speech is unavailable).
+Subtitle word timings: from edge-tts when it is used; for Gemini, estimated from the audio itself
+(speech/silence detection + word lengths), which keeps the gold word-by-word highlight in sync.
+"""
+import asyncio, os, json, re, subprocess, time, wave
 from . import config
+
+C = config
+STYLE = os.getenv("VOICE_STYLE") or (
+    "Narrate this in natural, native Pakistani Urdu, like a warm storyteller from Bahawalpur telling a story "
+    "to friends at night: unhurried, expressive, intimate, with small dramatic pauses at '…' and a slight smile "
+    "in the voice. Pronounce every word the Pakistani Urdu way — not Hindi, and no English accent. "
+    "Say only the text, nothing else:")
+TTS_MODELS = [m for m in [os.getenv("GEMINI_TTS_MODEL"), "gemini-3.1-flash-tts-preview",
+                          "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"] if m]
 
 
 def _duration(path):
@@ -9,9 +24,123 @@ def _duration(path):
     return float(out.strip() or 0)
 
 
-async def _tts(text, path):
+# ---------------- Gemini speech ----------------
+
+_dead_models = set()
+
+
+def gemini_tts(text, path, voice_name):
+    from google.genai import types
+    from .gemini import client
+    last = None
+    for model in TTS_MODELS:
+        if model in _dead_models:
+            continue
+        for attempt in range(3):
+            try:
+                r = client().models.generate_content(
+                    model=model, contents=f"{STYLE}\n\n{text}",
+                    config=types.GenerateContentConfig(
+                        response_modalities=["AUDIO"],
+                        speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
+                            prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)))))
+                part = r.candidates[0].content.parts[0]
+                pcm = part.inline_data.data
+                rate = 24000
+                m = re.search(r"rate=(\d+)", part.inline_data.mime_type or "")
+                if m:
+                    rate = int(m.group(1))
+                wav = str(path) + ".wav"
+                with wave.open(wav, "wb") as w:
+                    w.setnchannels(1)
+                    w.setsampwidth(2)
+                    w.setframerate(rate)
+                    w.writeframes(pcm)
+                # trim long leading/trailing silence, normalise a little, encode mp3
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af",
+                                "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
+                                "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse",
+                                "-c:a", "libmp3lame", "-q:a", "2", str(path)], check=True)
+                os.remove(wav)
+                return model
+            except Exception as e:
+                last = e
+                msg = str(e)
+                if "NOT_FOUND" in msg or "not found" in msg.lower() or "not supported" in msg.lower():
+                    _dead_models.add(model)
+                    break
+                wait = 15 * (attempt + 1)
+                print(f"[voice] {model} attempt {attempt + 1}: {msg[:160]} — waiting {wait}s", flush=True)
+                time.sleep(wait)
+    raise RuntimeError(f"Gemini speech unavailable: {last}")
+
+
+def estimate_words(text, path, dur):
+    """Word timings from the audio: find voiced stretches, then spread words by length,
+    with extra weight for pauses at punctuation."""
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af",
+                          "silencedetect=noise=-38dB:d=0.22", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    # voiced segments between silences
+    segs, cur = [], 0.0
+    for s, e in zip(starts, ends + [dur] * (len(starts) - len(ends))):
+        if s - cur > 0.15:
+            segs.append((cur, s))
+        cur = e
+    if dur - cur > 0.15:
+        segs.append((cur, dur))
+    if not segs:
+        segs = [(0.0, dur)]
+    words = text.split()
+    # phrases split at punctuation; if they match the speech stretches 1:1, place each phrase in its own stretch
+    phrases, cur_p = [], []
+    for w in words:
+        cur_p.append(w)
+        if re.search(r"[…،۔؟,.!?]$", w):
+            phrases.append(cur_p)
+            cur_p = []
+    if cur_p:
+        phrases.append(cur_p)
+    if len(phrases) == len(segs) and len(segs) > 1:
+        out = []
+        for ph, (a, b) in zip(phrases, segs):
+            wts = [max(1, len(w)) for w in ph]
+            t = a
+            for w, wt in zip(ph, wts):
+                span = (b - a) * wt / sum(wts)
+                out.append({"text": w, "start": round(t, 3), "end": round(t + span, 3)})
+                t += span
+        return out
+    weights = [max(1, len(w)) for w in words]
+    total_voiced = sum(b - a for a, b in segs)
+    total_w = sum(weights)
+    out, wi, acc = [], 0, 0.0
+    # walk the voiced timeline, placing words proportionally
+    timeline = []
+    for a, b in segs:
+        timeline.append((a, b, acc, acc + (b - a)))
+        acc += b - a
+
+    def at(voiced_t):
+        for a, b, v0, v1 in timeline:
+            if voiced_t <= v1:
+                return a + (voiced_t - v0)
+        return timeline[-1][1]
+    pos = 0.0
+    for w, wt in zip(words, weights):
+        span = total_voiced * wt / total_w
+        out.append({"text": w, "start": round(at(pos), 3), "end": round(at(pos + span), 3)})
+        pos += span
+    return out
+
+
+# ---------------- Microsoft backup ----------------
+
+async def _edge(text, path):
     import edge_tts
-    com = edge_tts.Communicate(text, config.VOICE, rate=config.VOICE_RATE, boundary="WordBoundary")
+    com = edge_tts.Communicate(text, C.VOICE, rate=C.VOICE_RATE, boundary="WordBoundary")
     words = []
     with open(path, "wb") as f:
         async for chunk in com.stream():
@@ -24,7 +153,6 @@ async def _tts(text, path):
 
 
 def _silent(text, path):
-    """Local test mode: silent audio sized like real speech (~2.6 words/sec)."""
     ws = text.split()
     dur = max(2.0, len(ws) / 2.6)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
@@ -33,23 +161,50 @@ def _silent(text, path):
     return [{"text": w, "start": i * step, "end": (i + 1) * step} for i, w in enumerate(ws)]
 
 
+def speak(text, path, voice_name=None):
+    """Returns (words, engine)."""
+    voice_name = voice_name or C.GEMINI_VOICE
+    if os.getenv("SILENT_VOICE"):
+        return _silent(text, path), "silent"
+    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY:
+        try:
+            model = gemini_tts(text, path, voice_name)
+            return estimate_words(text, path, _duration(path)), f"gemini:{model}:{voice_name}"
+        except Exception as e:
+            print(f"[voice] Gemini speech failed, using Microsoft voice: {e!s:.200}", flush=True)
+    for attempt in range(3):
+        try:
+            return asyncio.run(_edge(text, path)), "edge"
+        except Exception as e:
+            print(f"[voice] retry {attempt + 1}: {e}")
+    raise RuntimeError("Voice generation failed")
+
+
 def narrate(scenes, workdir):
     workdir.mkdir(parents=True, exist_ok=True)
+    engines = set()
     for sc in scenes:
         path = workdir / f"vo_{sc['n']:02d}.mp3"
-        if os.getenv("SILENT_VOICE"):
-            words = _silent(sc["vo"], path)
-        else:
-            for attempt in range(3):
-                try:
-                    words = asyncio.run(_tts(sc["vo"], path))
-                    break
-                except Exception as e:
-                    print(f"[voice] retry {attempt + 1}: {e}")
-            else:
-                raise RuntimeError("Voice generation failed")
+        words, engine = speak(sc["vo"], path)
+        engines.add(engine)
         sc["audio"] = str(path)
         sc["audio_dur"] = _duration(path)
         sc["words"] = words
+    print(f"[voice] engine: {', '.join(sorted(engines))}", flush=True)
     (workdir / "voice.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1))
     return scenes
+
+
+SAMPLE = ("ذرا سوچیے… آپ کسی کے لیے ایک محل بنوائیں… اور وہ صرف ایک رات رہ کر چلا جائے۔ "
+          "یہ کہانی ہے بہاولپور کے نور محل کی۔")
+
+
+def samples(outdir, voices=("Kore", "Aoede", "Sulafat", "Charon", "Orus")):
+    outdir.mkdir(parents=True, exist_ok=True)
+    for v in voices:
+        try:
+            _, engine = speak(SAMPLE, outdir / f"voice_{v}.mp3", v)
+            print(f"[voice] sample {v}: {engine}", flush=True)
+        except Exception as e:
+            print(f"[voice] sample {v} failed: {e}", flush=True)
+    asyncio.run(_edge(SAMPLE, outdir / "voice_OLD_microsoft.mp3"))
