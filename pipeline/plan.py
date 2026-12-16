@@ -72,6 +72,7 @@ def write_topic_script(theme):
     src = f"TOPIC: {topic}\n\n" + research.gather_sources(topic)
     s = gemini.ask_json(SCRIPT_RULES + f"\nTHEME: {theme}\n\nSOURCES:\n{src}")
     s["topic"] = topic
+    s["episode"] = f"{theme.replace('_', ' ').title()} — {topic}"
     return s
 
 

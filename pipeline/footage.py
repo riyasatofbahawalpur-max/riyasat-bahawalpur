@@ -71,6 +71,19 @@ def _mentions(text, topic):
     return bool(words) and (all(w in t for w in words) or joined in t.replace(" ", ""))
 
 
+OTHER_PLACES = ["noor mahal", "noormahal", "darbar mahal", "gulzar mahal", "sadiq garh", "sadiqgarh", "derawar",
+                "uch sharif", "uch", "bukhari", "jalaluddin", "bara dari", "baradari", "lal suhanra", "cholistan",
+                "farid gate", "fareed gate", "central library", "museum", "zoo", "multan", "lahore", "islamabad"]
+
+
+def _only_topic(text, topic):
+    """True if the caption doesn't also name other places (multi-place 'trip' reels show the wrong spots)."""
+    t = (text or "").lower().replace("#", " ")
+    tp = topic.lower()
+    others = [p for p in OTHER_PLACES if p not in tp and p.replace(" ", "") not in tp.replace(" ", "")]
+    return not any(re.search(r"\b" + re.escape(p) + r"\b", t) for p in others)
+
+
 def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
     """Instagram reels by hashtag and by keyword search (Apify, no login needed)."""
     if not config.APIFY_TOKEN:
@@ -91,6 +104,8 @@ def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
         cap = (it.get("caption") or "") + " " + " ".join(it.get("hashtags") or [])
         if topic and not _mentions(cap, topic):
             continue          # only reels that are really about this place
+        if topic and not _only_topic(cap, topic):
+            continue          # skip "Bahawalpur trip" reels that show many places
         out.append({"platform": "instagram", "id": vid, "url": it.get("url"), "video_url": it["videoUrl"],
                     "title": (it.get("caption") or "")[:160], "creator": "@" + (it.get("ownerUsername") or "instagram"),
                     "hits": 1, "pop": score, "dur": it.get("videoDuration") or 0})
@@ -348,7 +363,18 @@ def gather(script, workdir):
         return not d.get("text_overlay") and not d.get("people_close") and (d.get("quality") or 6) >= 5
 
     used, used_urls = set(), set()
-    pool = [l for l in general if ok(l)]
+    # backup pool: Gemini's general picks first, then every other clean frame ranked by quality,
+    # spread across videos — so a scene without an exact match still gets real footage, never a card
+    ranked = sorted((l for l in desc if ok(l)), key=lambda l: -(desc[l].get("quality") or 0))
+    byv = {}
+    for l in ranked:
+        byv.setdefault(l[0], []).append(l)
+    spread = []
+    while any(byv.values()):
+        for k in list(byv):
+            if byv[k]:
+                spread.append(byv[k].pop(0))
+    pool = list(dict.fromkeys([l for l in general if ok(l)] + spread))
     for s in scenes:
         labs = [l for l in picks.get(s["n"], []) if l not in used]
         good = [l for l in labs if ok(l)] or labs
