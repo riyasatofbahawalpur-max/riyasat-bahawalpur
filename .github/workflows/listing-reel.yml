@@ -138,3 +138,26 @@ jobs:
           git add -A
           git -c user.name=listing-bot -c user.email=listing-bot@users.noreply.github.com commit -qm "Listing reel #${{ github.run_number }}" || true
           git push -q origin listing-reels-out
+
+      - name: Save an encrypted copy (only the holder of the private key can open it)
+        if: success() && github.event.inputs.publish != 'true' && hashFiles('listing_reels/outbox.pub.pem') != ''
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          OUTDIR: ${{ steps.make.outputs.outdir }}
+          NAME: ${{ steps.make.outputs.name }}
+        run: |
+          set -e
+          mkdir -p /tmp/box && cd /tmp/box
+          git init -q && git checkout -q -b listing-reels-outbox
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin listing-reels-outbox; then git reset -q --hard origin/listing-reels-outbox; fi
+          tar -C "$(dirname "$OUTDIR")" -cf /tmp/out.tar "$NAME"
+          openssl rand -out /tmp/k 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:/tmp/k -in /tmp/out.tar -out "$NAME.tar.enc"
+          openssl pkeyutl -encrypt -pubin -inkey "$GITHUB_WORKSPACE/listing_reels/outbox.pub.pem" -in /tmp/k -out "$NAME.key.enc"
+          rm -f /tmp/k
+          ls -1t *.tar.enc | tail -n +6 | while read f; do rm -f "$f" "${f%.tar.enc}.key.enc"; done
+          git add -A
+          git -c user.name=listing-bot -c user.email=listing-bot@users.noreply.github.com commit -qm "Encrypted listing reel #${{ github.run_number }}" || true
+          git push -q origin listing-reels-outbox
