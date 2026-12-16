@@ -1,7 +1,7 @@
 pillow>=11
 fonttools
 requests
-google-genai
+google-genai>=3.11
 edge-tts>=7
 yt-dlp
 numpy

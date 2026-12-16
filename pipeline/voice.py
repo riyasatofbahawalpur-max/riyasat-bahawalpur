@@ -29,8 +29,30 @@ def _duration(path):
 _dead_models = set()
 
 
+def _write_audio(raw, mime, rate, path):
+    """Save whatever Gemini returned (wav/mp3/raw PCM) as a trimmed mp3."""
+    import base64
+    data = base64.b64decode(raw) if isinstance(raw, str) else raw
+    mime = (mime or "").lower()
+    tmp = str(path) + (".wav" if ("wav" in mime or "pcm" in mime or "l16" in mime or not mime) else ".bin")
+    if "wav" in mime or "mp3" in mime or "mpeg" in mime or "ogg" in mime or "flac" in mime or "aac" in mime:
+        open(tmp, "wb").write(data)
+    else:                                   # raw 16-bit PCM
+        m = re.search(r"rate=(\d+)", mime)
+        with wave.open(tmp, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(int(m.group(1)) if m else (rate or 24000))
+            w.writeframes(data)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-af",
+                    "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
+                    "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse",
+                    "-c:a", "libmp3lame", "-q:a", "2", str(path)], check=True)
+    os.remove(tmp)
+
+
 def gemini_tts(text, path, voice_name):
-    from google.genai import types
+    """Gemini speech through the Interactions API (current), with the older generate_content API as backup."""
     from .gemini import client
     last = None
     for model in TTS_MODELS:
@@ -38,35 +60,30 @@ def gemini_tts(text, path, voice_name):
             continue
         for attempt in range(3):
             try:
-                r = client().models.generate_content(
-                    model=model, contents=f"{STYLE}\n\n{text}",
-                    config=types.GenerateContentConfig(
-                        response_modalities=["AUDIO"],
-                        speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
-                            prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)))))
-                part = r.candidates[0].content.parts[0]
-                pcm = part.inline_data.data
-                rate = 24000
-                m = re.search(r"rate=(\d+)", part.inline_data.mime_type or "")
-                if m:
-                    rate = int(m.group(1))
-                wav = str(path) + ".wav"
-                with wave.open(wav, "wb") as w:
-                    w.setnchannels(1)
-                    w.setsampwidth(2)
-                    w.setframerate(rate)
-                    w.writeframes(pcm)
-                # trim long leading/trailing silence, normalise a little, encode mp3
-                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af",
-                                "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
-                                "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse",
-                                "-c:a", "libmp3lame", "-q:a", "2", str(path)], check=True)
-                os.remove(wav)
+                try:
+                    r = client().interactions.create(
+                        model=model, input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
+                        generation_config={"speech_config": {"voice": voice_name, "language": "ur-PK"}})
+                    a = r.output_audio
+                    if not a or not a.data:
+                        raise RuntimeError("no audio in reply")
+                    _write_audio(a.data, a.mime_type, a.sample_rate, path)
+                except AttributeError:
+                    from google.genai import types
+                    r = client().models.generate_content(
+                        model=model, contents=f"{STYLE}\n\n{text}",
+                        config=types.GenerateContentConfig(
+                            response_modalities=["AUDIO"],
+                            speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
+                                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)))))
+                    part = r.candidates[0].content.parts[0]
+                    _write_audio(part.inline_data.data, part.inline_data.mime_type, 24000, path)
                 return model
             except Exception as e:
                 last = e
                 msg = str(e)
-                if "NOT_FOUND" in msg or "not found" in msg.lower() or "not supported" in msg.lower():
+                if any(k in msg for k in ("NOT_FOUND", "INVALID_ARGUMENT", "400", "404")) or "not supported" in msg.lower():
+                    print(f"[voice] {model}: {msg[:180]}", flush=True)
                     _dead_models.add(model)
                     break
                 wait = 15 * (attempt + 1)
