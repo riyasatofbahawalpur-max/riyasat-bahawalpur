@@ -1,0 +1,79 @@
+name: Free AI clip test (Hugging Face Space, no key)
+
+# One-off test: asks Lightricks' public LTX-2.3 Space on Hugging Face (free ZeroGPU) to turn a listing
+# photo into a short clip. No account or key is used, so Hugging Face's anonymous daily GPU quota applies.
+# Results are saved encrypted (same as private listing reels), never in public.
+
+on:
+  workflow_dispatch:
+    inputs:
+      photo_urls:
+        description: "Photo links, space separated"
+        required: true
+      space:
+        description: "Hugging Face Space"
+        required: false
+        default: "Lightricks/LTX-2-3"
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q gradio_client requests
+      - name: Ask the Space for clips
+        env:
+          URLS: ${{ github.event.inputs.photo_urls }}
+          SPACE: ${{ github.event.inputs.space }}
+        run: |
+          mkdir -p out/free-clip-test
+          python -u - <<'PY'
+          import os, shutil, time, json
+          from gradio_client import Client, handle_file
+          urls = os.environ["URLS"].split()
+          c = Client(os.environ["SPACE"])
+          print(c.view_api(return_format="str", print_info=False)[:3000])
+          log = []
+          prompt = ("Slow smooth cinematic camera push-in through the room. Only the camera moves; walls, furniture, "
+                    "windows and lights stay exactly the same. Real estate tour, natural light.")
+          for k, u in enumerate(urls, 1):
+              t = time.time()
+              try:
+                  r = c.predict(handle_file(u), prompt, 3.0, False, 42, False, 1024, 576, api_name="/generate_video")
+                  path = r[0]["video"] if isinstance(r[0], dict) else r[0]
+                  shutil.copy(path, f"out/free-clip-test/clip_{k}.mp4")
+                  log.append({"photo": u, "ok": True, "seconds": round(time.time() - t)})
+              except Exception as e:
+                  log.append({"photo": u, "ok": False, "error": str(e)[:400], "seconds": round(time.time() - t)})
+              print(log[-1], flush=True)
+          json.dump(log, open("out/free-clip-test/log.json", "w"), indent=2)
+          PY
+      - name: Save an encrypted copy
+        if: always() && hashFiles('listing_reels/outbox.pub.pem') != ''
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          NAME="free-clip-test-${{ github.run_number }}"
+          mv out/free-clip-test "out/$NAME"
+          mkdir -p /tmp/box && cd /tmp/box
+          git init -q && git checkout -q -b listing-reels-out
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin listing-reels-out; then git reset -q --hard origin/listing-reels-out; fi
+          mkdir -p encrypted && cd encrypted
+          tar -C "$GITHUB_WORKSPACE/out" -cf /tmp/out.tar "$NAME"
+          openssl rand -out /tmp/k 32
+          openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:/tmp/k -in /tmp/out.tar -out "$NAME.tar.enc"
+          openssl pkeyutl -encrypt -pubin -inkey "$GITHUB_WORKSPACE/listing_reels/outbox.pub.pem" -in /tmp/k -out "$NAME.key.enc"
+          rm -f /tmp/k
+          cd .. && git add -A
+          git -c user.name=listing-bot -c user.email=listing-bot@users.noreply.github.com commit -qm "Encrypted clip test #${{ github.run_number }}" || true
+          git push -q origin listing-reels-out
