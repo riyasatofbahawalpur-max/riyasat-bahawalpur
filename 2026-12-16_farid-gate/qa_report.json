@@ -1,0 +1,56 @@
+{
+ "technical": {
+  "duration": 35.807,
+  "mean_volume_db": -16.8,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [
+  "scene 5: footage_match — Solid maroon title card instead of people walking through the historic gate.",
+  "scene 6: footage_match — Solid maroon title card instead of wide cinematic shot of the gate."
+ ],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows Farid Gate street level rather than drone shot, but acceptable for the reel's opening context."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Clear architecture view matching the description."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows a compound/building rather than a market street, slight mismatch with scene description."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows Farid Gate area with traffic instead of lanterns, acceptable continuation."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Solid maroon title card instead of people walking through the historic gate."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Solid maroon title card instead of wide cinematic shot of the gate."
+  }
+ }
+}
