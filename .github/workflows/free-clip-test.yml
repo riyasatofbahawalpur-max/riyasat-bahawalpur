@@ -1,7 +1,8 @@
 name: Free AI clip test (Hugging Face Space, no key)
 
 # One-off test: asks Lightricks' public LTX-2.3 Space on Hugging Face (free ZeroGPU) to turn a listing
-# photo into a short clip. No account or key is used, so Hugging Face's anonymous daily GPU quota applies.
+# photo into a short clip. Uses the HF_TOKEN secret if set (free account: about 5 GPU minutes a day),
+# otherwise Hugging Face's anonymous quota, which GitHub's shared machines usually have used up.
 # Results are saved encrypted (same as private listing reels), never in public.
 
 on:
@@ -32,13 +33,14 @@ jobs:
         env:
           URLS: ${{ github.event.inputs.photo_urls }}
           SPACE: ${{ github.event.inputs.space }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           mkdir -p out/free-clip-test
           python -u - <<'PY'
           import os, shutil, time, json
           from gradio_client import Client, handle_file
           urls = os.environ["URLS"].split()
-          c = Client(os.environ["SPACE"])
+          c = Client(os.environ["SPACE"], token=os.environ.get("HF_TOKEN") or None)
           print(c.view_api(return_format="str", print_info=False)[:3000])
           log = []
           prompt = ("Slow smooth cinematic camera push-in through the room. Only the camera moves; walls, furniture, "
