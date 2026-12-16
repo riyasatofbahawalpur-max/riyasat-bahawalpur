@@ -1,0 +1,126 @@
+name: Listing reel (address to 9:16 video)
+
+on:
+  workflow_dispatch:
+    inputs:
+      address:
+        description: "Property address, e.g. 18 Zelma Dr, Greenville, SC 29617 (photos come from Zillow through Apify)"
+        required: false
+        default: ""
+      photo_urls:
+        description: "Or paste photo links instead (space or comma separated; Google Drive 'anyone with the link' files work)"
+        required: false
+        default: ""
+      hero:
+        description: "Optional AI motion shots, e.g. 3: ceiling fan slowly spinning; 6: pendant lights switch on"
+        required: false
+        default: ""
+      agent_name:
+        description: "Agent name for the end card"
+        required: false
+        default: ""
+      agent_line:
+        description: "Phone or @handle for the end card"
+        required: false
+        default: ""
+      brokerage:
+        description: "Brokerage for the end card"
+        required: false
+        default: ""
+      max_photos:
+        description: "How many photos to use (each is about 2.8 seconds)"
+        required: false
+        default: "12"
+      publish:
+        description: "Also save the reel to the public listing-reels-out branch"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: listing-reel
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg and packages
+        run: |
+          sudo apt-get update -qq -o Acquire::Retries=3
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          pip install -q "pillow>=11" numpy requests kaggle
+
+      - name: Make the reel
+        id: make
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          IN_ADDRESS: ${{ github.event.inputs.address }}
+          IN_URLS: ${{ github.event.inputs.photo_urls }}
+          IN_HERO: ${{ github.event.inputs.hero }}
+          IN_AGENT: ${{ github.event.inputs.agent_name }}
+          IN_LINE: ${{ github.event.inputs.agent_line }}
+          IN_BROKER: ${{ github.event.inputs.brokerage }}
+          IN_MAX: ${{ github.event.inputs.max_photos }}
+        run: |
+          python -u -m listing_reels.make_reel --address "$IN_ADDRESS" --photo-urls "$IN_URLS" --hero "$IN_HERO" \
+            --agent-name "$IN_AGENT" --agent-line "$IN_LINE" --brokerage "$IN_BROKER" --max-photos "${IN_MAX:-12}"
+
+      - name: Upload reel
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: listing-reel-${{ github.run_number }}
+          path: output/listing/
+          retention-days: 30
+
+      - name: Send to Telegram / email (uses the same secrets as the daily reel)
+        if: success()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          DELIVER_TO: ${{ secrets.DELIVER_TO }}
+          OUTDIR: ${{ steps.make.outputs.outdir }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline import deliver
+          d = Path(os.environ["OUTDIR"]); v = d / "reel.mp4"; cap = (d / "caption.txt").read_text()
+          link = deliver.run_url()
+          t = deliver.telegram(v, cap, "Listing reel ready." + (f"\nFiles: {link}" if link else ""))
+          e = deliver.email(v, f"Listing reel: {d.name}", cap + (f"\n\nAll files: {link}" if link else ""))
+          print("sent" if (t or e) else "no delivery secrets set; download it from this run's Artifacts")
+          PY
+
+      - name: Save to listing-reels-out branch
+        if: success() && github.event.inputs.publish == 'true'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          OUTDIR: ${{ steps.make.outputs.outdir }}
+        run: |
+          set -e
+          mkdir -p /tmp/pub && cd /tmp/pub
+          git init -q && git checkout -q -b listing-reels-out
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          if git fetch -q --depth 1 origin listing-reels-out; then git reset -q --hard origin/listing-reels-out; fi
+          cp -r "$OUTDIR" .
+          ls -1d */ 2>/dev/null | sort | head -n -10 | xargs -r rm -rf
+          git add -A
+          git -c user.name=listing-bot -c user.email=listing-bot@users.noreply.github.com commit -qm "Listing reel #${{ github.run_number }}" || true
+          git push -q origin listing-reels-out
