@@ -360,7 +360,9 @@ def gather(script, workdir):
         d = desc.get(label, {})
         if d.get("desc") == "footage of the place":      # backup picker: already ranked by quality
             return True
-        return not d.get("text_overlay") and not d.get("people_close") and (d.get("quality") or 6) >= 5
+        if d.get("people_close") or (d.get("quality") or 6) < 5:
+            return False
+        return not d.get("text_overlay") or (d.get("quality") or 0) >= 6   # most reels have some text; allow good ones
 
     used, used_urls = set(), set()
     # backup pool: Gemini's general picks first, then every other clean frame ranked by quality,
@@ -375,17 +377,27 @@ def gather(script, workdir):
             if byv[k]:
                 spread.append(byv[k].pop(0))
     pool = list(dict.fromkeys([l for l in general if ok(l)] + spread))
+    per_video = {}            # max 3 scenes per creator video, for variety
+
+    def take(l, scene_videos):
+        v = l[0]
+        if l in used or (per_video.get(v, 0) >= 3 and v not in scene_videos):
+            return False
+        used.add(l)
+        if v not in scene_videos:
+            per_video[v] = per_video.get(v, 0) + 1
+            scene_videos.add(v)
+        return True
+
     for s in scenes:
-        labs = [l for l in picks.get(s["n"], []) if l not in used]
-        good = [l for l in labs if ok(l)] or labs
-        shots = []
-        for l in good[:4]:
-            used.add(l)
-            shots.append(shot_for(l))
-        while len(shots) < 2 and pool:               # backup B-roll of the same place
-            l = pool.pop(0)
-            if l not in used:
-                used.add(l)
+        sv = set()
+        labs = [l for l in picks.get(s["n"], []) if ok(l)]
+        shots = [shot_for(l) for l in labs[:4] if take(l, sv)]
+        for l in list(pool):                         # backup B-roll of the same place
+            if len(shots) >= 2:
+                break
+            if take(l, sv):
+                pool.remove(l)
                 shots.append(shot_for(l))
         if not shots:
             fb = commons_fallback(s, workdir / "img", topic, used_urls)
