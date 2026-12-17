@@ -4,6 +4,7 @@ python -m pipeline.main                 # normal daily run
 python -m pipeline.main --theme tareekh # force a theme
 python -m pipeline.main --test          # local test: silent voice + footage from test_footage.json, no AI/delivery
 """
+import sys
 import argparse, csv, datetime, json, os, re, shutil
 from pathlib import Path
 from . import config, plan, voice, footage, render, qa, deliver
@@ -155,3 +156,6 @@ if __name__ == "__main__":
         run_scout()
     else:
         run(a.theme, a.test)
+    # leave right away: a stuck background request must never keep the job alive after the reel is done
+    sys.stdout.flush()
+    os._exit(0)

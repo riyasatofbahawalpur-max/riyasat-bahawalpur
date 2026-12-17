@@ -13,7 +13,7 @@ STYLE = os.getenv("VOICE_STYLE") or (
     "Narrate this in natural, native Pakistani Urdu, like a warm storyteller from Bahawalpur telling a story "
     "to friends at night: unhurried, expressive, intimate, with small dramatic pauses at '…' and a slight smile "
     "in the voice. Pronounce every word the Pakistani Urdu way — not Hindi, and no English accent. "
-    "Say only the text, nothing else:")
+    "Leave a clear one-second pause between paragraphs. Say only the text, nothing else:")
 TTS_MODELS = [m for m in [os.getenv("GEMINI_TTS_MODEL"), "gemini-3.1-flash-tts-preview",
                           "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"] if m]
 
@@ -60,6 +60,7 @@ def gemini_tts(text, path, voice_name):
             continue
         for attempt in range(3):
             try:
+                print(f"[voice] asking {model} ({voice_name}, {len(text)} chars)", flush=True)
                 try:
                     r = client().interactions.create(
                         model=model, api_version="v1beta", timeout=120, input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
@@ -192,6 +193,26 @@ def pick_voice():
     return C.GEMINI_VOICES[n % len(C.GEMINI_VOICES)].strip()
 
 
+def _run_limited(fn, limit, *a):
+    """Run fn in a daemon thread with a hard time limit (a stuck request can never hold up the run or its exit)."""
+    import threading
+    box = {}
+
+    def go():
+        try:
+            box["ok"] = fn(*a)
+        except Exception as e:
+            box["err"] = e
+    t = threading.Thread(target=go, daemon=True)
+    t.start()
+    t.join(limit)
+    if t.is_alive():
+        raise RuntimeError(f"Gemini speech timed out after {limit}s")
+    if "err" in box:
+        raise box["err"]
+    return box["ok"]
+
+
 def speak(text, path, voice_name=None):
     """Returns (words, engine)."""
     voice_name = voice_name or pick_voice()
@@ -199,20 +220,12 @@ def speak(text, path, voice_name=None):
         return _silent(text, path), "silent"
     if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not _gemini_off[0]:
         try:
-            import concurrent.futures as cf
-            ex = cf.ThreadPoolExecutor(max_workers=1)
-            fut = ex.submit(gemini_tts, text, path, voice_name)
-            try:
-                model = fut.result(timeout=240)
-            except cf.TimeoutError:
-                ex.shutdown(wait=False, cancel_futures=True)
-                _fails[0] += 1
-                if _fails[0] >= 2:
-                    _gemini_off[0] = True       # don't keep waiting on a stuck service
-                raise RuntimeError("Gemini speech timed out")
-            ex.shutdown(wait=False)
+            model = _run_limited(gemini_tts, 240, text, path, voice_name)
             return estimate_words(text, path, _duration(path)), f"gemini:{model}:{voice_name}"
         except Exception as e:
+            _fails[0] += 1
+            if _fails[0] >= 2:
+                _gemini_off[0] = True
             print(f"[voice] Gemini speech failed, using Microsoft voice: {e!s:.200}", flush=True)
     for attempt in range(3):
         try:
@@ -222,12 +235,73 @@ def speak(text, path, voice_name=None):
     raise RuntimeError("Voice generation failed")
 
 
+def _silences(path, noise="-38dB", d=0.35):
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af",
+                          f"silencedetect=noise={noise}:d={d}", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
+    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    return [(a, b) for a, b in zip(st, en)]
+
+
+def narrate_whole(scenes, workdir, voice_name):
+    """One Gemini request for the whole reel (free-tier speech has a small daily request limit),
+    then cut it into scenes at the longest pauses. Returns True if it worked."""
+    full = workdir / "vo_full.mp3"
+    text = "\n\n".join(sc["vo"].strip() for sc in scenes)
+    t0 = time.time()
+    model = _run_limited(gemini_tts, 420, text, full, voice_name)
+    dur = _duration(full)
+    print(f"[voice] whole narration in one request: {dur:.1f}s audio in {time.time() - t0:.0f}s", flush=True)
+    n = len(scenes)
+    gaps = sorted(_silences(full), key=lambda g: g[1] - g[0], reverse=True)
+    # expected cut times from text length, used to pick the right pauses
+    chars = [max(1, len(sc["vo"])) for sc in scenes]
+    exp, acc = [], 0
+    for c in chars[:-1]:
+        acc += c
+        exp.append(dur * acc / sum(chars))
+    cuts = []
+    for e in exp:            # nearest strong pause to each expected boundary
+        cands = [g for g in gaps[: n * 3] if g not in cuts]
+        if not cands:
+            break
+        g = min(cands, key=lambda g: abs((g[0] + g[1]) / 2 - e) - 0.4 * (g[1] - g[0]))
+        cuts.append(g)
+    cuts.sort()
+    if len(cuts) != n - 1:
+        raise RuntimeError("could not find scene pauses")
+    bounds = [0.0] + [(a + b) / 2 for a, b in cuts] + [dur]
+    for i, sc in enumerate(scenes):
+        a, b = bounds[i], bounds[i + 1]
+        share, want = (b - a) / dur, chars[i] / sum(chars)
+        if share < want * 0.4 or share > want * 2.5:
+            raise RuntimeError(f"scene {sc['n']} split looks wrong ({share:.2f} vs {want:.2f})")
+    for i, sc in enumerate(scenes):
+        path = workdir / f"vo_{sc['n']:02d}.mp3"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{bounds[i]:.3f}", "-to", f"{bounds[i + 1]:.3f}",
+                        "-i", str(full), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
+                        "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse",
+                        "-c:a", "libmp3lame", "-q:a", "2", str(path)], check=True)
+        sc["audio"] = str(path)
+        sc["audio_dur"] = _duration(path)
+        sc["words"] = estimate_words(sc["vo"], path, sc["audio_dur"])
+    return f"gemini:{model}:{voice_name}"
+
+
 def narrate(scenes, workdir):
     workdir.mkdir(parents=True, exist_ok=True)
-    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
-        discover_tts_models()
-    engines = set()
     reel_voice = pick_voice()
+    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
+        try:
+            engine = narrate_whole(scenes, workdir, reel_voice)
+            print(f"[voice] engine: {engine}", flush=True)
+            (workdir / "voice.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1))
+            return scenes
+        except Exception as e:
+            print(f"[voice] one-request narration failed ({e!s:.200}); trying line by line", flush=True)
+    engines = set()
     for sc in scenes:
         path = workdir / f"vo_{sc['n']:02d}.mp3"
         words, engine = speak(sc["vo"], path, reel_voice)
