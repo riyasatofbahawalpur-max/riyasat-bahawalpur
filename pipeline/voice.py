@@ -353,6 +353,12 @@ def narrate_whole(scenes, workdir, voice_name):
     return f"gemini:{model}:{voice_name}"
 
 
+def _no_backup():
+    if os.getenv("ALLOW_BACKUP_VOICE") != "1" and C.VOICE_ENGINE == "gemini" and not os.getenv("SILENT_VOICE"):
+        raise SystemExit("[voice] STOPPED: Gemini speech is not available right now (free daily limit used up — it "
+                         "resets around 1 PM Pakistan time). Not making the reel with the Microsoft voice. Run it again later.")
+
+
 def narrate(scenes, workdir):
     workdir.mkdir(parents=True, exist_ok=True)
     reel_voice = pick_voice()
@@ -379,11 +385,14 @@ def narrate(scenes, workdir):
             words, engine = speak(sc["vo"], Path(sc["audio"]), reel_voice)
             sc["audio_dur"], sc["words"], sc["_engine"] = _duration(sc["audio"]), words, engine
         if any(sc["_engine"] == "edge" for sc in scenes):
+            _no_backup()
             print("[voice] Gemini could not read every line; using the backup voice for the whole reel", flush=True)
             for sc in scenes:
                 if sc["_engine"] != "edge":
                     sc["words"] = asyncio.run(_edge(sc["vo"], sc["audio"]))
                     sc["audio_dur"], sc["_engine"] = _duration(sc["audio"]), "edge"
+    if all(sc["_engine"] == "edge" for sc in scenes):
+        _no_backup()
     for sc in scenes:
         engines.add(sc.pop("_engine"))
     print(f"[voice] engine: {', '.join(sorted(engines))}", flush=True)

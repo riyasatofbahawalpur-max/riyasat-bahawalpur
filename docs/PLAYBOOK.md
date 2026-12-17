@@ -27,7 +27,9 @@ can't get good real footage this week, use tareekh/sair on a place instead — n
   then `git -c push.negotiate=true push origin HEAD:main`.
 - Only one workflow run at a time (concurrency group) — dispatch, wait, then the next.
 - Gemini speech free limit is ~10 requests/day on `gemini-3.1-flash-tts-preview`; a reel uses 1 request.
-  Don't run `mode=voices` (uses 5).
+  Don't run `mode=voices` (uses 5). Daily limits reset around **1 PM PKT**. If the run stops with
+  "[voice] STOPPED: Gemini speech is not available", the voice quota is used up: don't render with the
+  Microsoft voice; tell Zee and re-run after 1 PM PKT (use send_later / a later check if you can).
 
 ## Making a reel ahead (for date P)
 1. **Research** the topic yourself (WebSearch/WebFetch). Facts only from sources; list them in `sources`.
