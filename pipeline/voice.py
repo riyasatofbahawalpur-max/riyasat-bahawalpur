@@ -178,9 +178,19 @@ def _silent(text, path):
     return [{"text": w, "start": i * step, "end": (i + 1) * step} for i, w in enumerate(ws)]
 
 
+def pick_voice():
+    """Rotate through the chosen voices, one per reel (same voice for the whole reel)."""
+    if C.GEMINI_VOICE:
+        return C.GEMINI_VOICE
+    import json as _j
+    h = C.DATA / "history.json"
+    n = len(_j.loads(h.read_text())) if h.exists() else 0
+    return C.GEMINI_VOICES[n % len(C.GEMINI_VOICES)].strip()
+
+
 def speak(text, path, voice_name=None):
     """Returns (words, engine)."""
-    voice_name = voice_name or C.GEMINI_VOICE
+    voice_name = voice_name or pick_voice()
     if os.getenv("SILENT_VOICE"):
         return _silent(text, path), "silent"
     if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY:
@@ -202,9 +212,10 @@ def narrate(scenes, workdir):
     if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
         discover_tts_models()
     engines = set()
+    reel_voice = pick_voice()
     for sc in scenes:
         path = workdir / f"vo_{sc['n']:02d}.mp3"
-        words, engine = speak(sc["vo"], path)
+        words, engine = speak(sc["vo"], path, reel_voice)
         engines.add(engine)
         sc["audio"] = str(path)
         sc["audio_dur"] = _duration(path)

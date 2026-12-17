@@ -32,7 +32,8 @@ FONT_SERIF = FONTS / "PlayfairDisplay.ttf"
 # Voice (free Microsoft neural voices)
 VOICE = os.getenv("VOICE", "ur-PK-UzmaNeural")          # Microsoft backup voice
 VOICE_ENGINE = os.getenv("VOICE_ENGINE") or "gemini"     # gemini | edge
-GEMINI_VOICE = os.getenv("GEMINI_VOICE") or "Kore"
+GEMINI_VOICE = os.getenv("GEMINI_VOICE") or ""                 # set to force one voice
+GEMINI_VOICES = (os.getenv("GEMINI_VOICES") or "Aoede,Sulafat,Charon").split(",")   # rotated per reel
 VOICE_RATE = os.getenv("VOICE_RATE", "-4%")
 
 # AI brain (free Gemini tier)
