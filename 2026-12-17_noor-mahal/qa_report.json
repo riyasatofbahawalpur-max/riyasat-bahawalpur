@@ -1,7 +1,7 @@
 {
  "technical": {
-  "duration": 61.312,
-  "mean_volume_db": -16.5,
+  "duration": 55.929,
+  "mean_volume_db": -17.6,
   "issues": []
  },
  "fixed": [],
@@ -12,63 +12,63 @@
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Noor Mahal exterior at night, properly lit, correct headline matching scene."
+   "notes": "Noor Mahal exterior at night matches scene. Brand logo top-left and creator credit top-right present. Urdu text is readable and clean."
   },
   "2": {
    "n": 2,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Daytime wide front view of Noor Mahal with lawn and fountain."
+   "notes": "Daytime wide view of Noor Mahal. Bottom subtitle text is present and readable. Logo and credit correctly positioned."
   },
   "3": {
    "n": 3,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Facade and entrance porch columns visible; headline '1872' present."
+   "notes": "Facade and porch columns shown. Headline box '1872' is clear. Brand elements correctly placed."
   },
   "4": {
    "n": 4,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Close-up of domes, arches, and architecture details with correct headline."
+   "notes": "Architecture details with domes. Headline text visible inside maroon box. Clean and upright framing."
   },
   "5": {
    "n": 5,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Interior grand hall elements with chandeliers and columns visible."
+   "notes": "Interior view matches description. Text clearly legible in maroon box and bottom banner."
   },
   "6": {
    "n": 6,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Interior corridor view, matches description."
+   "notes": "Corridor/hall interior matching scene description. Urdu text correctly styled in Nastaliq."
   },
   "7": {
    "n": 7,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Quiet hall view, moody, no people."
+   "notes": "Night shot of Noor Mahal exterior with illumination matching the scene. Clean framing."
   },
   "8": {
    "n": 8,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Light and sound show projection visible on the palace exterior at night."
+   "notes": "Evening light projection on palace exterior. Headline 'ہر شام روشن' correctly displayed."
   },
   "9": {
    "n": 9,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Exterior night/evening shot showing architectural illumination."
+   "notes": "Exterior night/evening shot with illuminated architectural details. All brand assets present."
   }
  }
 }

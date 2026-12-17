@@ -18,57 +18,57 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_01.mp3",
-   "audio_dur": 5.064,
+   "audio_dur": 5.405667,
    "words": [
     {
      "text": "ذرا",
-     "start": 0.20575,
-     "end": 0.388041
+     "start": 0.0,
+     "end": 0.403
     },
     {
-     "text": "سوچیے",
-     "start": 0.51825,
-     "end": 1.052125
+     "text": "سوچیے…",
+     "start": 0.403,
+     "end": 1.208
     },
     {
      "text": "آپ",
-     "start": 2.121875,
-     "end": 2.291166
+     "start": 1.99,
+     "end": 2.234
     },
     {
      "text": "کسی",
-     "start": 2.291166,
-     "end": 2.538582
+     "start": 2.234,
+     "end": 2.6
     },
     {
      "text": "کے",
-     "start": 2.577625,
-     "end": 2.681791
+     "start": 2.6,
+     "end": 2.844
     },
     {
      "text": "لیے",
-     "start": 2.694791,
-     "end": 2.903124
+     "start": 2.844,
+     "end": 3.21
     },
     {
      "text": "ایک",
-     "start": 2.916166,
-     "end": 3.059416
+     "start": 3.21,
+     "end": 3.576
     },
     {
      "text": "پورا",
-     "start": 3.150541,
-     "end": 3.397957
+     "start": 3.576,
+     "end": 4.064
     },
     {
      "text": "محل",
-     "start": 3.423958,
-     "end": 3.658333
+     "start": 4.064,
+     "end": 4.43
     },
     {
-     "text": "بنوائیں",
-     "start": 3.697416,
-     "end": 4.153166
+     "text": "بنوائیں…",
+     "start": 4.43,
+     "end": 5.406
     }
    ],
    "shots": [
@@ -106,7 +106,7 @@
      }
     }
    ],
-   "dur": 5.314,
+   "dur": 5.656,
    "used": [
     {
      "credit": {
@@ -116,7 +116,7 @@
      },
      "type": "video",
      "t": 2.2,
-     "dur": 1.7713333333333334
+     "dur": 1.8853333333333333
     },
     {
      "credit": {
@@ -126,7 +126,7 @@
      },
      "type": "video",
      "t": 2.2,
-     "dur": 1.7713333333333334
+     "dur": 1.8853333333333333
     },
     {
      "credit": {
@@ -135,8 +135,8 @@
       "url": "https://www.instagram.com/p/Df2tmGSsby_/"
      },
      "type": "video",
-     "t": 4.5713333333333335,
-     "dur": 1.7713333333333334
+     "t": 4.685333333333333,
+     "dur": 1.8853333333333333
     }
    ],
    "boxes": [
@@ -170,9 +170,9 @@
     [
      "subtitle",
      [
-      247,
+      362,
       1421,
-      782,
+      667,
       1549
      ]
     ]
@@ -192,52 +192,52 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_02.mp3",
-   "audio_dur": 4.744333,
+   "audio_dur": 2.2965,
    "words": [
     {
      "text": "اور",
      "start": 0.0,
-     "end": 0.415
+     "end": 0.255
     },
     {
      "text": "وہ",
-     "start": 0.415,
-     "end": 0.692
+     "start": 0.255,
+     "end": 0.425
     },
     {
      "text": "صرف",
-     "start": 0.692,
-     "end": 1.107
+     "start": 0.425,
+     "end": 0.68
     },
     {
      "text": "ایک",
-     "start": 1.107,
-     "end": 1.522
+     "start": 0.68,
+     "end": 0.936
     },
     {
      "text": "رات",
-     "start": 1.522,
-     "end": 1.937
+     "start": 0.936,
+     "end": 1.191
     },
     {
      "text": "رہ",
-     "start": 1.937,
-     "end": 2.214
+     "start": 1.191,
+     "end": 1.361
     },
     {
      "text": "کر…",
-     "start": 2.214,
-     "end": 2.629
+     "start": 1.361,
+     "end": 1.616
     },
     {
      "text": "چلی",
-     "start": 3.983,
-     "end": 4.269
+     "start": 1.616,
+     "end": 1.871
     },
     {
      "text": "جائے۔",
-     "start": 4.269,
-     "end": 4.744
+     "start": 1.871,
+     "end": 2.296
     }
    ],
    "shots": [
@@ -272,7 +272,7 @@
      }
     }
    ],
-   "dur": 4.994,
+   "dur": 2.546,
    "used": [
     {
      "credit": {
@@ -282,17 +282,7 @@
      },
      "type": "video",
      "t": 4.2,
-     "dur": 2.497
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@lens_50mm_",
-      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
-     },
-     "type": "video",
-     "t": 10.2,
-     "dur": 2.497
+     "dur": 2.546
     }
    ],
    "boxes": [
@@ -338,82 +328,82 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_03.mp3",
-   "audio_dur": 7.944,
+   "audio_dur": 8.857958,
    "words": [
     {
      "text": "یہ",
-     "start": 0.21875,
-     "end": 0.257833
+     "start": 0.0,
+     "end": 0.275
     },
     {
      "text": "1872",
-     "start": 0.375,
-     "end": 1.820333
+     "start": 0.275,
+     "end": 1.625
     },
     {
-     "text": "تھا",
-     "start": 1.872416,
-     "end": 2.015666
+     "text": "تھا۔",
+     "start": 1.625,
+     "end": 2.174
     },
     {
      "text": "بہاولپور",
-     "start": 3.072416,
-     "end": 3.515124
+     "start": 2.174,
+     "end": 3.273
     },
     {
      "text": "کے",
-     "start": 3.710416,
-     "end": 3.814582
+     "start": 3.273,
+     "end": 3.915
     },
     {
      "text": "نواب",
-     "start": 3.840625,
-     "end": 4.192208
+     "start": 3.915,
+     "end": 4.464
     },
     {
      "text": "صادق",
-     "start": 4.257291,
-     "end": 4.569791
+     "start": 4.464,
+     "end": 5.014
     },
     {
      "text": "محمد",
-     "start": 4.621875,
-     "end": 5.025541
+     "start": 5.014,
+     "end": 5.563
     },
     {
      "text": "خان",
-     "start": 5.051583,
-     "end": 5.298999
+     "start": 5.563,
+     "end": 5.975
     },
     {
      "text": "چہارم",
-     "start": 5.325,
-     "end": 5.754708
+     "start": 5.975,
+     "end": 6.661
     },
     {
      "text": "نے",
-     "start": 5.79375,
-     "end": 5.95
+     "start": 6.661,
+     "end": 6.936
     },
     {
      "text": "اس",
-     "start": 5.963041,
-     "end": 6.106291
+     "start": 6.936,
+     "end": 7.21
     },
     {
      "text": "کی",
-     "start": 6.145333,
-     "end": 6.236499
+     "start": 7.21,
+     "end": 7.485
     },
     {
      "text": "بنیاد",
-     "start": 6.301583,
-     "end": 6.679208
+     "start": 7.485,
+     "end": 8.171
     },
     {
-     "text": "رکھی",
-     "start": 6.71825,
-     "end": 7.043791
+     "text": "رکھی۔",
+     "start": 8.171,
+     "end": 8.858
     }
    ],
    "shots": [
@@ -454,7 +444,7 @@
      }
     }
    ],
-   "dur": 8.194,
+   "dur": 9.108,
    "used": [
     {
      "credit": {
@@ -464,7 +454,7 @@
      },
      "type": "video",
      "t": 8.2,
-     "dur": 2.0485
+     "dur": 2.277
     },
     {
      "credit": {
@@ -474,7 +464,7 @@
      },
      "type": "video",
      "t": 10.2,
-     "dur": 2.0485
+     "dur": 2.277
     },
     {
      "credit": {
@@ -483,8 +473,8 @@
       "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
      },
      "type": "video",
-     "t": 10.8485,
-     "dur": 2.0485
+     "t": 11.077,
+     "dur": 2.277
     },
     {
      "credit": {
@@ -493,8 +483,8 @@
       "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
      },
      "type": "video",
-     "t": 12.8485,
-     "dur": 2.0485
+     "t": 13.077,
+     "dur": 2.277
     }
    ],
    "boxes": [
@@ -528,9 +518,9 @@
     [
      "subtitle",
      [
-      240,
+      345,
       1421,
-      789,
+      684,
       1549
      ]
     ]
@@ -549,72 +539,72 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_04.mp3",
-   "audio_dur": 7.848,
+   "audio_dur": 4.20875,
    "words": [
     {
      "text": "نقشہ",
-     "start": 0.20575,
-     "end": 0.531291
+     "start": 0.0,
+     "end": 0.261
     },
     {
      "text": "ایک",
-     "start": 0.648458,
-     "end": 0.843791
+     "start": 0.261,
+     "end": 0.457
     },
     {
      "text": "انگریز",
-     "start": 0.856791,
-     "end": 1.286457
+     "start": 0.457,
+     "end": 0.849
     },
     {
      "text": "انجینئر",
-     "start": 1.286458,
-     "end": 1.833333
+     "start": 0.849,
+     "end": 1.306
     },
     {
      "text": "نے",
-     "start": 1.846375,
-     "end": 1.937541
+     "start": 1.306,
+     "end": 1.437
     },
     {
-     "text": "بنایا",
-     "start": 1.989583,
-     "end": 2.380208
+     "text": "بنایا…",
+     "start": 1.437,
+     "end": 1.829
     },
     {
      "text": "اطالوی",
-     "start": 3.437,
-     "end": 3.7495
+     "start": 1.829,
+     "end": 2.22
     },
     {
      "text": "طرز",
-     "start": 3.91875,
-     "end": 4.166166
+     "start": 2.22,
+     "end": 2.416
     },
     {
-     "text": "پر",
-     "start": 4.244291,
-     "end": 4.413582
+     "text": "پر۔",
+     "start": 2.416,
+     "end": 2.612
     },
     {
      "text": "پانچ",
-     "start": 5.494791,
-     "end": 5.572916
+     "start": 2.612,
+     "end": 3.294
     },
     {
-     "text": "گنبد",
-     "start": 5.742208,
-     "end": 6.028666
+     "text": "گنبد،",
+     "start": 3.294,
+     "end": 3.621
     },
     {
      "text": "بتیس",
-     "start": 6.119791,
-     "end": 6.562499
+     "start": 3.621,
+     "end": 3.882
     },
     {
-     "text": "کمرے",
-     "start": 6.614583,
-     "end": 6.914083
+     "text": "کمرے۔",
+     "start": 3.882,
+     "end": 4.209
     }
    ],
    "shots": [
@@ -649,7 +639,7 @@
      }
     }
    ],
-   "dur": 8.098,
+   "dur": 4.459,
    "used": [
     {
      "credit": {
@@ -659,7 +649,7 @@
      },
      "type": "video",
      "t": 6.2,
-     "dur": 2.0245
+     "dur": 2.2295
     },
     {
      "credit": {
@@ -669,27 +659,7 @@
      },
      "type": "video",
      "t": 18.2,
-     "dur": 2.0245
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@lens_50mm_",
-      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
-     },
-     "type": "video",
-     "t": 8.8245,
-     "dur": 2.0245
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@lens_50mm_",
-      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
-     },
-     "type": "video",
-     "t": 20.1555,
-     "dur": 2.0245
+     "dur": 2.2295
     }
    ],
    "boxes": [
@@ -745,82 +715,82 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_05.mp3",
-   "audio_dur": 6.312,
+   "audio_dur": 6.176667,
    "words": [
     {
      "text": "اُس",
-     "start": 0.20625,
-     "end": 0.20625
+     "start": 0.0,
+     "end": 0.173
     },
     {
      "text": "زمانے",
-     "start": 0.323458,
-     "end": 0.740124
+     "start": 0.173,
+     "end": 0.461
     },
     {
      "text": "میں",
-     "start": 0.766166,
-     "end": 0.922416
+     "start": 0.461,
+     "end": 0.633
     },
     {
      "text": "اس",
-     "start": 0.935416,
-     "end": 1.052624
+     "start": 0.633,
+     "end": 0.748
     },
     {
      "text": "پر",
-     "start": 1.104708,
-     "end": 1.195874
+     "start": 0.748,
+     "end": 0.863
     },
     {
      "text": "تقریباً",
-     "start": 1.273958,
-     "end": 1.729708
+     "start": 0.863,
+     "end": 1.266
     },
     {
      "text": "بارہ",
-     "start": 1.794791,
-     "end": 2.055207
+     "start": 1.266,
+     "end": 1.497
     },
     {
      "text": "لاکھ",
-     "start": 2.094291,
-     "end": 2.341666
+     "start": 1.497,
+     "end": 1.727
     },
     {
      "text": "روپے",
-     "start": 2.341666,
-     "end": 2.615124
+     "start": 1.727,
+     "end": 1.957
     },
     {
-     "text": "لگے",
-     "start": 2.641166,
-     "end": 2.927624
+     "text": "لگے…",
+     "start": 1.957,
+     "end": 2.187
     },
     {
      "text": "ایک",
-     "start": 3.970833,
-     "end": 3.983874
+     "start": 2.661,
+     "end": 3.216
     },
     {
      "text": "پوری",
-     "start": 4.205208,
-     "end": 4.452624
+     "start": 3.216,
+     "end": 3.956
     },
     {
      "text": "ریاست",
-     "start": 4.452625,
-     "end": 4.895333
+     "start": 3.956,
+     "end": 4.881
     },
     {
      "text": "کا",
-     "start": 4.934375,
-     "end": 5.025541
+     "start": 4.881,
+     "end": 5.251
     },
     {
-     "text": "خواب",
-     "start": 5.038541,
-     "end": 5.351041
+     "text": "خواب۔",
+     "start": 5.251,
+     "end": 6.177
     }
    ],
    "shots": [
@@ -876,7 +846,7 @@
      }
     }
    ],
-   "dur": 6.562,
+   "dur": 6.427,
    "used": [
     {
      "credit": {
@@ -886,7 +856,7 @@
      },
      "type": "video",
      "t": 12.2,
-     "dur": 2.1873333333333336
+     "dur": 2.142333333333333
     },
     {
      "credit": {
@@ -896,7 +866,7 @@
      },
      "type": "video",
      "t": 20.2,
-     "dur": 2.1873333333333336
+     "dur": 2.142333333333333
     },
     {
      "credit": {
@@ -906,7 +876,7 @@
      },
      "type": "video",
      "t": 2.2,
-     "dur": 2.1873333333333336
+     "dur": 2.142333333333333
     }
    ],
    "boxes": [
@@ -962,77 +932,77 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_06.mp3",
-   "audio_dur": 6.336,
+   "audio_dur": 8.4795,
    "words": [
     {
      "text": "کہتے",
-     "start": 0.219291,
-     "end": 0.388582
+     "start": 0.0,
+     "end": 0.935
     },
     {
-     "text": "ہیں",
-     "start": 0.50575,
-     "end": 0.766166
+     "text": "ہیں،",
+     "start": 0.935,
+     "end": 1.869
     },
     {
      "text": "پہلی",
-     "start": 0.81825,
-     "end": 1.104708
+     "start": 2.582,
+     "end": 3.043
     },
     {
      "text": "ہی",
-     "start": 1.104708,
-     "end": 1.247958
+     "start": 3.043,
+     "end": 3.273
     },
     {
      "text": "رات",
-     "start": 1.260958,
-     "end": 1.469291
+     "start": 3.273,
+     "end": 3.619
     },
     {
      "text": "بیگم",
-     "start": 1.573458,
-     "end": 1.833874
+     "start": 3.619,
+     "end": 4.081
     },
     {
      "text": "بالکونی",
-     "start": 1.885958,
-     "end": 2.380749
+     "start": 4.081,
+     "end": 4.888
     },
     {
      "text": "میں",
-     "start": 2.406791,
-     "end": 2.536999
+     "start": 4.888,
+     "end": 5.234
     },
     {
-     "text": "آئیں",
-     "start": 2.563041,
-     "end": 2.823457
+     "text": "آئیں…",
+     "start": 5.234,
+     "end": 5.81
     },
     {
      "text": "اور",
-     "start": 3.853666,
-     "end": 4.035957
+     "start": 6.329,
+     "end": 6.622
     },
     {
      "text": "سامنے",
-     "start": 4.035958,
-     "end": 4.400541
+     "start": 6.622,
+     "end": 7.111
     },
     {
      "text": "ایک",
-     "start": 4.400541,
-     "end": 4.556791
+     "start": 7.111,
+     "end": 7.404
     },
     {
      "text": "قبرستان",
-     "start": 4.647916,
-     "end": 5.194791
+     "start": 7.404,
+     "end": 8.088
     },
     {
-     "text": "تھا",
-     "start": 5.233875,
-     "end": 5.390125
+     "text": "تھا۔",
+     "start": 8.088,
+     "end": 8.48
     }
    ],
    "shots": [
@@ -1073,7 +1043,7 @@
      }
     }
    ],
-   "dur": 6.586,
+   "dur": 8.729,
    "used": [
     {
      "credit": {
@@ -1083,7 +1053,7 @@
      },
      "type": "video",
      "t": 22.2,
-     "dur": 2.1953333333333336
+     "dur": 2.18225
     },
     {
      "credit": {
@@ -1093,7 +1063,7 @@
      },
      "type": "video",
      "t": 10.2,
-     "dur": 2.1953333333333336
+     "dur": 2.18225
     },
     {
      "credit": {
@@ -1102,8 +1072,18 @@
       "url": "https://www.instagram.com/p/Df2tmGSsby_/"
      },
      "type": "video",
-     "t": 24.995333333333335,
-     "dur": 2.1953333333333336
+     "t": 24.98225,
+     "dur": 2.18225
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@byymahnoor",
+      "url": "https://www.instagram.com/p/Df2tmGSsby_/"
+     },
+     "type": "video",
+     "t": 12.982249999999999,
+     "dur": 2.18225
     }
    ],
    "boxes": [
@@ -1137,9 +1117,9 @@
     [
      "subtitle",
      [
-      269,
+      396,
       1421,
-      760,
+      633,
       1549
      ]
     ]
@@ -1158,82 +1138,82 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_07.mp3",
-   "audio_dur": 7.272,
+   "audio_dur": 5.769583,
    "words": [
     {
      "text": "انہوں",
-     "start": 0.232291,
-     "end": 0.323457
+     "start": 0.0,
+     "end": 0.415
     },
     {
      "text": "نے",
-     "start": 0.466666,
-     "end": 0.596874
+     "start": 0.415,
+     "end": 0.582
     },
     {
      "text": "اسے",
-     "start": 0.596875,
-     "end": 0.805208
+     "start": 0.582,
+     "end": 0.831
     },
     {
      "text": "بدشگونی",
-     "start": 0.870333,
-     "end": 1.508374
+     "start": 0.831,
+     "end": 1.413
     },
     {
-     "text": "سمجھا",
-     "start": 1.573458,
-     "end": 1.925041
+     "text": "سمجھا۔",
+     "start": 1.413,
+     "end": 1.911
     },
     {
      "text": "وہ",
-     "start": 2.96875,
-     "end": 2.96875
+     "start": 2.596,
+     "end": 2.728
     },
     {
      "text": "چلی",
-     "start": 3.125,
-     "end": 3.398458
+     "start": 2.728,
+     "end": 2.926
     },
     {
-     "text": "گئیں",
-     "start": 3.450541,
-     "end": 3.710957
+     "text": "گئیں…",
+     "start": 2.926,
+     "end": 3.257
     },
     {
      "text": "اور",
-     "start": 4.713041,
-     "end": 4.713041
+     "start": 3.832,
+     "end": 4.074
     },
     {
      "text": "پھر",
-     "start": 4.908333,
-     "end": 5.103666
+     "start": 4.074,
+     "end": 4.316
     },
     {
      "text": "کبھی",
-     "start": 5.16875,
-     "end": 5.403125
+     "start": 4.316,
+     "end": 4.639
     },
     {
      "text": "لوٹ",
-     "start": 5.442208,
-     "end": 5.663583
+     "start": 4.639,
+     "end": 4.881
     },
     {
      "text": "کر",
-     "start": 5.715625,
-     "end": 5.832833
+     "start": 4.881,
+     "end": 5.043
     },
     {
      "text": "نہیں",
-     "start": 5.858875,
-     "end": 6.08025
+     "start": 5.043,
+     "end": 5.366
     },
     {
-     "text": "آئیں",
-     "start": 6.09325,
-     "end": 6.353666
+     "text": "آئیں۔",
+     "start": 5.366,
+     "end": 5.77
     }
    ],
    "shots": [
@@ -1274,7 +1254,7 @@
      }
     }
    ],
-   "dur": 7.522,
+   "dur": 6.02,
    "used": [
     {
      "credit": {
@@ -1284,7 +1264,7 @@
      },
      "type": "video",
      "t": 24.2,
-     "dur": 1.8805
+     "dur": 2.0066666666666664
     },
     {
      "credit": {
@@ -1294,7 +1274,7 @@
      },
      "type": "video",
      "t": 20.2,
-     "dur": 1.8805
+     "dur": 2.0066666666666664
     },
     {
      "credit": {
@@ -1303,18 +1283,8 @@
       "url": "https://www.instagram.com/p/Df2tmGSsby_/"
      },
      "type": "video",
-     "t": 26.6805,
-     "dur": 1.8805
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@_mahamshakoor",
-      "url": "https://www.instagram.com/p/DPL4BCMjKT2/"
-     },
-     "type": "video",
-     "t": 20.969499999999996,
-     "dur": 1.8805
+     "t": 26.806666666666665,
+     "dur": 2.0066666666666664
     }
    ],
    "boxes": [
@@ -1339,9 +1309,9 @@
     [
      "subtitle",
      [
-      190,
+      171,
       1421,
-      839,
+      858,
       1549
      ]
     ]
@@ -1360,57 +1330,57 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_08.mp3",
-   "audio_dur": 5.04,
+   "audio_dur": 4.697583,
    "words": [
     {
      "text": "آج",
-     "start": 0.257833,
-     "end": 0.309916
+     "start": 0.0,
+     "end": 0.229
     },
     {
      "text": "ہر",
-     "start": 0.492208,
-     "end": 0.674499
+     "start": 0.229,
+     "end": 0.458
     },
     {
-     "text": "شام",
-     "start": 0.6875,
-     "end": 1.117208
+     "text": "شام…",
+     "start": 0.458,
+     "end": 0.916
     },
     {
      "text": "یہی",
-     "start": 2.173958,
-     "end": 2.265124
+     "start": 0.916,
+     "end": 1.26
     },
     {
      "text": "محل",
-     "start": 2.434375,
-     "end": 2.733875
+     "start": 1.26,
+     "end": 1.974
     },
     {
      "text": "روشنیوں",
-     "start": 2.733875,
-     "end": 3.137541
+     "start": 1.974,
+     "end": 3.094
     },
     {
      "text": "میں",
-     "start": 3.163541,
-     "end": 3.293749
+     "start": 3.094,
+     "end": 3.438
     },
     {
      "text": "جاگ",
-     "start": 3.345833,
-     "end": 3.593249
+     "start": 3.438,
+     "end": 3.781
     },
     {
      "text": "اٹھتا",
-     "start": 3.619291,
-     "end": 3.983874
+     "start": 3.781,
+     "end": 4.354
     },
     {
-     "text": "ہے",
-     "start": 3.983875,
-     "end": 4.114083
+     "text": "ہے۔",
+     "start": 4.354,
+     "end": 4.698
     }
    ],
    "shots": [
@@ -1469,7 +1439,7 @@
      }
     }
    ],
-   "dur": 5.29,
+   "dur": 4.948,
    "used": [
     {
      "credit": {
@@ -1479,7 +1449,7 @@
      },
      "type": "video",
      "t": 4.78,
-     "dur": 1.7633333333333334
+     "dur": 2.474
     },
     {
      "credit": {
@@ -1489,17 +1459,7 @@
      },
      "type": "video",
      "t": 34.51,
-     "dur": 1.7633333333333334
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@noormahalbahawalpur",
-      "url": "https://www.instagram.com/p/C32IotfChdA/"
-     },
-     "type": "video",
-     "t": 19.64,
-     "dur": 1.7633333333333334
+     "dur": 2.474
     }
    ],
    "boxes": [
@@ -1533,9 +1493,9 @@
     [
      "subtitle",
      [
-      290,
+      356,
       1421,
-      739,
+      673,
       1549
      ]
     ]
@@ -1554,77 +1514,77 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_09.mp3",
-   "audio_dur": 5.808,
+   "audio_dur": 5.081375,
    "words": [
     {
      "text": "جو",
-     "start": 0.244791,
-     "end": 0.374999
+     "start": 0.0,
+     "end": 0.191
     },
     {
      "text": "محل",
-     "start": 0.375,
-     "end": 0.6875
+     "start": 0.191,
+     "end": 0.477
     },
     {
      "text": "ایک",
-     "start": 0.6875,
-     "end": 0.895833
+     "start": 0.477,
+     "end": 0.763
     },
     {
      "text": "انسان",
-     "start": 0.895833,
-     "end": 1.351583
+     "start": 0.763,
+     "end": 1.24
     },
     {
      "text": "کے",
-     "start": 1.390625,
-     "end": 1.481791
+     "start": 1.24,
+     "end": 1.431
     },
     {
      "text": "لیے",
-     "start": 1.494791,
-     "end": 1.651041
+     "start": 1.431,
+     "end": 1.717
     },
     {
      "text": "بنا",
-     "start": 1.703125,
-     "end": 1.9245
+     "start": 1.717,
+     "end": 2.003
     },
     {
-     "text": "تھا",
-     "start": 1.976583,
-     "end": 2.145874
+     "text": "تھا…",
+     "start": 2.003,
+     "end": 2.385
     },
     {
      "text": "وہ",
-     "start": 3.190125,
-     "end": 3.346375
+     "start": 2.979,
+     "end": 3.17
     },
     {
      "text": "پورے",
-     "start": 3.346375,
-     "end": 3.58075
+     "start": 3.17,
+     "end": 3.552
     },
     {
      "text": "بہاولپور",
-     "start": 3.632833,
-     "end": 4.231791
+     "start": 3.552,
+     "end": 4.317
     },
     {
      "text": "کا",
-     "start": 4.296875,
-     "end": 4.414083
+     "start": 4.317,
+     "end": 4.508
     },
     {
      "text": "ہو",
-     "start": 4.414083,
-     "end": 4.544291
+     "start": 4.508,
+     "end": 4.699
     },
     {
-     "text": "گیا",
-     "start": 4.596375,
-     "end": 4.869833
+     "text": "گیا۔",
+     "start": 4.699,
+     "end": 5.081
     }
    ],
    "shots": [
@@ -1662,7 +1622,7 @@
      }
     }
    ],
-   "dur": 6.058,
+   "dur": 5.331,
    "used": [
     {
      "credit": {
@@ -1672,7 +1632,7 @@
      },
      "type": "video",
      "t": 4.2,
-     "dur": 2.0193333333333334
+     "dur": 1.7770000000000001
     },
     {
      "credit": {
@@ -1682,7 +1642,7 @@
      },
      "type": "video",
      "t": 28.2,
-     "dur": 2.0193333333333334
+     "dur": 1.7770000000000001
     },
     {
      "credit": {
@@ -1691,8 +1651,8 @@
       "url": "https://www.instagram.com/p/Dg-PdqNMQd8/"
      },
      "type": "video",
-     "t": 5.810666666666667,
-     "dur": 2.0193333333333334
+     "t": 6.053000000000001,
+     "dur": 1.7770000000000001
     }
    ],
    "boxes": [
