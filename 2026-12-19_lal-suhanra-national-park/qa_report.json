@@ -1,15 +1,19 @@
 {
  "technical": {
-  "duration": 55.616,
-  "mean_volume_db": -16.8,
+  "duration": 44.175,
+  "mean_volume_db": -17.5,
   "issues": []
  },
  "fixed": [
-  "scene 8: footage swapped (Footage shows a person walking towards the camera, filling the frame instead of showing peacocks as requested by the scene.)"
+  "scene 4: footage swapped (Text typo in caption (ایک لاکھ باسٹھ ہزار ایکڑ vs ایک لاکھ 62 ہزار ایکڑ) and contains another page's watermark (BTS).)",
+  "scene 5: footage swapped (Contains external watermark (BTS) on the right.)",
+  "scene 6: footage swapped (Contains external watermark (BTS) on the right.)",
+  "scene 8: footage swapped (Footage shows a person walking towards the camera instead of peacocks, and person fills the frame.)"
  ],
  "problems": [
-  "scene 7: footage_match — Scene calls for blackbuck deer, but the footage shows a park enclosure with birds (peacocks/chickens) and a white vehicle, not blackbuck deer.",
-  "scene 8: footage_match — Scene calls for peacocks, but footage clearly shows a blackbuck deer standing under a tree."
+  "scene 4: clean — Includes a watermark from another page (BTS Bahawalpur Tribune) at the bottom right of the footage.",
+  "scene 5: clean — Contains external watermark (BTS Bahawalpur Tribune) on the footage.",
+  "scene 8: footage_match — Text says 'آزاد مور' (free peacocks) and caption says 'مور بھی آزاد گھومتے ہیں', but the footage clearly shows a blackbuck deer, not peacocks."
  ],
  "visual": {
   "1": {
@@ -17,63 +21,63 @@
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Green forest and canal footage matches scene description. Urdu text is clear and readable."
+   "notes": "Footage matches forest and canal inside Lal Suhanra, text clear and correct."
   },
   "2": {
    "n": 2,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Park road scene fits the entrance/approach description well."
+   "notes": "Shows park structure/hut in green landscape, branding correct."
   },
   "3": {
    "n": 3,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Park landscape with deer and trees is accurate for the national park scene."
+   "notes": "Wide landscape with deer herd, headline 1972 matches year established."
   },
   "4": {
    "n": 4,
    "footage_match": true,
    "text_ok": true,
-   "clean": true,
-   "notes": "Aerial/wide view of the forested park area matches."
+   "clean": false,
+   "notes": "Includes a watermark from another page (BTS Bahawalpur Tribune) at the bottom right of the footage."
   },
   "5": {
    "n": 5,
    "footage_match": true,
    "text_ok": true,
-   "clean": true,
-   "notes": "Lake/water scene with trees matches description."
+   "clean": false,
+   "notes": "Contains external watermark (BTS Bahawalpur Tribune) on the footage."
   },
   "6": {
    "n": 6,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Water body with birds/ducks matches UNESCO biosphere reserve context."
+   "notes": "Nature shot matching UNESCO biosphere reserve context."
   },
   "7": {
    "n": 7,
-   "footage_match": false,
+   "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Scene calls for blackbuck deer, but the footage shows a park enclosure with birds (peacocks/chickens) and a white vehicle, not blackbuck deer."
+   "notes": "Shows blackbuck deer clearly as described."
   },
   "8": {
    "n": 8,
    "footage_match": false,
    "text_ok": true,
    "clean": true,
-   "notes": "Scene calls for peacocks, but footage clearly shows a blackbuck deer standing under a tree."
+   "notes": "Text says 'آزاد مور' (free peacocks) and caption says 'مور بھی آزاد گھومتے ہیں', but the footage clearly shows a blackbuck deer, not peacocks."
   },
   "9": {
    "n": 9,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Park road with trees and atmospheric lighting matches conclusion."
+   "notes": "Scenic forest road view concluding the reel properly."
   }
  }
 }
