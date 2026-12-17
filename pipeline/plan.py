@@ -1,3 +1,4 @@
+import re
 """Decide today's reel and write its script (or take one waiting in content/queue)."""
 import json, datetime, random
 from . import config, research, gemini
@@ -106,9 +107,18 @@ def write_topic_script(theme):
     return s
 
 
-def get_script(theme_override=None):
-    # 1. Anything waiting in the queue goes first (hand-written or approved scripts)
-    queued = sorted(config.QUEUE.glob("*.json"))
+def queued_for(post_date):
+    """Queue files: 'YYYY-MM-DD_name.json' is only for that posting date; undated files are used first-come."""
+    files = sorted(config.QUEUE.glob("*.json")) if config.QUEUE.exists() else []
+    dated = [f for f in files if f.name.startswith(post_date + "_")]
+    undated = [f for f in files if not re.match(r"\d{4}-\d{2}-\d{2}_", f.name)]
+    return dated + undated
+
+
+def get_script(theme_override=None, post_date=None):
+    post_date = post_date or today_pk().strftime("%Y-%m-%d")
+    # 1. A script prepared for this date (or an undated one) goes first
+    queued = queued_for(post_date)
     if queued:
         f = queued[0]
         s = json.loads(f.read_text())
@@ -116,7 +126,8 @@ def get_script(theme_override=None):
         s.setdefault("topic", s.get("episode"))
         print(f"[plan] using queued script {f.name}")
         return s
-    theme = theme_override or config.THEMES[today_pk().weekday()]
+    day = datetime.datetime.strptime(post_date, "%Y-%m-%d")
+    theme = theme_override or config.THEMES[day.weekday()]
     print(f"[plan] theme today: {theme}")
     # try today's theme twice, then fall back to themes with rich sources, so a day is never skipped
     order = [theme, theme, "sair", "tareekh", "tareekh"]

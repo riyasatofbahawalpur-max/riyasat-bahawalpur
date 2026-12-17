@@ -10,9 +10,13 @@ on:
         required: false
         default: ""
       mode:
-        description: "reel (default) or scout (collect footage candidates for approval)"
+        description: "reel (default), scout (collect footage candidates for approval) or voices"
         required: false
         default: "reel"
+      for_date:
+        description: "Posting date this reel is for (YYYY-MM-DD). Leave empty for today."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -61,6 +65,8 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           DELIVER_TO: ${{ secrets.DELIVER_TO }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          FOR_DATE: ${{ github.event.inputs.for_date }}
+          SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: |
           if [ -z "$GEMINI_MODEL" ]; then unset GEMINI_MODEL; fi
           if [ "${{ github.event.inputs.mode }}" = "voices" ]; then
@@ -92,9 +98,10 @@ jobs:
           git init -q && git checkout -q -b reels
           git remote add origin "https://x-access-token:${TOKEN}@github.com/${REPO}.git"
           if git fetch -q --depth 1 origin reels; then git reset -q --hard origin/reels; fi
+          if [ -z "$(ls -A "$GITHUB_WORKSPACE"/output 2>/dev/null)" ]; then echo "nothing new to publish"; exit 0; fi
           cp -r "$GITHUB_WORKSPACE"/output/* .
           # keep only the 10 newest reels so the branch stays small
-          ls -1d 20*/ 2>/dev/null | sort | head -n -10 | xargs -r rm -rf
+          ls -1d 20*/ 2>/dev/null | sort | head -n -14 | xargs -r rm -rf
           ls -1d 20*/ | sort | tail -1 > LATEST.txt
           git add -A
           git -c user.name=riyasat-bot -c user.email=riyasat-bot@users.noreply.github.com commit -qm "Reel #${{ github.run_number }}" || true

@@ -45,14 +45,16 @@
   "date": "2026-12-17",
   "topic": "Noor Mahal",
   "episode": "Tareekh #1 — Noor Mahal",
-  "theme": "tareekh"
+  "theme": "tareekh",
+  "post_date": "2026-12-17"
  },
  {
   "date": "2026-12-17",
   "topic": "Noor Mahal",
   "episode": "Tareekh — Noor Mahal",
   "theme": "tareekh",
-  "format": "story_loop"
+  "format": "story_loop",
+  "post_date": "2026-12-17"
  },
  {
   "date": "2026-12-17",
@@ -66,13 +68,15 @@
   "topic": "Noor Mahal",
   "episode": "Tareekh — Noor Mahal",
   "theme": "tareekh",
-  "format": "story_loop"
+  "format": "story_loop",
+  "post_date": "2026-12-17"
  },
  {
   "date": "2026-12-17",
   "topic": "Noor Mahal",
   "episode": "Tareekh — Noor Mahal",
   "theme": "tareekh",
-  "format": "story_loop"
+  "format": "story_loop",
+  "post_date": "2026-12-17"
  }
 ]

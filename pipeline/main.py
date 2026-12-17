@@ -48,9 +48,24 @@ def credits_md(script):
     return "\n".join(lines), list(seen.values())
 
 
+def post_date():
+    """The day this reel is for: FOR_DATE (prepared days ahead) or today in Pakistan."""
+    d = (os.getenv("FOR_DATE") or "").strip()
+    return d or (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
+                 + datetime.timedelta(hours=5)).strftime("%Y-%m-%d")
+
+
+def already_made(day):
+    h = C.DATA / "history.json"
+    return h.exists() and any(e.get("post_date") == day for e in json.loads(h.read_text()))
+
+
 def run(theme=None, test=False):
-    today = (datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5)).strftime("%Y-%m-%d")
-    script = plan.get_script(theme)
+    today = post_date()
+    if os.getenv("SCHEDULED") == "1" and already_made(today):
+        print(f"[main] the reel for {today} was already made ahead of time — nothing to do")
+        return None
+    script = plan.get_script(theme, today)
     name = f"{today}_{slug(script.get('topic') or script.get('episode'))}"
     work = C.WORK / name
     outdir = C.OUT / name
@@ -123,7 +138,8 @@ def run(theme=None, test=False):
             w.writerow([today, script.get("episode"), cr.get("creator"), cr.get("platform"), cr.get("url"),
                         "free licence" if cr.get("platform") == "wikimedia" else "permission pending"])
     if not test:
-        plan.save_history({"date": today, "topic": script.get("topic"), "episode": script.get("episode"),
+        plan.save_history({"date": today, "post_date": today,
+                           "made": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "topic": script.get("topic"), "episode": script.get("episode"),
                            "theme": script.get("theme"), "format": script.get("format")})
         if script.get("_queue_file"):
             q = Path(script["_queue_file"])
@@ -135,7 +151,7 @@ def run(theme=None, test=False):
 
 def run_scout():
     """Collect footage candidates for the next queued script and publish them for approval."""
-    queued = sorted(C.QUEUE.glob("*.json"))
+    queued = plan.queued_for(post_date())
     if not queued:
         raise SystemExit("[scout] nothing in content/queue to scout for")
     script = json.loads(queued[0].read_text())
