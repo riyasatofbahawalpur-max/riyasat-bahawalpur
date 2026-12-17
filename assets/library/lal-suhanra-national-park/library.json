@@ -1,0 +1,507 @@
+{
+ "topic": "Lal Suhanra National Park",
+ "approved_by": "Claude (frame-by-frame review, 2026-12-17)",
+ "excluded": "TDCP clips with political logos (N), canal rest house of unclear location (A,B), clips with word-by-word creator text (E,J,R), people filling the frame, night clips (M), other places (O)",
+ "clips": [
+  {
+   "id": "C001",
+   "file": "C001.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "C002",
+   "file": "C002.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "C003",
+   "file": "C003.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "C007",
+   "file": "C007.mp4",
+   "t": 0.5,
+   "src_dur": 6.93,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "C008",
+   "file": "C008.mp4",
+   "t": 0.5,
+   "src_dur": 4.93,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "C010",
+   "file": "C010.mp4",
+   "t": 0.5,
+   "src_dur": 0.93,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "D003",
+   "file": "D003.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@artbypeeru",
+   "url": "https://www.instagram.com/p/DYCdF0zIy1X/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "D004",
+   "file": "D004.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@artbypeeru",
+   "url": "https://www.instagram.com/p/DYCdF0zIy1X/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "D005",
+   "file": "D005.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@artbypeeru",
+   "url": "https://www.instagram.com/p/DYCdF0zIy1X/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "D007",
+   "file": "D007.mp4",
+   "t": 0.5,
+   "src_dur": 5.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@artbypeeru",
+   "url": "https://www.instagram.com/p/DYCdF0zIy1X/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "D008",
+   "file": "D008.mp4",
+   "t": 0.5,
+   "src_dur": 3.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@artbypeeru",
+   "url": "https://www.instagram.com/p/DYCdF0zIy1X/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "F000",
+   "file": "F000.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "F003",
+   "file": "F003.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "F016",
+   "file": "F016.mp4",
+   "t": 0.5,
+   "src_dur": 2.23,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "G001",
+   "file": "G001.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@fwfpunjab",
+   "url": "https://www.instagram.com/p/DZ613XgFbc9/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.12,
+    1.0
+   ]
+  },
+  {
+   "id": "G003",
+   "file": "G003.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@fwfpunjab",
+   "url": "https://www.instagram.com/p/DZ613XgFbc9/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.12,
+    1.0
+   ]
+  },
+  {
+   "id": "G005",
+   "file": "G005.mp4",
+   "t": 0.5,
+   "src_dur": 5.67,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@fwfpunjab",
+   "url": "https://www.instagram.com/p/DZ613XgFbc9/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.12,
+    1.0
+   ]
+  },
+  {
+   "id": "G006",
+   "file": "G006.mp4",
+   "t": 0.5,
+   "src_dur": 3.67,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@fwfpunjab",
+   "url": "https://www.instagram.com/p/DZ613XgFbc9/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.12,
+    1.0
+   ]
+  },
+  {
+   "id": "I006",
+   "file": "I006.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@salmanfayaz01",
+   "url": "https://www.instagram.com/p/DY4iHdTo_LV/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "I007",
+   "file": "I007.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@salmanfayaz01",
+   "url": "https://www.instagram.com/p/DY4iHdTo_LV/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "K007",
+   "file": "K007.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K008",
+   "file": "K008.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K009",
+   "file": "K009.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K010",
+   "file": "K010.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K011",
+   "file": "K011.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K019",
+   "file": "K019.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K021",
+   "file": "K021.mp4",
+   "t": 0.5,
+   "src_dur": 6.88,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "K022",
+   "file": "K022.mp4",
+   "t": 0.5,
+   "src_dur": 4.33,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpurtribune",
+   "url": "https://www.instagram.com/p/DguMo9jznm4/",
+   "platform": "instagram",
+   "fit": "blur",
+   "band": [
+    0.03,
+    0.38
+   ]
+  },
+  {
+   "id": "T003",
+   "file": "T003.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@inoor_nama",
+   "url": "https://www.instagram.com/p/DgzYN7UycX0/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "T010",
+   "file": "T010.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@inoor_nama",
+   "url": "https://www.instagram.com/p/DgzYN7UycX0/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "T015",
+   "file": "T015.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@inoor_nama",
+   "url": "https://www.instagram.com/p/DgzYN7UycX0/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "T019",
+   "file": "T019.mp4",
+   "t": 0.5,
+   "src_dur": 8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@inoor_nama",
+   "url": "https://www.instagram.com/p/DgzYN7UycX0/",
+   "platform": "instagram",
+   "fit": "fill"
+  },
+  {
+   "id": "T022",
+   "file": "T022.mp4",
+   "t": 0.5,
+   "src_dur": 3.79,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@inoor_nama",
+   "url": "https://www.instagram.com/p/DgzYN7UycX0/",
+   "platform": "instagram",
+   "fit": "fill"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "K007",
+   "G005",
+   "F016"
+  ],
+  "2": [
+   "G001",
+   "T003",
+   "F000"
+  ],
+  "3": [
+   "C001",
+   "D003",
+   "D004"
+  ],
+  "4": [
+   "K021",
+   "K022",
+   "K019"
+  ],
+  "5": [
+   "K009",
+   "K010",
+   "C010"
+  ],
+  "6": [
+   "G003",
+   "K011",
+   "C008"
+  ],
+  "7": [
+   "C007",
+   "T015",
+   "F003",
+   "D007"
+  ],
+  "8": [
+   "D005",
+   "I007",
+   "I006"
+  ],
+  "9": [
+   "C003",
+   "T022",
+   "C010"
+  ]
+ },
+ "general": [
+  "T019",
+  "C002",
+  "K008",
+  "G006",
+  "T010",
+  "D008"
+ ]
+}
