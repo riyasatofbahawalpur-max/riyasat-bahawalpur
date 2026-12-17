@@ -3,7 +3,7 @@
 Order of sources: YouTube (yt-dlp) -> Instagram reels via Apify (if token) -> Wikimedia Commons photos -> branded text card.
 A scene is never left empty.
 """
-import json, subprocess, string, io, re
+import os, json, subprocess, string, io, re
 from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
@@ -64,11 +64,23 @@ def _apify_ig(payload):
         return []
 
 
+GENERIC = {"fort", "palace", "park", "national", "the", "and", "bahawalpur", "gate", "mahal", "library",
+           "museum", "desert", "city", "garden", "bazaar", "market", "university", "college"}
+MATCH_WORDS = {}            # topic -> extra words (e.g. Urdu name), filled from the script
+
+
 def _mentions(text, topic):
     t = (text or "").lower().replace("#", " ")
+    extra = [w.lower() for w in MATCH_WORDS.get(topic, [])]
+    if any(w in t or w.replace(" ", "") in t.replace(" ", "") for w in extra):
+        return True
     words = [w for w in topic.lower().split() if len(w) > 2]
     joined = "".join(words)
-    return bool(words) and (all(w in t for w in words) or joined in t.replace(" ", ""))
+    if words and (all(w in t for w in words) or joined in t.replace(" ", "")):
+        return True
+    # a distinctive word alone is enough ("Derawar" for Derawar Fort), but not generic ones like "mahal"
+    key = [w for w in words if w not in GENERIC]
+    return bool(key) and all(w in t for w in key)
 
 
 OTHER_PLACES = ["noor mahal", "noormahal", "darbar mahal", "gulzar mahal", "sadiq garh", "sadiqgarh", "derawar",
@@ -80,17 +92,20 @@ def _only_topic(text, topic):
     """True if the caption doesn't also name other places (multi-place 'trip' reels show the wrong spots)."""
     t = (text or "").lower().replace("#", " ")
     tp = topic.lower()
-    others = [p for p in OTHER_PLACES if p not in tp and p.replace(" ", "") not in tp.replace(" ", "")]
+    near = {"derawar": ["cholistan"], "lal suhanra": ["cholistan"], "cholistan": ["derawar"]}
+    ok = [n for k, v in near.items() if k in tp for n in v]
+    others = [p for p in OTHER_PLACES if p not in tp and p.replace(" ", "") not in tp.replace(" ", "") and p not in ok]
     return not any(re.search(r"\b" + re.escape(p) + r"\b", t) for p in others)
 
 
 def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
+    per_tag = int(os.getenv("IG_PER_TAG") or per_tag)
     """Instagram reels by hashtag and by keyword search (Apify, no login needed)."""
     if not config.APIFY_TOKEN:
         return []
     items = []
     if hashtags:
-        items += _apify_ig({"hashtags": hashtags[:3], "resultsType": "reels", "resultsLimit": per_tag})
+        items += _apify_ig({"hashtags": hashtags[:4], "resultsType": "reels", "resultsLimit": per_tag})
     if keywords:
         items += _apify_ig({"hashtags": list(keywords)[:2], "keywordSearch": True,
                             "resultsType": "reels", "resultsLimit": per_tag})
@@ -284,12 +299,13 @@ def collect(script, workdir, max_videos=None):
         queries += s.get("search_queries", [])
         tags += s.get("instagram_hashtags", [])
     queries = list(dict.fromkeys(q for q in queries if q))[:8]
-    tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:3]
+    tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:4]
 
     topic_name = script.get("topic", "")
     tags = [t for t in tags if t.lower() not in ("bahawalpur", "pakistan", "punjab")] or tags
     kw = [topic_name + " Bahawalpur", topic_name] if topic_name else []
-    ig = instagram_candidates(tags, kw, topic=topic_name)
+    MATCH_WORDS[topic_name] = script.get("match_words", [])
+    ig = instagram_candidates(tags, kw, per_tag=30 if max_videos >= 20 else 12, topic=topic_name)
     print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
     cands = ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
