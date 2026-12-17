@@ -1,7 +1,7 @@
 {
  "topic": "Lal Suhanra National Park",
  "approved_by": "Claude (frame-by-frame review, 2026-12-17)",
- "excluded": "TDCP clips with political logos (N), canal rest house of unclear location (A,B), clips with word-by-word creator text (E,J,R), people filling the frame, night clips (M), other places (O)",
+ "excluded": "TDCP clips with political logos (N), canal rest house of unclear location (A,B), clips with word-by-word creator text (E,J,R), people filling the frame, night clips (M), other places (O); I006/I007 (man walking to camera), D005 (deer, not peacocks) removed from scene 8 on 2026-12-17",
  "clips": [
   {
    "id": "C001",
@@ -446,6 +446,18 @@
    "url": "https://www.instagram.com/p/DgzYN7UycX0/",
    "platform": "instagram",
    "fit": "fill"
+  },
+  {
+   "id": "D004P",
+   "file": "D004P.mp4",
+   "t": 0.05,
+   "src_dur": 1.97,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@artbypeeru",
+   "url": "https://www.instagram.com/p/DYCdF0zIy1X/",
+   "platform": "instagram",
+   "fit": "fill"
   }
  ],
  "scenes": {
@@ -486,9 +498,8 @@
    "D007"
   ],
   "8": [
-   "D005",
-   "I007",
-   "I006"
+   "T010",
+   "D004P"
   ],
   "9": [
    "C003",
