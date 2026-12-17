@@ -20,52 +20,52 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_01.mp3",
-   "audio_dur": 4.143792,
+   "audio_dur": 4.378417,
    "words": [
     {
      "text": "صحرا",
      "start": 0.0,
-     "end": 0.571
+     "end": 0.556
     },
     {
      "text": "کے",
-     "start": 0.571,
-     "end": 0.856
+     "start": 0.556,
+     "end": 0.834
     },
     {
      "text": "بیچ…",
-     "start": 0.856,
-     "end": 1.427
+     "start": 0.834,
+     "end": 1.39
     },
     {
      "text": "میں",
-     "start": 1.821,
-     "end": 2.17
+     "start": 2.216,
+     "end": 2.54
     },
     {
      "text": "ہزار",
-     "start": 2.17,
-     "end": 2.634
+     "start": 2.54,
+     "end": 2.973
     },
     {
      "text": "سال",
-     "start": 2.634,
-     "end": 2.983
+     "start": 2.973,
+     "end": 3.297
     },
     {
      "text": "سے",
-     "start": 2.983,
-     "end": 3.215
+     "start": 3.297,
+     "end": 3.513
     },
     {
      "text": "کھڑا",
-     "start": 3.215,
-     "end": 3.679
+     "start": 3.513,
+     "end": 3.946
     },
     {
      "text": "ہوں۔",
-     "start": 3.679,
-     "end": 4.144
+     "start": 3.946,
+     "end": 4.378
     }
    ],
    "shots": [
@@ -115,7 +115,7 @@
      }
     }
    ],
-   "dur": 4.394,
+   "dur": 4.628,
    "used": [
     {
      "credit": {
@@ -125,7 +125,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.197
+     "dur": 2.314
     },
     {
      "credit": {
@@ -135,7 +135,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.197
+     "dur": 2.314
     }
    ],
    "boxes": [
@@ -193,32 +193,32 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_02.mp3",
-   "audio_dur": 3.744,
+   "audio_dur": 3.099,
    "words": [
     {
      "text": "میرا",
-     "start": 0.20625,
-     "end": 0.401583
+     "start": 0.0,
+     "end": 0.398
     },
     {
      "text": "نام",
-     "start": 0.544791,
-     "end": 0.779166
+     "start": 0.398,
+     "end": 0.696
     },
     {
-     "text": "ہے",
-     "start": 0.805208,
-     "end": 1.013541
+     "text": "ہے…",
+     "start": 0.696,
+     "end": 0.995
     },
     {
      "text": "قلعہ",
-     "start": 2.044291,
-     "end": 2.174499
+     "start": 1.977,
+     "end": 2.385
     },
     {
-     "text": "ڈیراور",
-     "start": 2.356791,
-     "end": 2.799499
+     "text": "ڈیراور۔",
+     "start": 2.385,
+     "end": 3.099
     }
    ],
    "shots": [
@@ -271,7 +271,7 @@
      }
     }
    ],
-   "dur": 3.994,
+   "dur": 3.349,
    "used": [
     {
      "credit": {
@@ -281,7 +281,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.997
+     "dur": 1.6745
     },
     {
      "credit": {
@@ -291,7 +291,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.997
+     "dur": 1.6745
     }
    ],
    "boxes": [
@@ -325,9 +325,9 @@
     [
      "subtitle",
      [
-      258,
+      341,
       1421,
-      771,
+      688,
       1549
      ]
     ]
@@ -349,57 +349,57 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_03.mp3",
-   "audio_dur": 4.518792,
+   "audio_dur": 3.97575,
    "words": [
     {
      "text": "نویں",
      "start": 0.0,
-     "end": 0.441
+     "end": 0.397
     },
     {
      "text": "صدی",
-     "start": 0.441,
-     "end": 0.771
+     "start": 0.397,
+     "end": 0.694
     },
     {
      "text": "میں…",
-     "start": 0.771,
-     "end": 1.212
+     "start": 0.694,
+     "end": 1.091
     },
     {
      "text": "رائے",
-     "start": 1.85,
-     "end": 2.26
+     "start": 1.615,
+     "end": 1.978
     },
     {
      "text": "ججا",
-     "start": 2.26,
-     "end": 2.568
+     "start": 1.978,
+     "end": 2.251
     },
     {
      "text": "بھٹی",
-     "start": 2.568,
-     "end": 2.979
+     "start": 2.251,
+     "end": 2.614
     },
     {
      "text": "نے",
-     "start": 2.979,
-     "end": 3.184
+     "start": 2.614,
+     "end": 2.795
     },
     {
      "text": "مجھے",
-     "start": 3.184,
-     "end": 3.595
+     "start": 2.795,
+     "end": 3.159
     },
     {
      "text": "بنایا",
-     "start": 3.595,
-     "end": 4.108
+     "start": 3.159,
+     "end": 3.613
     },
     {
      "text": "تھا۔",
-     "start": 4.108,
-     "end": 4.519
+     "start": 3.613,
+     "end": 3.976
     }
    ],
    "shots": [
@@ -449,7 +449,7 @@
      }
     }
    ],
-   "dur": 4.769,
+   "dur": 4.226,
    "used": [
     {
      "credit": {
@@ -459,7 +459,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.3845
+     "dur": 2.113
     },
     {
      "credit": {
@@ -469,7 +469,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.3845
+     "dur": 2.113
     }
    ],
    "boxes": [
@@ -527,108 +527,90 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_04.mp3",
-   "audio_dur": 7.859125,
+   "audio_dur": 7.084417,
    "words": [
     {
      "text": "پھر",
      "start": 0.0,
-     "end": 0.346
+     "end": 0.251
     },
     {
      "text": "سترہ",
-     "start": 0.346,
-     "end": 0.807
+     "start": 0.251,
+     "end": 0.585
     },
     {
      "text": "سو",
-     "start": 0.807,
-     "end": 1.038
+     "start": 0.585,
+     "end": 0.752
     },
     {
      "text": "تینتیس",
-     "start": 1.038,
-     "end": 1.73
+     "start": 0.752,
+     "end": 1.254
     },
     {
      "text": "میں…",
-     "start": 1.73,
-     "end": 2.191
+     "start": 1.254,
+     "end": 1.588
     },
     {
      "text": "نواب",
-     "start": 2.191,
-     "end": 2.99
+     "start": 2.309,
+     "end": 2.74
     },
     {
      "text": "صادق",
-     "start": 2.99,
-     "end": 3.451
+     "start": 2.74,
+     "end": 3.17
     },
     {
      "text": "محمد",
-     "start": 3.451,
-     "end": 3.912
+     "start": 3.17,
+     "end": 3.601
     },
     {
      "text": "خان",
-     "start": 3.912,
-     "end": 4.258
+     "start": 3.601,
+     "end": 3.924
     },
     {
      "text": "اوّل",
-     "start": 4.258,
-     "end": 4.719
+     "start": 3.924,
+     "end": 4.355
     },
     {
      "text": "آئے…",
-     "start": 4.719,
-     "end": 5.181
+     "start": 4.355,
+     "end": 4.785
     },
     {
      "text": "اور",
-     "start": 5.181,
-     "end": 6.003
+     "start": 5.597,
+     "end": 5.86
     },
     {
      "text": "مجھے",
-     "start": 6.003,
-     "end": 6.706
+     "start": 5.86,
+     "end": 6.209
     },
     {
      "text": "نیا",
-     "start": 6.706,
-     "end": 7.052
+     "start": 6.209,
+     "end": 6.472
     },
     {
      "text": "روپ",
-     "start": 7.052,
-     "end": 7.398
+     "start": 6.472,
+     "end": 6.734
     },
     {
      "text": "دیا۔",
-     "start": 7.398,
-     "end": 7.859
+     "start": 6.734,
+     "end": 7.084
     }
    ],
    "shots": [
-    {
-     "type": "video",
-     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/P001.mp4",
-     "t": 0.5,
-     "src_dur": 7.6,
-     "focus_x": 0.5,
-     "rotate": 0,
-     "fit": "fill",
-     "band": [
-      0.3,
-      1.0
-     ],
-     "credit": {
-      "platform": "instagram",
-      "creator": "@artbypeeru",
-      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
-     }
-    },
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/N001.mp4",
@@ -663,18 +645,8 @@
      }
     }
    ],
-   "dur": 8.109,
+   "dur": 7.334,
    "used": [
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@artbypeeru",
-      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
-     },
-     "type": "video",
-     "t": 0.5,
-     "dur": 2.02725
-    },
     {
      "credit": {
       "platform": "instagram",
@@ -683,7 +655,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.02725
+     "dur": 2.4446666666666665
     },
     {
      "credit": {
@@ -693,17 +665,17 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.02725
+     "dur": 2.4446666666666665
     },
     {
      "credit": {
       "platform": "instagram",
-      "creator": "@artbypeeru",
-      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+      "creator": "@alittlepakistani",
+      "url": "https://www.instagram.com/p/C6azqDFMkYr/"
      },
      "type": "video",
-     "t": 3.12725,
-     "dur": 2.02725
+     "t": 2.995333333333334,
+     "dur": 2.4446666666666665
     }
    ],
    "boxes": [
@@ -728,7 +700,7 @@
     [
      "credit",
      [
-      700,
+      661,
       150,
       960,
       196
@@ -761,42 +733,42 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_05.mp3",
-   "audio_dur": 4.938375,
+   "audio_dur": 3.503333,
    "words": [
     {
      "text": "میرے",
      "start": 0.0,
-     "end": 0.558
+     "end": 0.378
     },
     {
      "text": "چالیس",
-     "start": 0.558,
-     "end": 1.52
+     "start": 0.378,
+     "end": 0.852
     },
     {
      "text": "برج",
-     "start": 1.52,
-     "end": 1.939
+     "start": 0.852,
+     "end": 1.135
     },
     {
      "text": "ہیں…",
-     "start": 1.939,
-     "end": 3.221
+     "start": 1.135,
+     "end": 1.514
     },
     {
      "text": "ہر",
-     "start": 3.221,
-     "end": 3.5
+     "start": 2.368,
+     "end": 2.652
     },
     {
      "text": "طرف",
-     "start": 3.5,
-     "end": 4.52
+     "start": 2.652,
+     "end": 3.077
     },
     {
      "text": "دس۔",
-     "start": 4.52,
-     "end": 4.938
+     "start": 3.077,
+     "end": 3.503
     }
    ],
    "shots": [
@@ -846,7 +818,7 @@
      }
     }
    ],
-   "dur": 5.188,
+   "dur": 3.753,
    "used": [
     {
      "credit": {
@@ -856,7 +828,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.7293333333333332
+     "dur": 1.8765
     },
     {
      "credit": {
@@ -866,17 +838,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.7293333333333332
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@navigatioadventures",
-      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
-     },
-     "type": "video",
-     "t": 0.5,
-     "dur": 1.7293333333333332
+     "dur": 1.8765
     }
    ],
    "boxes": [
@@ -934,67 +896,67 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_06.mp3",
-   "audio_dur": 5.706542,
+   "audio_dur": 5.884208,
    "words": [
     {
      "text": "میری",
      "start": 0.0,
-     "end": 0.409
+     "end": 0.344
     },
     {
      "text": "دیواریں",
-     "start": 0.409,
-     "end": 1.551
+     "start": 0.344,
+     "end": 1.627
     },
     {
      "text": "تیس",
-     "start": 1.551,
-     "end": 1.858
+     "start": 1.627,
+     "end": 1.885
     },
     {
      "text": "میٹر",
-     "start": 1.858,
-     "end": 2.267
+     "start": 1.885,
+     "end": 2.23
     },
     {
      "text": "اونچی",
-     "start": 2.267,
-     "end": 3.25
+     "start": 2.23,
+     "end": 2.66
     },
     {
      "text": "ہیں…",
-     "start": 3.25,
-     "end": 3.66
+     "start": 2.66,
+     "end": 4.162
     },
     {
      "text": "میلوں",
-     "start": 3.66,
-     "end": 4.171
+     "start": 4.162,
+     "end": 4.593
     },
     {
      "text": "دور",
-     "start": 4.171,
-     "end": 4.478
+     "start": 4.593,
+     "end": 4.851
     },
     {
      "text": "سے",
-     "start": 4.478,
-     "end": 4.683
+     "start": 4.851,
+     "end": 5.023
     },
     {
      "text": "نظر",
-     "start": 4.683,
-     "end": 4.99
+     "start": 5.023,
+     "end": 5.282
     },
     {
      "text": "آتی",
-     "start": 4.99,
-     "end": 5.297
+     "start": 5.282,
+     "end": 5.54
     },
     {
      "text": "ہیں۔",
-     "start": 5.297,
-     "end": 5.707
+     "start": 5.54,
+     "end": 5.884
     }
    ],
    "shots": [
@@ -1044,7 +1006,7 @@
      }
     }
    ],
-   "dur": 5.957,
+   "dur": 6.134,
    "used": [
     {
      "credit": {
@@ -1054,7 +1016,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.9856666666666667
+     "dur": 2.0446666666666666
     },
     {
      "credit": {
@@ -1064,7 +1026,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.9856666666666667
+     "dur": 2.0446666666666666
     },
     {
      "credit": {
@@ -1074,7 +1036,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.9856666666666667
+     "dur": 2.0446666666666666
     }
    ],
    "boxes": [
@@ -1132,52 +1094,52 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_07.mp3",
-   "audio_dur": 5.636,
+   "audio_dur": 5.114083,
    "words": [
     {
      "text": "ڈیڑھ",
      "start": 0.0,
-     "end": 0.508
+     "end": 0.405
     },
     {
      "text": "کلومیٹر",
-     "start": 0.508,
-     "end": 1.396
+     "start": 0.405,
+     "end": 1.114
     },
     {
      "text": "کا",
-     "start": 1.396,
-     "end": 1.65
+     "start": 1.114,
+     "end": 1.316
     },
     {
      "text": "گھیرا…",
-     "start": 1.65,
-     "end": 3.065
+     "start": 1.316,
+     "end": 2.825
     },
     {
      "text": "اور",
-     "start": 3.065,
-     "end": 3.446
+     "start": 2.825,
+     "end": 3.128
     },
     {
      "text": "چاروں",
-     "start": 3.446,
-     "end": 4.081
+     "start": 3.128,
+     "end": 4.102
     },
     {
      "text": "طرف",
-     "start": 4.081,
-     "end": 4.748
+     "start": 4.102,
+     "end": 4.405
     },
     {
      "text": "صرف",
-     "start": 4.748,
-     "end": 5.128
+     "start": 4.405,
+     "end": 4.709
     },
     {
      "text": "ریت۔",
-     "start": 5.128,
-     "end": 5.636
+     "start": 4.709,
+     "end": 5.114
     }
    ],
    "shots": [
@@ -1230,7 +1192,7 @@
      }
     }
    ],
-   "dur": 5.886,
+   "dur": 5.364,
    "used": [
     {
      "credit": {
@@ -1240,7 +1202,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.962
+     "dur": 1.788
     },
     {
      "credit": {
@@ -1250,7 +1212,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.962
+     "dur": 1.788
     },
     {
      "credit": {
@@ -1260,7 +1222,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.962
+     "dur": 1.788
     }
    ],
    "boxes": [
@@ -1318,62 +1280,62 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_08.mp3",
-   "audio_dur": 7.673417,
+   "audio_dur": 4.350708,
    "words": [
     {
      "text": "آج",
      "start": 0.0,
-     "end": 0.229
+     "end": 0.16
     },
     {
      "text": "میری",
-     "start": 0.229,
-     "end": 0.688
+     "start": 0.16,
+     "end": 0.481
     },
     {
      "text": "اینٹیں",
-     "start": 0.688,
-     "end": 1.376
+     "start": 0.481,
+     "end": 0.961
     },
     {
      "text": "تھک",
-     "start": 1.376,
-     "end": 1.72
+     "start": 0.961,
+     "end": 1.202
     },
     {
      "text": "گئی",
-     "start": 1.72,
-     "end": 2.065
+     "start": 1.202,
+     "end": 1.442
     },
     {
      "text": "ہیں…",
-     "start": 2.065,
-     "end": 2.523
+     "start": 1.442,
+     "end": 1.763
     },
     {
      "text": "کچھ",
-     "start": 2.523,
-     "end": 4.723
+     "start": 2.789,
+     "end": 3.036
     },
     {
      "text": "دیواریں",
-     "start": 4.723,
-     "end": 6.641
+     "start": 3.036,
+     "end": 3.611
     },
     {
      "text": "گر",
-     "start": 6.641,
-     "end": 6.871
+     "start": 3.611,
+     "end": 3.775
     },
     {
      "text": "چکی",
-     "start": 6.871,
-     "end": 7.215
+     "start": 3.775,
+     "end": 4.022
     },
     {
      "text": "ہیں۔",
-     "start": 7.215,
-     "end": 7.673
+     "start": 4.022,
+     "end": 4.351
     }
    ],
    "shots": [
@@ -1438,7 +1400,7 @@
      }
     }
    ],
-   "dur": 7.923,
+   "dur": 4.601,
    "used": [
     {
      "credit": {
@@ -1448,7 +1410,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.98075
+     "dur": 2.3005
     },
     {
      "credit": {
@@ -1458,27 +1420,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 1.98075
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@mohzo_haib",
-      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
-     },
-     "type": "video",
-     "t": 0.5,
-     "dur": 1.98075
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@sehar.khurshid",
-      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
-     },
-     "type": "video",
-     "t": 0.5,
-     "dur": 1.98075
+     "dur": 2.3005
     }
    ],
    "boxes": [
@@ -1536,72 +1478,72 @@
     "cholistan"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_09.mp3",
-   "audio_dur": 6.494042,
+   "audio_dur": 6.217958,
    "words": [
     {
      "text": "پر",
      "start": 0.0,
-     "end": 0.209
+     "end": 0.153
     },
     {
      "text": "میں",
-     "start": 0.209,
-     "end": 0.523
+     "start": 0.153,
+     "end": 0.383
     },
     {
      "text": "آج",
-     "start": 0.523,
-     "end": 0.733
+     "start": 0.383,
+     "end": 0.536
     },
     {
      "text": "بھی",
-     "start": 0.733,
-     "end": 1.047
+     "start": 0.536,
+     "end": 0.765
     },
     {
      "text": "کھڑا",
-     "start": 1.047,
-     "end": 1.465
+     "start": 0.765,
+     "end": 1.072
     },
     {
      "text": "ہوں…",
-     "start": 1.465,
-     "end": 1.884
+     "start": 1.072,
+     "end": 1.378
     },
     {
      "text": "صحرا",
-     "start": 2.408,
-     "end": 2.888
+     "start": 2.32,
+     "end": 2.77
     },
     {
      "text": "کے",
-     "start": 2.888,
-     "end": 3.128
+     "start": 2.77,
+     "end": 2.995
     },
     {
      "text": "بیچ…",
-     "start": 3.128,
-     "end": 3.609
+     "start": 2.995,
+     "end": 3.446
     },
     {
      "text": "جیسے",
-     "start": 4.347,
-     "end": 4.884
+     "start": 4.416,
+     "end": 4.867
     },
     {
      "text": "ہزار",
-     "start": 4.884,
-     "end": 5.421
+     "start": 4.867,
+     "end": 5.317
     },
     {
      "text": "سال",
-     "start": 5.421,
-     "end": 5.823
+     "start": 5.317,
+     "end": 5.655
     },
     {
      "text": "پہلے۔",
-     "start": 5.823,
-     "end": 6.494
+     "start": 5.655,
+     "end": 6.218
     }
    ],
    "shots": [
@@ -1657,7 +1599,7 @@
      }
     }
    ],
-   "dur": 6.744,
+   "dur": 6.468,
    "used": [
     {
      "credit": {
@@ -1667,7 +1609,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.2479999999999998
+     "dur": 2.156
     },
     {
      "credit": {
@@ -1677,7 +1619,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.2479999999999998
+     "dur": 2.156
     },
     {
      "credit": {
@@ -1687,7 +1629,7 @@
      },
      "type": "video",
      "t": 0.5,
-     "dur": 2.2479999999999998
+     "dur": 2.156
     }
    ],
    "boxes": [

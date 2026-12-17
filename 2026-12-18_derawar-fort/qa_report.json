@@ -1,10 +1,12 @@
 {
  "technical": {
-  "duration": 55.748,
-  "mean_volume_db": -17.1,
+  "duration": 48.585,
+  "mean_volume_db": -17.2,
   "issues": []
  },
- "fixed": [],
+ "fixed": [
+  "scene 4: footage swapped (Footage shows a camel crossing an asphalt road in the desert, not the fort's main gate or bastions.)"
+ ],
  "problems": [],
  "visual": {
   "1": {
@@ -12,63 +14,63 @@
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Wide aerial shot of Derawar Fort walls in the desert, branding and text are correctly formatted."
+   "notes": "Wide aerial shot of Derawar Fort and surrounding desert area. Brand logo and maroon/cream text boxes properly positioned."
   },
   "2": {
    "n": 2,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Front view showing huge bastions, Urdu text clear and properly placed."
+   "notes": "Front view showing huge bastions of Derawar Fort clearly. Text is readable and properly formatted."
   },
   "3": {
    "n": 3,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Old brick walls close-up with ancient texture, readable text overlays."
+   "notes": "Close up of old brick walls with ancient texture. Urdu text is clear and correct."
   },
   "4": {
    "n": 4,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Golden light view with people on camels near the fort, fits historical theme well."
+   "notes": "Fort bastions in golden light with people riding camels. Matches scene description and brand guidelines."
   },
   "5": {
    "n": 5,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Row of round bastions along the wall, clean frame and legible text."
+   "notes": "Row of round bastions along the fort wall visible from an elevated angle. Text readable."
   },
   "6": {
    "n": 6,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Tall fort wall looking up, proper branding elements present."
+   "notes": "Looking up at tall fort walls against the sky. Proper branding and clear Urdu text."
   },
   "7": {
    "n": 7,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Aerial view of fort and surrounding empty desert, high quality and clean."
+   "notes": "Aerial view of the fort and surrounding empty desert landscape. Clean and well-composed."
   },
   "8": {
    "n": 8,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Crumbling and broken parts of walls clearly visible, text matches theme."
+   "notes": "Close up showing crumbling, broken parts of the fort walls and old brickwork."
   },
   "9": {
    "n": 9,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Derawar fort at sunset, beautiful lighting and proper layout."
+   "notes": "Derawar Fort at sunset in the desert environment. Beautiful final frame matching brand style."
   }
  }
 }
