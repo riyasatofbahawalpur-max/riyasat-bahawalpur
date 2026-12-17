@@ -1,0 +1,152 @@
+{
+ "episode": "Khabar — Cholistan ke tobe",
+ "topic": "Cholistan",
+ "theme": "khabar",
+ "format": "numbers",
+ "match_words": [
+  "cholistan",
+  "چولستان",
+  "cholistani"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "چولستان میں تقریباً دو ہزار ٹوبے ہیں… اور ان میں سے تقریباً ایک ہزار سوکھ چکے ہیں۔",
+   "on_screen": "آدھے ٹوبے خشک",
+   "visual": "Dry cracked pond bed or a small rain pond (toba) in the Cholistan desert",
+   "search_queries": [
+    "Cholistan toba water"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "ٹوبہ… بارش کا پانی جمع کرنے والا تالاب۔ صحرا میں لوگ اور مویشی اسی پر جیتے ہیں۔",
+   "on_screen": "ٹوبہ کیا ہے؟",
+   "visual": "Camels, goats or cattle drinking at a desert pond in Cholistan",
+   "search_queries": [
+    "Cholistan camels water"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 3,
+   "vo": "اب پی ڈی ایم اے نے خبردار کیا ہے… دسمبر سے فروری تک بارش معمول سے کم رہ سکتی ہے۔",
+   "on_screen": "دسمبر تا فروری",
+   "visual": "Dry Cholistan desert landscape, empty sky, sand dunes",
+   "search_queries": [
+    "Cholistan desert"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 4,
+   "vo": "خطرہ صرف صحرا کو نہیں… گندم کی فصل بھی زد میں ہے۔",
+   "on_screen": "گندم خطرے میں",
+   "visual": "Green wheat fields at the edge of the desert",
+   "search_queries": [
+    "Cholistan wheat field"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 5,
+   "vo": "سردیوں میں نہری پانی پہلے ہی کم ہوتا ہے… اور جنوری فروری میں کمی بڑھ سکتی ہے۔",
+   "on_screen": "جنوری، فروری",
+   "visual": "Canal or water channel near the desert",
+   "search_queries": [
+    "Cholistan canal"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 6,
+   "vo": "کسانوں سے کہا گیا ہے… ٹیوب ویل تیار رکھیں۔ زیادہ تر اب سولر پر چلتے ہیں۔",
+   "on_screen": "ٹیوب ویل تیار",
+   "visual": "Tube well or solar panels in the fields",
+   "search_queries": [
+    "Cholistan solar tube well"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 7,
+   "vo": "چولستان ڈیولپمنٹ اتھارٹی کہتی ہے… اس کی چھ واٹر لائنز دن رات پانی دے سکتی ہیں۔",
+   "on_screen": "۶ واٹر لائنز",
+   "visual": "Water tank, pipeline or water point in the desert",
+   "search_queries": [
+    "Cholistan water supply"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 8,
+   "vo": "اور ضلعوں کو پانی کے باؤزر اور جیری کین دے دیے گئے ہیں۔",
+   "on_screen": "باؤزر، جیری کین",
+   "visual": "People carrying water or a water tanker in the desert",
+   "search_queries": [
+    "Cholistan water tanker"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  },
+  {
+   "n": 9,
+   "vo": "کیونکہ صحرا میں… ہر ٹوبہ ایک زندگی ہے۔",
+   "on_screen": "ہر ٹوبہ ایک زندگی",
+   "visual": "Camels walking in the desert at sunset",
+   "search_queries": [
+    "Cholistan sunset camels"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ]
+  }
+ ],
+ "caption": "چولستان کے آدھے ٹوبے سوکھ چکے ہیں… اور بارش کم ہونے کا خدشہ ہے 🏜️💧\nPDMA ki warning: December se February tak kam barish — Cholistan aur gandum par asar.\n\n#RiyasatBahawalpur #Bahawalpur #Cholistan #چولستان #بہاولپور #Khabar #Pakistan",
+ "sources": [
+  "https://www.dawn.com/news/2048608/cholistan-development-authority-claims-to-be-fully-prepared-to-deal-with-drought-like-conditions (Dawn, 3 Dec 2026)"
+ ]
+}
