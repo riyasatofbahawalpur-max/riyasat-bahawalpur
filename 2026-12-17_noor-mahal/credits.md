@@ -2,27 +2,27 @@ CREATOR CREDITS — ask permission before posting
 
 1. @byymahnoor (instagram)
    https://www.instagram.com/p/Df2tmGSsby_/
-   used: 0:02–0:04, 0:04–0:06, 0:12–0:14, 0:20–0:22, 0:22–0:24, 0:10–0:12, 0:24–0:27, 0:12–0:15, 0:24–0:26, 0:26–0:28, 0:28–0:29
+   used: 0:02–0:04, 0:12–0:14, 0:20–0:22, 0:10–0:12, 0:12–0:14, 0:15–0:17, 0:24–0:26, 0:26–0:28, 0:28–0:30
    Message to send:
-   Assalam o Alaikum @byymahnoor! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:02–0:04, 0:04–0:06, 0:12–0:14, 0:20–0:22, 0:22–0:24, 0:10–0:12, 0:24–0:27, 0:12–0:15, 0:24–0:26, 0:26–0:28, 0:28–0:29) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
+   Assalam o Alaikum @byymahnoor! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:02–0:04, 0:12–0:14, 0:20–0:22, 0:10–0:12, 0:12–0:14, 0:15–0:17, 0:24–0:26, 0:26–0:28, 0:28–0:30) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
 
 2. @chsaadmasood_official (instagram)
    https://www.instagram.com/p/Dg-PdqNMQd8/
-   used: 0:02–0:04, 0:04–0:05, 0:06–0:07
+   used: 0:02–0:04, 0:04–0:06, 0:06–0:07
    Message to send:
-   Assalam o Alaikum @chsaadmasood_official! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:02–0:04, 0:04–0:05, 0:06–0:07) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
+   Assalam o Alaikum @chsaadmasood_official! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:02–0:04, 0:04–0:06, 0:06–0:07) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
 
 3. @lens_50mm_ (instagram)
    https://www.instagram.com/p/DQBQRHViDgj/
-   used: 0:04–0:06, 0:06–0:08, 0:18–0:20
+   used: 0:04–0:05, 0:10–0:11, 0:06–0:08, 0:18–0:20, 0:09–0:11
    Message to send:
-   Assalam o Alaikum @lens_50mm_! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:04–0:06, 0:06–0:08, 0:18–0:20) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
+   Assalam o Alaikum @lens_50mm_! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:04–0:05, 0:10–0:11, 0:06–0:08, 0:18–0:20, 0:09–0:11) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
 
 4. @muhammad.ejaz.official (instagram)
    https://www.instagram.com/p/DZW7Os2AXqU/
-   used: 0:08–0:10, 0:10–0:12, 0:11–0:13, 0:13–0:15
+   used: 0:08–0:10, 0:10–0:12, 0:10–0:12, 0:12–0:14
    Message to send:
-   Assalam o Alaikum @muhammad.ejaz.official! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:08–0:10, 0:10–0:12, 0:11–0:13, 0:13–0:15) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
+   Assalam o Alaikum @muhammad.ejaz.official! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:08–0:10, 0:10–0:12, 0:10–0:12, 0:12–0:14) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
 
 5. @_mahamshakoor (instagram)
    https://www.instagram.com/p/DPL4BCMjKT2/
@@ -32,9 +32,9 @@ CREATOR CREDITS — ask permission before posting
 
 6. @noormahalbahawalpur (instagram)
    https://www.instagram.com/p/C32IotfChdA/
-   used: 0:04–0:07, 0:34–0:36
+   used: 0:04–0:06, 0:34–0:36
    Message to send:
-   Assalam o Alaikum @noormahalbahawalpur! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:04–0:07, 0:34–0:36) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
+   Assalam o Alaikum @noormahalbahawalpur! Main Riyasat Bahawalpur page chalata hoon. Aap ki video ka ek chhota hissa (0:04–0:06, 0:34–0:36) humari "Tareekh — Noor Mahal" reel mein use hua hai, screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to hum ise hata denge. Shukriya!
 
 
 FACT SOURCES:
