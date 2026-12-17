@@ -53,5 +53,12 @@
   "episode": "Tareekh — Noor Mahal",
   "theme": "tareekh",
   "format": "story_loop"
+ },
+ {
+  "date": "2026-12-17",
+  "topic": "Cholistan Desert",
+  "episode": "Sair — Cholistan Desert",
+  "theme": "sair",
+  "format": "walls_talk"
  }
 ]
