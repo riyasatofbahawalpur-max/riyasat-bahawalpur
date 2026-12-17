@@ -51,45 +51,80 @@ def _write_audio(raw, mime, rate, path):
     os.remove(tmp)
 
 
-def gemini_tts(text, path, voice_name):
-    """Gemini speech through the Interactions API (current), with the older generate_content API as backup."""
-    from .gemini import client
+API = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def _find_audio(obj):
+    """Find the first {data, mime_type} audio block anywhere in a JSON reply."""
+    if isinstance(obj, dict):
+        d = obj.get("data")
+        mime = obj.get("mime_type") or obj.get("mimeType") or ""
+        if isinstance(d, str) and len(d) > 1000 and ("audio" in mime or obj.get("type") == "audio"):
+            return d, mime, obj.get("sample_rate") or obj.get("sampleRate")
+        for v in obj.values():
+            r = _find_audio(v)
+            if r:
+                return r
+    elif isinstance(obj, list):
+        for v in obj:
+            r = _find_audio(v)
+            if r:
+                return r
+    return None
+
+
+def _tts_request(model, text, voice_name, read_timeout):
+    """Plain HTTPS call (no hidden SDK retries), so a slow request fails fast with a real reason."""
+    import requests
+    key = {"x-goog-api-key": C.GEMINI_KEY}
+    prompt = f"{STYLE}\n\n{text}"
+    if model.startswith("gemini-2.5"):
+        url = f"{API}/models/{model}:generateContent"
+        body = {"contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                    "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice_name}}}}}
+    else:
+        url = f"{API}/interactions"
+        body = {"model": model, "input": prompt, "response_modalities": ["audio"],
+                "generation_config": {"speech_config": [{"voice": voice_name, "language": "ur-PK"}]}}
+    r = requests.post(url, headers=key, json=body, timeout=(15, read_timeout))
+    if r.status_code != 200:
+        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
+    found = _find_audio(r.json())
+    if not found:
+        raise RuntimeError(f"no audio in reply: {r.text[:300]}")
+    return found
+
+
+def gemini_tts(text, path, voice_name, read_timeout=None):
+    read_timeout = read_timeout or int(60 + len(text) * 0.4)
     last = None
     for model in TTS_MODELS:
         if model in _dead_models:
             continue
-        for attempt in range(3):
+        for attempt in range(2):
+            t0 = time.time()
             try:
                 print(f"[voice] asking {model} ({voice_name}, {len(text)} chars)", flush=True)
-                try:
-                    r = client().interactions.create(
-                        model=model, api_version="v1beta", timeout=120, input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
-                        generation_config={"speech_config": [{"voice": voice_name, "language": "ur-PK"}]})
-                    a = r.output_audio
-                    if not a or not a.data:
-                        raise RuntimeError("no audio in reply")
-                    _write_audio(a.data, a.mime_type, a.sample_rate, path)
-                except AttributeError:
-                    from google.genai import types
-                    r = client().models.generate_content(
-                        model=model, contents=f"{STYLE}\n\n{text}",
-                        config=types.GenerateContentConfig(
-                            response_modalities=["AUDIO"],
-                            speech_config=types.SpeechConfig(voice_config=types.VoiceConfig(
-                                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)))))
-                    part = r.candidates[0].content.parts[0]
-                    _write_audio(part.inline_data.data, part.inline_data.mime_type, 24000, path)
+                data, mime, rate = _tts_request(model, text, voice_name, read_timeout)
+                _write_audio(data, mime, rate, path)
+                print(f"[voice]   ok in {time.time() - t0:.0f}s", flush=True)
                 return model
             except Exception as e:
                 last = e
                 msg = str(e)
-                if any(k in msg for k in ("NOT_FOUND", "INVALID_ARGUMENT", "400", "404")) or "not supported" in msg.lower():
-                    print(f"[voice] {model}: {msg[:180]}", flush=True)
+                print(f"[voice]   {model} failed after {time.time() - t0:.0f}s: {msg[:220]}", flush=True)
+                if any(k in msg for k in ("HTTP 400", "HTTP 404", "HTTP 403")):
                     _dead_models.add(model)
                     break
-                wait = 15 * (attempt + 1)
-                print(f"[voice] {model} attempt {attempt + 1}: {msg[:160]} — waiting {wait}s", flush=True)
-                time.sleep(wait)
+                if "HTTP 429" in msg:
+                    m = re.search(r"retry in ([\d.]+)s", msg) or re.search(r'"retryDelay": "(\d+)s"', msg)
+                    wait = min(65, float(m.group(1)) + 2) if m else 30
+                    if "PerDay" in msg or "per day" in msg.lower():
+                        break                    # daily limit for this model: try the next one
+                    time.sleep(wait)
+                else:
+                    time.sleep(5)
     raise RuntimeError(f"Gemini speech unavailable: {last}")
 
 
@@ -220,7 +255,7 @@ def speak(text, path, voice_name=None):
         return _silent(text, path), "silent"
     if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not _gemini_off[0]:
         try:
-            model = _run_limited(gemini_tts, 240, text, path, voice_name)
+            model = _run_limited(gemini_tts, 400, text, path, voice_name)
             return estimate_words(text, path, _duration(path)), f"gemini:{model}:{voice_name}"
         except Exception as e:
             _fails[0] += 1
@@ -250,7 +285,7 @@ def narrate_whole(scenes, workdir, voice_name):
     full = workdir / "vo_full.mp3"
     text = "\n\n".join(sc["vo"].strip() for sc in scenes)
     t0 = time.time()
-    model = _run_limited(gemini_tts, 420, text, full, voice_name)
+    model = _run_limited(gemini_tts, 600, text, full, voice_name)
     dur = _duration(full)
     print(f"[voice] whole narration in one request: {dur:.1f}s audio in {time.time() - t0:.0f}s", flush=True)
     n = len(scenes)
