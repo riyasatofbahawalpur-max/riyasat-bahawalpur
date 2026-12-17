@@ -1,0 +1,1735 @@
+{
+ "episode": "Then & Now — Sadiq Garh Palace",
+ "topic": "Sadiq Garh Palace",
+ "theme": "then_now",
+ "format": "then_now",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "نوابوں کے زمانے میں… اس محل میں لفٹ چلتی تھی۔",
+   "on_screen": "محل میں لفٹ",
+   "visual": "Grand white Sadiq Garh Palace facade with dome, wide or drone shot",
+   "search_queries": [
+    "Sadiq Garh Palace drone",
+    "Sadiq Garh Palace Dera Nawab Sahib"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_01.mp3",
+   "audio_dur": 3.904,
+   "words": [
+    {
+     "text": "نوابوں",
+     "start": 0.0,
+     "end": 0.539
+    },
+    {
+     "text": "کے",
+     "start": 0.539,
+     "end": 0.719
+    },
+    {
+     "text": "زمانے",
+     "start": 0.719,
+     "end": 1.168
+    },
+    {
+     "text": "میں…",
+     "start": 1.168,
+     "end": 1.527
+    },
+    {
+     "text": "اس",
+     "start": 2.05,
+     "end": 2.246
+    },
+    {
+     "text": "محل",
+     "start": 2.246,
+     "end": 2.538
+    },
+    {
+     "text": "میں",
+     "start": 2.538,
+     "end": 2.831
+    },
+    {
+     "text": "لفٹ",
+     "start": 2.831,
+     "end": 3.124
+    },
+    {
+     "text": "چلتی",
+     "start": 3.124,
+     "end": 3.514
+    },
+    {
+     "text": "تھی۔",
+     "start": 3.514,
+     "end": 3.904
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/M_facade_a.mp4",
+     "t": 0.1,
+     "src_dur": 2.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/I_facade.mp4",
+     "t": 0.1,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ahmed_fiyaz1",
+      "url": "https://www.instagram.com/p/DeWyCrLO3A8/"
+     }
+    }
+   ],
+   "dur": 4.154,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.077
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ahmed_fiyaz1",
+      "url": "https://www.instagram.com/p/DeWyCrLO3A8/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.077
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      252,
+      433,
+      776.171875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      619,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      247,
+      1421,
+      782,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "اور آج… اس کے دروازوں پر تالے ہیں۔",
+   "on_screen": "آج تالے",
+   "visual": "Sadiq Garh Palace main gate or closed doors, locked",
+   "search_queries": [
+    "Sadiq Garh Palace gate",
+    "Sadiq Garh Palace inside"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_02.mp3",
+   "audio_dur": 2.816167,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.236
+    },
+    {
+     "text": "آج…",
+     "start": 0.236,
+     "end": 0.471
+    },
+    {
+     "text": "اس",
+     "start": 1.026,
+     "end": 1.196
+    },
+    {
+     "text": "کے",
+     "start": 1.196,
+     "end": 1.367
+    },
+    {
+     "text": "دروازوں",
+     "start": 1.367,
+     "end": 1.964
+    },
+    {
+     "text": "پر",
+     "start": 1.964,
+     "end": 2.134
+    },
+    {
+     "text": "تالے",
+     "start": 2.134,
+     "end": 2.475
+    },
+    {
+     "text": "ہیں۔",
+     "start": 2.475,
+     "end": 2.816
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/I_padlock.mp4",
+     "t": 0.1,
+     "src_dur": 2.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ahmed_fiyaz1",
+      "url": "https://www.instagram.com/p/DeWyCrLO3A8/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/G_doors.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.74
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     }
+    }
+   ],
+   "dur": 3.066,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ahmed_fiyaz1",
+      "url": "https://www.instagram.com/p/DeWyCrLO3A8/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 1.533
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 1.533
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      331,
+      433,
+      698.671875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      672,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      388,
+      1421,
+      641,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "اٹھارہ سو بیاسی میں… نواب صادق محمد خان چہارم نے اسے بنوانا شروع کیا۔",
+   "on_screen": "۱۸۸۲",
+   "visual": "Sadiq Garh Palace exterior architecture, arches and pillars",
+   "search_queries": [
+    "Sadiq Garh Palace history",
+    "Sadiq Garh Palace Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_03.mp3",
+   "audio_dur": 5.942167,
+   "words": [
+    {
+     "text": "اٹھارہ",
+     "start": 0.0,
+     "end": 0.555
+    },
+    {
+     "text": "سو",
+     "start": 0.555,
+     "end": 0.74
+    },
+    {
+     "text": "بیاسی",
+     "start": 0.74,
+     "end": 1.203
+    },
+    {
+     "text": "میں…",
+     "start": 1.203,
+     "end": 2.021
+    },
+    {
+     "text": "نواب",
+     "start": 2.021,
+     "end": 2.391
+    },
+    {
+     "text": "صادق",
+     "start": 2.391,
+     "end": 2.762
+    },
+    {
+     "text": "محمد",
+     "start": 2.762,
+     "end": 3.132
+    },
+    {
+     "text": "خان",
+     "start": 3.132,
+     "end": 3.409
+    },
+    {
+     "text": "چہارم",
+     "start": 3.409,
+     "end": 3.872
+    },
+    {
+     "text": "نے",
+     "start": 3.872,
+     "end": 4.057
+    },
+    {
+     "text": "اسے",
+     "start": 4.057,
+     "end": 4.335
+    },
+    {
+     "text": "بنوانا",
+     "start": 4.335,
+     "end": 5.202
+    },
+    {
+     "text": "شروع",
+     "start": 5.202,
+     "end": 5.572
+    },
+    {
+     "text": "کیا۔",
+     "start": 5.572,
+     "end": 5.942
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/C_facade.mp4",
+     "t": 0.1,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saudhameed1",
+      "url": "https://www.instagram.com/p/DRwwyKRjbGd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/R_facade_a.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     }
+    }
+   ],
+   "dur": 6.192,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saudhameed1",
+      "url": "https://www.instagram.com/p/DRwwyKRjbGd/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.064
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.064
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saudhameed1",
+      "url": "https://www.instagram.com/p/DRwwyKRjbGd/"
+     },
+     "type": "video",
+     "t": 0.6359999999999999,
+     "dur": 2.064
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      667,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      275,
+      1421,
+      754,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "اطالوی انجینئر… مقامی کاریگر… اور اٹھارہ سو پچانوے میں یہ مکمل ہوا۔",
+   "on_screen": "۱۸۹۵",
+   "visual": "Close details of Sadiq Garh Palace carvings, columns, facade",
+   "search_queries": [
+    "Sadiq Garh Palace architecture",
+    "Sadiq Garh Palace vlog"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_04.mp3",
+   "audio_dur": 5.8995,
+   "words": [
+    {
+     "text": "اطالوی",
+     "start": 0.0,
+     "end": 0.508
+    },
+    {
+     "text": "انجینئر…",
+     "start": 0.508,
+     "end": 1.186
+    },
+    {
+     "text": "مقامی",
+     "start": 1.586,
+     "end": 2.032
+    },
+    {
+     "text": "کاریگر…",
+     "start": 2.032,
+     "end": 2.656
+    },
+    {
+     "text": "اور",
+     "start": 3.163,
+     "end": 3.437
+    },
+    {
+     "text": "اٹھارہ",
+     "start": 3.437,
+     "end": 3.984
+    },
+    {
+     "text": "سو",
+     "start": 3.984,
+     "end": 4.167
+    },
+    {
+     "text": "پچانوے",
+     "start": 4.167,
+     "end": 4.714
+    },
+    {
+     "text": "میں",
+     "start": 4.714,
+     "end": 4.987
+    },
+    {
+     "text": "یہ",
+     "start": 4.987,
+     "end": 5.17
+    },
+    {
+     "text": "مکمل",
+     "start": 5.17,
+     "end": 5.535
+    },
+    {
+     "text": "ہوا۔",
+     "start": 5.535,
+     "end": 5.9
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/M_arches.mp4",
+     "t": 0.1,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/M_jharokha.mp4",
+     "t": 0.1,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     }
+    }
+   ],
+   "dur": 6.149,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.0496666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.0496666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.6503333333333334,
+     "dur": 2.0496666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      619,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      326,
+      1421,
+      703,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "تین منزلیں… تقریباً ایک سو بیس کمرے… اور دربار ہال، جہاں وائسرائے تک آتے تھے۔",
+   "on_screen": "۱۲۰ کمرے",
+   "visual": "Sadiq Garh Palace full building, three storeys, from the garden",
+   "search_queries": [
+    "Sadiq Garh Palace walk",
+    "Sadiq Garh Palace tour"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_05.mp3",
+   "audio_dur": 6.950208,
+   "words": [
+    {
+     "text": "تین",
+     "start": 0.0,
+     "end": 0.249
+    },
+    {
+     "text": "منزلیں…",
+     "start": 0.249,
+     "end": 0.831
+    },
+    {
+     "text": "تقریباً",
+     "start": 1.386,
+     "end": 2.061
+    },
+    {
+     "text": "ایک",
+     "start": 2.061,
+     "end": 2.35
+    },
+    {
+     "text": "سو",
+     "start": 2.35,
+     "end": 2.543
+    },
+    {
+     "text": "بیس",
+     "start": 2.543,
+     "end": 2.832
+    },
+    {
+     "text": "کمرے…",
+     "start": 2.832,
+     "end": 3.314
+    },
+    {
+     "text": "اور",
+     "start": 3.711,
+     "end": 4.002
+    },
+    {
+     "text": "دربار",
+     "start": 4.002,
+     "end": 4.488
+    },
+    {
+     "text": "ہال،",
+     "start": 4.488,
+     "end": 4.877
+    },
+    {
+     "text": "جہاں",
+     "start": 5.269,
+     "end": 5.59
+    },
+    {
+     "text": "وائسرائے",
+     "start": 5.59,
+     "end": 6.23
+    },
+    {
+     "text": "تک",
+     "start": 6.23,
+     "end": 6.39
+    },
+    {
+     "text": "آتے",
+     "start": 6.39,
+     "end": 6.63
+    },
+    {
+     "text": "تھے۔",
+     "start": 6.63,
+     "end": 6.95
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/M_floors.mp4",
+     "t": 0.1,
+     "src_dur": 3.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/G_darbar.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.74
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/R_hall.mp4",
+     "t": 0.1,
+     "src_dur": 3.2,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     }
+    }
+   ],
+   "dur": 7.2,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.4
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      300,
+      433,
+      729.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      619,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      354,
+      1421,
+      675,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "اب… وہ فانوس نہیں رہے… بس وہ زنجیریں لٹکی ہیں جن سے وہ بندھے تھے۔",
+   "on_screen": "صرف زنجیریں",
+   "visual": "Empty faded interior or ceiling of Sadiq Garh Palace, worn walls",
+   "search_queries": [
+    "Sadiq Garh Palace inside",
+    "Sadiq Garh Palace abandoned"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_06.mp3",
+   "audio_dur": 5.364917,
+   "words": [
+    {
+     "text": "اب…",
+     "start": 0.0,
+     "end": 0.703
+    },
+    {
+     "text": "وہ",
+     "start": 0.703,
+     "end": 0.859
+    },
+    {
+     "text": "فانوس",
+     "start": 0.859,
+     "end": 1.246
+    },
+    {
+     "text": "نہیں",
+     "start": 1.246,
+     "end": 1.557
+    },
+    {
+     "text": "رہے…",
+     "start": 1.557,
+     "end": 1.867
+    },
+    {
+     "text": "بس",
+     "start": 1.867,
+     "end": 2.686
+    },
+    {
+     "text": "وہ",
+     "start": 2.686,
+     "end": 2.841
+    },
+    {
+     "text": "زنجیریں",
+     "start": 2.841,
+     "end": 3.384
+    },
+    {
+     "text": "لٹکی",
+     "start": 3.384,
+     "end": 3.694
+    },
+    {
+     "text": "ہیں",
+     "start": 3.694,
+     "end": 3.927
+    },
+    {
+     "text": "جن",
+     "start": 3.927,
+     "end": 4.356
+    },
+    {
+     "text": "سے",
+     "start": 4.356,
+     "end": 4.512
+    },
+    {
+     "text": "وہ",
+     "start": 4.512,
+     "end": 4.667
+    },
+    {
+     "text": "بندھے",
+     "start": 4.667,
+     "end": 5.055
+    },
+    {
+     "text": "تھے۔",
+     "start": 5.055,
+     "end": 5.365
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/R_chain.mp4",
+     "t": 0.1,
+     "src_dur": 2.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/G_hall_hooks.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.74
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/G_dome_chain.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.74
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     }
+    }
+   ],
+   "dur": 5.615,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 1.8716666666666668
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 1.8716666666666668
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 1.8716666666666668
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      238,
+      433,
+      791.421875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      672,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      417,
+      1421,
+      612,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "لوگ… بس گیٹ تک جاتے ہیں… اور باغ میں کھڑے ہو کر تصویر لیتے ہیں۔",
+   "on_screen": "بس گیٹ تک",
+   "visual": "Garden in front of Sadiq Garh Palace, palace seen from outside",
+   "search_queries": [
+    "Sadiq Garh Palace garden",
+    "Sadiq Garh Palace visit"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_07.mp3",
+   "audio_dur": 4.486167,
+   "words": [
+    {
+     "text": "لوگ…",
+     "start": 0.0,
+     "end": 0.333
+    },
+    {
+     "text": "بس",
+     "start": 0.333,
+     "end": 0.499
+    },
+    {
+     "text": "گیٹ",
+     "start": 0.499,
+     "end": 0.749
+    },
+    {
+     "text": "تک",
+     "start": 0.749,
+     "end": 0.915
+    },
+    {
+     "text": "جاتے",
+     "start": 0.915,
+     "end": 1.248
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.248,
+     "end": 1.581
+    },
+    {
+     "text": "اور",
+     "start": 1.581,
+     "end": 1.83
+    },
+    {
+     "text": "باغ",
+     "start": 1.83,
+     "end": 2.489
+    },
+    {
+     "text": "میں",
+     "start": 2.489,
+     "end": 2.739
+    },
+    {
+     "text": "کھڑے",
+     "start": 2.739,
+     "end": 3.072
+    },
+    {
+     "text": "ہو",
+     "start": 3.072,
+     "end": 3.238
+    },
+    {
+     "text": "کر",
+     "start": 3.238,
+     "end": 3.405
+    },
+    {
+     "text": "تصویر",
+     "start": 3.405,
+     "end": 3.821
+    },
+    {
+     "text": "لیتے",
+     "start": 3.821,
+     "end": 4.153
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.153,
+     "end": 4.486
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/G_approach.mp4",
+     "t": 0.1,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.74
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/S_arch_garden.mp4",
+     "t": 0.1,
+     "src_dur": 2.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeof_usama",
+      "url": "https://www.instagram.com/p/CyS3dVgMJks/"
+     }
+    }
+   ],
+   "dur": 4.736,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.368
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeof_usama",
+      "url": "https://www.instagram.com/p/CyS3dVgMJks/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.368
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      266,
+      433,
+      762.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      411,
+      1421,
+      618,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "مگر ایک چیز نہیں بدلی… سفید گنبد… آج بھی ڈیرہ نواب صاحب پر ویسے ہی کھڑا ہے۔",
+   "on_screen": "گنبد وہی ہے",
+   "visual": "Sadiq Garh Palace white central dome against the sky, drone",
+   "search_queries": [
+    "Sadiq Garh Palace drone view",
+    "Sadiq Garh Palace dome"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_08.mp3",
+   "audio_dur": 6.615083,
+   "words": [
+    {
+     "text": "مگر",
+     "start": 0.0,
+     "end": 0.252
+    },
+    {
+     "text": "ایک",
+     "start": 0.252,
+     "end": 0.505
+    },
+    {
+     "text": "چیز",
+     "start": 0.505,
+     "end": 0.757
+    },
+    {
+     "text": "نہیں",
+     "start": 0.757,
+     "end": 1.093
+    },
+    {
+     "text": "بدلی…",
+     "start": 1.093,
+     "end": 1.514
+    },
+    {
+     "text": "سفید",
+     "start": 2.238,
+     "end": 2.65
+    },
+    {
+     "text": "گنبد…",
+     "start": 2.65,
+     "end": 3.164
+    },
+    {
+     "text": "آج",
+     "start": 3.827,
+     "end": 4.002
+    },
+    {
+     "text": "بھی",
+     "start": 4.002,
+     "end": 4.263
+    },
+    {
+     "text": "ڈیرہ",
+     "start": 4.263,
+     "end": 4.611
+    },
+    {
+     "text": "نواب",
+     "start": 4.611,
+     "end": 4.96
+    },
+    {
+     "text": "صاحب",
+     "start": 4.96,
+     "end": 5.308
+    },
+    {
+     "text": "پر",
+     "start": 5.308,
+     "end": 5.483
+    },
+    {
+     "text": "ویسے",
+     "start": 5.483,
+     "end": 5.831
+    },
+    {
+     "text": "ہی",
+     "start": 5.831,
+     "end": 6.005
+    },
+    {
+     "text": "کھڑا",
+     "start": 6.005,
+     "end": 6.354
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.354,
+     "end": 6.615
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/P_dome_roof.mp4",
+     "t": 0.1,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Da-q1qfsRx7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/M_facade_b.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/R_facade_b.mp4",
+     "t": 0.1,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     }
+    }
+   ],
+   "dur": 6.865,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Da-q1qfsRx7/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.2883333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.2883333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sarmadbuttar",
+      "url": "https://www.instagram.com/p/DGEFVXoobl8/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.2883333333333336
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      264,
+      433,
+      765.25,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      670,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      258,
+      1421,
+      771,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "یہ ہے… صادق گڑھ پیلس۔ جس کی دیواروں کے اندر…",
+   "on_screen": "صادق گڑھ پیلس",
+   "visual": "Sadiq Garh Palace at golden hour, wide cinematic shot",
+   "search_queries": [
+    "Sadiq Garh Palace cinematic",
+    "Sadiq Garh Palace sunset"
+   ],
+   "instagram_hashtags": [
+    "sadiqgarhpalace",
+    "sadiqgarh",
+    "deranawabsahib"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/voice/vo_09.mp3",
+   "audio_dur": 4.357875,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.213
+    },
+    {
+     "text": "ہے…",
+     "start": 0.213,
+     "end": 0.533
+    },
+    {
+     "text": "صادق",
+     "start": 1.028,
+     "end": 1.402
+    },
+    {
+     "text": "گڑھ",
+     "start": 1.402,
+     "end": 1.683
+    },
+    {
+     "text": "پیلس۔",
+     "start": 1.683,
+     "end": 2.152
+    },
+    {
+     "text": "جس",
+     "start": 2.902,
+     "end": 3.064
+    },
+    {
+     "text": "کی",
+     "start": 3.064,
+     "end": 3.226
+    },
+    {
+     "text": "دیواروں",
+     "start": 3.226,
+     "end": 3.792
+    },
+    {
+     "text": "کے",
+     "start": 3.792,
+     "end": 3.954
+    },
+    {
+     "text": "اندر…",
+     "start": 3.954,
+     "end": 4.358
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/M_arch_frame.mp4",
+     "t": 0.1,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/sadiq-garh-palace/G_arch_frame.mp4",
+     "t": 0.1,
+     "src_dur": 4.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.74
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     }
+    }
+   ],
+   "dur": 4.608,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lifeofhammad.573",
+      "url": "https://www.instagram.com/p/Dg5b4EkITpA/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.304
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/DMU-MPKsNAq/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.304
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      220,
+      433,
+      809.875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      619,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      404,
+      1421,
+      625,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-20_sadiq-garh-palace/render/scene_09.mp4"
+  }
+ ],
+ "caption": "جس محل میں کبھی لفٹ چلتی تھی… آج اس کے دروازوں پر تالے ہیں 🏰\nSadiq Garh Palace, Dera Nawab Sahib — tab aur ab.\n\n#RiyasatBahawalpur #Bahawalpur #SadiqGarhPalace #DeraNawabSahib #بہاولپور #صادق_گڑھ #ThenAndNow #Pakistan",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sadiq_Garh_Palace",
+  "https://odysseuslahori.blogspot.com/2013/02/bahawalpur-baroque-sadiqgarh-palace.html",
+  "https://tribune.com.pk/story/1874719/sadiq-garh-palace-abandoned-not-forgotten",
+  "https://www.zameen.com/blog/exploring-historical-sadiq-garh-palace-bahawalpur.html"
+ ],
+ "match_words": [
+  "sadiq garh",
+  "sadiqgarh",
+  "sadiq-garh",
+  "صادق گڑھ",
+  "deranawab",
+  "dera nawab"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
