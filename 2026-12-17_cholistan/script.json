@@ -1,0 +1,1529 @@
+{
+ "episode": "Khabar — Cholistan ke tobe",
+ "topic": "Cholistan",
+ "theme": "khabar",
+ "format": "numbers",
+ "match_words": [
+  "cholistan",
+  "چولستان",
+  "cholistani"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "چولستان میں تقریباً دو ہزار ٹوبے ہیں… اور ان میں سے تقریباً ایک ہزار سوکھ چکے ہیں۔",
+   "on_screen": "آدھے ٹوبے خشک",
+   "visual": "Dry cracked pond bed or a small rain pond (toba) in the Cholistan desert",
+   "search_queries": [
+    "Cholistan toba water"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_01.mp3",
+   "audio_dur": 6.438042,
+   "words": [
+    {
+     "text": "چولستان",
+     "start": 0.0,
+     "end": 0.669
+    },
+    {
+     "text": "میں",
+     "start": 0.669,
+     "end": 0.955
+    },
+    {
+     "text": "تقریباً",
+     "start": 0.955,
+     "end": 1.624
+    },
+    {
+     "text": "دو",
+     "start": 1.624,
+     "end": 1.815
+    },
+    {
+     "text": "ہزار",
+     "start": 1.815,
+     "end": 2.197
+    },
+    {
+     "text": "ٹوبے",
+     "start": 2.197,
+     "end": 2.579
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.579,
+     "end": 2.961
+    },
+    {
+     "text": "اور",
+     "start": 3.309,
+     "end": 3.577
+    },
+    {
+     "text": "ان",
+     "start": 3.577,
+     "end": 3.756
+    },
+    {
+     "text": "میں",
+     "start": 3.756,
+     "end": 4.024
+    },
+    {
+     "text": "سے",
+     "start": 4.024,
+     "end": 4.203
+    },
+    {
+     "text": "تقریباً",
+     "start": 4.203,
+     "end": 4.829
+    },
+    {
+     "text": "ایک",
+     "start": 4.829,
+     "end": 5.097
+    },
+    {
+     "text": "ہزار",
+     "start": 5.097,
+     "end": 5.455
+    },
+    {
+     "text": "سوکھ",
+     "start": 5.455,
+     "end": 5.812
+    },
+    {
+     "text": "چکے",
+     "start": 5.812,
+     "end": 6.08
+    },
+    {
+     "text": "ہیں۔",
+     "start": 6.08,
+     "end": 6.438
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/Q015.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.31,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/Q011.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.31,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     }
+    }
+   ],
+   "dur": 6.688,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.2293333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.2293333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     },
+     "type": "video",
+     "t": 3.3293333333333335,
+     "dur": 2.2293333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      196,
+      433,
+      832.78125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      698,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      226,
+      1421,
+      803,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "ٹوبہ… بارش کا پانی جمع کرنے والا تالاب۔ صحرا میں لوگ اور مویشی اسی پر جیتے ہیں۔",
+   "on_screen": "ٹوبہ کیا ہے؟",
+   "visual": "Camels, goats or cattle drinking at a desert pond in Cholistan",
+   "search_queries": [
+    "Cholistan camels water"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_02.mp3",
+   "audio_dur": 6.283708,
+   "words": [
+    {
+     "text": "ٹوبہ…",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "بارش",
+     "start": 0.94,
+     "end": 1.258
+    },
+    {
+     "text": "کا",
+     "start": 1.258,
+     "end": 1.416
+    },
+    {
+     "text": "پانی",
+     "start": 1.416,
+     "end": 1.734
+    },
+    {
+     "text": "جمع",
+     "start": 1.734,
+     "end": 1.972
+    },
+    {
+     "text": "کرنے",
+     "start": 1.972,
+     "end": 2.289
+    },
+    {
+     "text": "والا",
+     "start": 2.289,
+     "end": 2.607
+    },
+    {
+     "text": "تالاب۔",
+     "start": 2.607,
+     "end": 3.083
+    },
+    {
+     "text": "صحرا",
+     "start": 3.396,
+     "end": 3.768
+    },
+    {
+     "text": "میں",
+     "start": 3.768,
+     "end": 4.048
+    },
+    {
+     "text": "لوگ",
+     "start": 4.048,
+     "end": 4.327
+    },
+    {
+     "text": "اور",
+     "start": 4.327,
+     "end": 4.607
+    },
+    {
+     "text": "مویشی",
+     "start": 4.607,
+     "end": 5.073
+    },
+    {
+     "text": "اسی",
+     "start": 5.073,
+     "end": 5.352
+    },
+    {
+     "text": "پر",
+     "start": 5.352,
+     "end": 5.538
+    },
+    {
+     "text": "جیتے",
+     "start": 5.538,
+     "end": 5.911
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.911,
+     "end": 6.284
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/Q012.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.31,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/Q014.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.31,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     }
+    }
+   ],
+   "dur": 6.534,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.178
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.178
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@saraiki_guy",
+      "url": "https://www.instagram.com/p/DYO-t6PMD0T/"
+     },
+     "type": "video",
+     "t": 3.278,
+     "dur": 2.178
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      290,
+      433,
+      738.640625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      698,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      429,
+      1421,
+      600,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "اب پی ڈی ایم اے نے خبردار کیا ہے… دسمبر سے فروری تک بارش معمول سے کم رہ سکتی ہے۔",
+   "on_screen": "دسمبر تا فروری",
+   "visual": "Dry Cholistan desert landscape, empty sky, sand dunes",
+   "search_queries": [
+    "Cholistan desert"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_03.mp3",
+   "audio_dur": 6.296375,
+   "words": [
+    {
+     "text": "اب",
+     "start": 0.0,
+     "end": 0.183
+    },
+    {
+     "text": "پی",
+     "start": 0.183,
+     "end": 0.806
+    },
+    {
+     "text": "ڈی",
+     "start": 0.806,
+     "end": 0.989
+    },
+    {
+     "text": "ایم",
+     "start": 0.989,
+     "end": 1.264
+    },
+    {
+     "text": "اے",
+     "start": 1.264,
+     "end": 1.447
+    },
+    {
+     "text": "نے",
+     "start": 1.447,
+     "end": 1.63
+    },
+    {
+     "text": "خبردار",
+     "start": 1.63,
+     "end": 2.18
+    },
+    {
+     "text": "کیا",
+     "start": 2.18,
+     "end": 2.725
+    },
+    {
+     "text": "ہے…",
+     "start": 2.725,
+     "end": 3.0
+    },
+    {
+     "text": "دسمبر",
+     "start": 3.0,
+     "end": 3.458
+    },
+    {
+     "text": "سے",
+     "start": 3.458,
+     "end": 3.641
+    },
+    {
+     "text": "فروری",
+     "start": 3.641,
+     "end": 4.099
+    },
+    {
+     "text": "تک",
+     "start": 4.099,
+     "end": 4.282
+    },
+    {
+     "text": "بارش",
+     "start": 4.282,
+     "end": 4.648
+    },
+    {
+     "text": "معمول",
+     "start": 4.648,
+     "end": 5.106
+    },
+    {
+     "text": "سے",
+     "start": 5.106,
+     "end": 5.289
+    },
+    {
+     "text": "کم",
+     "start": 5.289,
+     "end": 5.472
+    },
+    {
+     "text": "رہ",
+     "start": 5.472,
+     "end": 5.655
+    },
+    {
+     "text": "سکتی",
+     "start": 5.655,
+     "end": 6.022
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.022,
+     "end": 6.296
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/P002.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@raof0073",
+      "url": "https://www.instagram.com/p/DbkOb38Auo_/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/L010.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     }
+    }
+   ],
+   "dur": 6.546,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@raof0073",
+      "url": "https://www.instagram.com/p/DbkOb38Auo_/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.182
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.182
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@raof0073",
+      "url": "https://www.instagram.com/p/DbkOb38Auo_/"
+     },
+     "type": "video",
+     "t": 3.282,
+     "dur": 2.182
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      258,
+      433,
+      770.6875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      721,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      281,
+      1421,
+      748,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "خطرہ صرف صحرا کو نہیں… صحرا کے کنارے گندم کی فصل بھی زد میں ہے۔",
+   "on_screen": "گندم خطرے میں",
+   "visual": "Green belt where farmland meets the desert, aerial",
+   "search_queries": [
+    "Cholistan wheat field"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_04.mp3",
+   "audio_dur": 4.621417,
+   "words": [
+    {
+     "text": "خطرہ",
+     "start": 0.0,
+     "end": 0.377
+    },
+    {
+     "text": "صرف",
+     "start": 0.377,
+     "end": 0.66
+    },
+    {
+     "text": "صحرا",
+     "start": 0.66,
+     "end": 1.037
+    },
+    {
+     "text": "کو",
+     "start": 1.037,
+     "end": 1.226
+    },
+    {
+     "text": "نہیں…",
+     "start": 1.226,
+     "end": 1.698
+    },
+    {
+     "text": "صحرا",
+     "start": 1.698,
+     "end": 2.075
+    },
+    {
+     "text": "کے",
+     "start": 2.075,
+     "end": 2.264
+    },
+    {
+     "text": "کنارے",
+     "start": 2.264,
+     "end": 2.735
+    },
+    {
+     "text": "گندم",
+     "start": 2.735,
+     "end": 3.112
+    },
+    {
+     "text": "کی",
+     "start": 3.112,
+     "end": 3.301
+    },
+    {
+     "text": "فصل",
+     "start": 3.301,
+     "end": 3.584
+    },
+    {
+     "text": "بھی",
+     "start": 3.584,
+     "end": 3.867
+    },
+    {
+     "text": "زد",
+     "start": 3.867,
+     "end": 4.056
+    },
+    {
+     "text": "میں",
+     "start": 4.056,
+     "end": 4.338
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.338,
+     "end": 4.621
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/LS_K021.mp4",
+     "t": 0.5,
+     "src_dur": 6.88,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/LS_K022.mp4",
+     "t": 0.5,
+     "src_dur": 4.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    }
+   ],
+   "dur": 4.871,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.4355
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.4355
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      206,
+      433,
+      823.359375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      610,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      218,
+      1421,
+      811,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "سردیوں میں نہری پانی پہلے ہی کم ہوتا ہے… کسانوں سے کہا گیا ہے ٹیوب ویل تیار رکھیں۔",
+   "on_screen": "ٹیوب ویل تیار",
+   "visual": "Canal through green land, aerial",
+   "search_queries": [
+    "Cholistan canal"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_05.mp3",
+   "audio_dur": 5.450208,
+   "words": [
+    {
+     "text": "سردیوں",
+     "start": 0.0,
+     "end": 0.455
+    },
+    {
+     "text": "میں",
+     "start": 0.455,
+     "end": 0.682
+    },
+    {
+     "text": "نہری",
+     "start": 0.682,
+     "end": 0.985
+    },
+    {
+     "text": "پانی",
+     "start": 0.985,
+     "end": 1.288
+    },
+    {
+     "text": "پہلے",
+     "start": 1.288,
+     "end": 1.592
+    },
+    {
+     "text": "ہی",
+     "start": 1.592,
+     "end": 1.743
+    },
+    {
+     "text": "کم",
+     "start": 1.743,
+     "end": 1.895
+    },
+    {
+     "text": "ہوتا",
+     "start": 1.895,
+     "end": 2.198
+    },
+    {
+     "text": "ہے…",
+     "start": 2.198,
+     "end": 2.425
+    },
+    {
+     "text": "کسانوں",
+     "start": 2.68,
+     "end": 3.184
+    },
+    {
+     "text": "سے",
+     "start": 3.184,
+     "end": 3.352
+    },
+    {
+     "text": "کہا",
+     "start": 3.352,
+     "end": 3.604
+    },
+    {
+     "text": "گیا",
+     "start": 3.604,
+     "end": 3.855
+    },
+    {
+     "text": "ہے",
+     "start": 3.855,
+     "end": 4.023
+    },
+    {
+     "text": "ٹیوب",
+     "start": 4.023,
+     "end": 4.359
+    },
+    {
+     "text": "ویل",
+     "start": 4.359,
+     "end": 4.611
+    },
+    {
+     "text": "تیار",
+     "start": 4.611,
+     "end": 4.947
+    },
+    {
+     "text": "رکھیں۔",
+     "start": 4.947,
+     "end": 5.45
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/LS_G005.mp4",
+     "t": 0.5,
+     "src_dur": 5.67,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.12,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/LS_K007.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    }
+   ],
+   "dur": 5.7,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9000000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9000000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     },
+     "type": "video",
+     "t": 3.0,
+     "dur": 1.9000000000000001
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      251,
+      433,
+      777.953125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      711,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      232,
+      1421,
+      797,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "چولستان ڈیولپمنٹ اتھارٹی کہتی ہے… اس کی چھ واٹر لائنز دن رات پانی دے سکتی ہیں… اور ضلعوں کو پانی کے باؤزر بھی دیے گئے ہیں۔",
+   "on_screen": "۶ واٹر لائنز",
+   "visual": "Water pots and village life in Cholistan",
+   "search_queries": [
+    "Cholistan water supply"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_06.mp3",
+   "audio_dur": 7.889792,
+   "words": [
+    {
+     "text": "چولستان",
+     "start": 0.0,
+     "end": 0.548
+    },
+    {
+     "text": "ڈیولپمنٹ",
+     "start": 0.548,
+     "end": 1.174
+    },
+    {
+     "text": "اتھارٹی",
+     "start": 1.174,
+     "end": 1.721
+    },
+    {
+     "text": "کہتی",
+     "start": 1.721,
+     "end": 2.034
+    },
+    {
+     "text": "ہے…",
+     "start": 2.034,
+     "end": 2.269
+    },
+    {
+     "text": "اس",
+     "start": 2.269,
+     "end": 2.426
+    },
+    {
+     "text": "کی",
+     "start": 2.426,
+     "end": 2.582
+    },
+    {
+     "text": "چھ",
+     "start": 2.582,
+     "end": 2.738
+    },
+    {
+     "text": "واٹر",
+     "start": 2.738,
+     "end": 3.051
+    },
+    {
+     "text": "لائنز",
+     "start": 3.051,
+     "end": 3.443
+    },
+    {
+     "text": "دن",
+     "start": 3.443,
+     "end": 3.599
+    },
+    {
+     "text": "رات",
+     "start": 3.599,
+     "end": 3.834
+    },
+    {
+     "text": "پانی",
+     "start": 3.834,
+     "end": 4.147
+    },
+    {
+     "text": "دے",
+     "start": 4.147,
+     "end": 4.303
+    },
+    {
+     "text": "سکتی",
+     "start": 4.303,
+     "end": 4.616
+    },
+    {
+     "text": "ہیں…",
+     "start": 4.616,
+     "end": 4.929
+    },
+    {
+     "text": "اور",
+     "start": 4.929,
+     "end": 5.164
+    },
+    {
+     "text": "ضلعوں",
+     "start": 5.164,
+     "end": 5.855
+    },
+    {
+     "text": "کو",
+     "start": 5.855,
+     "end": 6.012
+    },
+    {
+     "text": "پانی",
+     "start": 6.012,
+     "end": 6.325
+    },
+    {
+     "text": "کے",
+     "start": 6.325,
+     "end": 6.481
+    },
+    {
+     "text": "باؤزر",
+     "start": 6.481,
+     "end": 6.873
+    },
+    {
+     "text": "بھی",
+     "start": 6.873,
+     "end": 7.107
+    },
+    {
+     "text": "دیے",
+     "start": 7.107,
+     "end": 7.342
+    },
+    {
+     "text": "گئے",
+     "start": 7.342,
+     "end": 7.577
+    },
+    {
+     "text": "ہیں۔",
+     "start": 7.577,
+     "end": 7.89
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/L018.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/L014.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/L012.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     }
+    }
+   ],
+   "dur": 8.14,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.035
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.035
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.035
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     },
+     "type": "video",
+     "t": 3.1350000000000002,
+     "dur": 2.035
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      318,
+      433,
+      711.078125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      636,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      106,
+      1421,
+      923,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "کیونکہ صحرا میں… ہر ٹوبہ ایک زندگی ہے۔",
+   "on_screen": "ہر ٹوبہ ایک زندگی",
+   "visual": "Camels walking in the desert at sunset",
+   "search_queries": [
+    "Cholistan sunset camels"
+   ],
+   "instagram_hashtags": [
+    "cholistan",
+    "cholistandesert",
+    "cholistani",
+    "cholistanlife"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/voice/vo_07.mp3",
+   "audio_dur": 3.121958,
+   "words": [
+    {
+     "text": "کیونکہ",
+     "start": 0.0,
+     "end": 0.467
+    },
+    {
+     "text": "صحرا",
+     "start": 0.467,
+     "end": 0.778
+    },
+    {
+     "text": "میں…",
+     "start": 0.778,
+     "end": 1.089
+    },
+    {
+     "text": "ہر",
+     "start": 1.494,
+     "end": 1.685
+    },
+    {
+     "text": "ٹوبہ",
+     "start": 1.685,
+     "end": 2.068
+    },
+    {
+     "text": "ایک",
+     "start": 2.068,
+     "end": 2.356
+    },
+    {
+     "text": "زندگی",
+     "start": 2.356,
+     "end": 2.835
+    },
+    {
+     "text": "ہے۔",
+     "start": 2.835,
+     "end": 3.122
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/N003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@cholistaan_camel",
+      "url": "https://www.instagram.com/p/DVLeodoDD1H/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/L022.mp4",
+     "t": 0.5,
+     "src_dur": 6.27,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan/N006.mp4",
+     "t": 0.5,
+     "src_dur": 5.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@cholistaan_camel",
+      "url": "https://www.instagram.com/p/DVLeodoDD1H/"
+     }
+    }
+   ],
+   "dur": 3.372,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@cholistaan_camel",
+      "url": "https://www.instagram.com/p/DVLeodoDD1H/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.686
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@stunning_punjab",
+      "url": "https://www.instagram.com/p/Da4zUglsutb/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.686
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      223,
+      433,
+      805.328125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      627,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      320,
+      1421,
+      709,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_cholistan/render/scene_07.mp4"
+  }
+ ],
+ "caption": "چولستان کے آدھے ٹوبے سوکھ چکے ہیں… اور بارش کم ہونے کا خدشہ ہے 🏜️💧\nPDMA ki warning: December se February tak kam barish — Cholistan aur gandum par asar.\n\n#RiyasatBahawalpur #Bahawalpur #Cholistan #چولستان #بہاولپور #Khabar #Pakistan",
+ "sources": [
+  "https://www.dawn.com/news/2048608/cholistan-development-authority-claims-to-be-fully-prepared-to-deal-with-drought-like-conditions (Dawn, 3 Dec 2026)"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
