@@ -233,12 +233,12 @@ _fails = [0]
 
 
 def pick_voice():
-    """Rotate through the chosen voices, one per reel (same voice for the whole reel)."""
+    """Rotate through the chosen voices by posting date, so consecutive days always differ."""
     if C.GEMINI_VOICE:
         return C.GEMINI_VOICE
-    import json as _j
-    h = C.DATA / "history.json"
-    n = len(_j.loads(h.read_text())) if h.exists() else 0
+    import datetime as _d
+    day = (os.getenv("FOR_DATE") or "").strip() or (_d.datetime.utcnow() + _d.timedelta(hours=5)).strftime("%Y-%m-%d")
+    n = _d.date.fromisoformat(day).toordinal()
     return C.GEMINI_VOICES[n % len(C.GEMINI_VOICES)].strip()
 
 
