@@ -56,9 +56,9 @@
   },
   {
    "n": 4,
-   "vo": "خطرہ صرف صحرا کو نہیں… گندم کی فصل بھی زد میں ہے۔",
+   "vo": "خطرہ صرف صحرا کو نہیں… صحرا کے کنارے گندم کی فصل بھی زد میں ہے۔",
    "on_screen": "گندم خطرے میں",
-   "visual": "Green wheat fields at the edge of the desert",
+   "visual": "Green belt where farmland meets the desert, aerial",
    "search_queries": [
     "Cholistan wheat field"
    ],
@@ -71,9 +71,9 @@
   },
   {
    "n": 5,
-   "vo": "سردیوں میں نہری پانی پہلے ہی کم ہوتا ہے… اور جنوری فروری میں کمی بڑھ سکتی ہے۔",
-   "on_screen": "جنوری، فروری",
-   "visual": "Canal or water channel near the desert",
+   "vo": "سردیوں میں نہری پانی پہلے ہی کم ہوتا ہے… کسانوں سے کہا گیا ہے ٹیوب ویل تیار رکھیں۔",
+   "on_screen": "ٹیوب ویل تیار",
+   "visual": "Canal through green land, aerial",
    "search_queries": [
     "Cholistan canal"
    ],
@@ -86,24 +86,9 @@
   },
   {
    "n": 6,
-   "vo": "کسانوں سے کہا گیا ہے… ٹیوب ویل تیار رکھیں۔ زیادہ تر اب سولر پر چلتے ہیں۔",
-   "on_screen": "ٹیوب ویل تیار",
-   "visual": "Tube well or solar panels in the fields",
-   "search_queries": [
-    "Cholistan solar tube well"
-   ],
-   "instagram_hashtags": [
-    "cholistan",
-    "cholistandesert",
-    "cholistani",
-    "cholistanlife"
-   ]
-  },
-  {
-   "n": 7,
-   "vo": "چولستان ڈیولپمنٹ اتھارٹی کہتی ہے… اس کی چھ واٹر لائنز دن رات پانی دے سکتی ہیں۔",
+   "vo": "چولستان ڈیولپمنٹ اتھارٹی کہتی ہے… اس کی چھ واٹر لائنز دن رات پانی دے سکتی ہیں… اور ضلعوں کو پانی کے باؤزر بھی دیے گئے ہیں۔",
    "on_screen": "۶ واٹر لائنز",
-   "visual": "Water tank, pipeline or water point in the desert",
+   "visual": "Water pots and village life in Cholistan",
    "search_queries": [
     "Cholistan water supply"
    ],
@@ -115,22 +100,7 @@
    ]
   },
   {
-   "n": 8,
-   "vo": "اور ضلعوں کو پانی کے باؤزر اور جیری کین دے دیے گئے ہیں۔",
-   "on_screen": "باؤزر، جیری کین",
-   "visual": "People carrying water or a water tanker in the desert",
-   "search_queries": [
-    "Cholistan water tanker"
-   ],
-   "instagram_hashtags": [
-    "cholistan",
-    "cholistandesert",
-    "cholistani",
-    "cholistanlife"
-   ]
-  },
-  {
-   "n": 9,
+   "n": 7,
    "vo": "کیونکہ صحرا میں… ہر ٹوبہ ایک زندگی ہے۔",
    "on_screen": "ہر ٹوبہ ایک زندگی",
    "visual": "Camels walking in the desert at sunset",
