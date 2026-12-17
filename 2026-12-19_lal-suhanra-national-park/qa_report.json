@@ -1,0 +1,79 @@
+{
+ "technical": {
+  "duration": 55.616,
+  "mean_volume_db": -16.8,
+  "issues": []
+ },
+ "fixed": [
+  "scene 8: footage swapped (Footage shows a person walking towards the camera, filling the frame instead of showing peacocks as requested by the scene.)"
+ ],
+ "problems": [
+  "scene 7: footage_match — Scene calls for blackbuck deer, but the footage shows a park enclosure with birds (peacocks/chickens) and a white vehicle, not blackbuck deer.",
+  "scene 8: footage_match — Scene calls for peacocks, but footage clearly shows a blackbuck deer standing under a tree."
+ ],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Green forest and canal footage matches scene description. Urdu text is clear and readable."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Park road scene fits the entrance/approach description well."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Park landscape with deer and trees is accurate for the national park scene."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Aerial/wide view of the forested park area matches."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Lake/water scene with trees matches description."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Water body with birds/ducks matches UNESCO biosphere reserve context."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Scene calls for blackbuck deer, but the footage shows a park enclosure with birds (peacocks/chickens) and a white vehicle, not blackbuck deer."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": false,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Scene calls for peacocks, but footage clearly shows a blackbuck deer standing under a tree."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Park road with trees and atmospheric lighting matches conclusion."
+  }
+ }
+}

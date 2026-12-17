@@ -1,0 +1,1731 @@
+{
+ "episode": "Sair — Lal Suhanra National Park",
+ "topic": "Lal Suhanra National Park",
+ "theme": "sair",
+ "format": "numbers",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "بہاولپور سے صرف چھتیس کلومیٹر دور… صحرا کے بیچ ایک جنگل ہے۔",
+   "on_screen": "صحرا میں جنگل",
+   "visual": "Green forest and canal inside Lal Suhanra National Park",
+   "search_queries": [
+    "Lal Suhanra National Park"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_01.mp3",
+   "audio_dur": 6.264,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.244791,
+     "end": 0.674499
+    },
+    {
+     "text": "سے",
+     "start": 0.895833,
+     "end": 1.013041
+    },
+    {
+     "text": "صرف",
+     "start": 1.104166,
+     "end": 1.312499
+    },
+    {
+     "text": "چھتیس",
+     "start": 1.351583,
+     "end": 1.859416
+    },
+    {
+     "text": "کلومیٹر",
+     "start": 1.911458,
+     "end": 2.393249
+    },
+    {
+     "text": "دور",
+     "start": 2.484375,
+     "end": 2.679708
+    },
+    {
+     "text": "صحرا",
+     "start": 3.697416,
+     "end": 3.970874
+    },
+    {
+     "text": "کے",
+     "start": 4.127083,
+     "end": 4.231249
+    },
+    {
+     "text": "بیچ",
+     "start": 4.296375,
+     "end": 4.53075
+    },
+    {
+     "text": "ایک",
+     "start": 4.54375,
+     "end": 4.765125
+    },
+    {
+     "text": "جنگل",
+     "start": 4.804166,
+     "end": 5.142707
+    },
+    {
+     "text": "ہے",
+     "start": 5.15575,
+     "end": 5.325041
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K007.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/G005.mp4",
+     "t": 0.5,
+     "src_dur": 5.67,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.12,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/F016.mp4",
+     "t": 0.5,
+     "src_dur": 2.23,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    }
+   ],
+   "dur": 6.514,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.1713333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.1713333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.1713333333333336
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      242,
+      433,
+      787.171875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      610,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      161,
+      1421,
+      868,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "نام ہے… لال سہانرا۔",
+   "on_screen": "لال سہانرا",
+   "visual": "Lal Suhanra National Park entrance or sign",
+   "search_queries": [
+    "Lal Suhanra park entrance"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_02.mp3",
+   "audio_dur": 3.552,
+   "words": [
+    {
+     "text": "نام",
+     "start": 0.21875,
+     "end": 0.348958
+    },
+    {
+     "text": "ہے",
+     "start": 0.492208,
+     "end": 0.713583
+    },
+    {
+     "text": "لال",
+     "start": 1.744291,
+     "end": 1.900541
+    },
+    {
+     "text": "سہانرا",
+     "start": 2.017708,
+     "end": 2.577624
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/G001.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.12,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/T003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@inoor_nama",
+      "url": "https://www.instagram.com/p/DgzYN7UycX0/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/F000.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    }
+   ],
+   "dur": 3.802,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.901
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@inoor_nama",
+      "url": "https://www.instagram.com/p/DgzYN7UycX0/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.901
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      311,
+      433,
+      718.640625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      711,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      297,
+      1421,
+      732,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "انیس سو بہتر میں… یہ نیشنل پارک بنا۔",
+   "on_screen": "۱۹۷۲",
+   "visual": "Wide view of the park landscape",
+   "search_queries": [
+    "Lal Suhanra vlog"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_03.mp3",
+   "audio_dur": 4.416,
+   "words": [
+    {
+     "text": "انیس",
+     "start": 0.219291,
+     "end": 0.375541
+    },
+    {
+     "text": "سو",
+     "start": 0.50575,
+     "end": 0.622958
+    },
+    {
+     "text": "بہتر",
+     "start": 0.688041,
+     "end": 1.026582
+    },
+    {
+     "text": "میں",
+     "start": 1.065625,
+     "end": 1.234916
+    },
+    {
+     "text": "یہ",
+     "start": 2.291166,
+     "end": 2.434374
+    },
+    {
+     "text": "نیشنل",
+     "start": 2.434375,
+     "end": 2.851041
+    },
+    {
+     "text": "پارک",
+     "start": 2.903125,
+     "end": 3.111458
+    },
+    {
+     "text": "بنا",
+     "start": 3.189583,
+     "end": 3.436999
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/C001.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/D003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DYCdF0zIy1X/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/D004.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DYCdF0zIy1X/"
+     }
+    }
+   ],
+   "dur": 4.666,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DYCdF0zIy1X/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      302,
+      1421,
+      727,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "آج اس کا رقبہ… ایک لاکھ باسٹھ ہزار ایکڑ سے زیادہ ہے۔",
+   "on_screen": "۱ لاکھ ۶۲ ہزار ایکڑ",
+   "visual": "Aerial or wide view of the huge park, desert and trees",
+   "search_queries": [
+    "Lal Suhanra drone"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_04.mp3",
+   "audio_dur": 5.424,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.257833,
+     "end": 0.322958
+    },
+    {
+     "text": "اس",
+     "start": 0.492208,
+     "end": 0.635458
+    },
+    {
+     "text": "کا",
+     "start": 0.6745,
+     "end": 0.778666
+    },
+    {
+     "text": "رقبہ",
+     "start": 0.791666,
+     "end": 1.169291
+    },
+    {
+     "text": "ایک",
+     "start": 2.252625,
+     "end": 2.265666
+    },
+    {
+     "text": "لاکھ",
+     "start": 2.408875,
+     "end": 2.64325
+    },
+    {
+     "text": "باسٹھ",
+     "start": 2.721375,
+     "end": 3.059916
+    },
+    {
+     "text": "ہزار",
+     "start": 3.059916,
+     "end": 3.450541
+    },
+    {
+     "text": "ایکڑ",
+     "start": 3.450541,
+     "end": 3.750041
+    },
+    {
+     "text": "سے",
+     "start": 3.815125,
+     "end": 3.906291
+    },
+    {
+     "text": "زیادہ",
+     "start": 3.958333,
+     "end": 4.335958
+    },
+    {
+     "text": "ہے",
+     "start": 4.335958,
+     "end": 4.492208
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K021.mp4",
+     "t": 0.5,
+     "src_dur": 6.88,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K022.mp4",
+     "t": 0.5,
+     "src_dur": 4.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K019.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    }
+   ],
+   "dur": 5.674,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.8913333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.8913333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.8913333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      202,
+      433,
+      828.0,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      610,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      291,
+      1421,
+      738,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "ریت کے ٹیلے… نہر کنارے درخت… اور جھیلیں… سب ایک ہی جگہ۔",
+   "on_screen": "ریت، جنگل، جھیل",
+   "visual": "Lake or canal with trees, sand dunes in the park",
+   "search_queries": [
+    "Lal Suhanra lake"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_05.mp3",
+   "audio_dur": 7.8,
+   "words": [
+    {
+     "text": "ریت",
+     "start": 0.20575,
+     "end": 0.322958
+    },
+    {
+     "text": "کے",
+     "start": 0.505208,
+     "end": 0.609374
+    },
+    {
+     "text": "ٹیلے",
+     "start": 0.6875,
+     "end": 1.013041
+    },
+    {
+     "text": "نہر",
+     "start": 2.04375,
+     "end": 2.173958
+    },
+    {
+     "text": "کنارے",
+     "start": 2.34325,
+     "end": 2.694833
+    },
+    {
+     "text": "درخت",
+     "start": 2.759916,
+     "end": 3.202624
+    },
+    {
+     "text": "اور",
+     "start": 4.257291,
+     "end": 4.283332
+    },
+    {
+     "text": "جھیلیں",
+     "start": 4.452625,
+     "end": 4.84325
+    },
+    {
+     "text": "سب",
+     "start": 5.858875,
+     "end": 6.015125
+    },
+    {
+     "text": "ایک",
+     "start": 6.145333,
+     "end": 6.353666
+    },
+    {
+     "text": "ہی",
+     "start": 6.366666,
+     "end": 6.496874
+    },
+    {
+     "text": "جگہ",
+     "start": 6.535958,
+     "end": 6.848458
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K009.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K010.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/C010.mp4",
+     "t": 0.5,
+     "src_dur": 0.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    }
+   ],
+   "dur": 8.05,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0125
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0125
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0125
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 3.1125000000000003,
+     "dur": 2.0125
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      158,
+      433,
+      871.53125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      610,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      232,
+      1421,
+      797,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "انیس سو ستتر میں یونیسکو نے اسے بایوسفیئر ریزرو مانا… پاکستان میں پہلا۔",
+   "on_screen": "یونیسکو ۱۹۷۷",
+   "visual": "Beautiful nature shot of the park, birds or water",
+   "search_queries": [
+    "Lal Suhanra birds"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_06.mp3",
+   "audio_dur": 6.6,
+   "words": [
+    {
+     "text": "انیس",
+     "start": 0.219291,
+     "end": 0.349499
+    },
+    {
+     "text": "سو",
+     "start": 0.479708,
+     "end": 0.622916
+    },
+    {
+     "text": "ستتر",
+     "start": 0.622916,
+     "end": 1.143749
+    },
+    {
+     "text": "میں",
+     "start": 1.169791,
+     "end": 1.260957
+    },
+    {
+     "text": "یونیسکو",
+     "start": 1.287,
+     "end": 1.781791
+    },
+    {
+     "text": "نے",
+     "start": 1.820833,
+     "end": 1.977083
+    },
+    {
+     "text": "اسے",
+     "start": 1.977083,
+     "end": 2.185416
+    },
+    {
+     "text": "بایوسفیئر",
+     "start": 2.250541,
+     "end": 2.784416
+    },
+    {
+     "text": "ریزرو",
+     "start": 2.797416,
+     "end": 3.188041
+    },
+    {
+     "text": "مانا",
+     "start": 3.227083,
+     "end": 3.539583
+    },
+    {
+     "text": "پاکستان",
+     "start": 4.609375,
+     "end": 5.0
+    },
+    {
+     "text": "میں",
+     "start": 5.130208,
+     "end": 5.234374
+    },
+    {
+     "text": "پہلا",
+     "start": 5.2995,
+     "end": 5.638041
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/G003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.12,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/K011.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.03,
+      0.38
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/C008.mp4",
+     "t": 0.5,
+     "src_dur": 4.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    }
+   ],
+   "dur": 6.85,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fwfpunjab",
+      "url": "https://www.instagram.com/p/DZ613XgFbc9/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.283333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpurtribune",
+      "url": "https://www.instagram.com/p/DguMo9jznm4/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.283333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.283333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      269,
+      433,
+      759.5625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      711,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      251,
+      1421,
+      778,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "یہاں کالا ہرن ہے… جو چولستان سے تقریباً ختم ہو چکا تھا۔",
+   "on_screen": "کالا ہرن",
+   "visual": "Blackbuck deer in Lal Suhanra",
+   "search_queries": [
+    "Lal Suhanra blackbuck deer"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_07.mp3",
+   "audio_dur": 5.88,
+   "words": [
+    {
+     "text": "یہاں",
+     "start": 0.244791,
+     "end": 0.361999
+    },
+    {
+     "text": "کالا",
+     "start": 0.557291,
+     "end": 0.856791
+    },
+    {
+     "text": "ہرن",
+     "start": 0.856791,
+     "end": 1.169291
+    },
+    {
+     "text": "ہے",
+     "start": 1.195333,
+     "end": 1.403666
+    },
+    {
+     "text": "جو",
+     "start": 2.473458,
+     "end": 2.642708
+    },
+    {
+     "text": "چولستان",
+     "start": 2.642708,
+     "end": 3.215624
+    },
+    {
+     "text": "سے",
+     "start": 3.267708,
+     "end": 3.384916
+    },
+    {
+     "text": "تقریباً",
+     "start": 3.45,
+     "end": 3.90575
+    },
+    {
+     "text": "ختم",
+     "start": 3.931791,
+     "end": 4.205249
+    },
+    {
+     "text": "ہو",
+     "start": 4.21825,
+     "end": 4.335458
+    },
+    {
+     "text": "چکا",
+     "start": 4.3875,
+     "end": 4.726041
+    },
+    {
+     "text": "تھا",
+     "start": 4.778125,
+     "end": 4.921375
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/C007.mp4",
+     "t": 0.5,
+     "src_dur": 6.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/T015.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@inoor_nama",
+      "url": "https://www.instagram.com/p/DgzYN7UycX0/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/F003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/D007.mp4",
+     "t": 0.5,
+     "src_dur": 5.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DYCdF0zIy1X/"
+     }
+    }
+   ],
+   "dur": 6.13,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0433333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@inoor_nama",
+      "url": "https://www.instagram.com/p/DgzYN7UycX0/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0433333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0433333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      354,
+      433,
+      675.421875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      279,
+      1421,
+      750,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "اور درختوں کے بیچ… مور بھی آزاد گھومتے ہیں۔",
+   "on_screen": "آزاد مور",
+   "visual": "Peacocks in Lal Suhanra",
+   "search_queries": [
+    "Lal Suhanra rhino"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_08.mp3",
+   "audio_dur": 4.752,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.21875,
+     "end": 0.21875
+    },
+    {
+     "text": "درختوں",
+     "start": 0.414083,
+     "end": 0.843791
+    },
+    {
+     "text": "کے",
+     "start": 0.895833,
+     "end": 0.986999
+    },
+    {
+     "text": "بیچ",
+     "start": 1.039083,
+     "end": 1.325541
+    },
+    {
+     "text": "مور",
+     "start": 2.369291,
+     "end": 2.512541
+    },
+    {
+     "text": "بھی",
+     "start": 2.681791,
+     "end": 2.825041
+    },
+    {
+     "text": "آزاد",
+     "start": 2.851041,
+     "end": 3.176582
+    },
+    {
+     "text": "گھومتے",
+     "start": 3.267708,
+     "end": 3.645333
+    },
+    {
+     "text": "ہیں",
+     "start": 3.658333,
+     "end": 3.853666
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/I007.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/DY4iHdTo_LV/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/I006.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/DY4iHdTo_LV/"
+     }
+    }
+   ],
+   "dur": 5.002,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/DY4iHdTo_LV/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.501
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/DY4iHdTo_LV/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.501
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      350,
+      433,
+      679.234375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      256,
+      1421,
+      773,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "صحرا میں جنگل… اور جنگل میں… پوری ایک دنیا۔",
+   "on_screen": "ایک پوری دنیا",
+   "visual": "Sunset over the park forest",
+   "search_queries": [
+    "Lal Suhanra safari"
+   ],
+   "instagram_hashtags": [
+    "lalsuhanra",
+    "lalsohanra",
+    "lalsuhanranationalpark",
+    "lalsohanranationalpark"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/voice/vo_09.mp3",
+   "audio_dur": 5.928,
+   "words": [
+    {
+     "text": "صحرا",
+     "start": 0.21875,
+     "end": 0.479166
+    },
+    {
+     "text": "میں",
+     "start": 0.622416,
+     "end": 0.752624
+    },
+    {
+     "text": "جنگل",
+     "start": 0.804708,
+     "end": 1.247416
+    },
+    {
+     "text": "اور",
+     "start": 2.265125,
+     "end": 2.278166
+    },
+    {
+     "text": "جنگل",
+     "start": 2.460416,
+     "end": 2.838041
+    },
+    {
+     "text": "میں",
+     "start": 2.864083,
+     "end": 3.033374
+    },
+    {
+     "text": "پوری",
+     "start": 4.114583,
+     "end": 4.244791
+    },
+    {
+     "text": "ایک",
+     "start": 4.348958,
+     "end": 4.518249
+    },
+    {
+     "text": "دنیا",
+     "start": 4.609375,
+     "end": 4.973958
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/C003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/T022.mp4",
+     "t": 0.5,
+     "src_dur": 3.79,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@inoor_nama",
+      "url": "https://www.instagram.com/p/DgzYN7UycX0/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/lal-suhanra-national-park/C010.mp4",
+     "t": 0.5,
+     "src_dur": 0.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    }
+   ],
+   "dur": 6.178,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0593333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@inoor_nama",
+      "url": "https://www.instagram.com/p/DgzYN7UycX0/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0593333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.0593333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      260,
+      433,
+      769.65625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      235,
+      1421,
+      794,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-19_lal-suhanra-national-park/render/scene_09.mp4"
+  }
+ ],
+ "caption": "صحرا کے بیچ ایک جنگل… بہاولپور سے صرف ۳۶ کلومیٹر 🌳🦌\nLal Suhanra National Park — 1972 se Cholistan ki apni duniya.\n\n#RiyasatBahawalpur #Bahawalpur #LalSuhanra #Cholistan #بہاولپور #لال_سہانرا #Sair #Pakistan",
+ "sources": [
+  "https://pwl.gop.pk/tours/lal-suhanra-national-park/",
+  "https://fw.punjab.gov.pk/node/337",
+  "https://www.wildlifeofpakistan.com/ProtectedAreasofPakistan/LalSuhanra_NP.html",
+  "https://apcz.umk.pl/EQ/article/download/70872/47463/255245",
+  "https://en.wikipedia.org/wiki/Lal_Suhanra_National_Park"
+ ],
+ "match_words": [
+  "suhanra",
+  "sohanra",
+  "لال سہانرا",
+  "lalsohanra"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
