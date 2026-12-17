@@ -102,6 +102,9 @@ def run(theme=None, test=False):
     (outdir / "qa_report.json").write_text(json.dumps(qa_report, ensure_ascii=False, indent=1))
     summary = "PASS" if not problems else f"{len(problems)} note(s): " + " | ".join(problems[:4])
 
+    vf = work / "voice" / "vo_full.mp3"
+    if vf.exists():
+        shutil.copy(vf, outdir / "voice_full.mp3")      # clean narration, handy for checks
     (outdir / "caption.txt").write_text(script.get("caption", ""))
     cmd_text, sources = credits_md(script)
     (outdir / "credits.md").write_text(cmd_text + "\n\nFACT SOURCES:\n" + "\n".join(f"- {s}" for s in script.get("sources", [])))

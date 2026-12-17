@@ -300,23 +300,37 @@ def narrate_whole(scenes, workdir, voice_name):
     dur = _duration(full)
     print(f"[voice] whole narration in one request: {dur:.1f}s audio in {time.time() - t0:.0f}s", flush=True)
     n = len(scenes)
-    gaps = sorted(_silences(full), key=lambda g: g[1] - g[0], reverse=True)
-    # expected cut times from text length, used to pick the right pauses
+    gaps = [g for g in _silences(full, d=0.25) if g[0] > 0.3 and g[1] < dur - 0.3]
     chars = [max(1, len(sc["vo"])) for sc in scenes]
-    exp, acc = [], 0
-    for c in chars[:-1]:
-        acc += c
-        exp.append(dur * acc / sum(chars))
-    cuts = []
-    for e in exp:            # nearest strong pause to each expected boundary
-        cands = [g for g in gaps[: n * 3] if g not in cuts]
-        if not cands:
-            break
-        g = min(cands, key=lambda g: abs((g[0] + g[1]) / 2 - e) - 0.4 * (g[1] - g[0]))
-        cuts.append(g)
-    cuts.sort()
+    import math
+    # pick the n-1 pauses that are long (paragraph breaks) AND give each scene a length that fits its text
+    m = len(gaps)
+    if m < n - 1:
+        raise RuntimeError("could not find scene pauses")
+    mid = [(x + y) / 2 for x, y in gaps]
+    exp = [dur * c / sum(chars) for c in chars]
+    INF = float("inf")
+    best = [[INF] * m for _ in range(n - 1)]
+    back = [[-1] * m for _ in range(n - 1)]
+    for j in range(m):
+        best[0][j] = 2.5 * math.log(mid[j] / exp[0]) ** 2 - (gaps[j][1] - gaps[j][0])
+    for i in range(1, n - 1):
+        for j in range(i, m):
+            for k in range(i - 1, j):
+                if best[i - 1][k] == INF:
+                    continue
+                c = best[i - 1][k] + 2.5 * math.log((mid[j] - mid[k]) / exp[i]) ** 2 - (gaps[j][1] - gaps[j][0])
+                if c < best[i][j]:
+                    best[i][j], back[i][j] = c, k
+    last = min(range(m), key=lambda j: best[n - 2][j] + (2.5 * math.log(max(0.01, dur - mid[j]) / exp[-1]) ** 2
+                                                         if best[n - 2][j] < INF else INF))
+    idx = [last]
+    for i in range(n - 2, 0, -1):
+        idx.append(back[i][idx[-1]])
+    cuts = [gaps[j] for j in sorted(idx)]
     if len(cuts) != n - 1:
         raise RuntimeError("could not find scene pauses")
+    print("[voice] pauses used: " + ", ".join(f"{(x + y) / 2:.1f}s({y - x:.2f})" for x, y in cuts), flush=True)
     bounds = [0.0] + [(a + b) / 2 for a, b in cuts] + [dur]
     for i, sc in enumerate(scenes):
         a, b = bounds[i], bounds[i + 1]
