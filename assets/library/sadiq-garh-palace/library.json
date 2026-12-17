@@ -1,0 +1,435 @@
+{
+ "topic": "Sadiq Garh Palace",
+ "approved_by": "Claude (frame-by-frame review at 0.5 s steps, 2026-12-17)",
+ "excluded": "fashion shoot (E), wedding film (O), car promo (T), Dera Nawab railway station reels (K, L, N, Q), brick ruins of another site (J), mosque shots (B002-B003, C015, D004, S021), rotated/dark clip H, creators on camera or heavy text (A, C person shots, D, F); G used with its bottom title cropped away (band)",
+ "clips": [
+  {
+   "id": "M_facade_a",
+   "file": "M_facade_a.mp4",
+   "t": 0.1,
+   "src_dur": 2.8,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeofhammad.573",
+   "url": "https://www.instagram.com/p/Dg5b4EkITpA/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "M",
+    10.5,
+    2.8
+   ]
+  },
+  {
+   "id": "I_facade",
+   "file": "I_facade.mp4",
+   "t": 0.1,
+   "src_dur": 3.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@ahmed_fiyaz1",
+   "url": "https://www.instagram.com/p/DeWyCrLO3A8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "I",
+    11.6,
+    3.0
+   ]
+  },
+  {
+   "id": "I_padlock",
+   "file": "I_padlock.mp4",
+   "t": 0.1,
+   "src_dur": 2.3,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@ahmed_fiyaz1",
+   "url": "https://www.instagram.com/p/DeWyCrLO3A8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "I",
+    22.6,
+    2.3
+   ]
+  },
+  {
+   "id": "G_doors",
+   "file": "G_doors.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/DMU-MPKsNAq/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "G",
+    19.3,
+    2.4
+   ],
+   "band": [
+    0.0,
+    0.74
+   ]
+  },
+  {
+   "id": "C_facade",
+   "file": "C_facade.mp4",
+   "t": 0.1,
+   "src_dur": 3.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@saudhameed1",
+   "url": "https://www.instagram.com/p/DRwwyKRjbGd/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "C",
+    56.8,
+    3.0
+   ]
+  },
+  {
+   "id": "R_facade_a",
+   "file": "R_facade_a.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@sarmadbuttar",
+   "url": "https://www.instagram.com/p/DGEFVXoobl8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "R",
+    8.3,
+    2.4
+   ]
+  },
+  {
+   "id": "M_arches",
+   "file": "M_arches.mp4",
+   "t": 0.1,
+   "src_dur": 3.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeofhammad.573",
+   "url": "https://www.instagram.com/p/Dg5b4EkITpA/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "M",
+    39.0,
+    3.0
+   ]
+  },
+  {
+   "id": "M_jharokha",
+   "file": "M_jharokha.mp4",
+   "t": 0.1,
+   "src_dur": 3.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeofhammad.573",
+   "url": "https://www.instagram.com/p/Dg5b4EkITpA/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "M",
+    27.2,
+    3.0
+   ]
+  },
+  {
+   "id": "M_floors",
+   "file": "M_floors.mp4",
+   "t": 0.1,
+   "src_dur": 3.5,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeofhammad.573",
+   "url": "https://www.instagram.com/p/Dg5b4EkITpA/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "M",
+    29.0,
+    3.5
+   ]
+  },
+  {
+   "id": "G_darbar",
+   "file": "G_darbar.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/DMU-MPKsNAq/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "G",
+    10.8,
+    2.4
+   ],
+   "band": [
+    0.0,
+    0.74
+   ]
+  },
+  {
+   "id": "R_hall",
+   "file": "R_hall.mp4",
+   "t": 0.1,
+   "src_dur": 3.2,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@sarmadbuttar",
+   "url": "https://www.instagram.com/p/DGEFVXoobl8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "R",
+    40.6,
+    3.2
+   ]
+  },
+  {
+   "id": "R_chain",
+   "file": "R_chain.mp4",
+   "t": 0.1,
+   "src_dur": 2.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@sarmadbuttar",
+   "url": "https://www.instagram.com/p/DGEFVXoobl8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "R",
+    22.5,
+    2.7
+   ]
+  },
+  {
+   "id": "G_hall_hooks",
+   "file": "G_hall_hooks.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/DMU-MPKsNAq/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "G",
+    16.8,
+    2.4
+   ],
+   "band": [
+    0.0,
+    0.74
+   ]
+  },
+  {
+   "id": "G_dome_chain",
+   "file": "G_dome_chain.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/DMU-MPKsNAq/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "G",
+    13.3,
+    2.4
+   ],
+   "band": [
+    0.0,
+    0.74
+   ]
+  },
+  {
+   "id": "G_approach",
+   "file": "G_approach.mp4",
+   "t": 0.1,
+   "src_dur": 3.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/DMU-MPKsNAq/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "G",
+    48.3,
+    3.0
+   ],
+   "band": [
+    0.0,
+    0.74
+   ]
+  },
+  {
+   "id": "S_arch_garden",
+   "file": "S_arch_garden.mp4",
+   "t": 0.1,
+   "src_dur": 2.5,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeof_usama",
+   "url": "https://www.instagram.com/p/CyS3dVgMJks/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "S",
+    12.3,
+    2.5
+   ]
+  },
+  {
+   "id": "P_dome_roof",
+   "file": "P_dome_roof.mp4",
+   "t": 0.1,
+   "src_dur": 3.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@villagevirsapk",
+   "url": "https://www.instagram.com/p/Da-q1qfsRx7/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "P",
+    11.0,
+    3.0
+   ]
+  },
+  {
+   "id": "M_facade_b",
+   "file": "M_facade_b.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeofhammad.573",
+   "url": "https://www.instagram.com/p/Dg5b4EkITpA/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "M",
+    13.0,
+    2.4
+   ]
+  },
+  {
+   "id": "R_facade_b",
+   "file": "R_facade_b.mp4",
+   "t": 0.1,
+   "src_dur": 2.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@sarmadbuttar",
+   "url": "https://www.instagram.com/p/DGEFVXoobl8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "R",
+    10.8,
+    2.4
+   ]
+  },
+  {
+   "id": "M_arch_frame",
+   "file": "M_arch_frame.mp4",
+   "t": 0.1,
+   "src_dur": 3.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@lifeofhammad.573",
+   "url": "https://www.instagram.com/p/Dg5b4EkITpA/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "M",
+    3.0,
+    3.4
+   ]
+  },
+  {
+   "id": "G_arch_frame",
+   "file": "G_arch_frame.mp4",
+   "t": 0.1,
+   "src_dur": 4.4,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/DMU-MPKsNAq/",
+   "platform": "instagram",
+   "fit": "fill",
+   "src_window": [
+    "G",
+    3.4,
+    4.4
+   ],
+   "band": [
+    0.0,
+    0.74
+   ]
+  }
+ ],
+ "scenes": {
+  "1": [
+   "M_facade_a",
+   "I_facade"
+  ],
+  "2": [
+   "I_padlock",
+   "G_doors"
+  ],
+  "3": [
+   "C_facade",
+   "R_facade_a"
+  ],
+  "4": [
+   "M_arches",
+   "M_jharokha"
+  ],
+  "5": [
+   "M_floors",
+   "G_darbar",
+   "R_hall"
+  ],
+  "6": [
+   "R_chain",
+   "G_hall_hooks",
+   "G_dome_chain"
+  ],
+  "7": [
+   "G_approach",
+   "S_arch_garden"
+  ],
+  "8": [
+   "P_dome_roof",
+   "M_facade_b",
+   "R_facade_b"
+  ],
+  "9": [
+   "M_arch_frame",
+   "G_arch_frame"
+  ]
+ },
+ "general": [
+  "M_facade_b",
+  "C_facade",
+  "P_dome_roof",
+  "M_floors"
+ ]
+}
