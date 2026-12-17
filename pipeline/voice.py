@@ -62,7 +62,7 @@ def gemini_tts(text, path, voice_name):
             try:
                 try:
                     r = client().interactions.create(
-                        model=model, api_version="v1beta", input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
+                        model=model, api_version="v1beta", timeout=120, input=f"{STYLE}\n\n{text}", response_modalities=["audio"],
                         generation_config={"speech_config": [{"voice": voice_name, "language": "ur-PK"}]})
                     a = r.output_audio
                     if not a or not a.data:
@@ -178,6 +178,10 @@ def _silent(text, path):
     return [{"text": w, "start": i * step, "end": (i + 1) * step} for i, w in enumerate(ws)]
 
 
+_gemini_off = [False]
+_fails = [0]
+
+
 def pick_voice():
     """Rotate through the chosen voices, one per reel (same voice for the whole reel)."""
     if C.GEMINI_VOICE:
@@ -193,9 +197,20 @@ def speak(text, path, voice_name=None):
     voice_name = voice_name or pick_voice()
     if os.getenv("SILENT_VOICE"):
         return _silent(text, path), "silent"
-    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY:
+    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not _gemini_off[0]:
         try:
-            model = gemini_tts(text, path, voice_name)
+            import concurrent.futures as cf
+            ex = cf.ThreadPoolExecutor(max_workers=1)
+            fut = ex.submit(gemini_tts, text, path, voice_name)
+            try:
+                model = fut.result(timeout=240)
+            except cf.TimeoutError:
+                ex.shutdown(wait=False, cancel_futures=True)
+                _fails[0] += 1
+                if _fails[0] >= 2:
+                    _gemini_off[0] = True       # don't keep waiting on a stuck service
+                raise RuntimeError("Gemini speech timed out")
+            ex.shutdown(wait=False)
             return estimate_words(text, path, _duration(path)), f"gemini:{model}:{voice_name}"
         except Exception as e:
             print(f"[voice] Gemini speech failed, using Microsoft voice: {e!s:.200}", flush=True)
