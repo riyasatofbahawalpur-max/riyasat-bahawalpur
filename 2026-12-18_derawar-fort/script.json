@@ -1,0 +1,1749 @@
+{
+ "episode": "Sair — Derawar Fort",
+ "topic": "Derawar Fort",
+ "theme": "sair",
+ "format": "walls_talk",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "صحرا کے بیچ… میں ہزار سال سے کھڑا ہوں۔",
+   "on_screen": "ہزار سال",
+   "visual": "Derawar Fort walls rising out of the Cholistan desert sand, wide shot",
+   "search_queries": [
+    "Derawar Fort drone",
+    "Derawar Fort Cholistan"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_01.mp3",
+   "audio_dur": 4.143792,
+   "words": [
+    {
+     "text": "صحرا",
+     "start": 0.0,
+     "end": 0.571
+    },
+    {
+     "text": "کے",
+     "start": 0.571,
+     "end": 0.856
+    },
+    {
+     "text": "بیچ…",
+     "start": 0.856,
+     "end": 1.427
+    },
+    {
+     "text": "میں",
+     "start": 1.821,
+     "end": 2.17
+    },
+    {
+     "text": "ہزار",
+     "start": 2.17,
+     "end": 2.634
+    },
+    {
+     "text": "سال",
+     "start": 2.634,
+     "end": 2.983
+    },
+    {
+     "text": "سے",
+     "start": 2.983,
+     "end": 3.215
+    },
+    {
+     "text": "کھڑا",
+     "start": 3.215,
+     "end": 3.679
+    },
+    {
+     "text": "ہوں۔",
+     "start": 3.679,
+     "end": 4.144
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/C000.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/H023.mp4",
+     "t": 0.5,
+     "src_dur": 1.95,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/L000.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahadhanifff",
+      "url": "https://www.instagram.com/p/CnlqKLNq1qg/"
+     }
+    }
+   ],
+   "dur": 4.394,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.197
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.197
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      328,
+      433,
+      700.484375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      593,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      341,
+      1421,
+      688,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "میرا نام ہے… قلعہ ڈیراور۔",
+   "on_screen": "قلعہ ڈیراور",
+   "visual": "Front view of Derawar Fort with its huge bastions",
+   "search_queries": [
+    "Derawar Fort Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_02.mp3",
+   "audio_dur": 3.744,
+   "words": [
+    {
+     "text": "میرا",
+     "start": 0.20625,
+     "end": 0.401583
+    },
+    {
+     "text": "نام",
+     "start": 0.544791,
+     "end": 0.779166
+    },
+    {
+     "text": "ہے",
+     "start": 0.805208,
+     "end": 1.013541
+    },
+    {
+     "text": "قلعہ",
+     "start": 2.044291,
+     "end": 2.174499
+    },
+    {
+     "text": "ڈیراور",
+     "start": 2.356791,
+     "end": 2.799499
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/C002.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/T001.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.25,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@nailafaizi8",
+      "url": "https://www.instagram.com/p/DdLwoEiiuhd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/A001.mp4",
+     "t": 0.5,
+     "src_dur": 6.48,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tehsinrazi",
+      "url": "https://www.instagram.com/p/DUlVenyDAzZ/"
+     }
+    }
+   ],
+   "dur": 3.994,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@nailafaizi8",
+      "url": "https://www.instagram.com/p/DdLwoEiiuhd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.997
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      318,
+      433,
+      711.90625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      593,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      258,
+      1421,
+      771,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "نویں صدی میں… رائے ججا بھٹی نے مجھے بنایا تھا۔",
+   "on_screen": "نویں صدی",
+   "visual": "Old brick walls of Derawar Fort close up, ancient texture",
+   "search_queries": [
+    "Derawar Fort walls"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_03.mp3",
+   "audio_dur": 4.518792,
+   "words": [
+    {
+     "text": "نویں",
+     "start": 0.0,
+     "end": 0.441
+    },
+    {
+     "text": "صدی",
+     "start": 0.441,
+     "end": 0.771
+    },
+    {
+     "text": "میں…",
+     "start": 0.771,
+     "end": 1.212
+    },
+    {
+     "text": "رائے",
+     "start": 1.85,
+     "end": 2.26
+    },
+    {
+     "text": "ججا",
+     "start": 2.26,
+     "end": 2.568
+    },
+    {
+     "text": "بھٹی",
+     "start": 2.568,
+     "end": 2.979
+    },
+    {
+     "text": "نے",
+     "start": 2.979,
+     "end": 3.184
+    },
+    {
+     "text": "مجھے",
+     "start": 3.184,
+     "end": 3.595
+    },
+    {
+     "text": "بنایا",
+     "start": 3.595,
+     "end": 4.108
+    },
+    {
+     "text": "تھا۔",
+     "start": 4.108,
+     "end": 4.519
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/J003.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/F022.mp4",
+     "t": 0.5,
+     "src_dur": 3.99,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sehar.khurshid",
+      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/H009.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     }
+    }
+   ],
+   "dur": 4.769,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.3845
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sehar.khurshid",
+      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.3845
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      305,
+      433,
+      723.09375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      688,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      315,
+      1421,
+      714,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "پھر سترہ سو تینتیس میں… نواب صادق محمد خان اوّل آئے… اور مجھے نیا روپ دیا۔",
+   "on_screen": "۱۷۳۳",
+   "visual": "Derawar Fort main gate or bastions in golden light",
+   "search_queries": [
+    "Derawar Fort gate"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_04.mp3",
+   "audio_dur": 7.859125,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.346
+    },
+    {
+     "text": "سترہ",
+     "start": 0.346,
+     "end": 0.807
+    },
+    {
+     "text": "سو",
+     "start": 0.807,
+     "end": 1.038
+    },
+    {
+     "text": "تینتیس",
+     "start": 1.038,
+     "end": 1.73
+    },
+    {
+     "text": "میں…",
+     "start": 1.73,
+     "end": 2.191
+    },
+    {
+     "text": "نواب",
+     "start": 2.191,
+     "end": 2.99
+    },
+    {
+     "text": "صادق",
+     "start": 2.99,
+     "end": 3.451
+    },
+    {
+     "text": "محمد",
+     "start": 3.451,
+     "end": 3.912
+    },
+    {
+     "text": "خان",
+     "start": 3.912,
+     "end": 4.258
+    },
+    {
+     "text": "اوّل",
+     "start": 4.258,
+     "end": 4.719
+    },
+    {
+     "text": "آئے…",
+     "start": 4.719,
+     "end": 5.181
+    },
+    {
+     "text": "اور",
+     "start": 5.181,
+     "end": 6.003
+    },
+    {
+     "text": "مجھے",
+     "start": 6.003,
+     "end": 6.706
+    },
+    {
+     "text": "نیا",
+     "start": 6.706,
+     "end": 7.052
+    },
+    {
+     "text": "روپ",
+     "start": 7.052,
+     "end": 7.398
+    },
+    {
+     "text": "دیا۔",
+     "start": 7.398,
+     "end": 7.859
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/P001.mp4",
+     "t": 0.5,
+     "src_dur": 7.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/N001.mp4",
+     "t": 0.5,
+     "src_dur": 5.74,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@alittlepakistani",
+      "url": "https://www.instagram.com/p/C6azqDFMkYr/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/C006.mp4",
+     "t": 0.5,
+     "src_dur": 4.29,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     }
+    }
+   ],
+   "dur": 8.109,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.02725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@alittlepakistani",
+      "url": "https://www.instagram.com/p/C6azqDFMkYr/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.02725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.02725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     },
+     "type": "video",
+     "t": 3.12725,
+     "dur": 2.02725
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      700,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      248,
+      1421,
+      781,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "میرے چالیس برج ہیں… ہر طرف دس۔",
+   "on_screen": "۴۰ برج",
+   "visual": "Row of round bastions along the fort wall",
+   "search_queries": [
+    "Derawar Fort bastions"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_05.mp3",
+   "audio_dur": 4.938375,
+   "words": [
+    {
+     "text": "میرے",
+     "start": 0.0,
+     "end": 0.558
+    },
+    {
+     "text": "چالیس",
+     "start": 0.558,
+     "end": 1.52
+    },
+    {
+     "text": "برج",
+     "start": 1.52,
+     "end": 1.939
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.939,
+     "end": 3.221
+    },
+    {
+     "text": "ہر",
+     "start": 3.221,
+     "end": 3.5
+    },
+    {
+     "text": "طرف",
+     "start": 3.5,
+     "end": 4.52
+    },
+    {
+     "text": "دس۔",
+     "start": 4.52,
+     "end": 4.938
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/L001.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahadhanifff",
+      "url": "https://www.instagram.com/p/CnlqKLNq1qg/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/Q001.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zohaib_traveller",
+      "url": "https://www.instagram.com/p/Dby5G6iIMQO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/C005.mp4",
+     "t": 0.5,
+     "src_dur": 6.29,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     }
+    }
+   ],
+   "dur": 5.188,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahadhanifff",
+      "url": "https://www.instagram.com/p/CnlqKLNq1qg/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7293333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zohaib_traveller",
+      "url": "https://www.instagram.com/p/Dby5G6iIMQO/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7293333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@navigatioadventures",
+      "url": "https://www.instagram.com/p/DR3fG66CC0r/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7293333333333332
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      358,
+      433,
+      670.75,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      690,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      235,
+      1421,
+      794,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "میری دیواریں تیس میٹر اونچی ہیں… میلوں دور سے نظر آتی ہیں۔",
+   "on_screen": "۳۰ میٹر",
+   "visual": "Looking up at the tall fort walls, or the fort seen from far away across the desert",
+   "search_queries": [
+    "Derawar Fort walls drone"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_06.mp3",
+   "audio_dur": 5.706542,
+   "words": [
+    {
+     "text": "میری",
+     "start": 0.0,
+     "end": 0.409
+    },
+    {
+     "text": "دیواریں",
+     "start": 0.409,
+     "end": 1.551
+    },
+    {
+     "text": "تیس",
+     "start": 1.551,
+     "end": 1.858
+    },
+    {
+     "text": "میٹر",
+     "start": 1.858,
+     "end": 2.267
+    },
+    {
+     "text": "اونچی",
+     "start": 2.267,
+     "end": 3.25
+    },
+    {
+     "text": "ہیں…",
+     "start": 3.25,
+     "end": 3.66
+    },
+    {
+     "text": "میلوں",
+     "start": 3.66,
+     "end": 4.171
+    },
+    {
+     "text": "دور",
+     "start": 4.171,
+     "end": 4.478
+    },
+    {
+     "text": "سے",
+     "start": 4.478,
+     "end": 4.683
+    },
+    {
+     "text": "نظر",
+     "start": 4.683,
+     "end": 4.99
+    },
+    {
+     "text": "آتی",
+     "start": 4.99,
+     "end": 5.297
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.297,
+     "end": 5.707
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/A002.mp4",
+     "t": 0.5,
+     "src_dur": 4.48,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tehsinrazi",
+      "url": "https://www.instagram.com/p/DUlVenyDAzZ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/J004.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/F018.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sehar.khurshid",
+      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
+     }
+    }
+   ],
+   "dur": 5.957,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tehsinrazi",
+      "url": "https://www.instagram.com/p/DUlVenyDAzZ/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9856666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9856666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sehar.khurshid",
+      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9856666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      380,
+      433,
+      648.125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      716,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      201,
+      1421,
+      828,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "ڈیڑھ کلومیٹر کا گھیرا… اور چاروں طرف صرف ریت۔",
+   "on_screen": "ڈیڑھ کلومیٹر",
+   "visual": "Aerial view of the fort and the empty desert around it",
+   "search_queries": [
+    "Derawar Fort aerial"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_07.mp3",
+   "audio_dur": 5.636,
+   "words": [
+    {
+     "text": "ڈیڑھ",
+     "start": 0.0,
+     "end": 0.508
+    },
+    {
+     "text": "کلومیٹر",
+     "start": 0.508,
+     "end": 1.396
+    },
+    {
+     "text": "کا",
+     "start": 1.396,
+     "end": 1.65
+    },
+    {
+     "text": "گھیرا…",
+     "start": 1.65,
+     "end": 3.065
+    },
+    {
+     "text": "اور",
+     "start": 3.065,
+     "end": 3.446
+    },
+    {
+     "text": "چاروں",
+     "start": 3.446,
+     "end": 4.081
+    },
+    {
+     "text": "طرف",
+     "start": 4.081,
+     "end": 4.748
+    },
+    {
+     "text": "صرف",
+     "start": 4.748,
+     "end": 5.128
+    },
+    {
+     "text": "ریت۔",
+     "start": 5.128,
+     "end": 5.636
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/H012.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/H011.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.23,
+      0.77
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/L006.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahadhanifff",
+      "url": "https://www.instagram.com/p/CnlqKLNq1qg/"
+     }
+    }
+   ],
+   "dur": 5.886,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.962
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.962
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahadhanifff",
+      "url": "https://www.instagram.com/p/CnlqKLNq1qg/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.962
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      310,
+      433,
+      718.890625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      718,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      291,
+      1421,
+      738,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "آج میری اینٹیں تھک گئی ہیں… کچھ دیواریں گر چکی ہیں۔",
+   "on_screen": "تھکی اینٹیں",
+   "visual": "Crumbling, broken parts of the fort walls",
+   "search_queries": [
+    "Derawar Fort ruins"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_08.mp3",
+   "audio_dur": 7.673417,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.229
+    },
+    {
+     "text": "میری",
+     "start": 0.229,
+     "end": 0.688
+    },
+    {
+     "text": "اینٹیں",
+     "start": 0.688,
+     "end": 1.376
+    },
+    {
+     "text": "تھک",
+     "start": 1.376,
+     "end": 1.72
+    },
+    {
+     "text": "گئی",
+     "start": 1.72,
+     "end": 2.065
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.065,
+     "end": 2.523
+    },
+    {
+     "text": "کچھ",
+     "start": 2.523,
+     "end": 4.723
+    },
+    {
+     "text": "دیواریں",
+     "start": 4.723,
+     "end": 6.641
+    },
+    {
+     "text": "گر",
+     "start": 6.641,
+     "end": 6.871
+    },
+    {
+     "text": "چکی",
+     "start": 6.871,
+     "end": 7.215
+    },
+    {
+     "text": "ہیں۔",
+     "start": 7.215,
+     "end": 7.673
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/J010.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/H016.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/J012.mp4",
+     "t": 0.5,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/F021.mp4",
+     "t": 0.5,
+     "src_dur": 6.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sehar.khurshid",
+      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
+     }
+    }
+   ],
+   "dur": 7.923,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.98075
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abasitalvi",
+      "url": "https://www.instagram.com/p/DYhMZLNzTCd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.98075
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mohzo_haib",
+      "url": "https://www.instagram.com/p/DgvC4qfJcUM/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.98075
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sehar.khurshid",
+      "url": "https://www.instagram.com/p/DX9YmjRNuP1/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.98075
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      308,
+      433,
+      721.21875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      688,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      234,
+      1421,
+      795,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "پر میں آج بھی کھڑا ہوں… صحرا کے بیچ… جیسے ہزار سال پہلے۔",
+   "on_screen": "آج بھی",
+   "visual": "Derawar Fort at sunset in the desert",
+   "search_queries": [
+    "Derawar Fort sunset"
+   ],
+   "instagram_hashtags": [
+    "derawarfort",
+    "derawar",
+    "derawarqila",
+    "cholistan"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/voice/vo_09.mp3",
+   "audio_dur": 6.494042,
+   "words": [
+    {
+     "text": "پر",
+     "start": 0.0,
+     "end": 0.209
+    },
+    {
+     "text": "میں",
+     "start": 0.209,
+     "end": 0.523
+    },
+    {
+     "text": "آج",
+     "start": 0.523,
+     "end": 0.733
+    },
+    {
+     "text": "بھی",
+     "start": 0.733,
+     "end": 1.047
+    },
+    {
+     "text": "کھڑا",
+     "start": 1.047,
+     "end": 1.465
+    },
+    {
+     "text": "ہوں…",
+     "start": 1.465,
+     "end": 1.884
+    },
+    {
+     "text": "صحرا",
+     "start": 2.408,
+     "end": 2.888
+    },
+    {
+     "text": "کے",
+     "start": 2.888,
+     "end": 3.128
+    },
+    {
+     "text": "بیچ…",
+     "start": 3.128,
+     "end": 3.609
+    },
+    {
+     "text": "جیسے",
+     "start": 4.347,
+     "end": 4.884
+    },
+    {
+     "text": "ہزار",
+     "start": 4.884,
+     "end": 5.421
+    },
+    {
+     "text": "سال",
+     "start": 5.421,
+     "end": 5.823
+    },
+    {
+     "text": "پہلے۔",
+     "start": 5.823,
+     "end": 6.494
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/P002.mp4",
+     "t": 0.5,
+     "src_dur": 5.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/P003.mp4",
+     "t": 0.5,
+     "src_dur": 3.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/derawar-fort/Q008.mp4",
+     "t": 0.5,
+     "src_dur": 4.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zohaib_traveller",
+      "url": "https://www.instagram.com/p/Dby5G6iIMQO/"
+     }
+    }
+   ],
+   "dur": 6.744,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.2479999999999998
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@artbypeeru",
+      "url": "https://www.instagram.com/p/DWRALWHk3Sg/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.2479999999999998
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zohaib_traveller",
+      "url": "https://www.instagram.com/p/Dby5G6iIMQO/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.2479999999999998
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      351,
+      433,
+      677.1875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      700,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      301,
+      1421,
+      728,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-18_derawar-fort/render/scene_09.mp4"
+  }
+ ],
+ "caption": "صحرا کے بیچ ہزار سال سے کھڑا ایک قلعہ 🏜️\nDerawar Fort, Cholistan — chalees burj, ek hazaar saal ki kahani.\n\n#RiyasatBahawalpur #Bahawalpur #DerawarFort #Cholistan #بہاولپور #قلعہ_ڈیراور #Sair #Pakistan",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Derawar_Fort",
+  "https://whc.unesco.org/en/tentativelists/6108",
+  "https://www.dawn.com/news/638006/derawar-fort-living-to-tell-the-tale",
+  "https://www.dawn.com/news/1311657"
+ ],
+ "match_words": [
+  "derawar",
+  "ڈیراور",
+  "dera war",
+  "derawarfort"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
