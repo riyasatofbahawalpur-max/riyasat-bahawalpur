@@ -108,12 +108,22 @@ def gemini_tts(text, path, voice_name, read_timeout=None):
                 print(f"[voice] asking {model} ({voice_name}, {len(text)} chars)", flush=True)
                 data, mime, rate = _tts_request(model, text, voice_name, read_timeout)
                 _write_audio(data, mime, rate, path)
-                print(f"[voice]   ok in {time.time() - t0:.0f}s", flush=True)
+                dur = _duration(path)
+                words = len(text.split())
+                if dur < words / 4.5:            # far too short: the model skipped part of the text
+                    raise RuntimeError(f"audio too short ({dur:.1f}s for {words} words)")
+                print(f"[voice]   ok in {time.time() - t0:.0f}s ({dur:.1f}s audio)", flush=True)
+                # keep one model for the whole reel so the voice never changes mid-video
+                for m in TTS_MODELS:
+                    if m != model:
+                        _dead_models.add(m)
                 return model
             except Exception as e:
                 last = e
                 msg = str(e)
                 print(f"[voice]   {model} failed after {time.time() - t0:.0f}s: {msg[:220]}", flush=True)
+                if "too short" in msg:
+                    break
                 if any(k in msg for k in ("HTTP 400", "HTTP 404", "HTTP 403")):
                     _dead_models.add(model)
                     break
@@ -121,7 +131,8 @@ def gemini_tts(text, path, voice_name, read_timeout=None):
                     m = re.search(r"retry in ([\d.]+)s", msg) or re.search(r'"retryDelay": "(\d+)s"', msg)
                     wait = min(65, float(m.group(1)) + 2) if m else 30
                     if "PerDay" in msg or "per day" in msg.lower():
-                        break                    # daily limit for this model: try the next one
+                        _dead_models.add(model)  # daily limit used up: skip this model for the rest of the run
+                        break
                     time.sleep(wait)
                 else:
                     time.sleep(5)
