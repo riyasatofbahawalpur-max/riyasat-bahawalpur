@@ -1,83 +1,74 @@
 {
  "technical": {
-  "duration": 44.175,
-  "mean_volume_db": -17.5,
+  "duration": 44.855,
+  "mean_volume_db": -17.4,
   "issues": []
  },
- "fixed": [
-  "scene 4: footage swapped (Text typo in caption (ایک لاکھ باسٹھ ہزار ایکڑ vs ایک لاکھ 62 ہزار ایکڑ) and contains another page's watermark (BTS).)",
-  "scene 5: footage swapped (Contains external watermark (BTS) on the right.)",
-  "scene 6: footage swapped (Contains external watermark (BTS) on the right.)",
-  "scene 8: footage swapped (Footage shows a person walking towards the camera instead of peacocks, and person fills the frame.)"
- ],
- "problems": [
-  "scene 4: clean — Includes a watermark from another page (BTS Bahawalpur Tribune) at the bottom right of the footage.",
-  "scene 5: clean — Contains external watermark (BTS Bahawalpur Tribune) on the footage.",
-  "scene 8: footage_match — Text says 'آزاد مور' (free peacocks) and caption says 'مور بھی آزاد گھومتے ہیں', but the footage clearly shows a blackbuck deer, not peacocks."
- ],
+ "fixed": [],
+ "problems": [],
  "visual": {
   "1": {
    "n": 1,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Footage matches forest and canal inside Lal Suhanra, text clear and correct."
+   "notes": "Green forest aerial shot perfectly matches the scene description."
   },
   "2": {
    "n": 2,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Shows park structure/hut in green landscape, branding correct."
+   "notes": "Resort/hut area inside Lal Suhanra National Park matches well."
   },
   "3": {
    "n": 3,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Wide landscape with deer herd, headline 1972 matches year established."
+   "notes": "Deer enclosure and landscape view."
   },
   "4": {
    "n": 4,
    "footage_match": true,
    "text_ok": true,
-   "clean": false,
-   "notes": "Includes a watermark from another page (BTS Bahawalpur Tribune) at the bottom right of the footage."
+   "clean": true,
+   "notes": "Wide aerial landscape view matching the park area."
   },
   "5": {
    "n": 5,
    "footage_match": true,
    "text_ok": true,
-   "clean": false,
-   "notes": "Contains external watermark (BTS Bahawalpur Tribune) on the footage."
+   "clean": true,
+   "notes": "Park landscape with trees and water body."
   },
   "6": {
    "n": 6,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Nature shot matching UNESCO biosphere reserve context."
+   "notes": "Lake with water birds matching the UNESCO biosphere reserve context."
   },
   "7": {
    "n": 7,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Shows blackbuck deer clearly as described."
+   "notes": "Blackbuck deer clearly visible in the park."
   },
   "8": {
    "n": 8,
-   "footage_match": false,
+   "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Text says 'آزاد مور' (free peacocks) and caption says 'مور بھی آزاد گھومتے ہیں', but the footage clearly shows a blackbuck deer, not peacocks."
+   "notes": "Peacock framed naturally by tree branches."
   },
   "9": {
    "n": 9,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Scenic forest road view concluding the reel properly."
+   "notes": "Scenic forest road view concluding the reel."
   }
  }
 }
