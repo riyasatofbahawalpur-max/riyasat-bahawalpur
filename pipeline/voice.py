@@ -6,6 +6,7 @@ Subtitle word timings: from edge-tts when it is used; for Gemini, estimated from
 (speech/silence detection + word lengths), which keeps the gold word-by-word highlight in sync.
 """
 import asyncio, os, json, re, subprocess, time, wave
+from pathlib import Path
 from . import config
 
 C = config
@@ -102,7 +103,7 @@ def gemini_tts(text, path, voice_name, read_timeout=None):
     for model in TTS_MODELS:
         if model in _dead_models:
             continue
-        for attempt in range(2):
+        for attempt in range(5):
             t0 = time.time()
             try:
                 print(f"[voice] asking {model} ({voice_name}, {len(text)} chars)", flush=True)
@@ -129,12 +130,14 @@ def gemini_tts(text, path, voice_name, read_timeout=None):
                     break
                 if "HTTP 429" in msg:
                     m = re.search(r"retry in ([\d.]+)s", msg) or re.search(r'"retryDelay": "(\d+)s"', msg)
-                    wait = min(65, float(m.group(1)) + 2) if m else 30
+                    wait = min(65, float(m.group(1)) + 2) if m else 35   # per-minute limit: wait it out
                     if "PerDay" in msg or "per day" in msg.lower():
                         _dead_models.add(model)  # daily limit used up: skip this model for the rest of the run
                         break
                     time.sleep(wait)
                 else:
+                    if attempt >= 1:
+                        break                    # a second non-quota failure: try the next model
                     time.sleep(5)
     raise RuntimeError(f"Gemini speech unavailable: {last}")
 
@@ -365,10 +368,24 @@ def narrate(scenes, workdir):
     for sc in scenes:
         path = workdir / f"vo_{sc['n']:02d}.mp3"
         words, engine = speak(sc["vo"], path, reel_voice)
-        engines.add(engine)
-        sc["audio"] = str(path)
-        sc["audio_dur"] = _duration(path)
-        sc["words"] = words
+        sc["audio"], sc["audio_dur"], sc["words"], sc["_engine"] = str(path), _duration(path), words, engine
+    bad = [sc for sc in scenes if sc["_engine"] == "edge"]
+    if bad and len(bad) < len(scenes):
+        # one voice per reel: give Gemini another go for the missing lines, else read everything with the backup voice
+        time.sleep(60)
+        _gemini_off[0] = False
+        _fails[0] = 0
+        for sc in bad:
+            words, engine = speak(sc["vo"], Path(sc["audio"]), reel_voice)
+            sc["audio_dur"], sc["words"], sc["_engine"] = _duration(sc["audio"]), words, engine
+        if any(sc["_engine"] == "edge" for sc in scenes):
+            print("[voice] Gemini could not read every line; using the backup voice for the whole reel", flush=True)
+            for sc in scenes:
+                if sc["_engine"] != "edge":
+                    sc["words"] = asyncio.run(_edge(sc["vo"], sc["audio"]))
+                    sc["audio_dur"], sc["_engine"] = _duration(sc["audio"]), "edge"
+    for sc in scenes:
+        engines.add(sc.pop("_engine"))
     print(f"[voice] engine: {', '.join(sorted(engines))}", flush=True)
     (workdir / "voice.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1))
     return scenes
