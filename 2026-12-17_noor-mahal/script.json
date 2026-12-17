@@ -1,12 +1,12 @@
 {
- "episode": "Tareekh #1 — Noor Mahal",
+ "episode": "Tareekh — Noor Mahal",
  "topic": "Noor Mahal",
  "theme": "tareekh",
  "scenes": [
   {
    "n": 1,
-   "vo": "یہ محل ایک بیگم کے لیے بنا… مگر وہ یہاں صرف ایک رات رہیں۔",
-   "on_screen": "صرف ایک رات",
+   "vo": "ذرا سوچیے… آپ کسی کے لیے ایک پورا محل بنوائیں…",
+   "on_screen": "ایک محل… ایک رات",
    "visual": "Noor Mahal palace exterior at night, fully lit up, white palace with domes",
    "search_queries": [
     "Noor Mahal Bahawalpur night",
@@ -18,77 +18,57 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_01.mp3",
-   "audio_dur": 5.544,
+   "audio_dur": 5.064,
    "words": [
     {
-     "text": "یہ",
-     "start": 0.21875,
-     "end": 0.348958
+     "text": "ذرا",
+     "start": 0.20575,
+     "end": 0.388041
     },
     {
-     "text": "محل",
-     "start": 0.348958,
-     "end": 0.648458
+     "text": "سوچیے",
+     "start": 0.51825,
+     "end": 1.052125
     },
     {
-     "text": "ایک",
-     "start": 0.648458,
-     "end": 0.830749
+     "text": "آپ",
+     "start": 2.121875,
+     "end": 2.291166
     },
     {
-     "text": "بیگم",
-     "start": 0.908875,
-     "end": 1.221375
+     "text": "کسی",
+     "start": 2.291166,
+     "end": 2.538582
     },
     {
      "text": "کے",
-     "start": 1.247416,
-     "end": 1.338582
+     "start": 2.577625,
+     "end": 2.681791
     },
     {
      "text": "لیے",
-     "start": 1.351583,
-     "end": 1.520874
-    },
-    {
-     "text": "بنا",
-     "start": 1.572916,
-     "end": 1.807291
-    },
-    {
-     "text": "مگر",
-     "start": 2.851041,
-     "end": 2.994291
-    },
-    {
-     "text": "وہ",
-     "start": 3.1375,
-     "end": 3.241666
-    },
-    {
-     "text": "یہاں",
-     "start": 3.267708,
-     "end": 3.554166
-    },
-    {
-     "text": "صرف",
-     "start": 3.580208,
-     "end": 3.866666
+     "start": 2.694791,
+     "end": 2.903124
     },
     {
      "text": "ایک",
-     "start": 3.892708,
-     "end": 4.114083
+     "start": 2.916166,
+     "end": 3.059416
     },
     {
-     "text": "رات",
-     "start": 4.140125,
-     "end": 4.3615
+     "text": "پورا",
+     "start": 3.150541,
+     "end": 3.397957
     },
     {
-     "text": "رہیں",
-     "start": 4.400541,
-     "end": 4.647957
+     "text": "محل",
+     "start": 3.423958,
+     "end": 3.658333
+    },
+    {
+     "text": "بنوائیں",
+     "start": 3.697416,
+     "end": 4.153166
     }
    ],
    "shots": [
@@ -126,7 +106,7 @@
      }
     }
    ],
-   "dur": 5.794,
+   "dur": 5.314,
    "used": [
     {
      "credit": {
@@ -136,7 +116,7 @@
      },
      "type": "video",
      "t": 2.2,
-     "dur": 1.9313333333333331
+     "dur": 1.7713333333333334
     },
     {
      "credit": {
@@ -146,7 +126,7 @@
      },
      "type": "video",
      "t": 2.2,
-     "dur": 1.9313333333333331
+     "dur": 1.7713333333333334
     },
     {
      "credit": {
@@ -155,8 +135,8 @@
       "url": "https://www.instagram.com/p/Df2tmGSsby_/"
      },
      "type": "video",
-     "t": 4.731333333333334,
-     "dur": 1.9313333333333331
+     "t": 4.5713333333333335,
+     "dur": 1.7713333333333334
     }
    ],
    "boxes": [
@@ -172,9 +152,9 @@
     [
      "headline",
      [
-      200,
+      124,
       433,
-      829.328125,
+      905.140625,
       617
      ]
     ],
@@ -190,9 +170,9 @@
     [
      "subtitle",
      [
-      286,
+      247,
       1421,
-      743,
+      782,
       1549
      ]
     ]
@@ -201,7 +181,7 @@
   },
   {
    "n": 2,
-   "vo": "بہاولپور کا نور محل… اور اس کے پیچھے ایک عجیب کہانی۔",
+   "vo": "اور وہ صرف ایک رات رہ کر… چلی جائے۔",
    "on_screen": "",
    "visual": "Wide front view of Noor Mahal in daytime with lawns and fountain",
    "search_queries": [
@@ -212,62 +192,52 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_02.mp3",
-   "audio_dur": 5.376,
+   "audio_dur": 4.744333,
    "words": [
     {
-     "text": "بہاولپور",
-     "start": 0.244791,
-     "end": 0.700541
-    },
-    {
-     "text": "کا",
-     "start": 0.908875,
-     "end": 1.026083
-    },
-    {
-     "text": "نور",
-     "start": 1.078125,
-     "end": 1.286458
-    },
-    {
-     "text": "محل",
-     "start": 1.338541,
-     "end": 1.664082
-    },
-    {
      "text": "اور",
-     "start": 2.681791,
-     "end": 2.694832
+     "start": 0.0,
+     "end": 0.415
     },
     {
-     "text": "اس",
-     "start": 2.812,
-     "end": 2.95525
+     "text": "وہ",
+     "start": 0.415,
+     "end": 0.692
     },
     {
-     "text": "کے",
-     "start": 2.994291,
-     "end": 3.098457
-    },
-    {
-     "text": "پیچھے",
-     "start": 3.163541,
-     "end": 3.436999
+     "text": "صرف",
+     "start": 0.692,
+     "end": 1.107
     },
     {
      "text": "ایک",
-     "start": 3.437,
-     "end": 3.645333
+     "start": 1.107,
+     "end": 1.522
     },
     {
-     "text": "عجیب",
-     "start": 3.658333,
-     "end": 3.957833
+     "text": "رات",
+     "start": 1.522,
+     "end": 1.937
     },
     {
-     "text": "کہانی",
-     "start": 4.022916,
-     "end": 4.439582
+     "text": "رہ",
+     "start": 1.937,
+     "end": 2.214
+    },
+    {
+     "text": "کر…",
+     "start": 2.214,
+     "end": 2.629
+    },
+    {
+     "text": "چلی",
+     "start": 3.983,
+     "end": 4.269
+    },
+    {
+     "text": "جائے۔",
+     "start": 4.269,
+     "end": 4.744
     }
    ],
    "shots": [
@@ -302,7 +272,7 @@
      }
     }
    ],
-   "dur": 5.626,
+   "dur": 4.994,
    "used": [
     {
      "credit": {
@@ -312,7 +282,7 @@
      },
      "type": "video",
      "t": 4.2,
-     "dur": 1.8753333333333335
+     "dur": 2.497
     },
     {
      "credit": {
@@ -322,17 +292,7 @@
      },
      "type": "video",
      "t": 10.2,
-     "dur": 1.8753333333333335
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@lens_50mm_",
-      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
-     },
-     "type": "video",
-     "t": 6.675333333333334,
-     "dur": 1.8753333333333335
+     "dur": 2.497
     }
    ],
    "boxes": [
@@ -357,9 +317,9 @@
     [
      "subtitle",
      [
-      268,
+      243,
       1421,
-      761,
+      786,
       1549
      ]
     ]
@@ -368,7 +328,7 @@
   },
   {
    "n": 3,
-   "vo": "1872 میں نواب صادق محمد خان چہارم نے اس کی بنیاد رکھی۔",
+   "vo": "یہ 1872 تھا۔ بہاولپور کے نواب صادق محمد خان چہارم نے اس کی بنیاد رکھی۔",
    "on_screen": "1872",
    "visual": "Noor Mahal front facade and entrance porch with columns",
    "search_queries": [
@@ -378,67 +338,82 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_03.mp3",
-   "audio_dur": 5.784,
+   "audio_dur": 7.944,
    "words": [
     {
-     "text": "1872",
-     "start": 0.20625,
-     "end": 1.586499
+     "text": "یہ",
+     "start": 0.21875,
+     "end": 0.257833
     },
     {
-     "text": "میں",
-     "start": 1.6125,
-     "end": 1.729708
+     "text": "1872",
+     "start": 0.375,
+     "end": 1.820333
+    },
+    {
+     "text": "تھا",
+     "start": 1.872416,
+     "end": 2.015666
+    },
+    {
+     "text": "بہاولپور",
+     "start": 3.072416,
+     "end": 3.515124
+    },
+    {
+     "text": "کے",
+     "start": 3.710416,
+     "end": 3.814582
     },
     {
      "text": "نواب",
-     "start": 1.75575,
-     "end": 2.094291
+     "start": 3.840625,
+     "end": 4.192208
     },
     {
      "text": "صادق",
-     "start": 2.159375,
-     "end": 2.458875
+     "start": 4.257291,
+     "end": 4.569791
     },
     {
      "text": "محمد",
-     "start": 2.510958,
-     "end": 2.914624
+     "start": 4.621875,
+     "end": 5.025541
     },
     {
      "text": "خان",
-     "start": 2.940625,
-     "end": 3.188041
+     "start": 5.051583,
+     "end": 5.298999
     },
     {
      "text": "چہارم",
-     "start": 3.214083,
-     "end": 3.630749
+     "start": 5.325,
+     "end": 5.754708
     },
     {
      "text": "نے",
-     "start": 3.656791,
-     "end": 3.813041
+     "start": 5.79375,
+     "end": 5.95
     },
     {
      "text": "اس",
-     "start": 3.826041,
-     "end": 3.956249
+     "start": 5.963041,
+     "end": 6.106291
     },
     {
      "text": "کی",
-     "start": 3.995333,
-     "end": 4.086499
+     "start": 6.145333,
+     "end": 6.236499
     },
     {
      "text": "بنیاد",
-     "start": 4.138541,
-     "end": 4.516166
+     "start": 6.301583,
+     "end": 6.679208
     },
     {
      "text": "رکھی",
-     "start": 4.542208,
-     "end": 4.867749
+     "start": 6.71825,
+     "end": 7.043791
     }
    ],
    "shots": [
@@ -479,7 +454,7 @@
      }
     }
    ],
-   "dur": 6.034,
+   "dur": 8.194,
    "used": [
     {
      "credit": {
@@ -489,7 +464,7 @@
      },
      "type": "video",
      "t": 8.2,
-     "dur": 2.0113333333333334
+     "dur": 2.0485
     },
     {
      "credit": {
@@ -499,7 +474,7 @@
      },
      "type": "video",
      "t": 10.2,
-     "dur": 2.0113333333333334
+     "dur": 2.0485
     },
     {
      "credit": {
@@ -508,8 +483,18 @@
       "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
      },
      "type": "video",
-     "t": 10.811333333333334,
-     "dur": 2.0113333333333334
+     "t": 10.8485,
+     "dur": 2.0485
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@muhammad.ejaz.official",
+      "url": "https://www.instagram.com/p/DZW7Os2AXqU/"
+     },
+     "type": "video",
+     "t": 12.8485,
+     "dur": 2.0485
     }
    ],
    "boxes": [
@@ -543,9 +528,9 @@
     [
      "subtitle",
      [
-      205,
+      240,
       1421,
-      824,
+      789,
       1549
      ]
     ]
@@ -554,8 +539,8 @@
   },
   {
    "n": 4,
-   "vo": "انگریز انجینئر ہینن نے اسے اطالوی طرز پر ڈیزائن کیا۔",
-   "on_screen": "",
+   "vo": "نقشہ ایک انگریز انجینئر نے بنایا… اطالوی طرز پر۔ پانچ گنبد، بتیس کمرے۔",
+   "on_screen": "5 گنبد، 32 کمرے",
    "visual": "Close-up of Noor Mahal domes, arches and columns, architecture details",
    "search_queries": [
     "Noor Mahal Bahawalpur architecture"
@@ -564,57 +549,72 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_04.mp3",
-   "audio_dur": 4.608,
+   "audio_dur": 7.848,
    "words": [
     {
+     "text": "نقشہ",
+     "start": 0.20575,
+     "end": 0.531291
+    },
+    {
+     "text": "ایک",
+     "start": 0.648458,
+     "end": 0.843791
+    },
+    {
      "text": "انگریز",
-     "start": 0.232291,
-     "end": 0.479707
+     "start": 0.856791,
+     "end": 1.286457
     },
     {
      "text": "انجینئر",
-     "start": 0.596875,
-     "end": 1.13075
-    },
-    {
-     "text": "ہینن",
-     "start": 1.14375,
-     "end": 1.521375
+     "start": 1.286458,
+     "end": 1.833333
     },
     {
      "text": "نے",
-     "start": 1.521375,
-     "end": 1.651583
+     "start": 1.846375,
+     "end": 1.937541
     },
     {
-     "text": "اسے",
-     "start": 1.664583,
-     "end": 1.885958
+     "text": "بنایا",
+     "start": 1.989583,
+     "end": 2.380208
     },
     {
      "text": "اطالوی",
-     "start": 1.885958,
-     "end": 2.354708
+     "start": 3.437,
+     "end": 3.7495
     },
     {
      "text": "طرز",
-     "start": 2.406791,
-     "end": 2.641166
+     "start": 3.91875,
+     "end": 4.166166
     },
     {
      "text": "پر",
-     "start": 2.70625,
-     "end": 2.823458
+     "start": 4.244291,
+     "end": 4.413582
     },
     {
-     "text": "ڈیزائن",
-     "start": 2.875541,
-     "end": 3.357332
+     "text": "پانچ",
+     "start": 5.494791,
+     "end": 5.572916
     },
     {
-     "text": "کیا",
-     "start": 3.370333,
-     "end": 3.643791
+     "text": "گنبد",
+     "start": 5.742208,
+     "end": 6.028666
+    },
+    {
+     "text": "بتیس",
+     "start": 6.119791,
+     "end": 6.562499
+    },
+    {
+     "text": "کمرے",
+     "start": 6.614583,
+     "end": 6.914083
     }
    ],
    "shots": [
@@ -649,7 +649,7 @@
      }
     }
    ],
-   "dur": 4.858,
+   "dur": 8.098,
    "used": [
     {
      "credit": {
@@ -659,7 +659,7 @@
      },
      "type": "video",
      "t": 6.2,
-     "dur": 2.429
+     "dur": 2.0245
     },
     {
      "credit": {
@@ -669,7 +669,27 @@
      },
      "type": "video",
      "t": 18.2,
-     "dur": 2.429
+     "dur": 2.0245
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 8.8245,
+     "dur": 2.0245
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@lens_50mm_",
+      "url": "https://www.instagram.com/p/DQBQRHViDgj/"
+     },
+     "type": "video",
+     "t": 20.1555,
+     "dur": 2.0245
     }
    ],
    "boxes": [
@@ -680,6 +700,15 @@
       140,
       450,
       237
+     ]
+    ],
+    [
+     "headline",
+     [
+      193,
+      433,
+      836.828125,
+      617
      ]
     ],
     [
@@ -694,9 +723,9 @@
     [
      "subtitle",
      [
-      216,
+      227,
       1421,
-      813,
+      802,
       1549
      ]
     ]
@@ -705,8 +734,8 @@
   },
   {
    "n": 5,
-   "vo": "بتیس کمرے، پانچ گنبد، اور اُس زمانے میں تقریباً بارہ لاکھ روپے لاگت۔",
-   "on_screen": "32 کمرے، 5 گنبد",
+   "vo": "اُس زمانے میں اس پر تقریباً بارہ لاکھ روپے لگے… ایک پوری ریاست کا خواب۔",
+   "on_screen": "12 لاکھ روپے",
    "visual": "Inside Noor Mahal: grand hall with chandeliers, royal furniture, painted ceilings",
    "search_queries": [
     "Noor Mahal Bahawalpur inside",
@@ -716,72 +745,82 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_05.mp3",
-   "audio_dur": 5.352,
+   "audio_dur": 6.312,
    "words": [
     {
-     "text": "بتیس",
-     "start": 0.257833,
-     "end": 0.492208
-    },
-    {
-     "text": "کمرے",
-     "start": 0.700541,
-     "end": 1.000041
-    },
-    {
-     "text": "پانچ",
-     "start": 1.078125,
-     "end": 1.325541
-    },
-    {
-     "text": "گنبد",
-     "start": 1.390625,
-     "end": 1.716166
-    },
-    {
-     "text": "اور",
-     "start": 1.807291,
-     "end": 1.976582
-    },
-    {
      "text": "اُس",
-     "start": 1.976583,
-     "end": 2.119833
+     "start": 0.20625,
+     "end": 0.20625
     },
     {
      "text": "زمانے",
-     "start": 2.132833,
-     "end": 2.523458
+     "start": 0.323458,
+     "end": 0.740124
     },
     {
      "text": "میں",
-     "start": 2.5495,
-     "end": 2.666708
+     "start": 0.766166,
+     "end": 0.922416
+    },
+    {
+     "text": "اس",
+     "start": 0.935416,
+     "end": 1.052624
+    },
+    {
+     "text": "پر",
+     "start": 1.104708,
+     "end": 1.195874
     },
     {
      "text": "تقریباً",
-     "start": 2.731791,
-     "end": 3.174499
+     "start": 1.273958,
+     "end": 1.729708
     },
     {
      "text": "بارہ",
-     "start": 3.239583,
-     "end": 3.486999
+     "start": 1.794791,
+     "end": 2.055207
     },
     {
      "text": "لاکھ",
-     "start": 3.526041,
-     "end": 3.773457
+     "start": 2.094291,
+     "end": 2.341666
     },
     {
      "text": "روپے",
-     "start": 3.773458,
-     "end": 4.033874
+     "start": 2.341666,
+     "end": 2.615124
     },
     {
-     "text": "لاگت",
-     "start": 4.059916,
-     "end": 4.398457
+     "text": "لگے",
+     "start": 2.641166,
+     "end": 2.927624
+    },
+    {
+     "text": "ایک",
+     "start": 3.970833,
+     "end": 3.983874
+    },
+    {
+     "text": "پوری",
+     "start": 4.205208,
+     "end": 4.452624
+    },
+    {
+     "text": "ریاست",
+     "start": 4.452625,
+     "end": 4.895333
+    },
+    {
+     "text": "کا",
+     "start": 4.934375,
+     "end": 5.025541
+    },
+    {
+     "text": "خواب",
+     "start": 5.038541,
+     "end": 5.351041
     }
    ],
    "shots": [
@@ -837,7 +876,7 @@
      }
     }
    ],
-   "dur": 5.602,
+   "dur": 6.562,
    "used": [
     {
      "credit": {
@@ -847,7 +886,7 @@
      },
      "type": "video",
      "t": 12.2,
-     "dur": 1.8673333333333335
+     "dur": 2.1873333333333336
     },
     {
      "credit": {
@@ -857,7 +896,7 @@
      },
      "type": "video",
      "t": 20.2,
-     "dur": 1.8673333333333335
+     "dur": 2.1873333333333336
     },
     {
      "credit": {
@@ -867,7 +906,7 @@
      },
      "type": "video",
      "t": 2.2,
-     "dur": 1.8673333333333335
+     "dur": 2.1873333333333336
     }
    ],
    "boxes": [
@@ -883,9 +922,9 @@
     [
      "headline",
      [
-      193,
+      254,
       433,
-      836.828125,
+      774.03125,
       617
      ]
     ],
@@ -901,9 +940,9 @@
     [
      "subtitle",
      [
-      238,
+      266,
       1421,
-      791,
+      763,
       1549
      ]
     ]
@@ -912,8 +951,8 @@
   },
   {
    "n": 6,
-   "vo": "کہا جاتا ہے، پہلی ہی رات بیگم نے بالکونی سے باہر دیکھا… ساتھ ہی ایک قبرستان تھا۔",
-   "on_screen": "ساتھ میں قبرستان",
+   "vo": "کہتے ہیں، پہلی ہی رات بیگم بالکونی میں آئیں… اور سامنے ایک قبرستان تھا۔",
+   "on_screen": "سامنے قبرستان",
    "visual": "Noor Mahal upper floor balcony or terrace, view looking out from the palace",
    "search_queries": [
     "Noor Mahal Bahawalpur balcony",
@@ -923,92 +962,77 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_06.mp3",
-   "audio_dur": 6.984,
+   "audio_dur": 6.336,
    "words": [
     {
-     "text": "کہا",
-     "start": 0.232291,
-     "end": 0.284374
+     "text": "کہتے",
+     "start": 0.219291,
+     "end": 0.388582
     },
     {
-     "text": "جاتا",
-     "start": 0.427625,
-     "end": 0.727125
-    },
-    {
-     "text": "ہے",
-     "start": 0.740125,
-     "end": 0.922416
+     "text": "ہیں",
+     "start": 0.50575,
+     "end": 0.766166
     },
     {
      "text": "پہلی",
-     "start": 1.000541,
-     "end": 1.286999
+     "start": 0.81825,
+     "end": 1.104708
     },
     {
      "text": "ہی",
-     "start": 1.287,
-     "end": 1.43025
+     "start": 1.104708,
+     "end": 1.247958
     },
     {
      "text": "رات",
-     "start": 1.44325,
-     "end": 1.651583
+     "start": 1.260958,
+     "end": 1.469291
     },
     {
      "text": "بیگم",
-     "start": 1.75575,
-     "end": 2.029208
-    },
-    {
-     "text": "نے",
-     "start": 2.042208,
-     "end": 2.159416
+     "start": 1.573458,
+     "end": 1.833874
     },
     {
      "text": "بالکونی",
-     "start": 2.2245,
-     "end": 2.719291
+     "start": 1.885958,
+     "end": 2.380749
     },
     {
-     "text": "سے",
-     "start": 2.784375,
-     "end": 2.888541
+     "text": "میں",
+     "start": 2.406791,
+     "end": 2.536999
     },
     {
-     "text": "باہر",
-     "start": 2.953666,
-     "end": 3.201082
+     "text": "آئیں",
+     "start": 2.563041,
+     "end": 2.823457
     },
     {
-     "text": "دیکھا",
-     "start": 3.279166,
-     "end": 3.591666
+     "text": "اور",
+     "start": 3.853666,
+     "end": 4.035957
     },
     {
-     "text": "ساتھ",
-     "start": 4.634916,
-     "end": 4.739082
-    },
-    {
-     "text": "ہی",
-     "start": 4.869291,
-     "end": 5.025541
+     "text": "سامنے",
+     "start": 4.035958,
+     "end": 4.400541
     },
     {
      "text": "ایک",
-     "start": 5.025541,
-     "end": 5.181791
+     "start": 4.400541,
+     "end": 4.556791
     },
     {
      "text": "قبرستان",
-     "start": 5.272916,
-     "end": 5.819791
+     "start": 4.647916,
+     "end": 5.194791
     },
     {
      "text": "تھا",
-     "start": 5.858875,
-     "end": 6.028166
+     "start": 5.233875,
+     "end": 5.390125
     }
    ],
    "shots": [
@@ -1049,7 +1073,7 @@
      }
     }
    ],
-   "dur": 7.234,
+   "dur": 6.586,
    "used": [
     {
      "credit": {
@@ -1059,7 +1083,7 @@
      },
      "type": "video",
      "t": 22.2,
-     "dur": 2.4113333333333333
+     "dur": 2.1953333333333336
     },
     {
      "credit": {
@@ -1069,7 +1093,7 @@
      },
      "type": "video",
      "t": 10.2,
-     "dur": 2.4113333333333333
+     "dur": 2.1953333333333336
     },
     {
      "credit": {
@@ -1078,8 +1102,8 @@
       "url": "https://www.instagram.com/p/Df2tmGSsby_/"
      },
      "type": "video",
-     "t": 25.211333333333332,
-     "dur": 2.4113333333333333
+     "t": 24.995333333333335,
+     "dur": 2.1953333333333336
     }
    ],
    "boxes": [
@@ -1095,9 +1119,9 @@
     [
      "headline",
      [
-      197,
+      237,
       433,
-      832.0625,
+      792.015625,
       617
      ]
     ],
@@ -1113,9 +1137,9 @@
     [
      "subtitle",
      [
-      293,
+      269,
       1421,
-      737,
+      760,
       1549
      ]
     ]
@@ -1124,7 +1148,7 @@
   },
   {
    "n": 7,
-   "vo": "انہوں نے اسے بدشگونی سمجھا… اور پھر کبھی یہاں نہیں رہیں۔",
+   "vo": "انہوں نے اسے بدشگونی سمجھا۔ وہ چلی گئیں… اور پھر کبھی لوٹ کر نہیں آئیں۔",
    "on_screen": "",
    "visual": "Empty corridors and quiet halls of Noor Mahal, moody, no people",
    "search_queries": [
@@ -1134,7 +1158,7 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_07.mp3",
-   "audio_dur": 5.304,
+   "audio_dur": 7.272,
    "words": [
     {
      "text": "انہوں",
@@ -1162,34 +1186,54 @@
      "end": 1.925041
     },
     {
+     "text": "وہ",
+     "start": 2.96875,
+     "end": 2.96875
+    },
+    {
+     "text": "چلی",
+     "start": 3.125,
+     "end": 3.398458
+    },
+    {
+     "text": "گئیں",
+     "start": 3.450541,
+     "end": 3.710957
+    },
+    {
      "text": "اور",
-     "start": 2.98125,
-     "end": 2.98125
+     "start": 4.713041,
+     "end": 4.713041
     },
     {
      "text": "پھر",
-     "start": 3.176583,
-     "end": 3.371916
+     "start": 4.908333,
+     "end": 5.103666
     },
     {
      "text": "کبھی",
-     "start": 3.437,
-     "end": 3.671375
+     "start": 5.16875,
+     "end": 5.403125
     },
     {
-     "text": "یہاں",
-     "start": 3.671375,
-     "end": 3.918791
+     "text": "لوٹ",
+     "start": 5.442208,
+     "end": 5.663583
+    },
+    {
+     "text": "کر",
+     "start": 5.715625,
+     "end": 5.832833
     },
     {
      "text": "نہیں",
-     "start": 3.944791,
-     "end": 4.140124
+     "start": 5.858875,
+     "end": 6.08025
     },
     {
-     "text": "رہیں",
-     "start": 4.153125,
-     "end": 4.400541
+     "text": "آئیں",
+     "start": 6.09325,
+     "end": 6.353666
     }
    ],
    "shots": [
@@ -1230,7 +1274,7 @@
      }
     }
    ],
-   "dur": 5.554,
+   "dur": 7.522,
    "used": [
     {
      "credit": {
@@ -1240,7 +1284,7 @@
      },
      "type": "video",
      "t": 24.2,
-     "dur": 1.8513333333333335
+     "dur": 1.8805
     },
     {
      "credit": {
@@ -1250,7 +1294,7 @@
      },
      "type": "video",
      "t": 20.2,
-     "dur": 1.8513333333333335
+     "dur": 1.8805
     },
     {
      "credit": {
@@ -1259,8 +1303,18 @@
       "url": "https://www.instagram.com/p/Df2tmGSsby_/"
      },
      "type": "video",
-     "t": 26.651333333333334,
-     "dur": 1.8513333333333335
+     "t": 26.6805,
+     "dur": 1.8805
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@_mahamshakoor",
+      "url": "https://www.instagram.com/p/DPL4BCMjKT2/"
+     },
+     "type": "video",
+     "t": 20.969499999999996,
+     "dur": 1.8805
     }
    ],
    "boxes": [
@@ -1296,8 +1350,8 @@
   },
   {
    "n": 8,
-   "vo": "آج یہی محل بہاولپور کی پہچان ہے، اور ہر شام یہاں لائٹ اینڈ ساؤنڈ شو ہوتا ہے۔",
-   "on_screen": "ہر شام لائٹ شو",
+   "vo": "آج ہر شام… یہی محل روشنیوں میں جاگ اٹھتا ہے۔",
+   "on_screen": "ہر شام روشن",
    "visual": "Noor Mahal evening light and sound show, colourful lights projected on the palace",
    "search_queries": [
     "Noor Mahal light and sound show"
@@ -1306,92 +1360,57 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_08.mp3",
-   "audio_dur": 6.072,
+   "audio_dur": 5.04,
    "words": [
     {
      "text": "آج",
-     "start": 0.232291,
-     "end": 0.245332
-    },
-    {
-     "text": "یہی",
-     "start": 0.388541,
-     "end": 0.648957
-    },
-    {
-     "text": "محل",
-     "start": 0.675,
-     "end": 0.948458
-    },
-    {
-     "text": "بہاولپور",
-     "start": 1.000541,
-     "end": 1.586499
-    },
-    {
-     "text": "کی",
-     "start": 1.651583,
-     "end": 1.742749
-    },
-    {
-     "text": "پہچان",
-     "start": 1.794791,
-     "end": 2.224499
-    },
-    {
-     "text": "ہے",
-     "start": 2.263541,
-     "end": 2.536999
-    },
-    {
-     "text": "اور",
-     "start": 2.70625,
-     "end": 2.810416
+     "start": 0.257833,
+     "end": 0.309916
     },
     {
      "text": "ہر",
-     "start": 2.836458,
-     "end": 3.005749
+     "start": 0.492208,
+     "end": 0.674499
     },
     {
      "text": "شام",
-     "start": 3.01875,
-     "end": 3.344291
+     "start": 0.6875,
+     "end": 1.117208
     },
     {
-     "text": "یہاں",
-     "start": 3.344291,
-     "end": 3.617749
+     "text": "یہی",
+     "start": 2.173958,
+     "end": 2.265124
     },
     {
-     "text": "لائٹ",
-     "start": 3.64375,
-     "end": 3.917208
+     "text": "محل",
+     "start": 2.434375,
+     "end": 2.733875
     },
     {
-     "text": "اینڈ",
-     "start": 3.930208,
-     "end": 4.099499
+     "text": "روشنیوں",
+     "start": 2.733875,
+     "end": 3.137541
     },
     {
-     "text": "ساؤنڈ",
-     "start": 4.164583,
-     "end": 4.464083
+     "text": "میں",
+     "start": 3.163541,
+     "end": 3.293749
     },
     {
-     "text": "شو",
-     "start": 4.464083,
-     "end": 4.646374
+     "text": "جاگ",
+     "start": 3.345833,
+     "end": 3.593249
     },
     {
-     "text": "ہوتا",
-     "start": 4.646375,
-     "end": 5.010958
+     "text": "اٹھتا",
+     "start": 3.619291,
+     "end": 3.983874
     },
     {
      "text": "ہے",
-     "start": 5.010958,
-     "end": 5.141166
+     "start": 3.983875,
+     "end": 4.114083
     }
    ],
    "shots": [
@@ -1450,7 +1469,7 @@
      }
     }
    ],
-   "dur": 6.322,
+   "dur": 5.29,
    "used": [
     {
      "credit": {
@@ -1460,7 +1479,7 @@
      },
      "type": "video",
      "t": 4.78,
-     "dur": 2.1073333333333335
+     "dur": 1.7633333333333334
     },
     {
      "credit": {
@@ -1470,7 +1489,7 @@
      },
      "type": "video",
      "t": 34.51,
-     "dur": 2.1073333333333335
+     "dur": 1.7633333333333334
     },
     {
      "credit": {
@@ -1480,7 +1499,7 @@
      },
      "type": "video",
      "t": 19.64,
-     "dur": 2.1073333333333335
+     "dur": 1.7633333333333334
     }
    ],
    "boxes": [
@@ -1496,9 +1515,9 @@
     [
      "headline",
      [
-      230,
+      263,
       433,
-      799.53125,
+      766.125,
       617
      ]
     ],
@@ -1514,9 +1533,9 @@
     [
      "subtitle",
      [
-      254,
+      290,
       1421,
-      775,
+      739,
       1549
      ]
     ]
@@ -1525,8 +1544,8 @@
   },
   {
    "n": 9,
-   "vo": "آپ نور محل گئے ہیں؟ کمنٹ میں بتائیں۔",
-   "on_screen": "آپ گئے ہیں؟",
+   "vo": "جو محل ایک انسان کے لیے بنا تھا… وہ پورے بہاولپور کا ہو گیا۔",
+   "on_screen": "",
    "visual": "Noor Mahal exterior wide shot at sunset or golden hour",
    "search_queries": [
     "Noor Mahal Bahawalpur sunset"
@@ -1535,47 +1554,77 @@
     "noormahal"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/voice/vo_09.mp3",
-   "audio_dur": 4.152,
+   "audio_dur": 5.808,
    "words": [
     {
-     "text": "آپ",
-     "start": 0.257833,
-     "end": 0.401041
-    },
-    {
-     "text": "نور",
-     "start": 0.401041,
-     "end": 0.609374
+     "text": "جو",
+     "start": 0.244791,
+     "end": 0.374999
     },
     {
      "text": "محل",
-     "start": 0.661458,
-     "end": 0.921874
+     "start": 0.375,
+     "end": 0.6875
     },
     {
-     "text": "گئے",
-     "start": 0.947916,
-     "end": 1.117207
+     "text": "ایک",
+     "start": 0.6875,
+     "end": 0.895833
     },
     {
-     "text": "ہیں",
-     "start": 1.130208,
-     "end": 1.377624
+     "text": "انسان",
+     "start": 0.895833,
+     "end": 1.351583
     },
     {
-     "text": "کمنٹ",
-     "start": 2.382833,
-     "end": 2.552124
+     "text": "کے",
+     "start": 1.390625,
+     "end": 1.481791
     },
     {
-     "text": "میں",
-     "start": 2.708333,
-     "end": 2.838541
+     "text": "لیے",
+     "start": 1.494791,
+     "end": 1.651041
     },
     {
-     "text": "بتائیں",
-     "start": 2.877625,
-     "end": 3.242208
+     "text": "بنا",
+     "start": 1.703125,
+     "end": 1.9245
+    },
+    {
+     "text": "تھا",
+     "start": 1.976583,
+     "end": 2.145874
+    },
+    {
+     "text": "وہ",
+     "start": 3.190125,
+     "end": 3.346375
+    },
+    {
+     "text": "پورے",
+     "start": 3.346375,
+     "end": 3.58075
+    },
+    {
+     "text": "بہاولپور",
+     "start": 3.632833,
+     "end": 4.231791
+    },
+    {
+     "text": "کا",
+     "start": 4.296875,
+     "end": 4.414083
+    },
+    {
+     "text": "ہو",
+     "start": 4.414083,
+     "end": 4.544291
+    },
+    {
+     "text": "گیا",
+     "start": 4.596375,
+     "end": 4.869833
     }
    ],
    "shots": [
@@ -1613,7 +1662,7 @@
      }
     }
    ],
-   "dur": 4.402,
+   "dur": 6.058,
    "used": [
     {
      "credit": {
@@ -1623,7 +1672,7 @@
      },
      "type": "video",
      "t": 4.2,
-     "dur": 2.201
+     "dur": 2.0193333333333334
     },
     {
      "credit": {
@@ -1633,7 +1682,17 @@
      },
      "type": "video",
      "t": 28.2,
-     "dur": 2.201
+     "dur": 2.0193333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chsaadmasood_official",
+      "url": "https://www.instagram.com/p/Dg-PdqNMQd8/"
+     },
+     "type": "video",
+     "t": 5.810666666666667,
+     "dur": 2.0193333333333334
     }
    ],
    "boxes": [
@@ -1644,15 +1703,6 @@
       140,
       450,
       237
-     ]
-    ],
-    [
-     "headline",
-     [
-      258,
-      433,
-      771.578125,
-      617
      ]
     ],
     [
@@ -1667,9 +1717,9 @@
     [
      "subtitle",
      [
-      280,
+      249,
       1421,
-      749,
+      780,
       1549
      ]
     ]
@@ -1677,13 +1727,14 @@
    "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-17_noor-mahal/render/scene_09.mp4"
   }
  ],
- "caption": "یہ محل ایک بیگم کے لیے بنا… مگر وہ یہاں صرف ایک رات رہیں 🏛️\nNoor Mahal, Bahawalpur — 1872 mein buniyad, 32 kamray, 5 gumbad, aur ek ajeeb kahani.\nAap Noor Mahal gaye hain? Comment mein batayein 👇\n\n#RiyasatBahawalpur #Bahawalpur #NoorMahal #بہاولپور #نور_محل #Tareekh #Pakistan #History",
+ "caption": "ایک محل… جس میں بیگم نے صرف ایک رات گزاری 🏛️\nNoor Mahal, Bahawalpur — 1872 ki ek adhoori kahani.\n\n#RiyasatBahawalpur #Bahawalpur #NoorMahal #بہاولپور #نور_محل #Tareekh #Pakistan #History",
  "sources": [
   "Wikipedia — Noor Mahal: foundation 1872, designed by state engineer Heennan, cost about Rs 1.2 million",
   "Arab News (2025): 32 rooms, one-night legend (graveyard seen from balcony, considered a bad omen), evening light and sound show",
   "Express Tribune: Italian style, five domes",
   "Zameen.com blog: completed 1875"
  ],
+ "format": "story_loop",
  "pending_downloads": [],
  "music": "music.wav"
 }

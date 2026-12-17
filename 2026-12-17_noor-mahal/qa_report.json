@@ -1,7 +1,7 @@
 {
  "technical": {
-  "duration": 54.126,
-  "mean_volume_db": -16.8,
+  "duration": 61.312,
+  "mean_volume_db": -16.5,
   "issues": []
  },
  "fixed": [],
@@ -12,63 +12,63 @@
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Noor Mahal exterior at night, lit up. Brand colors and logo present."
+   "notes": "Noor Mahal exterior at night, properly lit, correct headline matching scene."
   },
   "2": {
    "n": 2,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Wide front daytime view with lawn and fountain."
+   "notes": "Daytime wide front view of Noor Mahal with lawn and fountain."
   },
   "3": {
    "n": 3,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Facade and entrance columns visible."
+   "notes": "Facade and entrance porch columns visible; headline '1872' present."
   },
   "4": {
    "n": 4,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Close-up of architecture details."
+   "notes": "Close-up of domes, arches, and architecture details with correct headline."
   },
   "5": {
    "n": 5,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Interior grand hall view."
+   "notes": "Interior grand hall elements with chandeliers and columns visible."
   },
   "6": {
    "n": 6,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Indoor corridor/hallway view."
+   "notes": "Interior corridor view, matches description."
   },
   "7": {
    "n": 7,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Night exterior shot."
+   "notes": "Quiet hall view, moody, no people."
   },
   "8": {
    "n": 8,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Evening projection light show on palace."
+   "notes": "Light and sound show projection visible on the palace exterior at night."
   },
   "9": {
    "n": 9,
    "footage_match": true,
    "text_ok": true,
-   "clean": "true",
-   "notes": "Exterior wide shot at night."
+   "clean": true,
+   "notes": "Exterior night/evening shot showing architectural illumination."
   }
  }
 }
