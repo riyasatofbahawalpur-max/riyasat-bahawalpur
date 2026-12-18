@@ -37,6 +37,25 @@ def portrait(path):
     return im
 
 
+def pick(tags, n):
+    """Best photo of each room first (front of the house, living, kitchen, bedrooms, baths, outside),
+    then second-best of each, until there are n. Shown in walkthrough order."""
+    kept = [p for p in tags["photos"] if p["keep"]] or tags["photos"]
+    by_room = {}
+    for p in sorted(kept, key=lambda p: -p["score"]):
+        by_room.setdefault(p["room"], []).append(p)
+    rank = {r: j for j, r in enumerate(T.ORDER)}
+    rooms = sorted(by_room, key=lambda r: rank.get(r, 99))
+    chosen, depth = [], 0
+    while len(chosen) < n and depth < 8:
+        for r in rooms:
+            if depth < len(by_room[r]) and len(chosen) < n:
+                chosen.append(by_room[r][depth])
+        depth += 1
+    chosen.sort(key=lambda p: (rank.get(p["room"], 99), -p["score"]))
+    return [p["i"] - 1 for p in chosen]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--address", default="")
@@ -66,10 +85,7 @@ def main():
         facts["street"], facts["city_line"] = parts[0], ", ".join(parts[1:])
 
     tags = T.tag(files)
-    order = T.sequence(tags, a.max)
-    ext = [p["i"] - 1 for p in tags["photos"] if p["room"] == "exterior" and p["i"] - 1 in order]
-    if ext:                                     # Muse set starts at the front of the house
-        order.remove(ext[0]); order.insert(0, ext[0])
+    order = pick(tags, a.max)
     ph = {p["i"] - 1: p for p in tags["photos"]}
 
     name = slug(facts.get("street") or a.address)
