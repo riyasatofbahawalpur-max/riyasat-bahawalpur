@@ -1,0 +1,76 @@
+{
+ "technical": {
+  "duration": 54.807,
+  "mean_volume_db": -17.1,
+  "issues": []
+ },
+ "fixed": [
+  "scene 4: footage swapped (Scene describes Sohan halwa being cooked and stirred in a large pan, but footage shows shop counter with large tins/containers.)"
+ ],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Farid Gate façade in evening light with matching headline."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shahi Bazaar street view at night matching scene description."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Sohan halwa display in a sweet shop with clear text."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Sohan halwa being stirred in a pan with nuts visible."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Puri and food items displayed at a stall."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Barfi being handled and cut inside a sweet shop."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Architectural view of Farid Gate and old walls."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Farid Gate street-level view with traffic passing."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Farid Gate lit up at night with cinematic wide composition."
+  }
+ }
+}
