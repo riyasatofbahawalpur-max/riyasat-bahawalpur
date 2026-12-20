@@ -1,0 +1,1832 @@
+{
+ "episode": "Tareekh — Darbar Mahal",
+ "topic": "Darbar Mahal",
+ "theme": "tareekh",
+ "format": "three_secrets",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "بہاولپور کا ایک محل… جس کی تصویر سب نے دیکھی ہے، مگر اندر بہت کم لوگ گئے ہیں۔",
+   "on_screen": "ایک بند محل",
+   "visual": "Darbar Mahal Bahawalpur wide exterior, red brick with white domes",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur",
+    "Darbar Mahal Bahawalpur drone"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_01.mp3",
+   "audio_dur": 7.335375,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.813
+    },
+    {
+     "text": "کا",
+     "start": 0.813,
+     "end": 1.016
+    },
+    {
+     "text": "ایک",
+     "start": 1.016,
+     "end": 1.542
+    },
+    {
+     "text": "محل…",
+     "start": 1.542,
+     "end": 1.948
+    },
+    {
+     "text": "جس",
+     "start": 1.948,
+     "end": 2.152
+    },
+    {
+     "text": "کی",
+     "start": 2.152,
+     "end": 2.938
+    },
+    {
+     "text": "تصویر",
+     "start": 2.938,
+     "end": 3.446
+    },
+    {
+     "text": "سب",
+     "start": 3.446,
+     "end": 3.649
+    },
+    {
+     "text": "نے",
+     "start": 3.649,
+     "end": 3.853
+    },
+    {
+     "text": "دیکھی",
+     "start": 3.853,
+     "end": 4.361
+    },
+    {
+     "text": "ہے،",
+     "start": 4.361,
+     "end": 5.099
+    },
+    {
+     "text": "مگر",
+     "start": 5.099,
+     "end": 5.404
+    },
+    {
+     "text": "اندر",
+     "start": 5.404,
+     "end": 5.811
+    },
+    {
+     "text": "بہت",
+     "start": 5.811,
+     "end": 6.116
+    },
+    {
+     "text": "کم",
+     "start": 6.116,
+     "end": 6.319
+    },
+    {
+     "text": "لوگ",
+     "start": 6.319,
+     "end": 6.624
+    },
+    {
+     "text": "گئے",
+     "start": 6.624,
+     "end": 6.929
+    },
+    {
+     "text": "ہیں۔",
+     "start": 6.929,
+     "end": 7.335
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/A_sunset.mp4",
+     "t": 0.05,
+     "src_dur": 2.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/F_wide_palm.mp4",
+     "t": 0.05,
+     "src_dur": 3.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DS2iKghjKj0/"
+     }
+    }
+   ],
+   "dur": 7.585,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 1.89625
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DS2iKghjKj0/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 1.89625
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     },
+     "type": "video",
+     "t": 0.57375,
+     "dur": 1.89625
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DS2iKghjKj0/"
+     },
+     "type": "video",
+     "t": 1.1237499999999998,
+     "dur": 1.89625
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      286,
+      433,
+      742.46875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      267,
+      1421,
+      762,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "یہ ہے دربار محل… جسے ۱۹۰۵ میں نواب بہاول خان پنجم نے بنوایا۔",
+   "on_screen": "۱۹۰۵ کا محل",
+   "visual": "Darbar Mahal facade, front entrance and jharokha balconies",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur history",
+    "Darbar Mahal Bahawalpur palace"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_02.mp3",
+   "audio_dur": 6.417,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.244
+    },
+    {
+     "text": "ہے",
+     "start": 0.244,
+     "end": 0.489
+    },
+    {
+     "text": "دربار",
+     "start": 0.489,
+     "end": 1.1
+    },
+    {
+     "text": "محل…",
+     "start": 1.1,
+     "end": 1.589
+    },
+    {
+     "text": "جسے",
+     "start": 1.589,
+     "end": 2.249
+    },
+    {
+     "text": "۱۹۰۵",
+     "start": 2.249,
+     "end": 2.738
+    },
+    {
+     "text": "میں",
+     "start": 2.738,
+     "end": 3.105
+    },
+    {
+     "text": "نواب",
+     "start": 3.105,
+     "end": 3.593
+    },
+    {
+     "text": "بہاول",
+     "start": 3.593,
+     "end": 4.461
+    },
+    {
+     "text": "خان",
+     "start": 4.461,
+     "end": 4.828
+    },
+    {
+     "text": "پنجم",
+     "start": 4.828,
+     "end": 5.317
+    },
+    {
+     "text": "نے",
+     "start": 5.317,
+     "end": 5.561
+    },
+    {
+     "text": "بنوایا۔",
+     "start": 5.561,
+     "end": 6.417
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_facade.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/F_facade_lawn.mp4",
+     "t": 0.05,
+     "src_dur": 2.96,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DS2iKghjKj0/"
+     }
+    }
+   ],
+   "dur": 6.667,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.2223333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DS2iKghjKj0/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.2223333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.8776666666666666,
+     "dur": 2.2223333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      273,
+      433,
+      755.203125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      306,
+      1421,
+      723,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "یہاں ریاست کا دربار لگتا تھا… اور سرکاری دفتر چلتے تھے۔",
+   "on_screen": "ریاست کا دربار",
+   "visual": "Darbar Mahal grand hall or arches, royal interior",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur inside",
+    "Darbar Mahal interior Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_03.mp3",
+   "audio_dur": 3.844625,
+   "words": [
+    {
+     "text": "یہاں",
+     "start": 0.0,
+     "end": 0.342
+    },
+    {
+     "text": "ریاست",
+     "start": 0.342,
+     "end": 0.769
+    },
+    {
+     "text": "کا",
+     "start": 0.769,
+     "end": 0.94
+    },
+    {
+     "text": "دربار",
+     "start": 0.94,
+     "end": 1.367
+    },
+    {
+     "text": "لگتا",
+     "start": 1.367,
+     "end": 1.709
+    },
+    {
+     "text": "تھا…",
+     "start": 1.709,
+     "end": 2.05
+    },
+    {
+     "text": "اور",
+     "start": 2.05,
+     "end": 2.307
+    },
+    {
+     "text": "سرکاری",
+     "start": 2.307,
+     "end": 2.819
+    },
+    {
+     "text": "دفتر",
+     "start": 2.819,
+     "end": 3.161
+    },
+    {
+     "text": "چلتے",
+     "start": 3.161,
+     "end": 3.503
+    },
+    {
+     "text": "تھے۔",
+     "start": 3.503,
+     "end": 3.845
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_hall.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_ceiling.mp4",
+     "t": 0.05,
+     "src_dur": 2.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_colonnade.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    }
+   ],
+   "dur": 4.095,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.0475
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.0475
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      232,
+      433,
+      797.59375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      233,
+      1421,
+      796,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "پہلا راز… اس کا پہلا نام دربار محل نہیں تھا… مبارک محل تھا۔",
+   "on_screen": "راز ۱: مبارک محل",
+   "visual": "Close view of Darbar Mahal white roofline and domes",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur domes",
+    "Bahawalgarh palace Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_04.mp3",
+   "audio_dur": 5.793792,
+   "words": [
+    {
+     "text": "پہلا",
+     "start": 0.0,
+     "end": 0.448
+    },
+    {
+     "text": "راز…",
+     "start": 0.448,
+     "end": 0.897
+    },
+    {
+     "text": "اس",
+     "start": 1.28,
+     "end": 1.489
+    },
+    {
+     "text": "کا",
+     "start": 1.489,
+     "end": 1.698
+    },
+    {
+     "text": "پہلا",
+     "start": 1.698,
+     "end": 2.117
+    },
+    {
+     "text": "نام",
+     "start": 2.117,
+     "end": 2.431
+    },
+    {
+     "text": "دربار",
+     "start": 2.431,
+     "end": 2.954
+    },
+    {
+     "text": "محل",
+     "start": 2.954,
+     "end": 3.268
+    },
+    {
+     "text": "نہیں",
+     "start": 3.268,
+     "end": 3.687
+    },
+    {
+     "text": "تھا…",
+     "start": 3.687,
+     "end": 4.105
+    },
+    {
+     "text": "مبارک",
+     "start": 4.574,
+     "end": 5.082
+    },
+    {
+     "text": "محل",
+     "start": 5.082,
+     "end": 5.387
+    },
+    {
+     "text": "تھا۔",
+     "start": 5.387,
+     "end": 5.794
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/G_turret.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/E_wide.mp4",
+     "t": 0.05,
+     "src_dur": 3.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     }
+    }
+   ],
+   "dur": 6.044,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.0146666666666664
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.0146666666666664
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 1.0853333333333335,
+     "dur": 2.0146666666666664
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      175,
+      433,
+      853.828125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      603,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      390,
+      1421,
+      639,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "دوسرا راز… سرخ اینٹوں کی ان دیواروں میں اسّی سے زیادہ کھڑکیاں ہیں۔",
+   "on_screen": "راز ۲: ۸۰ سے زیادہ کھڑکیاں",
+   "visual": "Darbar Mahal red brick walls with rows of windows",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur windows",
+    "Darbar Mahal Bahawalpur cinematic"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_05.mp3",
+   "audio_dur": 5.925542,
+   "words": [
+    {
+     "text": "دوسرا",
+     "start": 0.0,
+     "end": 0.495
+    },
+    {
+     "text": "راز…",
+     "start": 0.495,
+     "end": 0.891
+    },
+    {
+     "text": "سرخ",
+     "start": 0.891,
+     "end": 1.498
+    },
+    {
+     "text": "اینٹوں",
+     "start": 1.498,
+     "end": 2.092
+    },
+    {
+     "text": "کی",
+     "start": 2.092,
+     "end": 2.29
+    },
+    {
+     "text": "ان",
+     "start": 2.29,
+     "end": 2.488
+    },
+    {
+     "text": "دیواروں",
+     "start": 2.488,
+     "end": 3.181
+    },
+    {
+     "text": "میں",
+     "start": 3.181,
+     "end": 3.479
+    },
+    {
+     "text": "اسّی",
+     "start": 3.479,
+     "end": 4.143
+    },
+    {
+     "text": "سے",
+     "start": 4.143,
+     "end": 4.341
+    },
+    {
+     "text": "زیادہ",
+     "start": 4.341,
+     "end": 4.836
+    },
+    {
+     "text": "کھڑکیاں",
+     "start": 4.836,
+     "end": 5.529
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.529,
+     "end": 5.926
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/E_facade.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/E_courtyard.mp4",
+     "t": 0.05,
+     "src_dur": 2.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/G_turret_close.mp4",
+     "t": 0.05,
+     "src_dur": 2.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     }
+    }
+   ],
+   "dur": 6.176,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.058666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.058666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.058666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      102,
+      444,
+      927.46875,
+      606
+     ]
+    ],
+    [
+     "credit",
+     [
+      730,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      368,
+      1421,
+      661,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "اور چاروں کونوں پر آٹھ پہلو برج… جن کے گنبد سکھ طرز کے ہیں۔",
+   "on_screen": "سکھ طرز کے گنبد",
+   "visual": "Corner octagonal turrets with domes of Darbar Mahal",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur turrets",
+    "Darbar Mahal Bahawalpur vlog"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_06.mp3",
+   "audio_dur": 5.132208,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.314
+    },
+    {
+     "text": "چاروں",
+     "start": 0.314,
+     "end": 0.836
+    },
+    {
+     "text": "کونوں",
+     "start": 0.836,
+     "end": 1.359
+    },
+    {
+     "text": "پر",
+     "start": 1.359,
+     "end": 1.568
+    },
+    {
+     "text": "آٹھ",
+     "start": 1.568,
+     "end": 1.882
+    },
+    {
+     "text": "پہلو",
+     "start": 1.882,
+     "end": 2.3
+    },
+    {
+     "text": "برج…",
+     "start": 2.3,
+     "end": 2.719
+    },
+    {
+     "text": "جن",
+     "start": 2.97,
+     "end": 3.186
+    },
+    {
+     "text": "کے",
+     "start": 3.186,
+     "end": 3.402
+    },
+    {
+     "text": "گنبد",
+     "start": 3.402,
+     "end": 3.835
+    },
+    {
+     "text": "سکھ",
+     "start": 3.835,
+     "end": 4.159
+    },
+    {
+     "text": "طرز",
+     "start": 4.159,
+     "end": 4.483
+    },
+    {
+     "text": "کے",
+     "start": 4.483,
+     "end": 4.7
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.7,
+     "end": 5.132
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/A_turret.mp4",
+     "t": 0.05,
+     "src_dur": 2.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/E_turret.mp4",
+     "t": 0.05,
+     "src_dur": 2.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     }
+    }
+   ],
+   "dur": 5.382,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 1.7939999999999998
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@tarikhi10",
+      "url": "https://www.instagram.com/p/DhIOBxboECH/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 1.7939999999999998
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     },
+     "type": "video",
+     "t": 0.706,
+     "dur": 1.7939999999999998
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      194,
+      433,
+      835.1875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      253,
+      1421,
+      776,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "پچھتر ایکڑ کے باغ کے بیچ… یہ محل آج بھی ویسا ہی کھڑا ہے۔",
+   "on_screen": "۷۵ ایکڑ کا باغ",
+   "visual": "Darbar Mahal fountain and wide green lawns",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur garden",
+    "Darbar Mahal Bahawalpur lawn"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_07.mp3",
+   "audio_dur": 4.913125,
+   "words": [
+    {
+     "text": "پچھتر",
+     "start": 0.0,
+     "end": 0.571
+    },
+    {
+     "text": "ایکڑ",
+     "start": 0.571,
+     "end": 1.028
+    },
+    {
+     "text": "کے",
+     "start": 1.028,
+     "end": 1.257
+    },
+    {
+     "text": "باغ",
+     "start": 1.257,
+     "end": 1.6
+    },
+    {
+     "text": "کے",
+     "start": 1.6,
+     "end": 1.828
+    },
+    {
+     "text": "بیچ…",
+     "start": 1.828,
+     "end": 2.285
+    },
+    {
+     "text": "یہ",
+     "start": 2.285,
+     "end": 2.514
+    },
+    {
+     "text": "محل",
+     "start": 2.514,
+     "end": 2.856
+    },
+    {
+     "text": "آج",
+     "start": 2.856,
+     "end": 3.085
+    },
+    {
+     "text": "بھی",
+     "start": 3.085,
+     "end": 3.428
+    },
+    {
+     "text": "ویسا",
+     "start": 3.428,
+     "end": 3.885
+    },
+    {
+     "text": "ہی",
+     "start": 3.885,
+     "end": 4.113
+    },
+    {
+     "text": "کھڑا",
+     "start": 4.113,
+     "end": 4.57
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.57,
+     "end": 4.913
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_fountain.mp4",
+     "t": 0.05,
+     "src_dur": 2.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/A_wide_day.mp4",
+     "t": 0.05,
+     "src_dur": 2.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     }
+    }
+   ],
+   "dur": 5.163,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.5815
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur__diaries",
+      "url": "https://www.instagram.com/p/Df1etKIs8mj/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.5815
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      264,
+      433,
+      765.15625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      266,
+      1421,
+      763,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "تیسرا راز… ۱۹۶۶ سے یہ پورا محل فوج کے پاس ہے… اور برسوں تک عام لوگوں کے لیے بند رہا۔",
+   "on_screen": "راز ۳: فوج کے پاس",
+   "visual": "Darbar Mahal gateway and arches looking out to the lawns",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur cantt",
+    "Darbar Mahal Bahawalpur night"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_08.mp3",
+   "audio_dur": 7.489958,
+   "words": [
+    {
+     "text": "تیسرا",
+     "start": 0.0,
+     "end": 0.515
+    },
+    {
+     "text": "راز…",
+     "start": 0.515,
+     "end": 0.926
+    },
+    {
+     "text": "۱۹۶۶",
+     "start": 1.241,
+     "end": 1.739
+    },
+    {
+     "text": "سے",
+     "start": 1.739,
+     "end": 1.988
+    },
+    {
+     "text": "یہ",
+     "start": 1.988,
+     "end": 2.237
+    },
+    {
+     "text": "پورا",
+     "start": 2.237,
+     "end": 2.735
+    },
+    {
+     "text": "محل",
+     "start": 2.735,
+     "end": 3.108
+    },
+    {
+     "text": "فوج",
+     "start": 3.108,
+     "end": 3.482
+    },
+    {
+     "text": "کے",
+     "start": 3.482,
+     "end": 3.73
+    },
+    {
+     "text": "پاس",
+     "start": 3.73,
+     "end": 4.104
+    },
+    {
+     "text": "ہے…",
+     "start": 4.104,
+     "end": 4.477
+    },
+    {
+     "text": "اور",
+     "start": 4.75,
+     "end": 5.024
+    },
+    {
+     "text": "برسوں",
+     "start": 5.024,
+     "end": 5.48
+    },
+    {
+     "text": "تک",
+     "start": 5.48,
+     "end": 5.663
+    },
+    {
+     "text": "عام",
+     "start": 5.663,
+     "end": 5.937
+    },
+    {
+     "text": "لوگوں",
+     "start": 5.937,
+     "end": 6.394
+    },
+    {
+     "text": "کے",
+     "start": 6.394,
+     "end": 6.576
+    },
+    {
+     "text": "لیے",
+     "start": 6.576,
+     "end": 6.851
+    },
+    {
+     "text": "بند",
+     "start": 6.851,
+     "end": 7.125
+    },
+    {
+     "text": "رہا۔",
+     "start": 7.125,
+     "end": 7.49
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/G_gate.mp4",
+     "t": 0.05,
+     "src_dur": 2.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_arch_view.mp4",
+     "t": 0.05,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    }
+   ],
+   "dur": 7.74,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 1.935
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 1.935
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 0.49499999999999994,
+     "dur": 1.935
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.7649999999999999,
+     "dur": 1.935
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      155,
+      433,
+      873.90625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      603,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      380,
+      1421,
+      649,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "یہ ہے بہاولپور کا وہ محل… جس کی تصویر سب نے دیکھی، مگر اندر کم ہی لوگ گئے۔",
+   "on_screen": "دربار محل",
+   "visual": "Darbar Mahal cinematic wide at sunset or night",
+   "search_queries": [
+    "Darbar Mahal Bahawalpur lights",
+    "Darbar Mahal Bahawalpur 4k"
+   ],
+   "instagram_hashtags": [
+    "darbarmahal",
+    "bahawalpur",
+    "bahawalpurheritage"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/voice/vo_09.mp3",
+   "audio_dur": 6.613583,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.198
+    },
+    {
+     "text": "ہے",
+     "start": 0.198,
+     "end": 0.395
+    },
+    {
+     "text": "بہاولپور",
+     "start": 0.395,
+     "end": 1.186
+    },
+    {
+     "text": "کا",
+     "start": 1.186,
+     "end": 1.383
+    },
+    {
+     "text": "وہ",
+     "start": 1.383,
+     "end": 1.581
+    },
+    {
+     "text": "محل…",
+     "start": 1.581,
+     "end": 1.976
+    },
+    {
+     "text": "جس",
+     "start": 1.976,
+     "end": 2.407
+    },
+    {
+     "text": "کی",
+     "start": 2.407,
+     "end": 2.604
+    },
+    {
+     "text": "تصویر",
+     "start": 2.604,
+     "end": 3.098
+    },
+    {
+     "text": "سب",
+     "start": 3.098,
+     "end": 3.296
+    },
+    {
+     "text": "نے",
+     "start": 3.296,
+     "end": 3.494
+    },
+    {
+     "text": "دیکھی،",
+     "start": 3.494,
+     "end": 4.086
+    },
+    {
+     "text": "مگر",
+     "start": 4.086,
+     "end": 4.889
+    },
+    {
+     "text": "اندر",
+     "start": 4.889,
+     "end": 5.284
+    },
+    {
+     "text": "کم",
+     "start": 5.284,
+     "end": 5.482
+    },
+    {
+     "text": "ہی",
+     "start": 5.482,
+     "end": 5.922
+    },
+    {
+     "text": "لوگ",
+     "start": 5.922,
+     "end": 6.218
+    },
+    {
+     "text": "گئے۔",
+     "start": 6.218,
+     "end": 6.614
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/G_wide_trees.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/darbar-mahal/H_sunset_tree.mp4",
+     "t": 0.05,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     }
+    }
+   ],
+   "dur": 6.864,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.288
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DIJfQ6ssFMo/"
+     },
+     "type": "video",
+     "t": 0.05,
+     "dur": 2.288
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@capture_by_rameez",
+      "url": "https://www.instagram.com/p/DTuuAjEiKNJ/"
+     },
+     "type": "video",
+     "t": 0.812,
+     "dur": 2.288
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      326,
+      433,
+      704.0,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      603,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      297,
+      1421,
+      732,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-23_darbar-mahal/render/scene_09.mp4"
+  }
+ ],
+ "caption": "بہاولپور کا وہ محل جس کی تصویر سب نے دیکھی… مگر اندر بہت کم لوگ گئے 🏰\nDarbar Mahal ke 3 raaz — pehla naam, 80 se zyada khirkiyan aur band darwaze.\n\n#RiyasatBahawalpur #Bahawalpur #DarbarMahal #BahawalpurHeritage #NawabsOfBahawalpur #بہاولپور #دربار_محل #Pakistan",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Darbar_Mahal",
+  "https://doam.gov.pk/public/sites/10367",
+  "https://tribune.com.pk/story/1389528/housing-heritage-bahawalpurs-darbar-mahal-stands-tall",
+  "https://www.app.com.pk/?p=1267252"
+ ],
+ "match_words": [
+  "darbar mahal",
+  "darbarmahal",
+  "durbar mahal",
+  "دربار محل",
+  "mubarak mahal",
+  "bahawalgarh"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}

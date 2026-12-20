@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 58.468,
+  "mean_volume_db": -17.2,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows Darbar Mahal wide exterior with red brick and white domes. Text is clear and correct."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows Darbar Mahal facade and entrance properly. Text is readable and well-formatted."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows royal interior with ornate ceiling and chandelier. Urdu text is correct and clean."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows exterior roofline and dome. Text is correctly positioned and readable."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows red brick walls and windows. Urdu text matches scene requirements."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows corner turrets and domes. Text is properly formatted and clean."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows wide lawn and palace exterior. Text is readable and matches the description."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows gateway structure and arches. Urdu text is clear and well-joined."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows exterior view framed by trees. Text is readable, overall clean and correct."
+  }
+ }
+}
