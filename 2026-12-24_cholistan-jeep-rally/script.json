@@ -1,0 +1,1723 @@
+{
+ "episode": "Pride — Cholistan Jeep Rally",
+ "topic": "Cholistan Jeep Rally",
+ "theme": "pride",
+ "format": "story_loop",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ہر سال سردیوں میں… ریت کا ایک سمندر شور سے جاگ اٹھتا ہے۔",
+   "on_screen": "ریت جاگتی ہے",
+   "visual": "Jeeps racing across Cholistan desert sand with dust clouds, wide shot",
+   "search_queries": [
+    "Cholistan Jeep Rally",
+    "Cholistan desert rally drone"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_01.mp3",
+   "audio_dur": 6.149917,
+   "words": [
+    {
+     "text": "ہر",
+     "start": 0.0,
+     "end": 0.299
+    },
+    {
+     "text": "سال",
+     "start": 0.299,
+     "end": 0.748
+    },
+    {
+     "text": "سردیوں",
+     "start": 0.748,
+     "end": 1.645
+    },
+    {
+     "text": "میں…",
+     "start": 1.645,
+     "end": 2.243
+    },
+    {
+     "text": "ریت",
+     "start": 2.728,
+     "end": 3.082
+    },
+    {
+     "text": "کا",
+     "start": 3.082,
+     "end": 3.318
+    },
+    {
+     "text": "ایک",
+     "start": 3.318,
+     "end": 3.672
+    },
+    {
+     "text": "سمندر",
+     "start": 3.672,
+     "end": 4.262
+    },
+    {
+     "text": "شور",
+     "start": 4.262,
+     "end": 4.616
+    },
+    {
+     "text": "سے",
+     "start": 4.616,
+     "end": 4.852
+    },
+    {
+     "text": "جاگ",
+     "start": 4.852,
+     "end": 5.206
+    },
+    {
+     "text": "اٹھتا",
+     "start": 5.206,
+     "end": 5.796
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.796,
+     "end": 6.15
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_aerial_flag_jeep.mp4",
+     "t": 0.0,
+     "src_dur": 1.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/L_aerial_dust_trail.mp4",
+     "t": 0.0,
+     "src_dur": 1.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     }
+    }
+   ],
+   "dur": 6.4,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1333333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1333333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1333333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      226,
+      433,
+      803.28125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      270,
+      1421,
+      759,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "یہ ہے چولستان جیپ ریلی… جو ۲۰۰۵ میں پہلی بار ہوئی۔",
+   "on_screen": "۲۰۰۵ سے",
+   "visual": "Rally jeep speeding past camera kicking up sand",
+   "search_queries": [
+    "Cholistan Jeep Rally 2026",
+    "Cholistan desert jeep rally highlights"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_02.mp3",
+   "audio_dur": 6.43675,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.342
+    },
+    {
+     "text": "ہے",
+     "start": 0.342,
+     "end": 0.684
+    },
+    {
+     "text": "چولستان",
+     "start": 0.684,
+     "end": 1.882
+    },
+    {
+     "text": "جیپ",
+     "start": 1.882,
+     "end": 2.396
+    },
+    {
+     "text": "ریلی…",
+     "start": 2.396,
+     "end": 3.251
+    },
+    {
+     "text": "جو",
+     "start": 3.509,
+     "end": 3.788
+    },
+    {
+     "text": "۲۰۰۵",
+     "start": 3.788,
+     "end": 4.346
+    },
+    {
+     "text": "میں",
+     "start": 4.346,
+     "end": 4.764
+    },
+    {
+     "text": "پہلی",
+     "start": 4.764,
+     "end": 5.322
+    },
+    {
+     "text": "بار",
+     "start": 5.322,
+     "end": 5.74
+    },
+    {
+     "text": "ہوئی۔",
+     "start": 5.74,
+     "end": 6.437
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_jeep_dust_low.mp4",
+     "t": 0.0,
+     "src_dur": 1.27,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/A_fpv_dust.mp4",
+     "t": 0.0,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fpv_with_ali",
+      "url": "https://www.instagram.com/p/C3qNBMns-f3/"
+     }
+    }
+   ],
+   "dur": 6.687,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.229
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fpv_with_ali",
+      "url": "https://www.instagram.com/p/C3qNBMns-f3/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.229
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.229
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      317,
+      433,
+      711.890625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      202,
+      1421,
+      827,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "اس کا آغاز ہوتا ہے… قلعہ ڈیراور کے قریب سے۔",
+   "on_screen": "قلعہ ڈیراور سے آغاز",
+   "visual": "Derawar Fort walls with rally jeeps or crowd near the fort",
+   "search_queries": [
+    "Cholistan rally Derawar Fort",
+    "Derawar Fort jeep rally"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_03.mp3",
+   "audio_dur": 3.716083,
+   "words": [
+    {
+     "text": "اس",
+     "start": 0.0,
+     "end": 0.219
+    },
+    {
+     "text": "کا",
+     "start": 0.219,
+     "end": 0.437
+    },
+    {
+     "text": "آغاز",
+     "start": 0.437,
+     "end": 0.874
+    },
+    {
+     "text": "ہوتا",
+     "start": 0.874,
+     "end": 1.312
+    },
+    {
+     "text": "ہے…",
+     "start": 1.312,
+     "end": 1.639
+    },
+    {
+     "text": "قلعہ",
+     "start": 1.639,
+     "end": 2.077
+    },
+    {
+     "text": "ڈیراور",
+     "start": 2.077,
+     "end": 2.732
+    },
+    {
+     "text": "کے",
+     "start": 2.732,
+     "end": 2.951
+    },
+    {
+     "text": "قریب",
+     "start": 2.951,
+     "end": 3.388
+    },
+    {
+     "text": "سے۔",
+     "start": 3.388,
+     "end": 3.716
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/L_jeep_derawar.mp4",
+     "t": 0.0,
+     "src_dur": 1.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/R_start_arch_aerial.mp4",
+     "t": 0.0,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@awaisontv",
+      "url": "https://www.instagram.com/p/DUvUiJ5DJ88/"
+     }
+    }
+   ],
+   "dur": 3.966,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.983
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@awaisontv",
+      "url": "https://www.instagram.com/p/DUvUiJ5DJ88/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.983
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      178,
+      433,
+      850.125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      270,
+      1421,
+      759,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "پورے پاکستان سے تقریباً سو ڈرائیور… اپنی جیپیں لے کر یہاں آتے ہیں۔",
+   "on_screen": "۱۰۰ ڈرائیور",
+   "visual": "Rally jeeps lined up, drivers and modified 4x4 vehicles",
+   "search_queries": [
+    "Cholistan Jeep Rally drivers",
+    "Cholistan rally jeeps"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_04.mp3",
+   "audio_dur": 5.873542,
+   "words": [
+    {
+     "text": "پورے",
+     "start": 0.432,
+     "end": 0.835
+    },
+    {
+     "text": "پاکستان",
+     "start": 0.835,
+     "end": 1.54
+    },
+    {
+     "text": "سے",
+     "start": 1.54,
+     "end": 1.742
+    },
+    {
+     "text": "تقریباً",
+     "start": 1.742,
+     "end": 2.447
+    },
+    {
+     "text": "سو",
+     "start": 2.447,
+     "end": 2.649
+    },
+    {
+     "text": "ڈرائیور…",
+     "start": 2.649,
+     "end": 3.455
+    },
+    {
+     "text": "اپنی",
+     "start": 3.455,
+     "end": 3.858
+    },
+    {
+     "text": "جیپیں",
+     "start": 3.858,
+     "end": 4.362
+    },
+    {
+     "text": "لے",
+     "start": 4.362,
+     "end": 4.563
+    },
+    {
+     "text": "کر",
+     "start": 4.563,
+     "end": 4.765
+    },
+    {
+     "text": "یہاں",
+     "start": 4.765,
+     "end": 5.168
+    },
+    {
+     "text": "آتے",
+     "start": 5.168,
+     "end": 5.47
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.47,
+     "end": 5.874
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/I_jeeps_lined.mp4",
+     "t": 0.0,
+     "src_dur": 1.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@teamasia_bwp",
+      "url": "https://www.instagram.com/p/DUogt90DJYs/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/I_convoy_aerial.mp4",
+     "t": 0.0,
+     "src_dur": 1.57,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@teamasia_bwp",
+      "url": "https://www.instagram.com/p/DUogt90DJYs/"
+     }
+    }
+   ],
+   "dur": 6.124,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@teamasia_bwp",
+      "url": "https://www.instagram.com/p/DUogt90DJYs/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.041333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@teamasia_bwp",
+      "url": "https://www.instagram.com/p/DUogt90DJYs/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.041333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@teamasia_bwp",
+      "url": "https://www.instagram.com/p/DUogt90DJYs/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.041333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      301,
+      433,
+      728.75,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      661,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      196,
+      1421,
+      833,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "اس سال کا راستہ تھا پانچ سو کلومیٹر… صحرا کے پرانے قلعوں کے پاس سے۔",
+   "on_screen": "۵۰۰ کلومیٹر",
+   "visual": "Jeep driving fast on desert track over dunes, onboard or aerial",
+   "search_queries": [
+    "Cholistan rally onboard",
+    "Cholistan rally track dunes"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_05.mp3",
+   "audio_dur": 6.349292,
+   "words": [
+    {
+     "text": "اس",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "text": "سال",
+     "start": 0.116,
+     "end": 0.29
+    },
+    {
+     "text": "کا",
+     "start": 0.29,
+     "end": 0.406
+    },
+    {
+     "text": "راستہ",
+     "start": 0.406,
+     "end": 0.696
+    },
+    {
+     "text": "تھا",
+     "start": 0.696,
+     "end": 0.87
+    },
+    {
+     "text": "پانچ",
+     "start": 0.87,
+     "end": 1.102
+    },
+    {
+     "text": "سو",
+     "start": 1.102,
+     "end": 1.218
+    },
+    {
+     "text": "کلومیٹر…",
+     "start": 1.218,
+     "end": 1.682
+    },
+    {
+     "text": "صحرا",
+     "start": 2.008,
+     "end": 2.732
+    },
+    {
+     "text": "کے",
+     "start": 2.732,
+     "end": 3.093
+    },
+    {
+     "text": "پرانے",
+     "start": 3.093,
+     "end": 3.998
+    },
+    {
+     "text": "قلعوں",
+     "start": 3.998,
+     "end": 4.902
+    },
+    {
+     "text": "کے",
+     "start": 4.902,
+     "end": 5.264
+    },
+    {
+     "text": "پاس",
+     "start": 5.264,
+     "end": 5.807
+    },
+    {
+     "text": "سے۔",
+     "start": 5.807,
+     "end": 6.349
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/L_aerial_track.mp4",
+     "t": 0.0,
+     "src_dur": 1.97,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_aerial_drift.mp4",
+     "t": 0.0,
+     "src_dur": 1.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/L_white_jeep_aerial.mp4",
+     "t": 0.0,
+     "src_dur": 1.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     }
+    }
+   ],
+   "dur": 6.599,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.199666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.199666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.199666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      321,
+      433,
+      707.515625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      272,
+      1421,
+      757,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "اور اس ریلی میں… خواتین ڈرائیورز کی اپنی کلاس بھی ہے۔",
+   "on_screen": "خواتین کی کلاس",
+   "visual": "Rally jeep in action in the desert, dust and speed",
+   "search_queries": [
+    "Cholistan rally women drivers",
+    "Cholistan rally women category"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_06.mp3",
+   "audio_dur": 4.529042,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.316
+    },
+    {
+     "text": "اس",
+     "start": 0.316,
+     "end": 0.527
+    },
+    {
+     "text": "ریلی",
+     "start": 0.527,
+     "end": 0.948
+    },
+    {
+     "text": "میں…",
+     "start": 0.948,
+     "end": 1.369
+    },
+    {
+     "text": "خواتین",
+     "start": 1.369,
+     "end": 2.001
+    },
+    {
+     "text": "ڈرائیورز",
+     "start": 2.001,
+     "end": 2.844
+    },
+    {
+     "text": "کی",
+     "start": 2.844,
+     "end": 3.054
+    },
+    {
+     "text": "اپنی",
+     "start": 3.054,
+     "end": 3.476
+    },
+    {
+     "text": "کلاس",
+     "start": 3.476,
+     "end": 3.897
+    },
+    {
+     "text": "بھی",
+     "start": 3.897,
+     "end": 4.213
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.213,
+     "end": 4.529
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_white_jeep_run.mp4",
+     "t": 0.0,
+     "src_dur": 2.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_aerial_turn_crowd.mp4",
+     "t": 0.0,
+     "src_dur": 1.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    }
+   ],
+   "dur": 4.779,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.3895
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.3895
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      236,
+      433,
+      793.015625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      294,
+      1421,
+      735,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "ہر سال تقریباً ایک لاکھ لوگ… یہ منظر دیکھنے صحرا میں آتے ہیں۔",
+   "on_screen": "۱ لاکھ تماشائی",
+   "visual": "Crowds of spectators watching the rally in the desert",
+   "search_queries": [
+    "Cholistan Jeep Rally crowd",
+    "Cholistan rally night camp"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_07.mp3",
+   "audio_dur": 6.025958,
+   "words": [
+    {
+     "text": "ہر",
+     "start": 0.0,
+     "end": 0.246
+    },
+    {
+     "text": "سال",
+     "start": 0.246,
+     "end": 0.615
+    },
+    {
+     "text": "تقریباً",
+     "start": 0.615,
+     "end": 1.476
+    },
+    {
+     "text": "ایک",
+     "start": 1.476,
+     "end": 1.845
+    },
+    {
+     "text": "لاکھ",
+     "start": 1.845,
+     "end": 2.337
+    },
+    {
+     "text": "لوگ…",
+     "start": 2.337,
+     "end": 2.829
+    },
+    {
+     "text": "یہ",
+     "start": 2.829,
+     "end": 3.074
+    },
+    {
+     "text": "منظر",
+     "start": 3.074,
+     "end": 3.566
+    },
+    {
+     "text": "دیکھنے",
+     "start": 3.566,
+     "end": 4.304
+    },
+    {
+     "text": "صحرا",
+     "start": 4.304,
+     "end": 4.796
+    },
+    {
+     "text": "میں",
+     "start": 4.796,
+     "end": 5.165
+    },
+    {
+     "text": "آتے",
+     "start": 5.165,
+     "end": 5.534
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.534,
+     "end": 6.026
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_crowd_aerial.mp4",
+     "t": 0.0,
+     "src_dur": 1.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/R_crowd_line_aerial.mp4",
+     "t": 0.0,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@awaisontv",
+      "url": "https://www.instagram.com/p/DUvUiJ5DJ88/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/A_fpv_crowd.mp4",
+     "t": 0.0,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fpv_with_ali",
+      "url": "https://www.instagram.com/p/C3qNBMns-f3/"
+     }
+    }
+   ],
+   "dur": 6.276,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.092
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@awaisontv",
+      "url": "https://www.instagram.com/p/DUvUiJ5DJ88/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.092
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fpv_with_ali",
+      "url": "https://www.instagram.com/p/C3qNBMns-f3/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.092
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      269,
+      433,
+      760.53125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      260,
+      1421,
+      769,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "اکیس ریلیاں ہو چکیں… اور ہر بار چولستان کی دھول پورے ملک میں پہنچتی ہے۔",
+   "on_screen": "۲۱ ریلیاں",
+   "visual": "Jeep jumping or drifting on sand with big dust trail",
+   "search_queries": [
+    "Cholistan rally jump",
+    "Cholistan desert rally 4k"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_08.mp3",
+   "audio_dur": 6.90525,
+   "words": [
+    {
+     "text": "اکیس",
+     "start": 0.0,
+     "end": 0.491
+    },
+    {
+     "text": "ریلیاں",
+     "start": 0.491,
+     "end": 1.227
+    },
+    {
+     "text": "ہو",
+     "start": 1.227,
+     "end": 1.473
+    },
+    {
+     "text": "چکیں…",
+     "start": 1.473,
+     "end": 2.086
+    },
+    {
+     "text": "اور",
+     "start": 2.319,
+     "end": 2.663
+    },
+    {
+     "text": "ہر",
+     "start": 2.663,
+     "end": 2.892
+    },
+    {
+     "text": "بار",
+     "start": 2.892,
+     "end": 3.236
+    },
+    {
+     "text": "چولستان",
+     "start": 3.236,
+     "end": 4.039
+    },
+    {
+     "text": "کی",
+     "start": 4.039,
+     "end": 4.268
+    },
+    {
+     "text": "دھول",
+     "start": 4.268,
+     "end": 4.727
+    },
+    {
+     "text": "پورے",
+     "start": 4.727,
+     "end": 5.185
+    },
+    {
+     "text": "ملک",
+     "start": 5.185,
+     "end": 5.529
+    },
+    {
+     "text": "میں",
+     "start": 5.529,
+     "end": 5.873
+    },
+    {
+     "text": "پہنچتی",
+     "start": 5.873,
+     "end": 6.561
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.561,
+     "end": 6.905
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/P_dust_curve.mp4",
+     "t": 0.0,
+     "src_dur": 1.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/R_jeep_start_run.mp4",
+     "t": 0.0,
+     "src_dur": 3.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@awaisontv",
+      "url": "https://www.instagram.com/p/DUvUiJ5DJ88/"
+     }
+    }
+   ],
+   "dur": 7.155,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.3850000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@awaisontv",
+      "url": "https://www.instagram.com/p/DUvUiJ5DJ88/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.3850000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DU0gCEIDF1Q/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.3850000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      304,
+      433,
+      724.21875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      248,
+      1421,
+      781,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "یہ ہے بہاولپور کی ریت… جو ہر سال سردیوں میں شور سے جاگ اٹھتی ہے۔",
+   "on_screen": "بہاولپور کی شان",
+   "visual": "Wide desert shot at sunset with jeeps and dust",
+   "search_queries": [
+    "Cholistan rally sunset",
+    "Cholistan desert sunset jeep"
+   ],
+   "instagram_hashtags": [
+    "cholistanjeeprally",
+    "cholistandesertrally",
+    "cholistanrally"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/voice/vo_09.mp3",
+   "audio_dur": 6.131333,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.245
+    },
+    {
+     "text": "ہے",
+     "start": 0.245,
+     "end": 0.491
+    },
+    {
+     "text": "بہاولپور",
+     "start": 0.491,
+     "end": 1.472
+    },
+    {
+     "text": "کی",
+     "start": 1.472,
+     "end": 1.717
+    },
+    {
+     "text": "ریت…",
+     "start": 1.717,
+     "end": 2.207
+    },
+    {
+     "text": "جو",
+     "start": 2.207,
+     "end": 2.453
+    },
+    {
+     "text": "ہر",
+     "start": 2.453,
+     "end": 2.698
+    },
+    {
+     "text": "سال",
+     "start": 2.698,
+     "end": 3.066
+    },
+    {
+     "text": "سردیوں",
+     "start": 3.066,
+     "end": 3.801
+    },
+    {
+     "text": "میں",
+     "start": 3.801,
+     "end": 4.169
+    },
+    {
+     "text": "شور",
+     "start": 4.169,
+     "end": 4.537
+    },
+    {
+     "text": "سے",
+     "start": 4.537,
+     "end": 4.782
+    },
+    {
+     "text": "جاگ",
+     "start": 4.782,
+     "end": 5.15
+    },
+    {
+     "text": "اٹھتی",
+     "start": 5.15,
+     "end": 5.763
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.763,
+     "end": 6.131
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/L_wide_arena.mp4",
+     "t": 0.0,
+     "src_dur": 2.2,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/cholistan-jeep-rally/L_finish_arch.mp4",
+     "t": 0.0,
+     "src_dur": 2.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     }
+    }
+   ],
+   "dur": 6.381,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1270000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1270000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@gobispaintsofficial",
+      "url": "https://www.instagram.com/p/DVBQm90DPWq/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1270000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      227,
+      433,
+      802.359375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      618,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      237,
+      1421,
+      792,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-24_cholistan-jeep-rally/render/scene_09.mp4"
+  }
+ ],
+ "caption": "ہر سال سردیوں میں بہاولپور کی ریت شور سے جاگ اٹھتی ہے… 🏁\nCholistan Jeep Rally — 2005 se, Derawar Fort ke qareeb se shuru hone wala Pakistan bhar ke drivers ka mela.\n\n#RiyasatBahawalpur #Bahawalpur #CholistanJeepRally #CholistanDesertRally #Cholistan #DerawarFort #بہاولپور #چولستان #Pakistan",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cholistan_Desert_Jeep_Rally",
+  "https://www.pakwheels.com/blog/cholistan-desert-rally-2026-dates-route-and-participants-announced/",
+  "https://www.dawn.com/news/1966977",
+  "https://propakistani.pk/2026/01/15/new-dates-announced-for-cholistan-desert-rally/"
+ ],
+ "match_words": [
+  "jeep rally",
+  "jeeprally",
+  "desert rally",
+  "desertrally",
+  "cholistan rally",
+  "جیپ ریلی",
+  "چولستان ریلی"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
