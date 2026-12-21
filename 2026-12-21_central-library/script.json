@@ -1,0 +1,1824 @@
+{
+ "episode": "Tareekh — Central Library (Sadiq Reading Library)",
+ "topic": "Central Library",
+ "theme": "tareekh",
+ "format": "myth_truth",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "اس لائبریری کے نام میں لفظ «ریڈنگ» ہے… مگر اس کا مطلب «پڑھنا» نہیں ہے۔",
+   "on_screen": "ریڈنگ کا اصل مطلب؟",
+   "visual": "Central Library Bahawalpur red brick building exterior wide",
+   "search_queries": [
+    "Central Library Bahawalpur",
+    "Sadiq Reading Library Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_01.mp3",
+   "audio_dur": 5.814292,
+   "words": [
+    {
+     "text": "اس",
+     "start": 0.0,
+     "end": 0.17
+    },
+    {
+     "text": "لائبریری",
+     "start": 0.17,
+     "end": 0.852
+    },
+    {
+     "text": "کے",
+     "start": 0.852,
+     "end": 1.023
+    },
+    {
+     "text": "نام",
+     "start": 1.023,
+     "end": 1.278
+    },
+    {
+     "text": "میں",
+     "start": 1.278,
+     "end": 1.534
+    },
+    {
+     "text": "لفظ",
+     "start": 1.534,
+     "end": 2.066
+    },
+    {
+     "text": "«ریڈنگ»",
+     "start": 2.066,
+     "end": 2.662
+    },
+    {
+     "text": "ہے…",
+     "start": 2.662,
+     "end": 2.918
+    },
+    {
+     "text": "مگر",
+     "start": 2.918,
+     "end": 3.94
+    },
+    {
+     "text": "اس",
+     "start": 3.94,
+     "end": 4.11
+    },
+    {
+     "text": "کا",
+     "start": 4.11,
+     "end": 4.28
+    },
+    {
+     "text": "مطلب",
+     "start": 4.28,
+     "end": 4.621
+    },
+    {
+     "text": "«پڑھنا»",
+     "start": 4.621,
+     "end": 5.218
+    },
+    {
+     "text": "نہیں",
+     "start": 5.218,
+     "end": 5.559
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.559,
+     "end": 5.814
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/R_wide_tree.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_tower_dome.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    }
+   ],
+   "dur": 6.064,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.021333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.021333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 3.6213333333333333,
+     "dur": 2.021333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      103,
+      433,
+      926.640625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      625,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      235,
+      1421,
+      794,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "یہ ہے بہاولپور کی سینٹرل لائبریری… جسے صادق ریڈنگ لائبریری بھی کہتے ہیں۔",
+   "on_screen": "صادق ریڈنگ لائبریری",
+   "visual": "Central Library Bahawalpur front facade and entrance",
+   "search_queries": [
+    "Central Library Bahawalpur building",
+    "Bahawalpur central library vlog"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_02.mp3",
+   "audio_dur": 5.517875,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.187
+    },
+    {
+     "text": "ہے",
+     "start": 0.187,
+     "end": 0.374
+    },
+    {
+     "text": "بہاولپور",
+     "start": 0.374,
+     "end": 1.122
+    },
+    {
+     "text": "کی",
+     "start": 1.122,
+     "end": 1.309
+    },
+    {
+     "text": "سینٹرل",
+     "start": 1.309,
+     "end": 1.871
+    },
+    {
+     "text": "لائبریری…",
+     "start": 1.871,
+     "end": 2.712
+    },
+    {
+     "text": "جسے",
+     "start": 2.997,
+     "end": 3.241
+    },
+    {
+     "text": "صادق",
+     "start": 3.241,
+     "end": 3.566
+    },
+    {
+     "text": "ریڈنگ",
+     "start": 3.566,
+     "end": 3.973
+    },
+    {
+     "text": "لائبریری",
+     "start": 3.973,
+     "end": 4.623
+    },
+    {
+     "text": "بھی",
+     "start": 4.623,
+     "end": 4.867
+    },
+    {
+     "text": "کہتے",
+     "start": 4.867,
+     "end": 5.193
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.193,
+     "end": 5.518
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_tower_facade.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/R_facade_trees.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     }
+    }
+   ],
+   "dur": 5.768,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.9226666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.9226666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 3.5226666666666664,
+     "dur": 1.9226666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      127,
+      433,
+      902.71875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      241,
+      1421,
+      788,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "سرخ اینٹوں کی یہ عمارت… پنجاب کی دوسری سب سے بڑی لائبریری ہے۔",
+   "on_screen": "پنجاب میں نمبر ۲",
+   "visual": "Close view of the red brick arches, tower and architecture of Central Library Bahawalpur",
+   "search_queries": [
+    "Central Library Bahawalpur architecture",
+    "Central Library Bahawalpur drone"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_03.mp3",
+   "audio_dur": 5.018625,
+   "words": [
+    {
+     "text": "سرخ",
+     "start": 0.0,
+     "end": 0.307
+    },
+    {
+     "text": "اینٹوں",
+     "start": 0.307,
+     "end": 0.922
+    },
+    {
+     "text": "کی",
+     "start": 0.922,
+     "end": 1.127
+    },
+    {
+     "text": "یہ",
+     "start": 1.127,
+     "end": 1.331
+    },
+    {
+     "text": "عمارت…",
+     "start": 1.331,
+     "end": 1.946
+    },
+    {
+     "text": "پنجاب",
+     "start": 1.946,
+     "end": 2.458
+    },
+    {
+     "text": "کی",
+     "start": 2.458,
+     "end": 2.663
+    },
+    {
+     "text": "دوسری",
+     "start": 2.663,
+     "end": 3.175
+    },
+    {
+     "text": "سب",
+     "start": 3.175,
+     "end": 3.38
+    },
+    {
+     "text": "سے",
+     "start": 3.38,
+     "end": 3.585
+    },
+    {
+     "text": "بڑی",
+     "start": 3.585,
+     "end": 3.892
+    },
+    {
+     "text": "لائبریری",
+     "start": 3.892,
+     "end": 4.711
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.711,
+     "end": 5.019
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_arcade_corner.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_brick_detail.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/R_dome_close.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     }
+    }
+   ],
+   "dur": 5.269,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7563333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7563333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7563333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      229,
+      433,
+      800.375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      217,
+      1421,
+      812,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "اندر ایک لاکھ سے زیادہ کتابیں… اور دیواروں پر نوابوں کی تصویریں۔",
+   "on_screen": "ایک لاکھ سے زیادہ کتابیں",
+   "visual": "Inside Central Library Bahawalpur: main hall with bookshelves and reading tables",
+   "search_queries": [
+    "Central Library Bahawalpur inside",
+    "Central Library Bahawalpur books"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_04.mp3",
+   "audio_dur": 5.049125,
+   "words": [
+    {
+     "text": "اندر",
+     "start": 0.0,
+     "end": 0.344
+    },
+    {
+     "text": "ایک",
+     "start": 0.344,
+     "end": 0.602
+    },
+    {
+     "text": "لاکھ",
+     "start": 0.602,
+     "end": 0.946
+    },
+    {
+     "text": "سے",
+     "start": 0.946,
+     "end": 1.118
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.118,
+     "end": 1.548
+    },
+    {
+     "text": "کتابیں…",
+     "start": 1.548,
+     "end": 2.149
+    },
+    {
+     "text": "اور",
+     "start": 2.149,
+     "end": 2.632
+    },
+    {
+     "text": "دیواروں",
+     "start": 2.632,
+     "end": 3.234
+    },
+    {
+     "text": "پر",
+     "start": 3.234,
+     "end": 3.406
+    },
+    {
+     "text": "نوابوں",
+     "start": 3.406,
+     "end": 4.189
+    },
+    {
+     "text": "کی",
+     "start": 4.189,
+     "end": 4.361
+    },
+    {
+     "text": "تصویریں۔",
+     "start": 4.361,
+     "end": 5.049
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/K_hall_tables.mp4",
+     "t": 1.0,
+     "src_dur": 7.97,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/S_hall_ceiling.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DYOMw7Do8ke/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/K_hall_gallery.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     }
+    }
+   ],
+   "dur": 5.299,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7663333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DYOMw7Do8ke/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7663333333333335
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7663333333333335
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      92,
+      433,
+      937.453125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      655,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      258,
+      1421,
+      771,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "یہاں ۱۸۷۵ کا اخبار «کوہِ نور» بھی ہے… اور ۱۹۴۷ سے آج تک کے اخبار۔",
+   "on_screen": "۱۸۷۵ کا اخبار",
+   "visual": "Old books, newspapers or shelves inside Central Library Bahawalpur",
+   "search_queries": [
+    "Central Library Bahawalpur old books",
+    "Bahawalpur library tour"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_05.mp3",
+   "audio_dur": 6.946042,
+   "words": [
+    {
+     "text": "یہاں",
+     "start": 0.0,
+     "end": 0.482
+    },
+    {
+     "text": "۱۸۷۵",
+     "start": 0.482,
+     "end": 0.964
+    },
+    {
+     "text": "کا",
+     "start": 0.964,
+     "end": 1.205
+    },
+    {
+     "text": "اخبار",
+     "start": 1.205,
+     "end": 1.808
+    },
+    {
+     "text": "«کوہِ",
+     "start": 1.808,
+     "end": 2.411
+    },
+    {
+     "text": "نور»",
+     "start": 2.411,
+     "end": 2.893
+    },
+    {
+     "text": "بھی",
+     "start": 2.893,
+     "end": 3.255
+    },
+    {
+     "text": "ہے…",
+     "start": 3.255,
+     "end": 3.616
+    },
+    {
+     "text": "اور",
+     "start": 3.871,
+     "end": 4.31
+    },
+    {
+     "text": "۱۹۴۷",
+     "start": 4.31,
+     "end": 4.896
+    },
+    {
+     "text": "سے",
+     "start": 4.896,
+     "end": 5.189
+    },
+    {
+     "text": "آج",
+     "start": 5.189,
+     "end": 5.482
+    },
+    {
+     "text": "تک",
+     "start": 5.482,
+     "end": 5.775
+    },
+    {
+     "text": "کے",
+     "start": 5.775,
+     "end": 6.067
+    },
+    {
+     "text": "اخبار۔",
+     "start": 6.067,
+     "end": 6.946
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/K_shelves_walk.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/K_reader_lamp.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     }
+    }
+   ],
+   "dur": 7.196,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.3986666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.3986666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 3.998666666666667,
+     "dur": 2.3986666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      254,
+      433,
+      775.21875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      655,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      242,
+      1421,
+      787,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "اور یورپی سیاحوں کے سفرنامے… جن کے پہلے ایڈیشن دو سو سال سے پرانے ہیں۔",
+   "on_screen": "۲۰۰ سال پرانے سفرنامے",
+   "visual": "Readers or students reading in the hall of Central Library Bahawalpur",
+   "search_queries": [
+    "Central Library Bahawalpur students",
+    "Central Library Bahawalpur reading hall"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_06.mp3",
+   "audio_dur": 5.756083,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.245
+    },
+    {
+     "text": "یورپی",
+     "start": 0.245,
+     "end": 0.654
+    },
+    {
+     "text": "سیاحوں",
+     "start": 0.654,
+     "end": 1.145
+    },
+    {
+     "text": "کے",
+     "start": 1.145,
+     "end": 1.308
+    },
+    {
+     "text": "سفرنامے…",
+     "start": 1.308,
+     "end": 1.963
+    },
+    {
+     "text": "جن",
+     "start": 2.198,
+     "end": 2.42
+    },
+    {
+     "text": "کے",
+     "start": 2.42,
+     "end": 2.642
+    },
+    {
+     "text": "پہلے",
+     "start": 2.642,
+     "end": 3.087
+    },
+    {
+     "text": "ایڈیشن",
+     "start": 3.087,
+     "end": 3.754
+    },
+    {
+     "text": "دو",
+     "start": 3.754,
+     "end": 3.977
+    },
+    {
+     "text": "سو",
+     "start": 3.977,
+     "end": 4.199
+    },
+    {
+     "text": "سال",
+     "start": 4.199,
+     "end": 4.533
+    },
+    {
+     "text": "سے",
+     "start": 4.533,
+     "end": 4.755
+    },
+    {
+     "text": "پرانے",
+     "start": 4.755,
+     "end": 5.311
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.311,
+     "end": 5.756
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/K_reader_table.mp4",
+     "t": 1.0,
+     "src_dur": 7.97,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/K_reader_gallery.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/S_hall_lights.mp4",
+     "t": 1.0,
+     "src_dur": 7.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DYOMw7Do8ke/"
+     }
+    }
+   ],
+   "dur": 6.006,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.0020000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shahidkhanlala",
+      "url": "https://www.instagram.com/p/CxVJrrkM5OP/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.0020000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DYOMw7Do8ke/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.0020000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      102,
+      440,
+      927.9375,
+      609
+     ]
+    ],
+    [
+     "credit",
+     [
+      655,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      148,
+      1421,
+      881,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "اب اصل بات… ۸ مارچ ۱۹۲۴ کو اس کی بنیاد وائسرائے لارڈ ریڈنگ نے رکھی۔",
+   "on_screen": "۸ مارچ ۱۹۲۴",
+   "visual": "Central Library Bahawalpur building with lawns, wide shot",
+   "search_queries": [
+    "Central Library Bahawalpur history",
+    "Central Library Bahawalpur lawn"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_07.mp3",
+   "audio_dur": 6.580125,
+   "words": [
+    {
+     "text": "اب",
+     "start": 0.0,
+     "end": 0.215
+    },
+    {
+     "text": "اصل",
+     "start": 0.215,
+     "end": 0.783
+    },
+    {
+     "text": "بات…",
+     "start": 0.783,
+     "end": 1.626
+    },
+    {
+     "text": "۸",
+     "start": 1.626,
+     "end": 1.733
+    },
+    {
+     "text": "مارچ",
+     "start": 1.733,
+     "end": 2.164
+    },
+    {
+     "text": "۱۹۲۴",
+     "start": 2.164,
+     "end": 2.594
+    },
+    {
+     "text": "کو",
+     "start": 2.594,
+     "end": 2.809
+    },
+    {
+     "text": "اس",
+     "start": 2.809,
+     "end": 3.024
+    },
+    {
+     "text": "کی",
+     "start": 3.024,
+     "end": 3.239
+    },
+    {
+     "text": "بنیاد",
+     "start": 3.239,
+     "end": 3.999
+    },
+    {
+     "text": "وائسرائے",
+     "start": 3.999,
+     "end": 4.86
+    },
+    {
+     "text": "لارڈ",
+     "start": 4.86,
+     "end": 5.29
+    },
+    {
+     "text": "ریڈنگ",
+     "start": 5.29,
+     "end": 5.827
+    },
+    {
+     "text": "نے",
+     "start": 5.827,
+     "end": 6.042
+    },
+    {
+     "text": "رکھی۔",
+     "start": 6.042,
+     "end": 6.58
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/R_wide_lawn.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_arcade_long.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    }
+   ],
+   "dur": 6.83,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.276666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.276666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 3.876666666666667,
+     "dur": 2.276666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      252,
+      433,
+      776.40625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      625,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      304,
+      1421,
+      725,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "ساتھ تھے نواب صادق محمد خان پنجم… اور دونوں نام جڑ گئے: صادق ریڈنگ۔",
+   "on_screen": "صادق + ریڈنگ",
+   "visual": "Central Library Bahawalpur tower or arches close-up, golden light",
+   "search_queries": [
+    "Central Library Bahawalpur cinematic",
+    "Central Library Bahawalpur night"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_08.mp3",
+   "audio_dur": 5.756625,
+   "words": [
+    {
+     "text": "ساتھ",
+     "start": 0.0,
+     "end": 0.379
+    },
+    {
+     "text": "تھے",
+     "start": 0.379,
+     "end": 0.663
+    },
+    {
+     "text": "نواب",
+     "start": 0.663,
+     "end": 1.042
+    },
+    {
+     "text": "صادق",
+     "start": 1.042,
+     "end": 1.421
+    },
+    {
+     "text": "محمد",
+     "start": 1.421,
+     "end": 1.8
+    },
+    {
+     "text": "خان",
+     "start": 1.8,
+     "end": 2.084
+    },
+    {
+     "text": "پنجم…",
+     "start": 2.084,
+     "end": 2.558
+    },
+    {
+     "text": "اور",
+     "start": 2.558,
+     "end": 3.141
+    },
+    {
+     "text": "دونوں",
+     "start": 3.141,
+     "end": 3.615
+    },
+    {
+     "text": "نام",
+     "start": 3.615,
+     "end": 3.899
+    },
+    {
+     "text": "جڑ",
+     "start": 3.899,
+     "end": 4.088
+    },
+    {
+     "text": "گئے:",
+     "start": 4.088,
+     "end": 4.809
+    },
+    {
+     "text": "صادق",
+     "start": 4.809,
+     "end": 5.188
+    },
+    {
+     "text": "ریڈنگ۔",
+     "start": 5.188,
+     "end": 5.757
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/R_dome_top.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_arch_door.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    }
+   ],
+   "dur": 6.007,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.002333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.002333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 3.602333333333333,
+     "dur": 2.002333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      229,
+      433,
+      799.078125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      625,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      217,
+      1421,
+      812,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "تو «ریڈنگ» یہاں پڑھنا نہیں… ایک وائسرائے کا نام ہے۔ مگر پڑھنے والوں کا گھر یہی ہے۔",
+   "on_screen": "پڑھنے والوں کا گھر",
+   "visual": "Central Library Bahawalpur exterior at sunset or evening",
+   "search_queries": [
+    "Central Library Bahawalpur evening",
+    "Central Library Bahawalpur 4k"
+   ],
+   "instagram_hashtags": [
+    "centrallibrarybahawalpur",
+    "bahawalpurcentrallibrary",
+    "sadiqreadinglibrary"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/voice/vo_09.mp3",
+   "audio_dur": 5.831333,
+   "words": [
+    {
+     "text": "تو",
+     "start": 0.0,
+     "end": 0.15
+    },
+    {
+     "text": "«ریڈنگ»",
+     "start": 0.15,
+     "end": 0.675
+    },
+    {
+     "text": "یہاں",
+     "start": 0.675,
+     "end": 0.975
+    },
+    {
+     "text": "پڑھنا",
+     "start": 0.975,
+     "end": 1.35
+    },
+    {
+     "text": "نہیں…",
+     "start": 1.35,
+     "end": 2.085
+    },
+    {
+     "text": "ایک",
+     "start": 2.085,
+     "end": 2.31
+    },
+    {
+     "text": "وائسرائے",
+     "start": 2.31,
+     "end": 2.91
+    },
+    {
+     "text": "کا",
+     "start": 2.91,
+     "end": 3.06
+    },
+    {
+     "text": "نام",
+     "start": 3.06,
+     "end": 3.575
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.575,
+     "end": 3.8
+    },
+    {
+     "text": "مگر",
+     "start": 3.8,
+     "end": 4.026
+    },
+    {
+     "text": "پڑھنے",
+     "start": 4.026,
+     "end": 4.401
+    },
+    {
+     "text": "والوں",
+     "start": 4.401,
+     "end": 4.776
+    },
+    {
+     "text": "کا",
+     "start": 4.776,
+     "end": 4.926
+    },
+    {
+     "text": "گھر",
+     "start": 4.926,
+     "end": 5.381
+    },
+    {
+     "text": "یہی",
+     "start": 5.381,
+     "end": 5.606
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.606,
+     "end": 5.831
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/R_facade_tower.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 270,
+     "fit": "blur",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/central-library/P_side_walk.mp4",
+     "t": 1.0,
+     "src_dur": 8.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     }
+    }
+   ],
+   "dur": 6.081,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.027
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hanzallah_captures",
+      "url": "https://www.instagram.com/p/DWCKl7SjOf3/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 2.027
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_abdullahg01",
+      "url": "https://www.instagram.com/p/DdCI8PxMpWy/"
+     },
+     "type": "video",
+     "t": 3.6270000000000002,
+     "dur": 2.027
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      198,
+      433,
+      830.234375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      625,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      188,
+      1421,
+      841,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-21_central-library/render/scene_09.mp4"
+  }
+ ],
+ "caption": "بہاولپور کی اس لائبریری کے نام میں «ریڈنگ» کا مطلب پڑھنا نہیں… 📚\nSadiq Reading Library — Punjab ki doosri sab se bari library, aur naam ke peeche ek Viceroy.\n\n#RiyasatBahawalpur #Bahawalpur #CentralLibraryBahawalpur #SadiqReadingLibrary #BahawalpurHeritage #بہاولپور #سینٹرل_لائبریری #Pakistan",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bahawalpur_Central_Library",
+  "https://www.dawn.com/news/1338803/heritage-bahawalpurs-best-kept-secrets",
+  "https://tribune.com.pk/story/1392615/bahawalpur-central-library-treasure-trove-bibliophiles",
+  "https://tribune.com.pk/story/127899/central-library-an-edifice-of-bahawalpurs-identity"
+ ],
+ "match_words": [
+  "central library",
+  "centrallibrary",
+  "sadiq reading",
+  "sadiqreading",
+  "سینٹرل لائبریری",
+  "صادق ریڈنگ",
+  "بہاولپور لائبریری"
+ ],
+ "note": "Evergreen for Monday 21 Dec: no safe Bahawalpur news in the last 48 h (only province-restoration politics and police items).",
+ "pending_downloads": [],
+ "music": "music.wav"
+}
