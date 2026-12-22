@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 60.384,
+  "mean_volume_db": -17.3,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage correctly shows the half-collapsed tomb of Bibi Jawindi. Urdu text is clear and properly formatted."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Wide shot of the Uch Sharif tombs matches scene description. Text is readable and clean."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Close-up of glazed brick walls matches scene description. Text formatting is correct."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Octagonal tomb corner tower view is accurate. All elements comply with brand guidelines."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Blue and tile work clearly visible. Text is properly aligned and readable."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Neighbouring domed tombs shown correctly. Text is clean and legible."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Broken half of the tomb with rubble and exposed brick matches scene. Clean layout."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Wide view of Bibi Jawindi tomb facade matches scene. Text is correct and well-positioned."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Final frame matches scene description. Brand elements and Urdu text are completely correct."
+  }
+ }
+}

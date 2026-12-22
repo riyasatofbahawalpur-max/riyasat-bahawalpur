@@ -1,0 +1,1809 @@
+{
+ "episode": "Sair — Uch Sharif",
+ "topic": "Uch Sharif",
+ "theme": "sair",
+ "format": "walls_talk",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "میرا آدھا جسم… پانی بہا لے گیا۔ پھر بھی میں کھڑا ہوں۔",
+   "on_screen": "آدھا جسم",
+   "visual": "The half-collapsed tomb of Bibi Jawindi in Uch Sharif, its broken side visible",
+   "search_queries": [
+    "Bibi Jawindi tomb Uch Sharif",
+    "Uch Sharif tomb drone"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_01.mp3",
+   "audio_dur": 5.632708,
+   "words": [
+    {
+     "text": "میرا",
+     "start": 0.0,
+     "end": 0.536
+    },
+    {
+     "text": "آدھا",
+     "start": 0.536,
+     "end": 1.071
+    },
+    {
+     "text": "جسم…",
+     "start": 1.071,
+     "end": 1.607
+    },
+    {
+     "text": "پانی",
+     "start": 2.49,
+     "end": 2.828
+    },
+    {
+     "text": "بہا",
+     "start": 2.828,
+     "end": 3.082
+    },
+    {
+     "text": "لے",
+     "start": 3.082,
+     "end": 3.252
+    },
+    {
+     "text": "گیا۔",
+     "start": 3.252,
+     "end": 3.591
+    },
+    {
+     "text": "پھر",
+     "start": 4.488,
+     "end": 4.69
+    },
+    {
+     "text": "بھی",
+     "start": 4.69,
+     "end": 4.892
+    },
+    {
+     "text": "میں",
+     "start": 4.892,
+     "end": 5.094
+    },
+    {
+     "text": "کھڑا",
+     "start": 5.094,
+     "end": 5.363
+    },
+    {
+     "text": "ہوں۔",
+     "start": 5.363,
+     "end": 5.633
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
+     "t": 25.0,
+     "src_dur": 45.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.8
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
+     "t": 30.6,
+     "src_dur": 45.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.8
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     }
+    }
+   ],
+   "dur": 5.883,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     },
+     "type": "video",
+     "t": 25.0,
+     "dur": 1.961
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     },
+     "type": "video",
+     "t": 30.6,
+     "dur": 1.961
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     },
+     "type": "video",
+     "t": 27.561,
+     "dur": 1.961
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      330,
+      433,
+      699.359375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      663,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      326,
+      1421,
+      703,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "میں ہوں بی بی جیوندی کا مقبرہ… اُچ شریف، بہاولپور۔",
+   "on_screen": "اُچ شریف",
+   "visual": "Wide shot of the Uch Sharif tombs standing together",
+   "search_queries": [
+    "Uch Sharif monuments",
+    "Uch Sharif Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_02.mp3",
+   "audio_dur": 6.367417,
+   "words": [
+    {
+     "text": "میں",
+     "start": 0.0,
+     "end": 0.345
+    },
+    {
+     "text": "ہوں",
+     "start": 0.345,
+     "end": 1.05
+    },
+    {
+     "text": "بی",
+     "start": 1.05,
+     "end": 1.281
+    },
+    {
+     "text": "بی",
+     "start": 1.281,
+     "end": 1.511
+    },
+    {
+     "text": "جیوندی",
+     "start": 1.511,
+     "end": 2.201
+    },
+    {
+     "text": "کا",
+     "start": 2.201,
+     "end": 2.432
+    },
+    {
+     "text": "مقبرہ…",
+     "start": 2.432,
+     "end": 3.122
+    },
+    {
+     "text": "اُچ",
+     "start": 3.122,
+     "end": 4.406
+    },
+    {
+     "text": "شریف،",
+     "start": 4.406,
+     "end": 4.982
+    },
+    {
+     "text": "بہاولپور۔",
+     "start": 4.982,
+     "end": 6.367
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 0.6,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 29.4,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 6.617,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 0.6,
+     "dur": 2.2056666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 29.4,
+     "dur": 2.2056666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 3.405666666666667,
+     "dur": 2.2056666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      301,
+      433,
+      728.109375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      267,
+      1421,
+      762,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "پندرہویں صدی میں… ایک بی بی کی یاد میں… مجھے اینٹ اینٹ جوڑا گیا۔",
+   "on_screen": "پندرہویں صدی",
+   "visual": "Close up of old glazed brick walls of the Uch tombs",
+   "search_queries": [
+    "Uch Sharif tomb close up"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_03.mp3",
+   "audio_dur": 6.8275,
+   "words": [
+    {
+     "text": "پندرہویں",
+     "start": 0.0,
+     "end": 1.268
+    },
+    {
+     "text": "صدی",
+     "start": 1.268,
+     "end": 1.537
+    },
+    {
+     "text": "میں…",
+     "start": 1.537,
+     "end": 2.499
+    },
+    {
+     "text": "ایک",
+     "start": 2.499,
+     "end": 2.768
+    },
+    {
+     "text": "بی",
+     "start": 2.768,
+     "end": 2.947
+    },
+    {
+     "text": "بی",
+     "start": 2.947,
+     "end": 3.126
+    },
+    {
+     "text": "کی",
+     "start": 3.126,
+     "end": 3.304
+    },
+    {
+     "text": "یاد",
+     "start": 3.304,
+     "end": 3.573
+    },
+    {
+     "text": "میں…",
+     "start": 3.573,
+     "end": 4.518
+    },
+    {
+     "text": "مجھے",
+     "start": 4.518,
+     "end": 5.153
+    },
+    {
+     "text": "اینٹ",
+     "start": 5.153,
+     "end": 5.511
+    },
+    {
+     "text": "اینٹ",
+     "start": 5.511,
+     "end": 6.112
+    },
+    {
+     "text": "جوڑا",
+     "start": 6.112,
+     "end": 6.47
+    },
+    {
+     "text": "گیا۔",
+     "start": 6.47,
+     "end": 6.827
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 20.04,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 31.5,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 7.077,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 20.04,
+     "dur": 2.359
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 31.5,
+     "dur": 2.359
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 22.999,
+     "dur": 2.359
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      238,
+      433,
+      791.515625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      272,
+      1421,
+      757,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "میری بنیاد کے آٹھ کونے ہیں… اور ہر کونے پر ایک مینار۔",
+   "on_screen": "۸ کونے",
+   "visual": "The octagonal tomb with its corner towers, seen from below or by drone",
+   "search_queries": [
+    "Uch Sharif drone",
+    "Bibi Jawindi tomb drone"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_04.mp3",
+   "audio_dur": 5.316375,
+   "words": [
+    {
+     "text": "میری",
+     "start": 0.0,
+     "end": 0.422
+    },
+    {
+     "text": "بنیاد",
+     "start": 0.422,
+     "end": 0.95
+    },
+    {
+     "text": "کے",
+     "start": 0.95,
+     "end": 1.161
+    },
+    {
+     "text": "آٹھ",
+     "start": 1.161,
+     "end": 1.478
+    },
+    {
+     "text": "کونے",
+     "start": 1.478,
+     "end": 1.9
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.9,
+     "end": 2.322
+    },
+    {
+     "text": "اور",
+     "start": 2.748,
+     "end": 3.133
+    },
+    {
+     "text": "ہر",
+     "start": 3.133,
+     "end": 3.39
+    },
+    {
+     "text": "کونے",
+     "start": 3.39,
+     "end": 3.904
+    },
+    {
+     "text": "پر",
+     "start": 3.904,
+     "end": 4.161
+    },
+    {
+     "text": "ایک",
+     "start": 4.161,
+     "end": 4.546
+    },
+    {
+     "text": "مینار۔",
+     "start": 4.546,
+     "end": 5.316
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 3.0,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 9.3,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 34.81,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 5.566,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 3.0,
+     "dur": 1.8553333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 9.3,
+     "dur": 1.8553333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 34.81,
+     "dur": 1.8553333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      355,
+      433,
+      673.453125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      245,
+      1421,
+      784,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "نیلی اور سفید ٹائلیں… جو دھوپ میں آج بھی چمکتی ہیں۔",
+   "on_screen": "نیلی ٹائلیں",
+   "visual": "Blue and white tile work on the tomb walls in sunlight",
+   "search_queries": [
+    "Uch Sharif blue tiles",
+    "Bibi Jawindi tiles"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_05.mp3",
+   "audio_dur": 4.841792,
+   "words": [
+    {
+     "text": "نیلی",
+     "start": 0.0,
+     "end": 0.458
+    },
+    {
+     "text": "اور",
+     "start": 0.458,
+     "end": 0.801
+    },
+    {
+     "text": "سفید",
+     "start": 0.801,
+     "end": 1.259
+    },
+    {
+     "text": "ٹائلیں…",
+     "start": 1.259,
+     "end": 2.06
+    },
+    {
+     "text": "جو",
+     "start": 2.531,
+     "end": 2.732
+    },
+    {
+     "text": "دھوپ",
+     "start": 2.732,
+     "end": 3.134
+    },
+    {
+     "text": "میں",
+     "start": 3.134,
+     "end": 3.435
+    },
+    {
+     "text": "آج",
+     "start": 3.435,
+     "end": 3.636
+    },
+    {
+     "text": "بھی",
+     "start": 3.636,
+     "end": 3.937
+    },
+    {
+     "text": "چمکتی",
+     "start": 3.937,
+     "end": 4.44
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.44,
+     "end": 4.842
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 5.3,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 27.3,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 5.092,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 5.3,
+     "dur": 2.546
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 27.3,
+     "dur": 2.546
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      325,
+      433,
+      703.28125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      278,
+      1421,
+      751,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "میرے ساتھ دو اور مقبرے کھڑے ہیں… ایک تو اُس معمار کا… جس نے ہمیں بنایا۔",
+   "on_screen": "معمار کا مقبرہ",
+   "visual": "The neighbouring domed tombs of Uch Sharif side by side",
+   "search_queries": [
+    "Uch Sharif three tombs",
+    "Ustad Nuria tomb Uch"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_06.mp3",
+   "audio_dur": 6.496167,
+   "words": [
+    {
+     "text": "میرے",
+     "start": 0.0,
+     "end": 0.411
+    },
+    {
+     "text": "ساتھ",
+     "start": 0.411,
+     "end": 0.821
+    },
+    {
+     "text": "دو",
+     "start": 0.821,
+     "end": 1.026
+    },
+    {
+     "text": "اور",
+     "start": 1.026,
+     "end": 1.334
+    },
+    {
+     "text": "مقبرے",
+     "start": 1.334,
+     "end": 1.847
+    },
+    {
+     "text": "کھڑے",
+     "start": 1.847,
+     "end": 2.258
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.258,
+     "end": 2.668
+    },
+    {
+     "text": "ایک",
+     "start": 3.527,
+     "end": 3.767
+    },
+    {
+     "text": "تو",
+     "start": 3.767,
+     "end": 3.927
+    },
+    {
+     "text": "اُس",
+     "start": 3.927,
+     "end": 4.167
+    },
+    {
+     "text": "معمار",
+     "start": 4.167,
+     "end": 4.567
+    },
+    {
+     "text": "کا…",
+     "start": 4.567,
+     "end": 4.807
+    },
+    {
+     "text": "جس",
+     "start": 5.309,
+     "end": 5.479
+    },
+    {
+     "text": "نے",
+     "start": 5.479,
+     "end": 5.648
+    },
+    {
+     "text": "ہمیں",
+     "start": 5.648,
+     "end": 5.987
+    },
+    {
+     "text": "بنایا۔",
+     "start": 5.987,
+     "end": 6.496
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 33.6,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 18.9,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 6.746,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 33.6,
+     "dur": 2.248666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 18.9,
+     "dur": 2.248666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 36.44866666666667,
+     "dur": 2.248666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      283,
+      433,
+      746.578125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      210,
+      1421,
+      819,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "پھر کوئی دو سو سال پہلے… سیلاب آیا… اور میرا آدھا حصہ ساتھ لے گیا۔",
+   "on_screen": "۲۰۰ سال پہلے",
+   "visual": "The broken half of the tomb, rubble and exposed brick",
+   "search_queries": [
+    "Bibi Jawindi tomb half",
+    "Uch Sharif ruins"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_07.mp3",
+   "audio_dur": 6.855208,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.335
+    },
+    {
+     "text": "کوئی",
+     "start": 0.335,
+     "end": 0.782
+    },
+    {
+     "text": "دو",
+     "start": 0.782,
+     "end": 1.006
+    },
+    {
+     "text": "سو",
+     "start": 1.006,
+     "end": 1.229
+    },
+    {
+     "text": "سال",
+     "start": 1.229,
+     "end": 1.565
+    },
+    {
+     "text": "پہلے…",
+     "start": 1.565,
+     "end": 2.124
+    },
+    {
+     "text": "سیلاب",
+     "start": 2.868,
+     "end": 3.31
+    },
+    {
+     "text": "آیا…",
+     "start": 3.31,
+     "end": 3.663
+    },
+    {
+     "text": "اور",
+     "start": 4.141,
+     "end": 4.48
+    },
+    {
+     "text": "میرا",
+     "start": 4.48,
+     "end": 4.933
+    },
+    {
+     "text": "آدھا",
+     "start": 4.933,
+     "end": 5.385
+    },
+    {
+     "text": "حصہ",
+     "start": 5.385,
+     "end": 5.724
+    },
+    {
+     "text": "ساتھ",
+     "start": 5.724,
+     "end": 6.177
+    },
+    {
+     "text": "لے",
+     "start": 6.177,
+     "end": 6.403
+    },
+    {
+     "text": "گیا۔",
+     "start": 6.403,
+     "end": 6.855
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 44.2,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
+     "t": 30.9,
+     "src_dur": 45.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.8
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     }
+    }
+   ],
+   "dur": 7.105,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 44.2,
+     "dur": 2.3683333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     },
+     "type": "video",
+     "t": 30.9,
+     "dur": 2.3683333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 47.16833333333334,
+     "dur": 2.3683333333333336
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      260,
+      433,
+      768.34375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      296,
+      1421,
+      733,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "دو ہزار چار میں… یونیسکو نے مجھے… عالمی ورثے کی ابتدائی فہرست میں لکھ لیا۔",
+   "on_screen": "یونیسکو ۲۰۰۴",
+   "visual": "Wide view of the Bibi Jawindi tomb and its tiled facade",
+   "search_queries": [
+    "Uch Sharif aerial",
+    "Uch Sharif drone view"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_08.mp3",
+   "audio_dur": 6.226625,
+   "words": [
+    {
+     "text": "دو",
+     "start": 0.0,
+     "end": 0.193
+    },
+    {
+     "text": "ہزار",
+     "start": 0.193,
+     "end": 0.58
+    },
+    {
+     "text": "چار",
+     "start": 0.58,
+     "end": 0.87
+    },
+    {
+     "text": "میں…",
+     "start": 0.87,
+     "end": 1.257
+    },
+    {
+     "text": "یونیسکو",
+     "start": 1.257,
+     "end": 2.358
+    },
+    {
+     "text": "نے",
+     "start": 2.358,
+     "end": 2.551
+    },
+    {
+     "text": "مجھے…",
+     "start": 2.551,
+     "end": 3.035
+    },
+    {
+     "text": "عالمی",
+     "start": 3.035,
+     "end": 3.519
+    },
+    {
+     "text": "ورثے",
+     "start": 3.519,
+     "end": 3.905
+    },
+    {
+     "text": "کی",
+     "start": 3.905,
+     "end": 4.099
+    },
+    {
+     "text": "ابتدائی",
+     "start": 4.099,
+     "end": 4.776
+    },
+    {
+     "text": "فہرست",
+     "start": 4.776,
+     "end": 5.259
+    },
+    {
+     "text": "میں",
+     "start": 5.259,
+     "end": 5.55
+    },
+    {
+     "text": "لکھ",
+     "start": 5.55,
+     "end": 5.84
+    },
+    {
+     "text": "لیا۔",
+     "start": 5.84,
+     "end": 6.227
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 39.03,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 0.6,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 6.477,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 39.03,
+     "dur": 2.1590000000000003
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 0.6,
+     "dur": 2.1590000000000003
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 41.789,
+     "dur": 2.1590000000000003
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      284,
+      433,
+      745.5,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      321,
+      1421,
+      708,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "آج بھی شام کی دھوپ مجھے چھوتی ہے… پر میں نہیں بھولا… کہ میرا آدھا جسم…",
+   "on_screen": "آج بھی",
+   "visual": "The tomb in warm golden evening light, or framed through an old brick arch",
+   "search_queries": [
+    "Uch Sharif sunset",
+    "Bibi Jawindi sunset"
+   ],
+   "instagram_hashtags": [
+    "uchsharif",
+    "uch",
+    "bibijawindi",
+    "bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_09.mp3",
+   "audio_dur": 6.779375,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.192
+    },
+    {
+     "text": "بھی",
+     "start": 0.192,
+     "end": 0.48
+    },
+    {
+     "text": "شام",
+     "start": 0.48,
+     "end": 0.767
+    },
+    {
+     "text": "کی",
+     "start": 0.767,
+     "end": 0.959
+    },
+    {
+     "text": "دھوپ",
+     "start": 0.959,
+     "end": 1.343
+    },
+    {
+     "text": "مجھے",
+     "start": 1.343,
+     "end": 1.727
+    },
+    {
+     "text": "چھوتی",
+     "start": 1.727,
+     "end": 2.206
+    },
+    {
+     "text": "ہے…",
+     "start": 2.206,
+     "end": 2.494
+    },
+    {
+     "text": "پر",
+     "start": 3.44,
+     "end": 3.564
+    },
+    {
+     "text": "میں",
+     "start": 3.564,
+     "end": 3.749
+    },
+    {
+     "text": "نہیں",
+     "start": 3.749,
+     "end": 3.995
+    },
+    {
+     "text": "بھولا…",
+     "start": 3.995,
+     "end": 4.365
+    },
+    {
+     "text": "کہ",
+     "start": 5.101,
+     "end": 5.341
+    },
+    {
+     "text": "میرا",
+     "start": 5.341,
+     "end": 5.82
+    },
+    {
+     "text": "آدھا",
+     "start": 5.82,
+     "end": 6.3
+    },
+    {
+     "text": "جسم…",
+     "start": 6.3,
+     "end": 6.779
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
+     "t": 39.6,
+     "src_dur": 45.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.8
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 18.9,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 7.029,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     },
+     "type": "video",
+     "t": 39.6,
+     "dur": 2.343
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 18.9,
+     "dur": 2.343
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     },
+     "type": "video",
+     "t": 42.543,
+     "dur": 2.343
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      351,
+      433,
+      677.1875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      663,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      252,
+      1421,
+      777,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/render/scene_09.mp4"
+  }
+ ],
+ "caption": "آدھا ٹوٹا ہوا… پر پانچ سو سال سے کھڑا 💙\nUch Sharif ka Bibi Jawindi maqbara — neeli tiles, aath kone, aur ek sailaab ki kahani.\n\n#UchSharif #BibiJawindi #RiyasatBahawalpur #Bahawalpur #بہاولپور #اوچ_شریف #Sair #Pakistan #Heritage",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tomb_of_Bibi_Jawindi",
+  "https://whc.unesco.org/en/tentativelists/1883",
+  "https://wmf.org/node/14149",
+  "https://www.amusingplanet.com/2022/05/the-tomb-of-bibi-jawindi.html"
+ ],
+ "match_words": [
+  "uch",
+  "اوچ",
+  "اُچ",
+  "jawindi",
+  "jiwandi",
+  "jawandi",
+  "جیوندی",
+  "uchsharif"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav"
+}
