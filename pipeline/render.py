@@ -1,10 +1,10 @@
 """Edit the reel (v2): fast cuts with slow zooms, word-by-word Urdu subtitles, headline cards,
-creator credits, generated music bed + transition whooshes, end card. Output 1080x1920 MP4."""
+creator credits, generated music bed + timed sound effects, end card. Output 1080x1920 MP4."""
 import math, random, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from fontTools.ttLib import TTFont
-from . import config, audio
+from . import config, audio, sfx
 
 C = config
 URDU_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
@@ -312,10 +312,11 @@ def assemble(script, workdir, out_path):
     joined = workdir / "joined.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", str(joined)], check=True)
-    total = sum(s["dur"] for s in script["scenes"]) + C.END_CARD_SEC
+    durs = [sfx.media_seconds(s["file"]) for s in script["scenes"]]     # real lengths, so sounds land on the cuts
+    total = sum(durs) + C.END_CARD_SEC
     cuts, t = [], 0.0
-    for s in script["scenes"]:
-        t += s["dur"]
+    for d in durs:
+        t += d
         cuts.append(t)          # scene boundaries (last one = start of end card)
     music = sorted(C.MUSIC.glob("*.mp3")) + sorted(C.MUSIC.glob("*.m4a")) + sorted(C.MUSIC.glob("*.wav"))
     if music:
@@ -323,22 +324,22 @@ def assemble(script, workdir, out_path):
     else:
         track = audio.make_music(workdir / "music.wav", total + 1.0, seed=sum(map(ord, script.get("episode", ""))))
     script["music"] = Path(track).name
-    whoosh = audio.make_whoosh(workdir / "whoosh.wav")
-    w_inputs, w_filters = [], []
-    for i, c in enumerate(cuts):
-        w_inputs += ["-i", str(whoosh)]
-        ms = max(0, int((c - 0.22) * 1000))
-        w_filters.append(f"[{2 + i}:a]adelay={ms}|{ms},volume=0.30[w{i}]")
-    nw = len(cuts)
+    fx = workdir / "sfx.wav"
+    fx_gain = 1.0
+    if sfx.SOUNDS:
+        script["sfx_used"] = sfx.track(sfx.reel_events(script, durs), total, fx, sfx.loudness(joined))
+    else:                       # sound kit missing: old generated whoosh on each cut
+        one = audio.make_whoosh(workdir / "whoosh.wav")
+        audio.repeat_at(one, [max(0, c - 0.22) for c in cuts], total, fx)
+        fx_gain = 0.30
     af = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.28,afade=t=in:d=1.0,"
           f"afade=t=out:st={max(0, total - 1.6):.2f}:d=1.6,atrim=duration={total:.2f}[m];"
           f"[0:a]asplit=2[v1][v2];"
           f"[m][v1]sidechaincompress=threshold=0.03:ratio=5:attack=25:release=400[md];"
-          + "".join(x + ";" for x in w_filters)
-          + "[v2][md]" + "".join(f"[w{i}]" for i in range(nw))
-          + f"amix=inputs={2 + nw}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+          f"[2:a]volume={fx_gain}[fx];"
+          "[v2][md][fx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     cmd = (["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-stream_loop", "-1", "-i", str(track)]
-           + w_inputs + ["-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
+           + ["-i", str(fx), "-filter_complex", af, "-map", "0:v", "-map", "[a]", "-c:v", "copy",
                          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out_path)])
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:

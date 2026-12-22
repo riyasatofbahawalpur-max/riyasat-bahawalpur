@@ -89,3 +89,16 @@ def make_whoosh(path, seconds=0.55, seed=3):
     y = y * env
     y /= max(1e-6, np.max(np.abs(y)))
     return _write(path, y * 0.6)
+
+
+def repeat_at(src, times, seconds, path):
+    """One WAV holding src at each time (fallback when the sound kit is missing)."""
+    with wave.open(str(src), "rb") as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).reshape(-1, 2) / 32767
+    out = np.zeros((int(seconds * SR), 2))
+    for t in times:
+        a = int(t * SR)
+        m = min(len(x), len(out) - a)
+        if m > 0:
+            out[a:a + m] += x[:m]
+    return _write(path, out)

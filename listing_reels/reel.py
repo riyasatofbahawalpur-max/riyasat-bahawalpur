@@ -6,10 +6,11 @@ zoom punch or a whip slide. Camera moves only (push, pull, pan, tilt) with a spe
 the cut, slow through the middle, quick into the next cut. AI clips play at 0.75x with frame blending.
 End card: price, beds/baths/sqft, address, call to action and agent, held about 5 seconds.
 """
-import math, subprocess
+import math, subprocess, tempfile
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+from pipeline import sfx
 from .render import W, H, FPS, font, ease, money, facts_line, cover_window
 
 SAFE_TOP, SAFE_BOTTOM, MARGIN = 220, H - 380, 72
@@ -260,6 +261,25 @@ def render(shots, facts, agent, cta, music, music_offset, beats, out_path, hook_
                "[md][v2]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
     else:
         fc += "[m]loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    # sound effects: each one lands exactly on its cut / price card / end card
+    ev = [(4 / FPS, "pop-medium-in", 4)] if price_l is not None else []
+    for k, tr in enumerate(trans, start=1):
+        at = cut[k] / FPS
+        if tr == "whip":
+            ev.append((at, "whoosh-fast-medium", 3))
+        elif tr == "punch":
+            ev.append((at, "impact-medium-soft", 3))
+        elif tr == "fade":
+            ev += [(at, "whoosh-slow-soft", 4), (at + 0.25, "shimmer-medium-soft", 4)]
+    if sfx.SOUNDS and ev:
+        fx = Path(tempfile.mkdtemp()) / "sfx.wav"
+        sfx.track(ev, total_sec, fx)
+        a_in += ["-i", str(fx)]
+        head, tail = fc.rsplit("loudnorm", 1)
+        src = "[md][v2]amix=inputs=2:duration=first:normalize=0," if voice else "[m]"
+        i_fx = 3 if voice else 2
+        fc = (head[:-len(src)] + (src[:-1] + "[pre];[pre]" if voice else "[m]")
+              + f"[{i_fx}:a]amix=inputs=2:duration=first:normalize=0,loudnorm" + tail)
     enc = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
          "-i", "-", *a_in, "-filter_complex", fc, "-map", "0:v", "-map", "[a]",

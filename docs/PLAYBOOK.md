@@ -39,7 +39,7 @@ can't get good real footage this week, use tareekh/sair on a place instead — n
    a format from `FORMATS` not used in the last few entries of `data/history.json`, `on_screen` 2–5 Urdu
    words with Urdu digits, `visual`, `search_queries`, `instagram_hashtags` (place-specific tags first),
    `caption` (Urdu hook line, Roman Urdu line, hashtags incl. #RiyasatBahawalpur #Bahawalpur, no CTA),
-   `topic` (the place name — it is also the footage library name), `theme`, `format`, `episode`.
+   `sfx` on 2–4 scenes (see "Sound effects"), `topic` (the place name — it is also the footage library name), `theme`, `format`, `episode`.
 3. If `assets/library/<topic-slug>/` doesn't exist: push the script, dispatch **`mode=scout`, `for_date=P`**,
    wait (~10–15 min), fetch the reels branch, open `scout_<slug>/sheet_*.jpg` and `index.json`.
 4. **Review every sheet frame by frame.** Approve only shots that clearly show THIS place in Bahawalpur:
@@ -58,6 +58,22 @@ can't get good real footage this week, use tareekh/sair on a place instead — n
    Fix and re-render if anything is off (at most 2 re-renders a day — voice quota).
 8. **Deliver**: send `reel.mp4`, `caption.txt`, `credits.md` to Zee with SendUserFile, saying which day it is
    for (e.g. "Sunday 20 Dec reel"), and a one-line summary. Push notification on.
+
+## Sound effects (every reel)
+The mixer adds sounds by itself from `assets/sfx` (CC0, code in `pipeline/sfx.py`): a soft boom on the hook, a
+different soft whoosh or page turn on each scene change, a light touch on some headlines, and a boom when the logo
+lands. **You add the story sounds**: give 2–4 scenes per reel an `"sfx"` field that matches what is SEEN or SAID.
+- `"sfx": "camera"` (plays as the headline appears), or `"sfx": [{"sound": "drum", "at": 2.1}]` with seconds into
+  the scene, to hit an exact word or shot. `"sfx": "none"` keeps a scene quiet (sad or serious lines).
+- Names: `drum` `boom` `drop` (big reveal) · `thud` · `riser` (put `at` on the reveal; it builds up to it) ·
+  `camera` · `coin` `money` · `page` `book` `pen` (history, letters, library) · `water` `drip` · `bell` (bazaar, shop) ·
+  `clock` (time passing) · `door` `lock` (closed palace, secrets) · `knock` · `count` `number` · `typing`.
+  Any file name in `assets/sfx/sounds.json` works too.
+- One `drum`, `boom` or `drop` per reel, on the main reveal. Never a comic or techy sound on graves, shrines or loss.
+- After rendering, check `sfx_used` in the reel's `script.json`: your sounds are listed at the right seconds, and the
+  run log has no `[sfx] unknown sound`.
+- Only CC0 / clearly free-for-commercial-use sounds go in this public repo. Never sounds from "free packs" without a
+  licence or files named `ES_…` (Epidemic Sound, paid).
 
 ## News day (P = today)
 Research Bahawalpur news from the last 24–48 h (Google News, APP, Dawn, local pages). Skip politics, religion,

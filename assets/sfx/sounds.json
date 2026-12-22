@@ -1,0 +1,561 @@
+{
+ "whoosh-fast-soft": {
+  "sync": 0.099,
+  "meets": "move-peak",
+  "dur": 0.25,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A quick, gentle puff of air with a soft edge and no weight.",
+  "use_for": [
+   "Small icons or text sliding in",
+   "A line of text changing",
+   "Tooltips, chips and small UI panels moving"
+  ]
+ },
+ "whoosh-medium-soft": {
+  "sync": 0.229,
+  "meets": "move-peak",
+  "dur": 0.543,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A smooth, gentle sweep of air that rises and fades without an edge.",
+  "use_for": [
+   "Panels sliding in",
+   "Gentle card reveals",
+   "Backgrounds shifting"
+  ]
+ },
+ "whoosh-slow-soft": {
+  "sync": 0.452,
+  "meets": "move-peak",
+  "dur": 1.049,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A long, soft breath of air drifting past.",
+  "use_for": [
+   "Slow camera drifts",
+   "Large shapes moving gently",
+   "Soft moves between calm scenes"
+  ]
+ },
+ "whoosh-fast-medium": {
+  "sync": 0.096,
+  "meets": "move-peak",
+  "dur": 0.252,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A quick, clean swish of air with a defined middle.",
+  "use_for": [
+   "Cards flicking in or out",
+   "Carousel and tab swipes",
+   "Menus and drawers opening"
+  ]
+ },
+ "whoosh-medium-medium": {
+  "sync": 0.209,
+  "meets": "move-peak",
+  "dur": 0.517,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A balanced swish of air: a clear rise, a defined peak and a smooth fade.",
+  "use_for": [
+   "Standard scene transitions",
+   "Cards and screens sliding across",
+   "A device moving into frame"
+  ]
+ },
+ "swish-soft": {
+  "sync": 0.085,
+  "meets": "move-peak",
+  "dur": 0.223,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A soft, thin swish: something light flicked past.",
+  "use_for": [
+   "Text, icons or arrows flicked into place",
+   "Quick cuts, wipes and whip transitions",
+   "A line or pointer sweeping across"
+  ]
+ },
+ "foley-fabric-slide": {
+  "sync": 0.006,
+  "meets": "action-start",
+  "dur": 0.44,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A cloth swish, soft and airy.",
+  "use_for": [
+   "Clothing, bags and soft products",
+   "Gentle, human touches",
+   "Covers lifting"
+  ]
+ },
+ "props-page-turn": {
+  "sync": 0,
+  "meets": "action-start",
+  "dur": 0.54,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A page turning: lifted at the corner, swung over and falling flat.",
+  "use_for": [
+   "Turning to the next page or chapter",
+   "Reports, documents and guides",
+   "Moving on to the next step"
+  ]
+ },
+ "reverse-whoosh-short-soft": {
+  "sync": 0.336,
+  "meets": "arrival",
+  "dur": 0.509,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A short soft reverse whoosh: air drawn in, building to a sudden stop.",
+  "use_for": [
+   "Something collapsing or shrinking into a point",
+   "The build into a hard cut, a hit or a reveal",
+   "An element pulled back into a button or icon"
+  ]
+ },
+ "reverse-whoosh-medium-soft": {
+  "sync": 0.679,
+  "meets": "arrival",
+  "dur": 0.861,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A soft reverse whoosh: air drawn in, building to a sudden stop.",
+  "use_for": [
+   "Something collapsing or shrinking into a point",
+   "The build into a hard cut, a hit or a reveal",
+   "An element pulled back into a button or icon"
+  ]
+ },
+ "riser-1s-soft": {
+  "sync": 0.982,
+  "meets": "arrival",
+  "dur": 1.19,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A 1-second soft, airy rise that builds to its peak at the end.",
+  "use_for": [
+   "Building up to a reveal: a logo, a product, a big number",
+   "Leading into a new section",
+   "A short lift before something appears"
+  ]
+ },
+ "riser-2s-soft": {
+  "sync": 1.994,
+  "meets": "arrival",
+  "dur": 2.189,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A 2-second soft, airy rise that builds to its peak at the end.",
+  "use_for": [
+   "Building up to a reveal: a logo, a product, a big number",
+   "Leading into a new section",
+   "A short lift before something appears"
+  ]
+ },
+ "boom-hit-soft": {
+  "sync": 0.031,
+  "meets": "instant",
+  "dur": 1.02,
+  "under_voice_db": -8,
+  "tuned": false,
+  "what": "A soft, deep boom: a big drum struck gently in a hall.",
+  "use_for": [
+   "A title card or logo landing with weight",
+   "A big statement or a key number",
+   "A scene change with impact"
+  ]
+ },
+ "boom-hit-medium": {
+  "sync": 0.038,
+  "meets": "instant",
+  "dur": 1.301,
+  "under_voice_db": -8,
+  "tuned": false,
+  "what": "A deep, rounded boom with a warm hall.",
+  "use_for": [
+   "A title card or logo landing with weight",
+   "A big statement or a key number",
+   "A scene change with impact"
+  ]
+ },
+ "boom-drop-soft": {
+  "sync": 0.019,
+  "meets": "instant",
+  "dur": 2.905,
+  "under_voice_db": -8,
+  "tuned": false,
+  "what": "A soft boom that sinks away.",
+  "use_for": [
+   "The reveal after a build (a riser or reverse whoosh into it)",
+   "A bold opening or a section opener",
+   "A dramatic pause: the bottom dropping out"
+  ]
+ },
+ "cinematic-drum-big": {
+  "sync": 0.011,
+  "meets": "instant",
+  "dur": 2.178,
+  "under_voice_db": -8,
+  "tuned": false,
+  "what": "A giant drum struck hard: the crack of the stick and a big, deep boom.",
+  "use_for": [
+   "Title slams and trailer beats",
+   "A logo or product landing with force",
+   "Dramatic reveals"
+  ]
+ },
+ "impact-light-soft": {
+  "sync": 0.012,
+  "meets": "instant",
+  "dur": 0.166,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A light, muffled landing: something small dropping onto a cushion.",
+  "use_for": [
+   "Small elements landing or snapping into place",
+   "Icons dropping into a grid",
+   "Labels and tags settling"
+  ]
+ },
+ "impact-medium-soft": {
+  "sync": 0.013,
+  "meets": "instant",
+  "dur": 0.21,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A soft, padded thud: something landing on fabric.",
+  "use_for": [
+   "Cards and panels landing",
+   "Objects dropping into frame",
+   "A title setting into place"
+  ]
+ },
+ "impact-heavy-soft": {
+  "sync": 0.018,
+  "meets": "instant",
+  "dur": 0.32,
+  "under_voice_db": -4,
+  "tuned": false,
+  "what": "A heavy, muffled thump: weight landing on something soft.",
+  "use_for": [
+   "Big elements landing",
+   "A product or device set down with weight",
+   "Section openers and emphatic beats"
+  ]
+ },
+ "foley-paper-touch": {
+  "sync": 0.022,
+  "meets": "instant",
+  "dur": 0.31,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A sheet of paper handled: a quick crinkle and rustle.",
+  "use_for": [
+   "Documents, letters and invoices appearing",
+   "Pages turning or notes being handled",
+   "Paperwork and forms"
+  ]
+ },
+ "foley-wood-touch": {
+  "sync": 0.012,
+  "meets": "instant",
+  "dur": 0.128,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A knuckle knock on wood.",
+  "use_for": [
+   "Wooden objects and furniture",
+   "Knocking on a surface",
+   "Natural, crafted products"
+  ]
+ },
+ "writing-pen-write": {
+  "sync": 0,
+  "meets": "action-start",
+  "dur": 1.328,
+  "under_voice_db": -1,
+  "tuned": false,
+  "what": "A pen on paper, writing a word or two.",
+  "use_for": [
+   "Handwritten words appearing",
+   "Whiteboard and hand-drawn explainers",
+   "Notes, signatures and labels being written"
+  ]
+ },
+ "writing-pen-tick": {
+  "sync": 0.155,
+  "meets": "instant",
+  "dur": 0.242,
+  "under_voice_db": -1,
+  "tuned": false,
+  "what": "A pen on paper, ticking a box.",
+  "use_for": [
+   "A checkbox being ticked",
+   "A to-do list done",
+   "Approving something"
+  ]
+ },
+ "data-countup-short": {
+  "sync": 0,
+  "meets": "action-start",
+  "dur": 0.621,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A short count-up: ticks that speed up and settle, about 0.6 seconds.",
+  "use_for": [
+   "A statistic counting up to its value",
+   "A percentage climbing",
+   "A price or total adding up"
+  ]
+ },
+ "data-countup-medium": {
+  "sync": 0,
+  "meets": "action-start",
+  "dur": 1.222,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A count-up of about 1.2 seconds: ticks that speed up and settle.",
+  "use_for": [
+   "A statistic counting up to its value",
+   "A percentage climbing",
+   "A price or total adding up"
+  ]
+ },
+ "data-number-land": {
+  "sync": 0.011,
+  "meets": "instant",
+  "dur": 0.233,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A woody knock with a small, bright ping: a number landing.",
+  "use_for": [
+   "The final number of a count-up landing",
+   "A key figure appearing",
+   "A result confirmed"
+  ]
+ },
+ "mechanical-shutter-light": {
+  "sync": 0.01,
+  "meets": "instant",
+  "dur": 0.11,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A compact camera shutter: a quick ka-chik.",
+  "use_for": [
+   "A screenshot or photo being taken",
+   "Capturing a moment, snapshot transitions",
+   "Camera icons"
+  ]
+ },
+ "mechanical-shutter-heavy": {
+  "sync": 0.01,
+  "meets": "instant",
+  "dur": 0.184,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A camera's mirror and shutter: a fuller, slower ka-chunk.",
+  "use_for": [
+   "A screenshot or photo being taken",
+   "Capturing a moment, snapshot transitions",
+   "Camera icons"
+  ]
+ },
+ "mechanical-lock-heavy": {
+  "sync": 0.331,
+  "meets": "instant",
+  "dur": 0.464,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A deadbolt locking: pins turning, then a heavy clunk.",
+  "use_for": [
+   "Security and privacy moments: data locked, account secured",
+   "Unlocking a feature",
+   "A padlock icon closing"
+  ]
+ },
+ "money-coin-drop": {
+  "sync": 0.01,
+  "meets": "instant",
+  "dur": 0.681,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A coin dropped on a table: it rings, bounces and rattles flat.",
+  "use_for": [
+   "A saving or a small payment",
+   "Tips, change, a coin of the realm",
+   "One coin landing on a graph or pile"
+  ]
+ },
+ "money-register": {
+  "sync": 0.093,
+  "meets": "instant",
+  "dur": 0.912,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A cash register: a key, the bell's ching and the drawer sliding open.",
+  "use_for": [
+   "A sale made, revenue in",
+   "Ka-ching: profit, pricing and offers",
+   "Shops and retail"
+  ]
+ },
+ "props-splash": {
+  "sync": 0.013,
+  "meets": "instant",
+  "dur": 0.673,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "Something dropping into water: a plop, a splash and drops falling back.",
+  "use_for": [
+   "Something dropping into water",
+   "Diving in, taking the plunge",
+   "Drinks, water and cleaning"
+  ]
+ },
+ "props-drip": {
+  "sync": 0,
+  "meets": "instant",
+  "dur": 1.417,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "Water dripping into a basin: plink, plink.",
+  "use_for": [
+   "A leak, a drip, waste",
+   "Water, plumbing and saving water",
+   "Time passing slowly"
+  ]
+ },
+ "props-shop-bell": {
+  "sync": 0,
+  "meets": "instant",
+  "dur": 1.415,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A shop door bell: a small brass bell jingling on its spring.",
+  "use_for": [
+   "A customer walking into a shop",
+   "Retail, small businesses and caf\u00e9s",
+   "A new arrival"
+  ]
+ },
+ "props-book-close": {
+  "sync": 0.052,
+  "meets": "instant",
+  "dur": 0.204,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A book closing: a puff of air and a thud of its cover.",
+  "use_for": [
+   "Closing a chapter or a case",
+   "Finished: done reading or learning",
+   "Education and books"
+  ]
+ },
+ "time-clock": {
+  "sync": 0,
+  "meets": "action-start",
+  "dur": 3.037,
+  "under_voice_db": -1,
+  "tuned": false,
+  "what": "A clock ticking: tick, tock, once a second.",
+  "use_for": [
+   "Time passing, waiting",
+   "Saving time, deadlines, schedules",
+   "Loop it under a scene"
+  ]
+ },
+ "pop-small-in": {
+  "sync": 0.01,
+  "meets": "instant",
+  "dur": 0.04,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A tiny, bright pop that lifts as it appears.",
+  "use_for": [
+   "Elements appearing or scaling up into view",
+   "Icons, badges and stickers popping in",
+   "Points on a chart appearing"
+  ]
+ },
+ "pop-medium-in": {
+  "sync": 0.011,
+  "meets": "instant",
+  "dur": 0.06,
+  "under_voice_db": -2,
+  "tuned": false,
+  "what": "A round, friendly pop that lifts into place.",
+  "use_for": [
+   "Elements appearing or scaling up into view",
+   "Icons, badges and stickers popping in",
+   "Points on a chart appearing"
+  ]
+ },
+ "shimmer-short-soft": {
+  "sync": 0.012,
+  "meets": "instant",
+  "dur": 0.478,
+  "under_voice_db": -3,
+  "tuned": true,
+  "what": "A short shimmer: a few soft, glassy glints that ring out gently.",
+  "use_for": [
+   "Gentle highlights: a feature, a benefit, a tick",
+   "Elements lighting up or being highlighted",
+   "A quick highlight"
+  ]
+ },
+ "shimmer-medium-soft": {
+  "sync": 0.011,
+  "meets": "instant",
+  "dur": 1.13,
+  "under_voice_db": -3,
+  "tuned": true,
+  "what": "A shimmer: a few soft, glassy glints that ring out gently.",
+  "use_for": [
+   "Gentle highlights: a feature, a benefit, a tick",
+   "Elements lighting up or being highlighted",
+   "A quick highlight"
+  ]
+ },
+ "keyboard-typing-steady-medium": {
+  "sync": 0,
+  "meets": "action-start",
+  "dur": 1.532,
+  "under_voice_db": -1,
+  "tuned": false,
+  "what": "Steady typing, about a short phrase.",
+  "use_for": [
+   "Text being typed into a field or document",
+   "Typing that lasts about 1.6 seconds",
+   "Calm, deliberate typing: forms, documents"
+  ]
+ },
+ "click-button-medium": {
+  "sync": 0.009,
+  "meets": "instant",
+  "dur": 0.017,
+  "under_voice_db": -1,
+  "tuned": false,
+  "what": "A clean, crisp button click.",
+  "use_for": [
+   "Pressing on-screen buttons",
+   "Submitting a form",
+   "Confirming a choice"
+  ]
+ },
+ "mechanical-latch-heavy": {
+  "sync": 0.078,
+  "meets": "instant",
+  "dur": 0.191,
+  "under_voice_db": -3,
+  "tuned": false,
+  "what": "A door latch catching: a slide and a solid click home.",
+  "use_for": [
+   "A door, lid or panel closing",
+   "Something clicking securely into place",
+   "Locking a card or module in"
+  ]
+ }
+}
