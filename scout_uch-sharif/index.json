@@ -1,0 +1,3459 @@
+{
+ "topic": "Uch Sharif",
+ "frames": {
+  "A000": {
+   "video": "A",
+   "t": 1.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A001": {
+   "video": "A",
+   "t": 3.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A002": {
+   "video": "A",
+   "t": 5.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A003": {
+   "video": "A",
+   "t": 7.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A004": {
+   "video": "A",
+   "t": 9.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A005": {
+   "video": "A",
+   "t": 11.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A006": {
+   "video": "A",
+   "t": 13.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A007": {
+   "video": "A",
+   "t": 15.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A008": {
+   "video": "A",
+   "t": 17.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A009": {
+   "video": "A",
+   "t": 19.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A010": {
+   "video": "A",
+   "t": 21.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A011": {
+   "video": "A",
+   "t": 23.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A012": {
+   "video": "A",
+   "t": 25.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A013": {
+   "video": "A",
+   "t": 27.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "A014": {
+   "video": "A",
+   "t": 29.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram",
+   "src_dur": 30.3
+  },
+  "B000": {
+   "video": "B",
+   "t": 1.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B001": {
+   "video": "B",
+   "t": 3.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B002": {
+   "video": "B",
+   "t": 5.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B003": {
+   "video": "B",
+   "t": 7.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B004": {
+   "video": "B",
+   "t": 9.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B005": {
+   "video": "B",
+   "t": 11.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B006": {
+   "video": "B",
+   "t": 13.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B007": {
+   "video": "B",
+   "t": 15.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B008": {
+   "video": "B",
+   "t": 17.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B009": {
+   "video": "B",
+   "t": 19.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B010": {
+   "video": "B",
+   "t": 21.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B011": {
+   "video": "B",
+   "t": 23.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B012": {
+   "video": "B",
+   "t": 25.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B013": {
+   "video": "B",
+   "t": 27.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B014": {
+   "video": "B",
+   "t": 29.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B015": {
+   "video": "B",
+   "t": 31.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B016": {
+   "video": "B",
+   "t": 33.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B017": {
+   "video": "B",
+   "t": 35.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B018": {
+   "video": "B",
+   "t": 37.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "B019": {
+   "video": "B",
+   "t": 39.0,
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram",
+   "src_dur": 40.12
+  },
+  "C000": {
+   "video": "C",
+   "t": 1.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C001": {
+   "video": "C",
+   "t": 3.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C002": {
+   "video": "C",
+   "t": 5.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C003": {
+   "video": "C",
+   "t": 7.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C004": {
+   "video": "C",
+   "t": 9.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C005": {
+   "video": "C",
+   "t": 11.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C006": {
+   "video": "C",
+   "t": 13.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C007": {
+   "video": "C",
+   "t": 15.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C008": {
+   "video": "C",
+   "t": 17.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C009": {
+   "video": "C",
+   "t": 19.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C010": {
+   "video": "C",
+   "t": 21.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C011": {
+   "video": "C",
+   "t": 23.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C012": {
+   "video": "C",
+   "t": 25.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C013": {
+   "video": "C",
+   "t": 27.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C014": {
+   "video": "C",
+   "t": 29.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "C015": {
+   "video": "C",
+   "t": 31.0,
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram",
+   "src_dur": 31.48
+  },
+  "D000": {
+   "video": "D",
+   "t": 2.65,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D001": {
+   "video": "D",
+   "t": 7.94,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D002": {
+   "video": "D",
+   "t": 13.24,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D003": {
+   "video": "D",
+   "t": 18.53,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D004": {
+   "video": "D",
+   "t": 23.82,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D005": {
+   "video": "D",
+   "t": 29.12,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D006": {
+   "video": "D",
+   "t": 34.41,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D007": {
+   "video": "D",
+   "t": 39.71,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D008": {
+   "video": "D",
+   "t": 45.0,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D009": {
+   "video": "D",
+   "t": 50.29,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D010": {
+   "video": "D",
+   "t": 55.59,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D011": {
+   "video": "D",
+   "t": 60.88,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D012": {
+   "video": "D",
+   "t": 66.18,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D013": {
+   "video": "D",
+   "t": 71.47,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D014": {
+   "video": "D",
+   "t": 76.76,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D015": {
+   "video": "D",
+   "t": 82.06,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D016": {
+   "video": "D",
+   "t": 87.35,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D017": {
+   "video": "D",
+   "t": 92.65,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D018": {
+   "video": "D",
+   "t": 97.94,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D019": {
+   "video": "D",
+   "t": 103.23,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D020": {
+   "video": "D",
+   "t": 108.53,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D021": {
+   "video": "D",
+   "t": 113.82,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D022": {
+   "video": "D",
+   "t": 119.12,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "D023": {
+   "video": "D",
+   "t": 124.41,
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram",
+   "src_dur": 127.06
+  },
+  "E000": {
+   "video": "E",
+   "t": 1.05,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E001": {
+   "video": "E",
+   "t": 3.16,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E002": {
+   "video": "E",
+   "t": 5.27,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E003": {
+   "video": "E",
+   "t": 7.38,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E004": {
+   "video": "E",
+   "t": 9.49,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E005": {
+   "video": "E",
+   "t": 11.6,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E006": {
+   "video": "E",
+   "t": 13.71,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E007": {
+   "video": "E",
+   "t": 15.82,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E008": {
+   "video": "E",
+   "t": 17.93,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E009": {
+   "video": "E",
+   "t": 20.04,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E010": {
+   "video": "E",
+   "t": 22.15,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E011": {
+   "video": "E",
+   "t": 24.26,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E012": {
+   "video": "E",
+   "t": 26.37,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E013": {
+   "video": "E",
+   "t": 28.48,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E014": {
+   "video": "E",
+   "t": 30.59,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E015": {
+   "video": "E",
+   "t": 32.7,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E016": {
+   "video": "E",
+   "t": 34.81,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E017": {
+   "video": "E",
+   "t": 36.92,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E018": {
+   "video": "E",
+   "t": 39.03,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E019": {
+   "video": "E",
+   "t": 41.14,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E020": {
+   "video": "E",
+   "t": 43.25,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E021": {
+   "video": "E",
+   "t": 45.36,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E022": {
+   "video": "E",
+   "t": 47.47,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "E023": {
+   "video": "E",
+   "t": 49.58,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "src_dur": 50.64
+  },
+  "F000": {
+   "video": "F",
+   "t": 2.01,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F001": {
+   "video": "F",
+   "t": 6.04,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F002": {
+   "video": "F",
+   "t": 10.07,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F003": {
+   "video": "F",
+   "t": 14.1,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F004": {
+   "video": "F",
+   "t": 18.12,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F005": {
+   "video": "F",
+   "t": 22.15,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F006": {
+   "video": "F",
+   "t": 26.18,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F007": {
+   "video": "F",
+   "t": 30.21,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F008": {
+   "video": "F",
+   "t": 34.23,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F009": {
+   "video": "F",
+   "t": 38.26,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F010": {
+   "video": "F",
+   "t": 42.29,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F011": {
+   "video": "F",
+   "t": 46.32,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F012": {
+   "video": "F",
+   "t": 50.34,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F013": {
+   "video": "F",
+   "t": 54.37,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F014": {
+   "video": "F",
+   "t": 58.4,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F015": {
+   "video": "F",
+   "t": 62.43,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F016": {
+   "video": "F",
+   "t": 66.45,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F017": {
+   "video": "F",
+   "t": 70.48,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F018": {
+   "video": "F",
+   "t": 74.51,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F019": {
+   "video": "F",
+   "t": 78.54,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F020": {
+   "video": "F",
+   "t": 82.57,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F021": {
+   "video": "F",
+   "t": 86.59,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F022": {
+   "video": "F",
+   "t": 90.62,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "F023": {
+   "video": "F",
+   "t": 94.65,
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram",
+   "src_dur": 96.66
+  },
+  "G000": {
+   "video": "G",
+   "t": 1.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G001": {
+   "video": "G",
+   "t": 3.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G002": {
+   "video": "G",
+   "t": 5.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G003": {
+   "video": "G",
+   "t": 7.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G004": {
+   "video": "G",
+   "t": 9.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G005": {
+   "video": "G",
+   "t": 11.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G006": {
+   "video": "G",
+   "t": 13.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G007": {
+   "video": "G",
+   "t": 15.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "G008": {
+   "video": "G",
+   "t": 17.0,
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram",
+   "src_dur": 17.6
+  },
+  "H000": {
+   "video": "H",
+   "t": 1.5,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H001": {
+   "video": "H",
+   "t": 4.49,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H002": {
+   "video": "H",
+   "t": 7.49,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H003": {
+   "video": "H",
+   "t": 10.48,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H004": {
+   "video": "H",
+   "t": 13.47,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H005": {
+   "video": "H",
+   "t": 16.47,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H006": {
+   "video": "H",
+   "t": 19.46,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H007": {
+   "video": "H",
+   "t": 22.46,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H008": {
+   "video": "H",
+   "t": 25.45,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H009": {
+   "video": "H",
+   "t": 28.45,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H010": {
+   "video": "H",
+   "t": 31.44,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H011": {
+   "video": "H",
+   "t": 34.43,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H012": {
+   "video": "H",
+   "t": 37.43,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H013": {
+   "video": "H",
+   "t": 40.42,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H014": {
+   "video": "H",
+   "t": 43.42,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H015": {
+   "video": "H",
+   "t": 46.41,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H016": {
+   "video": "H",
+   "t": 49.41,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H017": {
+   "video": "H",
+   "t": 52.4,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H018": {
+   "video": "H",
+   "t": 55.39,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H019": {
+   "video": "H",
+   "t": 58.39,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H020": {
+   "video": "H",
+   "t": 61.38,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H021": {
+   "video": "H",
+   "t": 64.38,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H022": {
+   "video": "H",
+   "t": 67.37,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "H023": {
+   "video": "H",
+   "t": 70.37,
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram",
+   "src_dur": 71.86
+  },
+  "I000": {
+   "video": "I",
+   "t": 1.0,
+   "creator": "@azizkhon970424",
+   "url": "https://www.instagram.com/p/Dg29rTFI8-V/",
+   "platform": "instagram",
+   "src_dur": 7.75
+  },
+  "I001": {
+   "video": "I",
+   "t": 3.0,
+   "creator": "@azizkhon970424",
+   "url": "https://www.instagram.com/p/Dg29rTFI8-V/",
+   "platform": "instagram",
+   "src_dur": 7.75
+  },
+  "I002": {
+   "video": "I",
+   "t": 5.0,
+   "creator": "@azizkhon970424",
+   "url": "https://www.instagram.com/p/Dg29rTFI8-V/",
+   "platform": "instagram",
+   "src_dur": 7.75
+  },
+  "I003": {
+   "video": "I",
+   "t": 7.0,
+   "creator": "@azizkhon970424",
+   "url": "https://www.instagram.com/p/Dg29rTFI8-V/",
+   "platform": "instagram",
+   "src_dur": 7.75
+  },
+  "J000": {
+   "video": "J",
+   "t": 2.46,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J001": {
+   "video": "J",
+   "t": 7.38,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J002": {
+   "video": "J",
+   "t": 12.3,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J003": {
+   "video": "J",
+   "t": 17.22,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J004": {
+   "video": "J",
+   "t": 22.14,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J005": {
+   "video": "J",
+   "t": 27.06,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J006": {
+   "video": "J",
+   "t": 31.98,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J007": {
+   "video": "J",
+   "t": 36.9,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J008": {
+   "video": "J",
+   "t": 41.82,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J009": {
+   "video": "J",
+   "t": 46.74,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J010": {
+   "video": "J",
+   "t": 51.66,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J011": {
+   "video": "J",
+   "t": 56.58,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J012": {
+   "video": "J",
+   "t": 61.5,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J013": {
+   "video": "J",
+   "t": 66.42,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J014": {
+   "video": "J",
+   "t": 71.34,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J015": {
+   "video": "J",
+   "t": 76.26,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J016": {
+   "video": "J",
+   "t": 81.18,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J017": {
+   "video": "J",
+   "t": 86.1,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J018": {
+   "video": "J",
+   "t": 91.02,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J019": {
+   "video": "J",
+   "t": 95.94,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J020": {
+   "video": "J",
+   "t": 100.86,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J021": {
+   "video": "J",
+   "t": 105.78,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J022": {
+   "video": "J",
+   "t": 110.7,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "J023": {
+   "video": "J",
+   "t": 115.62,
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram",
+   "src_dur": 118.08
+  },
+  "K000": {
+   "video": "K",
+   "t": 1.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K001": {
+   "video": "K",
+   "t": 3.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K002": {
+   "video": "K",
+   "t": 5.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K003": {
+   "video": "K",
+   "t": 7.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K004": {
+   "video": "K",
+   "t": 9.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K005": {
+   "video": "K",
+   "t": 11.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K006": {
+   "video": "K",
+   "t": 13.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K007": {
+   "video": "K",
+   "t": 15.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K008": {
+   "video": "K",
+   "t": 17.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K009": {
+   "video": "K",
+   "t": 19.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K010": {
+   "video": "K",
+   "t": 21.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K011": {
+   "video": "K",
+   "t": 23.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K012": {
+   "video": "K",
+   "t": 25.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K013": {
+   "video": "K",
+   "t": 27.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K014": {
+   "video": "K",
+   "t": 29.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K015": {
+   "video": "K",
+   "t": 31.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K016": {
+   "video": "K",
+   "t": 33.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K017": {
+   "video": "K",
+   "t": 35.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K018": {
+   "video": "K",
+   "t": 37.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "K019": {
+   "video": "K",
+   "t": 39.0,
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram",
+   "src_dur": 39.38
+  },
+  "L000": {
+   "video": "L",
+   "t": 1.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L001": {
+   "video": "L",
+   "t": 3.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L002": {
+   "video": "L",
+   "t": 5.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L003": {
+   "video": "L",
+   "t": 7.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L004": {
+   "video": "L",
+   "t": 9.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L005": {
+   "video": "L",
+   "t": 11.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L006": {
+   "video": "L",
+   "t": 13.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L007": {
+   "video": "L",
+   "t": 15.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L008": {
+   "video": "L",
+   "t": 17.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L009": {
+   "video": "L",
+   "t": 19.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L010": {
+   "video": "L",
+   "t": 21.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L011": {
+   "video": "L",
+   "t": 23.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L012": {
+   "video": "L",
+   "t": 25.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L013": {
+   "video": "L",
+   "t": 27.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L014": {
+   "video": "L",
+   "t": 29.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L015": {
+   "video": "L",
+   "t": 31.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L016": {
+   "video": "L",
+   "t": 33.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L017": {
+   "video": "L",
+   "t": 35.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L018": {
+   "video": "L",
+   "t": 37.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L019": {
+   "video": "L",
+   "t": 39.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L020": {
+   "video": "L",
+   "t": 41.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L021": {
+   "video": "L",
+   "t": 43.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "L022": {
+   "video": "L",
+   "t": 45.0,
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram",
+   "src_dur": 45.74
+  },
+  "M000": {
+   "video": "M",
+   "t": 1.03,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M001": {
+   "video": "M",
+   "t": 3.1,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M002": {
+   "video": "M",
+   "t": 5.17,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M003": {
+   "video": "M",
+   "t": 7.24,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M004": {
+   "video": "M",
+   "t": 9.31,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M005": {
+   "video": "M",
+   "t": 11.38,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M006": {
+   "video": "M",
+   "t": 13.44,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M007": {
+   "video": "M",
+   "t": 15.51,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M008": {
+   "video": "M",
+   "t": 17.58,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M009": {
+   "video": "M",
+   "t": 19.65,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M010": {
+   "video": "M",
+   "t": 21.72,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M011": {
+   "video": "M",
+   "t": 23.79,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M012": {
+   "video": "M",
+   "t": 25.85,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M013": {
+   "video": "M",
+   "t": 27.92,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M014": {
+   "video": "M",
+   "t": 29.99,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M015": {
+   "video": "M",
+   "t": 32.06,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M016": {
+   "video": "M",
+   "t": 34.13,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M017": {
+   "video": "M",
+   "t": 36.2,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M018": {
+   "video": "M",
+   "t": 38.27,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M019": {
+   "video": "M",
+   "t": 40.33,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M020": {
+   "video": "M",
+   "t": 42.4,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M021": {
+   "video": "M",
+   "t": 44.47,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M022": {
+   "video": "M",
+   "t": 46.54,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "M023": {
+   "video": "M",
+   "t": 48.61,
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram",
+   "src_dur": 49.64
+  },
+  "N000": {
+   "video": "N",
+   "t": 1.63,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N001": {
+   "video": "N",
+   "t": 4.89,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N002": {
+   "video": "N",
+   "t": 8.14,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N003": {
+   "video": "N",
+   "t": 11.4,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N004": {
+   "video": "N",
+   "t": 14.66,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N005": {
+   "video": "N",
+   "t": 17.92,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N006": {
+   "video": "N",
+   "t": 21.17,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N007": {
+   "video": "N",
+   "t": 24.43,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N008": {
+   "video": "N",
+   "t": 27.69,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N009": {
+   "video": "N",
+   "t": 30.95,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N010": {
+   "video": "N",
+   "t": 34.2,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N011": {
+   "video": "N",
+   "t": 37.46,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N012": {
+   "video": "N",
+   "t": 40.72,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N013": {
+   "video": "N",
+   "t": 43.98,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N014": {
+   "video": "N",
+   "t": 47.23,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N015": {
+   "video": "N",
+   "t": 50.49,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N016": {
+   "video": "N",
+   "t": 53.75,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N017": {
+   "video": "N",
+   "t": 57.01,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N018": {
+   "video": "N",
+   "t": 60.26,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N019": {
+   "video": "N",
+   "t": 63.52,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N020": {
+   "video": "N",
+   "t": 66.78,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N021": {
+   "video": "N",
+   "t": 70.04,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N022": {
+   "video": "N",
+   "t": 73.29,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "N023": {
+   "video": "N",
+   "t": 76.55,
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram",
+   "src_dur": 78.18
+  },
+  "O000": {
+   "video": "O",
+   "t": 1.76,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O001": {
+   "video": "O",
+   "t": 5.28,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O002": {
+   "video": "O",
+   "t": 8.8,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O003": {
+   "video": "O",
+   "t": 12.31,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O004": {
+   "video": "O",
+   "t": 15.83,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O005": {
+   "video": "O",
+   "t": 19.35,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O006": {
+   "video": "O",
+   "t": 22.87,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O007": {
+   "video": "O",
+   "t": 26.39,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O008": {
+   "video": "O",
+   "t": 29.9,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O009": {
+   "video": "O",
+   "t": 33.42,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O010": {
+   "video": "O",
+   "t": 36.94,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O011": {
+   "video": "O",
+   "t": 40.46,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O012": {
+   "video": "O",
+   "t": 43.98,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O013": {
+   "video": "O",
+   "t": 47.5,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O014": {
+   "video": "O",
+   "t": 51.01,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O015": {
+   "video": "O",
+   "t": 54.53,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O016": {
+   "video": "O",
+   "t": 58.05,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O017": {
+   "video": "O",
+   "t": 61.57,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O018": {
+   "video": "O",
+   "t": 65.09,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O019": {
+   "video": "O",
+   "t": 68.61,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O020": {
+   "video": "O",
+   "t": 72.12,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O021": {
+   "video": "O",
+   "t": 75.64,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O022": {
+   "video": "O",
+   "t": 79.16,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "O023": {
+   "video": "O",
+   "t": 82.68,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram",
+   "src_dur": 84.44
+  },
+  "P000": {
+   "video": "P",
+   "t": 1.99,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P001": {
+   "video": "P",
+   "t": 5.97,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P002": {
+   "video": "P",
+   "t": 9.95,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P003": {
+   "video": "P",
+   "t": 13.93,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P004": {
+   "video": "P",
+   "t": 17.91,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P005": {
+   "video": "P",
+   "t": 21.89,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P006": {
+   "video": "P",
+   "t": 25.87,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P007": {
+   "video": "P",
+   "t": 29.85,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P008": {
+   "video": "P",
+   "t": 33.83,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P009": {
+   "video": "P",
+   "t": 37.81,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P010": {
+   "video": "P",
+   "t": 41.79,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P011": {
+   "video": "P",
+   "t": 45.77,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P012": {
+   "video": "P",
+   "t": 49.75,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P013": {
+   "video": "P",
+   "t": 53.73,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P014": {
+   "video": "P",
+   "t": 57.71,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P015": {
+   "video": "P",
+   "t": 61.69,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P016": {
+   "video": "P",
+   "t": 65.67,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P017": {
+   "video": "P",
+   "t": 69.65,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P018": {
+   "video": "P",
+   "t": 73.63,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P019": {
+   "video": "P",
+   "t": 77.61,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P020": {
+   "video": "P",
+   "t": 81.59,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P021": {
+   "video": "P",
+   "t": 85.57,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P022": {
+   "video": "P",
+   "t": 89.55,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "P023": {
+   "video": "P",
+   "t": 93.53,
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram",
+   "src_dur": 95.52
+  },
+  "Q000": {
+   "video": "Q",
+   "t": 1.25,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q001": {
+   "video": "Q",
+   "t": 3.74,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q002": {
+   "video": "Q",
+   "t": 6.24,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q003": {
+   "video": "Q",
+   "t": 8.73,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q004": {
+   "video": "Q",
+   "t": 11.22,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q005": {
+   "video": "Q",
+   "t": 13.72,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q006": {
+   "video": "Q",
+   "t": 16.21,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q007": {
+   "video": "Q",
+   "t": 18.71,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q008": {
+   "video": "Q",
+   "t": 21.2,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q009": {
+   "video": "Q",
+   "t": 23.69,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q010": {
+   "video": "Q",
+   "t": 26.19,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q011": {
+   "video": "Q",
+   "t": 28.68,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q012": {
+   "video": "Q",
+   "t": 31.18,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q013": {
+   "video": "Q",
+   "t": 33.67,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q014": {
+   "video": "Q",
+   "t": 36.16,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q015": {
+   "video": "Q",
+   "t": 38.66,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q016": {
+   "video": "Q",
+   "t": 41.15,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q017": {
+   "video": "Q",
+   "t": 43.65,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q018": {
+   "video": "Q",
+   "t": 46.14,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q019": {
+   "video": "Q",
+   "t": 48.63,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q020": {
+   "video": "Q",
+   "t": 51.13,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q021": {
+   "video": "Q",
+   "t": 53.62,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q022": {
+   "video": "Q",
+   "t": 56.12,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "Q023": {
+   "video": "Q",
+   "t": 58.61,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram",
+   "src_dur": 59.86
+  },
+  "R000": {
+   "video": "R",
+   "t": 6.3,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R001": {
+   "video": "R",
+   "t": 18.91,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R002": {
+   "video": "R",
+   "t": 31.52,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R003": {
+   "video": "R",
+   "t": 44.12,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R004": {
+   "video": "R",
+   "t": 56.73,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R005": {
+   "video": "R",
+   "t": 69.34,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R006": {
+   "video": "R",
+   "t": 81.94,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R007": {
+   "video": "R",
+   "t": 94.55,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R008": {
+   "video": "R",
+   "t": 107.15,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R009": {
+   "video": "R",
+   "t": 119.76,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R010": {
+   "video": "R",
+   "t": 132.37,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R011": {
+   "video": "R",
+   "t": 144.97,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R012": {
+   "video": "R",
+   "t": 157.58,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R013": {
+   "video": "R",
+   "t": 170.19,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R014": {
+   "video": "R",
+   "t": 182.79,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R015": {
+   "video": "R",
+   "t": 195.4,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R016": {
+   "video": "R",
+   "t": 208.01,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R017": {
+   "video": "R",
+   "t": 220.61,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R018": {
+   "video": "R",
+   "t": 233.22,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R019": {
+   "video": "R",
+   "t": 245.83,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R020": {
+   "video": "R",
+   "t": 258.43,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R021": {
+   "video": "R",
+   "t": 271.04,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R022": {
+   "video": "R",
+   "t": 283.64,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "R023": {
+   "video": "R",
+   "t": 296.25,
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram",
+   "src_dur": 302.55
+  },
+  "S000": {
+   "video": "S",
+   "t": 1.21,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S001": {
+   "video": "S",
+   "t": 3.64,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S002": {
+   "video": "S",
+   "t": 6.07,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S003": {
+   "video": "S",
+   "t": 8.5,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S004": {
+   "video": "S",
+   "t": 10.93,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S005": {
+   "video": "S",
+   "t": 13.36,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S006": {
+   "video": "S",
+   "t": 15.79,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S007": {
+   "video": "S",
+   "t": 18.22,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S008": {
+   "video": "S",
+   "t": 20.65,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S009": {
+   "video": "S",
+   "t": 23.08,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S010": {
+   "video": "S",
+   "t": 25.51,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S011": {
+   "video": "S",
+   "t": 27.94,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S012": {
+   "video": "S",
+   "t": 30.37,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S013": {
+   "video": "S",
+   "t": 32.8,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S014": {
+   "video": "S",
+   "t": 35.22,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S015": {
+   "video": "S",
+   "t": 37.65,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S016": {
+   "video": "S",
+   "t": 40.08,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S017": {
+   "video": "S",
+   "t": 42.51,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S018": {
+   "video": "S",
+   "t": 44.94,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S019": {
+   "video": "S",
+   "t": 47.37,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S020": {
+   "video": "S",
+   "t": 49.8,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S021": {
+   "video": "S",
+   "t": 52.23,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S022": {
+   "video": "S",
+   "t": 54.66,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "S023": {
+   "video": "S",
+   "t": 57.09,
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram",
+   "src_dur": 58.3
+  },
+  "T000": {
+   "video": "T",
+   "t": 1.11,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T001": {
+   "video": "T",
+   "t": 3.33,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T002": {
+   "video": "T",
+   "t": 5.56,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T003": {
+   "video": "T",
+   "t": 7.78,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T004": {
+   "video": "T",
+   "t": 10.0,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T005": {
+   "video": "T",
+   "t": 12.22,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T006": {
+   "video": "T",
+   "t": 14.44,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T007": {
+   "video": "T",
+   "t": 16.67,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T008": {
+   "video": "T",
+   "t": 18.89,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T009": {
+   "video": "T",
+   "t": 21.11,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T010": {
+   "video": "T",
+   "t": 23.33,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T011": {
+   "video": "T",
+   "t": 25.56,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T012": {
+   "video": "T",
+   "t": 27.78,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T013": {
+   "video": "T",
+   "t": 30.0,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T014": {
+   "video": "T",
+   "t": 32.22,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T015": {
+   "video": "T",
+   "t": 34.44,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T016": {
+   "video": "T",
+   "t": 36.67,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T017": {
+   "video": "T",
+   "t": 38.89,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T018": {
+   "video": "T",
+   "t": 41.11,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T019": {
+   "video": "T",
+   "t": 43.33,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T020": {
+   "video": "T",
+   "t": 45.56,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T021": {
+   "video": "T",
+   "t": 47.78,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T022": {
+   "video": "T",
+   "t": 50.0,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  },
+  "T023": {
+   "video": "T",
+   "t": 52.22,
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram",
+   "src_dur": 53.33
+  }
+ },
+ "videos": {
+  "A": {
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DanY6wBoTA8/",
+   "platform": "instagram"
+  },
+  "B": {
+   "creator": "@nasimovna_ai",
+   "url": "https://www.instagram.com/p/DgjXUsYhBO-/",
+   "platform": "instagram"
+  },
+  "C": {
+   "creator": "@maftuna_xuriboyeva",
+   "url": "https://www.instagram.com/p/DfCgrv7IXrc/",
+   "platform": "instagram"
+  },
+  "D": {
+   "creator": "@nareshkathooria",
+   "url": "https://www.instagram.com/p/DeUY45szrGI/",
+   "platform": "instagram"
+  },
+  "E": {
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram"
+  },
+  "F": {
+   "creator": "@raisbuva_ai",
+   "url": "https://www.instagram.com/p/DelDVy-o_F2/",
+   "platform": "instagram"
+  },
+  "G": {
+   "creator": "@multik.prikol.uz",
+   "url": "https://www.instagram.com/p/DbAqCdboULU/",
+   "platform": "instagram"
+  },
+  "H": {
+   "creator": "@sadullayeva.ai",
+   "url": "https://www.instagram.com/p/DhKbQ9FIZDa/",
+   "platform": "instagram"
+  },
+  "I": {
+   "creator": "@azizkhon970424",
+   "url": "https://www.instagram.com/p/Dg29rTFI8-V/",
+   "platform": "instagram"
+  },
+  "J": {
+   "creator": "@bushaxarda.rblx",
+   "url": "https://www.instagram.com/p/Dg9Lb4xIRBM/",
+   "platform": "instagram"
+  },
+  "K": {
+   "creator": "@sirlii_hikoyalar",
+   "url": "https://www.instagram.com/p/DhLjPq0o9J8/",
+   "platform": "instagram"
+  },
+  "L": {
+   "creator": "@khemabadosh",
+   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "platform": "instagram"
+  },
+  "M": {
+   "creator": "@munzil.pakistan",
+   "url": "https://www.instagram.com/p/DfXDT1euRt7/",
+   "platform": "instagram"
+  },
+  "N": {
+   "creator": "@taklifqil.uz",
+   "url": "https://www.instagram.com/p/Dg5GPVuSdvr/",
+   "platform": "instagram"
+  },
+  "O": {
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DdzLEAHiXIg/",
+   "platform": "instagram"
+  },
+  "P": {
+   "creator": "@peeru.talks",
+   "url": "https://www.instagram.com/p/DJUptvAtZnC/",
+   "platform": "instagram"
+  },
+  "Q": {
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNwG9RhzML/",
+   "platform": "instagram"
+  },
+  "R": {
+   "creator": "@pakistanheritageinformation",
+   "url": "https://www.instagram.com/p/DhDokTHoIVg/",
+   "platform": "instagram"
+  },
+  "S": {
+   "creator": "@btw_zebi_0",
+   "url": "https://www.instagram.com/p/DhNh6QuBmrq/",
+   "platform": "instagram"
+  },
+  "T": {
+   "creator": "@mdtalibahsanofficial",
+   "url": "https://www.instagram.com/p/DhJrJ3PpbfI/",
+   "platform": "instagram"
+  }
+ }
+}
