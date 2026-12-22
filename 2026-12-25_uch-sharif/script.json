@@ -20,74 +20,74 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_01.mp3",
-   "audio_dur": 5.632708,
+   "audio_dur": 5.710958,
    "words": [
     {
      "text": "میرا",
      "start": 0.0,
-     "end": 0.536
+     "end": 0.613
     },
     {
      "text": "آدھا",
-     "start": 0.536,
-     "end": 1.071
+     "start": 0.613,
+     "end": 1.226
     },
     {
      "text": "جسم…",
-     "start": 1.071,
-     "end": 1.607
+     "start": 1.226,
+     "end": 1.839
     },
     {
      "text": "پانی",
-     "start": 2.49,
-     "end": 2.828
+     "start": 2.515,
+     "end": 2.852
     },
     {
      "text": "بہا",
-     "start": 2.828,
-     "end": 3.082
+     "start": 2.852,
+     "end": 3.104
     },
     {
      "text": "لے",
-     "start": 3.082,
-     "end": 3.252
+     "start": 3.104,
+     "end": 3.272
     },
     {
      "text": "گیا۔",
-     "start": 3.252,
-     "end": 3.591
+     "start": 3.272,
+     "end": 3.608
     },
     {
      "text": "پھر",
-     "start": 4.488,
-     "end": 4.69
+     "start": 4.408,
+     "end": 4.638
     },
     {
      "text": "بھی",
-     "start": 4.69,
-     "end": 4.892
+     "start": 4.638,
+     "end": 4.868
     },
     {
      "text": "میں",
-     "start": 4.892,
-     "end": 5.094
+     "start": 4.868,
+     "end": 5.098
     },
     {
      "text": "کھڑا",
-     "start": 5.094,
-     "end": 5.363
+     "start": 5.098,
+     "end": 5.404
     },
     {
      "text": "ہوں۔",
-     "start": 5.363,
-     "end": 5.633
+     "start": 5.404,
+     "end": 5.711
     }
    ],
    "shots": [
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
-     "t": 25.0,
+     "t": 30.2,
      "src_dur": 45.63,
      "focus_x": 0.5,
      "rotate": 0,
@@ -104,24 +104,42 @@
     },
     {
      "type": "video",
-     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
-     "t": 30.6,
-     "src_dur": 45.63,
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 44.2,
+     "src_dur": 50.53,
      "focus_x": 0.5,
      "rotate": 0,
      "fit": "fill",
      "band": [
       0.0,
-      0.8
+      0.76
      ],
      "credit": {
       "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 24.26,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      }
     }
    ],
-   "dur": 5.883,
+   "dur": 5.961,
    "used": [
     {
      "credit": {
@@ -130,28 +148,28 @@
       "url": "https://www.instagram.com/p/DSut_P_CeuY/"
      },
      "type": "video",
-     "t": 25.0,
-     "dur": 1.961
+     "t": 30.2,
+     "dur": 1.987
     },
     {
      "credit": {
       "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 30.6,
-     "dur": 1.961
+     "t": 44.2,
+     "dur": 1.987
     },
     {
      "credit": {
       "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 27.561,
-     "dur": 1.961
+     "t": 24.26,
+     "dur": 1.987
     }
    ],
    "boxes": [
@@ -210,57 +228,57 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_02.mp3",
-   "audio_dur": 6.367417,
+   "audio_dur": 5.512625,
    "words": [
     {
      "text": "میں",
      "start": 0.0,
-     "end": 0.345
+     "end": 0.302
     },
     {
      "text": "ہوں",
-     "start": 0.345,
-     "end": 1.05
+     "start": 0.302,
+     "end": 0.604
     },
     {
      "text": "بی",
-     "start": 1.05,
-     "end": 1.281
+     "start": 0.604,
+     "end": 1.031
     },
     {
      "text": "بی",
-     "start": 1.281,
-     "end": 1.511
+     "start": 1.031,
+     "end": 1.232
     },
     {
      "text": "جیوندی",
-     "start": 1.511,
-     "end": 2.201
+     "start": 1.232,
+     "end": 1.836
     },
     {
      "text": "کا",
-     "start": 2.201,
-     "end": 2.432
+     "start": 1.836,
+     "end": 2.038
     },
     {
      "text": "مقبرہ…",
-     "start": 2.432,
-     "end": 3.122
+     "start": 2.038,
+     "end": 3.374
     },
     {
      "text": "اُچ",
-     "start": 3.122,
-     "end": 4.406
+     "start": 3.374,
+     "end": 3.676
     },
     {
      "text": "شریف،",
-     "start": 4.406,
-     "end": 4.982
+     "start": 3.676,
+     "end": 4.606
     },
     {
      "text": "بہاولپور۔",
-     "start": 4.982,
-     "end": 6.367
+     "start": 4.606,
+     "end": 5.513
     }
    ],
    "shots": [
@@ -299,9 +317,27 @@
       "creator": "@syed.noor.hussain",
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 13.7,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
     }
    ],
-   "dur": 6.617,
+   "dur": 5.763,
    "used": [
     {
      "credit": {
@@ -311,7 +347,7 @@
      },
      "type": "video",
      "t": 0.6,
-     "dur": 2.2056666666666667
+     "dur": 1.921
     },
     {
      "credit": {
@@ -321,7 +357,7 @@
      },
      "type": "video",
      "t": 29.4,
-     "dur": 2.2056666666666667
+     "dur": 1.921
     },
     {
      "credit": {
@@ -330,8 +366,8 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 3.405666666666667,
-     "dur": 2.2056666666666667
+     "t": 13.7,
+     "dur": 1.921
     }
    ],
    "boxes": [
@@ -389,77 +425,77 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_03.mp3",
-   "audio_dur": 6.8275,
+   "audio_dur": 5.58125,
    "words": [
     {
      "text": "پندرہویں",
      "start": 0.0,
-     "end": 1.268
+     "end": 0.537
     },
     {
      "text": "صدی",
-     "start": 1.268,
-     "end": 1.537
+     "start": 0.537,
+     "end": 0.739
     },
     {
      "text": "میں…",
-     "start": 1.537,
-     "end": 2.499
+     "start": 0.739,
+     "end": 1.008
     },
     {
      "text": "ایک",
-     "start": 2.499,
-     "end": 2.768
+     "start": 1.505,
+     "end": 1.765
     },
     {
      "text": "بی",
-     "start": 2.768,
-     "end": 2.947
+     "start": 1.765,
+     "end": 1.938
     },
     {
      "text": "بی",
-     "start": 2.947,
-     "end": 3.126
+     "start": 1.938,
+     "end": 2.111
     },
     {
      "text": "کی",
-     "start": 3.126,
-     "end": 3.304
+     "start": 2.111,
+     "end": 2.284
     },
     {
      "text": "یاد",
-     "start": 3.304,
-     "end": 3.573
+     "start": 2.284,
+     "end": 2.543
     },
     {
      "text": "میں…",
-     "start": 3.573,
-     "end": 4.518
+     "start": 2.543,
+     "end": 2.889
     },
     {
      "text": "مجھے",
-     "start": 4.518,
-     "end": 5.153
+     "start": 3.348,
+     "end": 3.794
     },
     {
      "text": "اینٹ",
-     "start": 5.153,
-     "end": 5.511
+     "start": 3.794,
+     "end": 4.241
     },
     {
      "text": "اینٹ",
-     "start": 5.511,
-     "end": 6.112
+     "start": 4.241,
+     "end": 4.688
     },
     {
      "text": "جوڑا",
-     "start": 6.112,
-     "end": 6.47
+     "start": 4.688,
+     "end": 5.134
     },
     {
      "text": "گیا۔",
-     "start": 6.47,
-     "end": 6.827
+     "start": 5.134,
+     "end": 5.581
     }
    ],
    "shots": [
@@ -484,7 +520,25 @@
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
-     "t": 31.5,
+     "t": 48.6,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 41.14,
      "src_dur": 50.53,
      "focus_x": 0.5,
      "rotate": 0,
@@ -500,7 +554,7 @@
      }
     }
    ],
-   "dur": 7.077,
+   "dur": 5.831,
    "used": [
     {
      "credit": {
@@ -510,7 +564,7 @@
      },
      "type": "video",
      "t": 20.04,
-     "dur": 2.359
+     "dur": 1.9436666666666669
     },
     {
      "credit": {
@@ -519,8 +573,8 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 31.5,
-     "dur": 2.359
+     "t": 48.6,
+     "dur": 1.9436666666666669
     },
     {
      "credit": {
@@ -529,8 +583,8 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 22.999,
-     "dur": 2.359
+     "t": 41.14,
+     "dur": 1.9436666666666669
     }
    ],
    "boxes": [
@@ -589,67 +643,67 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_04.mp3",
-   "audio_dur": 5.316375,
+   "audio_dur": 5.11,
    "words": [
     {
      "text": "میری",
      "start": 0.0,
-     "end": 0.422
+     "end": 0.391
     },
     {
      "text": "بنیاد",
-     "start": 0.422,
-     "end": 0.95
+     "start": 0.391,
+     "end": 0.88
     },
     {
      "text": "کے",
-     "start": 0.95,
-     "end": 1.161
+     "start": 0.88,
+     "end": 1.076
     },
     {
      "text": "آٹھ",
-     "start": 1.161,
-     "end": 1.478
+     "start": 1.076,
+     "end": 1.369
     },
     {
      "text": "کونے",
-     "start": 1.478,
-     "end": 1.9
+     "start": 1.369,
+     "end": 1.761
     },
     {
      "text": "ہیں…",
-     "start": 1.9,
-     "end": 2.322
+     "start": 1.761,
+     "end": 2.82
     },
     {
      "text": "اور",
-     "start": 2.748,
-     "end": 3.133
+     "start": 2.82,
+     "end": 3.114
     },
     {
      "text": "ہر",
-     "start": 3.133,
-     "end": 3.39
+     "start": 3.114,
+     "end": 3.309
     },
     {
      "text": "کونے",
-     "start": 3.39,
-     "end": 3.904
+     "start": 3.309,
+     "end": 3.701
     },
     {
      "text": "پر",
-     "start": 3.904,
-     "end": 4.161
+     "start": 3.701,
+     "end": 3.896
     },
     {
      "text": "ایک",
-     "start": 4.161,
-     "end": 4.546
+     "start": 3.896,
+     "end": 4.523
     },
     {
      "text": "مینار۔",
-     "start": 4.546,
-     "end": 5.316
+     "start": 4.523,
+     "end": 5.11
     }
    ],
    "shots": [
@@ -708,7 +762,7 @@
      }
     }
    ],
-   "dur": 5.566,
+   "dur": 5.36,
    "used": [
     {
      "credit": {
@@ -718,7 +772,7 @@
      },
      "type": "video",
      "t": 3.0,
-     "dur": 1.8553333333333333
+     "dur": 1.7866666666666668
     },
     {
      "credit": {
@@ -728,7 +782,7 @@
      },
      "type": "video",
      "t": 9.3,
-     "dur": 1.8553333333333333
+     "dur": 1.7866666666666668
     },
     {
      "credit": {
@@ -738,7 +792,7 @@
      },
      "type": "video",
      "t": 34.81,
-     "dur": 1.8553333333333333
+     "dur": 1.7866666666666668
     }
    ],
    "boxes": [
@@ -797,62 +851,62 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_05.mp3",
-   "audio_dur": 4.841792,
+   "audio_dur": 4.666,
    "words": [
     {
      "text": "نیلی",
      "start": 0.0,
-     "end": 0.458
+     "end": 0.419
     },
     {
      "text": "اور",
-     "start": 0.458,
-     "end": 0.801
+     "start": 0.419,
+     "end": 0.733
     },
     {
      "text": "سفید",
-     "start": 0.801,
-     "end": 1.259
+     "start": 0.733,
+     "end": 1.152
     },
     {
      "text": "ٹائلیں…",
-     "start": 1.259,
-     "end": 2.06
+     "start": 1.152,
+     "end": 1.885
     },
     {
      "text": "جو",
-     "start": 2.531,
-     "end": 2.732
+     "start": 2.431,
+     "end": 2.626
     },
     {
      "text": "دھوپ",
-     "start": 2.732,
-     "end": 3.134
+     "start": 2.626,
+     "end": 3.014
     },
     {
      "text": "میں",
-     "start": 3.134,
-     "end": 3.435
+     "start": 3.014,
+     "end": 3.306
     },
     {
      "text": "آج",
-     "start": 3.435,
-     "end": 3.636
+     "start": 3.306,
+     "end": 3.5
     },
     {
      "text": "بھی",
-     "start": 3.636,
-     "end": 3.937
+     "start": 3.5,
+     "end": 3.792
     },
     {
      "text": "چمکتی",
-     "start": 3.937,
-     "end": 4.44
+     "start": 3.792,
+     "end": 4.277
     },
     {
      "text": "ہیں۔",
-     "start": 4.44,
-     "end": 4.842
+     "start": 4.277,
+     "end": 4.666
     }
    ],
    "shots": [
@@ -891,9 +945,27 @@
       "creator": "@syed.noor.hussain",
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 36.92,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
     }
    ],
-   "dur": 5.092,
+   "dur": 4.916,
    "used": [
     {
      "credit": {
@@ -903,7 +975,7 @@
      },
      "type": "video",
      "t": 5.3,
-     "dur": 2.546
+     "dur": 2.458
     },
     {
      "credit": {
@@ -913,7 +985,7 @@
      },
      "type": "video",
      "t": 27.3,
-     "dur": 2.546
+     "dur": 2.458
     }
    ],
    "boxes": [
@@ -972,87 +1044,87 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_06.mp3",
-   "audio_dur": 6.496167,
+   "audio_dur": 6.017583,
    "words": [
     {
      "text": "میرے",
      "start": 0.0,
-     "end": 0.411
+     "end": 0.354
     },
     {
      "text": "ساتھ",
-     "start": 0.411,
-     "end": 0.821
+     "start": 0.354,
+     "end": 0.708
     },
     {
      "text": "دو",
-     "start": 0.821,
-     "end": 1.026
+     "start": 0.708,
+     "end": 0.885
     },
     {
      "text": "اور",
-     "start": 1.026,
-     "end": 1.334
+     "start": 0.885,
+     "end": 1.15
     },
     {
      "text": "مقبرے",
-     "start": 1.334,
-     "end": 1.847
+     "start": 1.15,
+     "end": 1.592
     },
     {
      "text": "کھڑے",
-     "start": 1.847,
-     "end": 2.258
+     "start": 1.592,
+     "end": 1.946
     },
     {
      "text": "ہیں…",
-     "start": 2.258,
-     "end": 2.668
+     "start": 1.946,
+     "end": 2.3
     },
     {
      "text": "ایک",
-     "start": 3.527,
-     "end": 3.767
+     "start": 2.99,
+     "end": 3.24
     },
     {
      "text": "تو",
-     "start": 3.767,
-     "end": 3.927
+     "start": 3.24,
+     "end": 3.406
     },
     {
      "text": "اُس",
-     "start": 3.927,
-     "end": 4.167
+     "start": 3.406,
+     "end": 3.656
     },
     {
      "text": "معمار",
-     "start": 4.167,
-     "end": 4.567
+     "start": 3.656,
+     "end": 4.073
     },
     {
      "text": "کا…",
-     "start": 4.567,
-     "end": 4.807
+     "start": 4.073,
+     "end": 4.323
     },
     {
      "text": "جس",
-     "start": 5.309,
-     "end": 5.479
+     "start": 4.81,
+     "end": 4.982
     },
     {
      "text": "نے",
-     "start": 5.479,
-     "end": 5.648
+     "start": 4.982,
+     "end": 5.155
     },
     {
      "text": "ہمیں",
-     "start": 5.648,
-     "end": 5.987
+     "start": 5.155,
+     "end": 5.5
     },
     {
      "text": "بنایا۔",
-     "start": 5.987,
-     "end": 6.496
+     "start": 5.5,
+     "end": 6.018
     }
    ],
    "shots": [
@@ -1077,7 +1149,25 @@
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
-     "t": 18.9,
+     "t": 22.15,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 7.4,
      "src_dur": 50.53,
      "focus_x": 0.5,
      "rotate": 0,
@@ -1093,7 +1183,7 @@
      }
     }
    ],
-   "dur": 6.746,
+   "dur": 6.268,
    "used": [
     {
      "credit": {
@@ -1103,7 +1193,7 @@
      },
      "type": "video",
      "t": 33.6,
-     "dur": 2.248666666666667
+     "dur": 2.0893333333333333
     },
     {
      "credit": {
@@ -1112,8 +1202,8 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 18.9,
-     "dur": 2.248666666666667
+     "t": 22.15,
+     "dur": 2.0893333333333333
     },
     {
      "credit": {
@@ -1122,8 +1212,8 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 36.44866666666667,
-     "dur": 2.248666666666667
+     "t": 7.4,
+     "dur": 2.0893333333333333
     }
    ],
    "boxes": [
@@ -1182,89 +1272,107 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_07.mp3",
-   "audio_dur": 6.855208,
+   "audio_dur": 6.4265,
    "words": [
     {
      "text": "پھر",
      "start": 0.0,
-     "end": 0.335
+     "end": 0.342
     },
     {
      "text": "کوئی",
-     "start": 0.335,
-     "end": 0.782
+     "start": 0.342,
+     "end": 0.797
     },
     {
      "text": "دو",
-     "start": 0.782,
-     "end": 1.006
+     "start": 0.797,
+     "end": 1.025
     },
     {
      "text": "سو",
-     "start": 1.006,
-     "end": 1.229
+     "start": 1.025,
+     "end": 1.253
     },
     {
      "text": "سال",
-     "start": 1.229,
-     "end": 1.565
+     "start": 1.253,
+     "end": 1.595
     },
     {
      "text": "پہلے…",
-     "start": 1.565,
-     "end": 2.124
+     "start": 1.595,
+     "end": 2.164
     },
     {
      "text": "سیلاب",
-     "start": 2.868,
-     "end": 3.31
+     "start": 2.659,
+     "end": 3.092
     },
     {
      "text": "آیا…",
-     "start": 3.31,
-     "end": 3.663
+     "start": 3.092,
+     "end": 3.438
     },
     {
      "text": "اور",
-     "start": 4.141,
-     "end": 4.48
+     "start": 4.085,
+     "end": 4.378
     },
     {
      "text": "میرا",
-     "start": 4.48,
-     "end": 4.933
+     "start": 4.378,
+     "end": 4.768
     },
     {
      "text": "آدھا",
-     "start": 4.933,
-     "end": 5.385
+     "start": 4.768,
+     "end": 5.158
     },
     {
      "text": "حصہ",
-     "start": 5.385,
-     "end": 5.724
+     "start": 5.158,
+     "end": 5.451
     },
     {
      "text": "ساتھ",
-     "start": 5.724,
-     "end": 6.177
+     "start": 5.451,
+     "end": 5.841
     },
     {
      "text": "لے",
-     "start": 6.177,
-     "end": 6.403
+     "start": 5.841,
+     "end": 6.036
     },
     {
      "text": "گیا۔",
-     "start": 6.403,
-     "end": 6.855
+     "start": 6.036,
+     "end": 6.426
     }
    ],
    "shots": [
     {
      "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
+     "t": 30.3,
+     "src_dur": 45.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.8
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khemabadosh",
+      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+     }
+    },
+    {
+     "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
-     "t": 44.2,
+     "t": 47.0,
      "src_dur": 50.53,
      "focus_x": 0.5,
      "rotate": 0,
@@ -1281,44 +1389,34 @@
     },
     {
      "type": "video",
-     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
-     "t": 30.9,
-     "src_dur": 45.63,
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 30.59,
+     "src_dur": 50.53,
      "focus_x": 0.5,
      "rotate": 0,
      "fit": "fill",
      "band": [
       0.0,
-      0.8
+      0.76
      ],
      "credit": {
       "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      }
     }
    ],
-   "dur": 7.105,
+   "dur": 6.676,
    "used": [
     {
      "credit": {
       "platform": "instagram",
-      "creator": "@syed.noor.hussain",
-      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
-     },
-     "type": "video",
-     "t": 44.2,
-     "dur": 2.3683333333333336
-    },
-    {
-     "credit": {
-      "platform": "instagram",
       "creator": "@khemabadosh",
       "url": "https://www.instagram.com/p/DSut_P_CeuY/"
      },
      "type": "video",
-     "t": 30.9,
-     "dur": 2.3683333333333336
+     "t": 30.3,
+     "dur": 2.2253333333333334
     },
     {
      "credit": {
@@ -1327,8 +1425,18 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 47.16833333333334,
-     "dur": 2.3683333333333336
+     "t": 47.0,
+     "dur": 2.2253333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 30.59,
+     "dur": 2.2253333333333334
     }
    ],
    "boxes": [
@@ -1353,7 +1461,7 @@
     [
      "credit",
      [
-      621,
+      663,
       150,
       960,
       196
@@ -1387,85 +1495,103 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_08.mp3",
-   "audio_dur": 6.226625,
+   "audio_dur": 5.896167,
    "words": [
     {
      "text": "دو",
      "start": 0.0,
-     "end": 0.193
+     "end": 0.18
     },
     {
      "text": "ہزار",
-     "start": 0.193,
-     "end": 0.58
+     "start": 0.18,
+     "end": 0.539
     },
     {
      "text": "چار",
-     "start": 0.58,
-     "end": 0.87
+     "start": 0.539,
+     "end": 0.808
     },
     {
      "text": "میں…",
-     "start": 0.87,
-     "end": 1.257
+     "start": 0.808,
+     "end": 1.167
     },
     {
      "text": "یونیسکو",
-     "start": 1.257,
-     "end": 2.358
+     "start": 1.167,
+     "end": 2.304
     },
     {
      "text": "نے",
-     "start": 2.358,
-     "end": 2.551
+     "start": 2.304,
+     "end": 2.484
     },
     {
      "text": "مجھے…",
-     "start": 2.551,
-     "end": 3.035
+     "start": 2.484,
+     "end": 2.933
     },
     {
      "text": "عالمی",
-     "start": 3.035,
-     "end": 3.519
+     "start": 2.933,
+     "end": 3.382
     },
     {
      "text": "ورثے",
-     "start": 3.519,
-     "end": 3.905
+     "start": 3.382,
+     "end": 3.741
     },
     {
      "text": "کی",
-     "start": 3.905,
-     "end": 4.099
+     "start": 3.741,
+     "end": 3.921
     },
     {
      "text": "ابتدائی",
-     "start": 4.099,
-     "end": 4.776
+     "start": 3.921,
+     "end": 4.549
     },
     {
      "text": "فہرست",
-     "start": 4.776,
-     "end": 5.259
+     "start": 4.549,
+     "end": 4.998
     },
     {
      "text": "میں",
-     "start": 5.259,
-     "end": 5.55
+     "start": 4.998,
+     "end": 5.268
     },
     {
      "text": "لکھ",
-     "start": 5.55,
-     "end": 5.84
+     "start": 5.268,
+     "end": 5.537
     },
     {
      "text": "لیا۔",
-     "start": 5.84,
-     "end": 6.227
+     "start": 5.537,
+     "end": 5.896
     }
    ],
    "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 15.8,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    },
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
@@ -1487,7 +1613,7 @@
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
-     "t": 0.6,
+     "t": 17.9,
      "src_dur": 50.53,
      "focus_x": 0.5,
      "rotate": 0,
@@ -1503,7 +1629,7 @@
      }
     }
    ],
-   "dur": 6.477,
+   "dur": 6.146,
    "used": [
     {
      "credit": {
@@ -1512,8 +1638,18 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
+     "t": 15.8,
+     "dur": 2.0486666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
      "t": 39.03,
-     "dur": 2.1590000000000003
+     "dur": 2.0486666666666666
     },
     {
      "credit": {
@@ -1522,18 +1658,8 @@
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 0.6,
-     "dur": 2.1590000000000003
-    },
-    {
-     "credit": {
-      "platform": "instagram",
-      "creator": "@syed.noor.hussain",
-      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
-     },
-     "type": "video",
-     "t": 41.789,
-     "dur": 2.1590000000000003
+     "t": 17.9,
+     "dur": 2.0486666666666666
     }
    ],
    "boxes": [
@@ -1592,108 +1718,90 @@
     "bahawalpur"
    ],
    "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_uch-sharif/voice/vo_09.mp3",
-   "audio_dur": 6.779375,
+   "audio_dur": 6.414375,
    "words": [
     {
      "text": "آج",
      "start": 0.0,
-     "end": 0.192
+     "end": 0.172
     },
     {
      "text": "بھی",
-     "start": 0.192,
-     "end": 0.48
+     "start": 0.172,
+     "end": 0.431
     },
     {
      "text": "شام",
-     "start": 0.48,
-     "end": 0.767
+     "start": 0.431,
+     "end": 0.689
     },
     {
      "text": "کی",
-     "start": 0.767,
-     "end": 0.959
+     "start": 0.689,
+     "end": 0.862
     },
     {
      "text": "دھوپ",
-     "start": 0.959,
-     "end": 1.343
+     "start": 0.862,
+     "end": 1.206
     },
     {
      "text": "مجھے",
-     "start": 1.343,
-     "end": 1.727
+     "start": 1.206,
+     "end": 1.551
     },
     {
      "text": "چھوتی",
-     "start": 1.727,
-     "end": 2.206
+     "start": 1.551,
+     "end": 1.982
     },
     {
      "text": "ہے…",
-     "start": 2.206,
-     "end": 2.494
+     "start": 1.982,
+     "end": 2.24
     },
     {
      "text": "پر",
-     "start": 3.44,
-     "end": 3.564
+     "start": 2.24,
+     "end": 3.191
     },
     {
      "text": "میں",
-     "start": 3.564,
-     "end": 3.749
+     "start": 3.191,
+     "end": 3.449
     },
     {
      "text": "نہیں",
-     "start": 3.749,
-     "end": 3.995
+     "start": 3.449,
+     "end": 3.794
     },
     {
      "text": "بھولا…",
-     "start": 3.995,
-     "end": 4.365
+     "start": 3.794,
+     "end": 4.945
     },
     {
      "text": "کہ",
-     "start": 5.101,
-     "end": 5.341
+     "start": 4.945,
+     "end": 5.117
     },
     {
      "text": "میرا",
-     "start": 5.341,
-     "end": 5.82
+     "start": 5.117,
+     "end": 5.725
     },
     {
      "text": "آدھا",
-     "start": 5.82,
-     "end": 6.3
+     "start": 5.725,
+     "end": 6.07
     },
     {
      "text": "جسم…",
-     "start": 6.3,
-     "end": 6.779
+     "start": 6.07,
+     "end": 6.414
     }
    ],
    "shots": [
-    {
-     "type": "video",
-     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/L.mp4",
-     "t": 39.6,
-     "src_dur": 45.63,
-     "focus_x": 0.5,
-     "rotate": 0,
-     "fit": "fill",
-     "band": [
-      0.0,
-      0.8
-     ],
-     "credit": {
-      "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
-     }
-    },
     {
      "type": "video",
      "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
@@ -1711,20 +1819,46 @@
       "creator": "@syed.noor.hussain",
       "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      }
-    }
-   ],
-   "dur": 7.029,
-   "used": [
+    },
     {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 29.4,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
      "credit": {
       "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
-     },
-     "type": "video",
-     "t": 39.6,
-     "dur": 2.343
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
     },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/uch-sharif/E.mp4",
+     "t": 3.0,
+     "src_dur": 50.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.0,
+      0.76
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     }
+    }
+   ],
+   "dur": 6.664,
+   "used": [
     {
      "credit": {
       "platform": "instagram",
@@ -1733,17 +1867,27 @@
      },
      "type": "video",
      "t": 18.9,
-     "dur": 2.343
+     "dur": 2.2213333333333334
     },
     {
      "credit": {
       "platform": "instagram",
-      "creator": "@khemabadosh",
-      "url": "https://www.instagram.com/p/DSut_P_CeuY/"
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
      },
      "type": "video",
-     "t": 42.543,
-     "dur": 2.343
+     "t": 29.4,
+     "dur": 2.2213333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@syed.noor.hussain",
+      "url": "https://www.instagram.com/p/C9FU6MQiIKE/"
+     },
+     "type": "video",
+     "t": 3.0,
+     "dur": 2.2213333333333334
     }
    ],
    "boxes": [
@@ -1768,7 +1912,7 @@
     [
      "credit",
      [
-      663,
+      621,
       150,
       960,
       196

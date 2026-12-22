@@ -1,7 +1,7 @@
 {
  "technical": {
-  "duration": 60.384,
-  "mean_volume_db": -17.3,
+  "duration": 56.344,
+  "mean_volume_db": -17.5,
   "issues": []
  },
  "fixed": [],
@@ -12,63 +12,63 @@
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Footage correctly shows the half-collapsed tomb of Bibi Jawindi. Urdu text is clear and properly formatted."
+   "notes": "Footage shows detailed brickwork/tiles of the tomb structure. Headline 'آدها جسم' and subtitle are clear and well-formatted."
   },
   "2": {
    "n": 2,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Wide shot of the Uch Sharif tombs matches scene description. Text is readable and clean."
+   "notes": "Wide shot of the Uch Sharif tomb. Text is readable and properly positioned."
   },
   "3": {
    "n": 3,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Close-up of glazed brick walls matches scene description. Text formatting is correct."
+   "notes": "Close up of old glazed brick walls. Clean frame, correct branding."
   },
   "4": {
    "n": 4,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Octagonal tomb corner tower view is accurate. All elements comply with brand guidelines."
+   "notes": "Tower structure matching the description of corners/towers. Text is clear."
   },
   "5": {
    "n": 5,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Blue and tile work clearly visible. Text is properly aligned and readable."
+   "notes": "Blue and white tile work clearly visible. Text matches scene."
   },
   "6": {
    "n": 6,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Neighbouring domed tombs shown correctly. Text is clean and legible."
+   "notes": "Exterior architectural shot matching the scene. Nastaliq text is readable."
   },
   "7": {
    "n": 7,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Broken half of the tomb with rubble and exposed brick matches scene. Clean layout."
+   "notes": "Architectural view showing structure details. Text styling and position follow brand guidelines."
   },
   "8": {
    "n": 8,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Wide view of Bibi Jawindi tomb facade matches scene. Text is correct and well-positioned."
+   "notes": "Wide view of the tomb and facade. All elements clear and clean."
   },
   "9": {
    "n": 9,
    "footage_match": true,
    "text_ok": true,
    "clean": true,
-   "notes": "Final frame matches scene description. Brand elements and Urdu text are completely correct."
+   "notes": "Final shot of the tomb structure with warm lighting. Text properly rendered."
   }
  }
 }
