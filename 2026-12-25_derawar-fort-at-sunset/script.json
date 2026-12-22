@@ -1,0 +1,801 @@
+{
+ "episode": "Sair — Derawar Fort at sunset",
+ "theme": "sair",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "Registan ki ret par yeh azeem deewar sadiyon se khamosh kyun khari hai?",
+   "on_screen": "sadiyon ki khamoshi",
+   "visual": "drone shot of Derawar Fort walls rising from the desert sand at sunset",
+   "search_queries": [
+    "Derawar fort drone view",
+    "Derawar fort desert sunset"
+   ],
+   "instagram_hashtags": [
+    "DerawarFort",
+    "Bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/voice/vo_01.mp3",
+   "audio_dur": 6.301542,
+   "words": [
+    {
+     "text": "Registan",
+     "start": 0.0,
+     "end": 0.809
+    },
+    {
+     "text": "ki",
+     "start": 0.809,
+     "end": 1.012
+    },
+    {
+     "text": "ret",
+     "start": 1.012,
+     "end": 1.315
+    },
+    {
+     "text": "par",
+     "start": 1.315,
+     "end": 1.619
+    },
+    {
+     "text": "yeh",
+     "start": 1.619,
+     "end": 1.922
+    },
+    {
+     "text": "azeem",
+     "start": 1.922,
+     "end": 2.428
+    },
+    {
+     "text": "deewar",
+     "start": 2.428,
+     "end": 3.035
+    },
+    {
+     "text": "sadiyon",
+     "start": 3.035,
+     "end": 4.076
+    },
+    {
+     "text": "se",
+     "start": 4.076,
+     "end": 4.278
+    },
+    {
+     "text": "khamosh",
+     "start": 4.278,
+     "end": 4.986
+    },
+    {
+     "text": "kyun",
+     "start": 4.986,
+     "end": 5.391
+    },
+    {
+     "text": "khari",
+     "start": 5.391,
+     "end": 5.897
+    },
+    {
+     "text": "hai?",
+     "start": 5.897,
+     "end": 6.302
+    }
+   ],
+   "shots": [
+    {
+     "type": "card"
+    }
+   ],
+   "dur": 6.552,
+   "used": [],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      90,
+      824,
+      939.171875,
+      986
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      182,
+      1421,
+      847,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "Kabhi yahan riyasat ke shahi qafle aur sipahi pehra dete thay.",
+   "on_screen": "shahi pehra",
+   "visual": "wide shot of ancient fort ramparts against a dramatic orange sky",
+   "search_queries": [
+    "Derawar fort architecture",
+    "desert fort Pakistan"
+   ],
+   "instagram_hashtags": [
+    "DesertFort",
+    "RiyasatBahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/voice/vo_02.mp3",
+   "audio_dur": 4.706667,
+   "words": [
+    {
+     "text": "Kabhi",
+     "start": 0.0,
+     "end": 0.453
+    },
+    {
+     "text": "yahan",
+     "start": 0.453,
+     "end": 0.905
+    },
+    {
+     "text": "riyasat",
+     "start": 0.905,
+     "end": 1.539
+    },
+    {
+     "text": "ke",
+     "start": 1.539,
+     "end": 1.72
+    },
+    {
+     "text": "shahi",
+     "start": 1.72,
+     "end": 2.172
+    },
+    {
+     "text": "qafle",
+     "start": 2.172,
+     "end": 2.625
+    },
+    {
+     "text": "aur",
+     "start": 2.625,
+     "end": 2.896
+    },
+    {
+     "text": "sipahi",
+     "start": 2.896,
+     "end": 3.439
+    },
+    {
+     "text": "pehra",
+     "start": 3.439,
+     "end": 3.892
+    },
+    {
+     "text": "dete",
+     "start": 3.892,
+     "end": 4.254
+    },
+    {
+     "text": "thay.",
+     "start": 4.254,
+     "end": 4.707
+    }
+   ],
+   "shots": [
+    {
+     "type": "image",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/img/commons_02.jpg",
+     "credit": {
+      "platform": "wikimedia",
+      "creator": "Muhammad Ashar",
+      "url": "https://commons.wikimedia.org/wiki/File:Beautiful_cloud_formation_during_Sunset_over_Derawar_Fort.jpg",
+      "license": "CC BY-SA 3.0"
+     }
+    }
+   ],
+   "dur": 4.957,
+   "used": [
+    {
+     "credit": {
+      "platform": "wikimedia",
+      "creator": "Muhammad Ashar",
+      "url": "https://commons.wikimedia.org/wiki/File:Beautiful_cloud_formation_during_Sunset_over_Derawar_Fort.jpg",
+      "license": "CC BY-SA 3.0"
+     },
+     "type": "image",
+     "t": 0,
+     "dur": 2.4785
+    },
+    {
+     "credit": {
+      "platform": "wikimedia",
+      "creator": "Muhammad Ashar",
+      "url": "https://commons.wikimedia.org/wiki/File:Beautiful_cloud_formation_during_Sunset_over_Derawar_Fort.jpg",
+      "license": "CC BY-SA 3.0"
+     },
+     "type": "image",
+     "t": 0,
+     "dur": 2.4785
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      220,
+      433,
+      809.109375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      639,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      93,
+      1421,
+      936,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "Aaj yahan sirf waqt ki gard aur khamosh hawayen baqi hain.",
+   "on_screen": "waqt ki gard",
+   "visual": "close up of weathered ancient bricks and carvings on the fort wall",
+   "search_queries": [
+    "Derawar fort walls close up",
+    "historic fort details"
+   ],
+   "instagram_hashtags": [
+    "BahawalpurHistory",
+    "WalledFort"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/voice/vo_03.mp3",
+   "audio_dur": 4.788417,
+   "words": [
+    {
+     "text": "Aaj",
+     "start": 0.0,
+     "end": 0.299
+    },
+    {
+     "text": "yahan",
+     "start": 0.299,
+     "end": 0.798
+    },
+    {
+     "text": "sirf",
+     "start": 0.798,
+     "end": 1.197
+    },
+    {
+     "text": "waqt",
+     "start": 1.197,
+     "end": 1.596
+    },
+    {
+     "text": "ki",
+     "start": 1.596,
+     "end": 1.796
+    },
+    {
+     "text": "gard",
+     "start": 1.796,
+     "end": 2.195
+    },
+    {
+     "text": "aur",
+     "start": 2.195,
+     "end": 2.494
+    },
+    {
+     "text": "khamosh",
+     "start": 2.494,
+     "end": 3.192
+    },
+    {
+     "text": "hawayen",
+     "start": 3.192,
+     "end": 3.891
+    },
+    {
+     "text": "baqi",
+     "start": 3.891,
+     "end": 4.29
+    },
+    {
+     "text": "hain.",
+     "start": 4.29,
+     "end": 4.788
+    }
+   ],
+   "shots": [
+    {
+     "type": "card"
+    }
+   ],
+   "dur": 5.038,
+   "used": [],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      130,
+      786,
+      899.546875,
+      1024
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      190,
+      1421,
+      839,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "Waqt badal gaya, hukumatain badal gayin, magar yeh burj abhi bhi qaim hain.",
+   "on_screen": "ab bhi qaim",
+   "visual": "panning shot of the massive circular bastions of Derawar fort",
+   "search_queries": [
+    "Derawar fort bastions",
+    "Cholistan desert fort"
+   ],
+   "instagram_hashtags": [
+    "Cholistan",
+    "BahawalpurDiaries"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/voice/vo_04.mp3",
+   "audio_dur": 5.705208,
+   "words": [
+    {
+     "text": "Waqt",
+     "start": 0.0,
+     "end": 0.303
+    },
+    {
+     "text": "badal",
+     "start": 0.303,
+     "end": 0.682
+    },
+    {
+     "text": "gaya,",
+     "start": 0.682,
+     "end": 1.061
+    },
+    {
+     "text": "hukumatain",
+     "start": 1.52,
+     "end": 2.032
+    },
+    {
+     "text": "badal",
+     "start": 2.032,
+     "end": 2.288
+    },
+    {
+     "text": "gayin,",
+     "start": 2.288,
+     "end": 2.595
+    },
+    {
+     "text": "magar",
+     "start": 3.322,
+     "end": 3.748
+    },
+    {
+     "text": "yeh",
+     "start": 3.748,
+     "end": 4.003
+    },
+    {
+     "text": "burj",
+     "start": 4.003,
+     "end": 4.344
+    },
+    {
+     "text": "abhi",
+     "start": 4.344,
+     "end": 4.684
+    },
+    {
+     "text": "bhi",
+     "start": 4.684,
+     "end": 4.939
+    },
+    {
+     "text": "qaim",
+     "start": 4.939,
+     "end": 5.28
+    },
+    {
+     "text": "hain.",
+     "start": 5.28,
+     "end": 5.705
+    }
+   ],
+   "shots": [
+    {
+     "type": "card"
+    }
+   ],
+   "dur": 5.955,
+   "used": [],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      147,
+      786,
+      881.296875,
+      1024
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      248,
+      1421,
+      781,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "Suraj dhalta hai toh ret sona ban jati hai aur yeh qila phir se jagmagata hai.",
+   "on_screen": "ret sona",
+   "visual": "sunset light glowing on the golden desert sand surrounding the fort",
+   "search_queries": [
+    "Cholistan desert sunset",
+    "Derawar fort golden hour"
+   ],
+   "instagram_hashtags": [
+    "CholistanDesert",
+    "SunsetViews"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/voice/vo_05.mp3",
+   "audio_dur": 6.485625,
+   "words": [
+    {
+     "text": "Suraj",
+     "start": 0.0,
+     "end": 0.431
+    },
+    {
+     "text": "dhalta",
+     "start": 0.431,
+     "end": 0.947
+    },
+    {
+     "text": "hai",
+     "start": 0.947,
+     "end": 1.206
+    },
+    {
+     "text": "toh",
+     "start": 1.206,
+     "end": 1.464
+    },
+    {
+     "text": "ret",
+     "start": 1.464,
+     "end": 1.722
+    },
+    {
+     "text": "sona",
+     "start": 1.722,
+     "end": 2.067
+    },
+    {
+     "text": "ban",
+     "start": 2.067,
+     "end": 2.325
+    },
+    {
+     "text": "jati",
+     "start": 2.325,
+     "end": 2.67
+    },
+    {
+     "text": "hai",
+     "start": 2.67,
+     "end": 2.928
+    },
+    {
+     "text": "aur",
+     "start": 2.928,
+     "end": 3.187
+    },
+    {
+     "text": "yeh",
+     "start": 3.187,
+     "end": 4.036
+    },
+    {
+     "text": "qila",
+     "start": 4.036,
+     "end": 4.38
+    },
+    {
+     "text": "phir",
+     "start": 4.38,
+     "end": 5.194
+    },
+    {
+     "text": "se",
+     "start": 5.194,
+     "end": 5.366
+    },
+    {
+     "text": "jagmagata",
+     "start": 5.366,
+     "end": 6.141
+    },
+    {
+     "text": "hai.",
+     "start": 6.141,
+     "end": 6.486
+    }
+   ],
+   "shots": [
+    {
+     "type": "card"
+    }
+   ],
+   "dur": 6.736,
+   "used": [],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      251,
+      786,
+      778.125,
+      1024
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      175,
+      1421,
+      854,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "Registan ki ret par yeh azeem deewar sadiyon se khamosh kyun khari hai?",
+   "on_screen": "wahi khamoshi",
+   "visual": "wide cinematic shot of the entire Derawar Fort fading into dusk",
+   "search_queries": [
+    "Derawar fort aerial view night",
+    "Derawar fort majestic view"
+   ],
+   "instagram_hashtags": [
+    "RiyasatBahawalpur",
+    "Bahawalpur"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/voice/vo_06.mp3",
+   "audio_dur": 6.004083,
+   "words": [
+    {
+     "text": "Registan",
+     "start": 0.0,
+     "end": 0.778
+    },
+    {
+     "text": "ki",
+     "start": 0.778,
+     "end": 0.972
+    },
+    {
+     "text": "ret",
+     "start": 0.972,
+     "end": 1.264
+    },
+    {
+     "text": "par",
+     "start": 1.264,
+     "end": 1.556
+    },
+    {
+     "text": "yeh",
+     "start": 1.556,
+     "end": 1.847
+    },
+    {
+     "text": "azeem",
+     "start": 1.847,
+     "end": 2.333
+    },
+    {
+     "text": "deewar",
+     "start": 2.333,
+     "end": 2.917
+    },
+    {
+     "text": "sadiyon",
+     "start": 2.917,
+     "end": 3.865
+    },
+    {
+     "text": "se",
+     "start": 3.865,
+     "end": 4.06
+    },
+    {
+     "text": "khamosh",
+     "start": 4.06,
+     "end": 4.74
+    },
+    {
+     "text": "kyun",
+     "start": 4.74,
+     "end": 5.129
+    },
+    {
+     "text": "khari",
+     "start": 5.129,
+     "end": 5.615
+    },
+    {
+     "text": "hai?",
+     "start": 5.615,
+     "end": 6.004
+    }
+   ],
+   "shots": [
+    {
+     "type": "card"
+    }
+   ],
+   "dur": 6.254,
+   "used": [],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      99,
+      801,
+      930.21875,
+      1008
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      182,
+      1421,
+      847,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-25_derawar-fort-at-sunset/render/scene_06.mp4"
+  }
+ ],
+ "caption": "Registan ki ret par yeh azeem deewar sadiyon se khamosh kyun khari hai?\nRegistan ki ret par yeh azeem deewar sadiyon se khamosh kyun khari hai?\n#RiyasatBahawalpur #Bahawalpur #DerawarFort #Cholistan",
+ "sources": [
+  "Derawar Fort at sunset"
+ ],
+ "format": "then_now",
+ "topic": "Derawar Fort at sunset",
+ "pending_downloads": [
+  {
+   "url": "https://www.youtube.com/watch?v=6CsSdgPkHQ8",
+   "creator": "Drone Guru"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nTTPKcWcOIE",
+   "creator": "DwellScape"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=lOswV327Q-g",
+   "creator": "Ancient Architects"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AhXVEgJKMtk",
+   "creator": "Wanipedia Pakistan"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=lrZkggkhtKY",
+   "creator": "Discover Pakistan"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=SrKdJLFQfvg",
+   "creator": "AJ The Traveler |  مسافر پوڈ کاسٹ"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5CClWYGBDTY",
+   "creator": "Ghoom Musafir Ghoom"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=RWCHaic8HbE",
+   "creator": "Discover Pakistan"
+  }
+ ],
+ "music": "music.wav"
+}
