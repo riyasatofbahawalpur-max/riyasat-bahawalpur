@@ -1,21 +1,62 @@
 """Sound effects for the reels (CC0 kit in assets/sfx). Each sound is placed so its sync point lands exactly on
 the moment (cut, headline, reveal), and is set a few dB under the narrator."""
-import json, random, re, subprocess, wave
+import json, os, random, re, subprocess, wave
 from pathlib import Path
 import numpy as np
 
 SR = 48000
 DIR = Path(__file__).resolve().parent.parent / "assets" / "sfx"
 SOUNDS = json.loads((DIR / "sounds.json").read_text()) if (DIR / "sounds.json").exists() else {}
+# Rensei's pack: only the timing data is in this public repo; the audio is fetched from the shared Drive link at
+# render time. If a file can't be fetched, STAND_IN is used, so a reel never fails because of a sound.
+PACK = json.loads((DIR / "pack.json").read_text()) if (DIR / "pack.json").exists() else {}
+CACHE = Path(os.getenv("SFX_CACHE") or Path.home() / ".cache" / "sfx-pack")
+STAND_IN = {"r-button-1": "pop-small-in", "r-button-2": "pop-medium-in", "r-button-3": "pop-small-in",
+            "r-move-1": "whoosh-fast-soft", "r-move-2": "whoosh-medium-soft", "r-move-3": "whoosh-fast-soft",
+            "r-move-warp": "whoosh-slow-soft", "r-wipe": "whoosh-slow-soft", "r-speed": "whoosh-medium-medium",
+            "r-riser": "riser-2s-soft", "r-riser-glass": "riser-1s-soft", "r-impact-drop": "boom-drop-soft",
+            "r-impact-wobble": "boom-hit-medium", "r-count": "data-countup-medium", "r-count-spin": "data-countup-short",
+            "r-power-up": "riser-1s-soft", "r-enter": "click-button-medium", "r-type": "keyboard-typing-steady-medium",
+            "r-click-beatbox": "pop-medium-in"}
+_failed = set()
+
+
+def pack_file(name):
+    """Local path of a pack sound, downloading it once; None if it can't be fetched."""
+    info = PACK[name]
+    f = CACHE / f"{name}.{info['ext']}"
+    if f.exists():
+        return f
+    if name in _failed:
+        return None
+    try:
+        import requests
+        r = requests.get("https://drive.google.com/uc", params={"export": "download", "id": info["id"]}, timeout=40)
+        ok = r.ok and (r.content[:4] == b"RIFF" or r.content[:3] == b"ID3" or r.content[:1] == b"\xff")
+        if not ok:
+            raise RuntimeError(f"HTTP {r.status_code}, not audio")
+        CACHE.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(r.content)
+        return f
+    except Exception as e:
+        print(f"[sfx] {name} not available ({str(e)[:120]}), using {STAND_IN.get(name)}")
+        _failed.add(name)
+        return None
+
+
+def info_of(sid):
+    return PACK.get(sid) or SOUNDS[sid]
 
 # scene changes: quiet and organic for places/history, a bit quicker for news
 CUTS = {
     "tareekh": ["props-page-turn", "whoosh-slow-soft", "whoosh-medium-soft"],
     "then_now": ["props-page-turn", "whoosh-slow-soft", "whoosh-medium-soft"],
-    "khabar": ["whoosh-fast-soft", "whoosh-medium-soft", "swish-soft"],
-    "default": ["whoosh-medium-soft", "whoosh-slow-soft", "reverse-whoosh-short-soft"],
+    "khabar": ["r-wipe", "whoosh-fast-soft", "r-move-2", "r-speed", "whoosh-medium-soft"],
+    "default": ["whoosh-medium-soft", "r-wipe", "whoosh-slow-soft", "r-move-2"],
 }
 HEADLINES = ["impact-light-soft", "foley-paper-touch"]
+HEADLINES_NEWS = ["r-button-2", "r-button-1", "r-click-beatbox"]
+HOOKS = {"khabar": "r-impact-drop", "property_students": "r-impact-drop", "pride": "r-impact-wobble"}
 NUMBERS = ["data-number-land", "foley-wood-touch", "impact-light-soft"]
 # the narrator and music play almost all the time, so quiet sounds need a lift to be heard on a phone
 LIFT = {"props-page-turn": 10, "foley-paper-touch": 6, "foley-wood-touch": 5, "impact-light-soft": 5,
@@ -27,19 +68,26 @@ ALIASES = {
     "camera": "mechanical-shutter-heavy", "coin": "money-coin-drop", "money": "money-register", "page": "props-page-turn",
     "book": "props-book-close", "pen": "writing-pen-write", "water": "props-splash", "drip": "props-drip",
     "bell": "props-shop-bell", "clock": "time-clock", "door": "mechanical-latch-heavy", "lock": "mechanical-lock-heavy",
-    "knock": "foley-wood-touch", "count": "data-countup-medium", "number": "data-number-land",
-    "riser": "riser-1s-soft", "typing": "keyboard-typing-steady-medium",
+    "knock": "foley-wood-touch", "count": "r-count", "number": "data-number-land",
+    "riser": "r-riser", "glass": "r-riser-glass", "bassdrop": "r-impact-drop", "wobble": "r-impact-wobble",
+    "wipe": "r-wipe", "warp": "r-move-warp", "speed": "r-speed", "power": "r-power-up", "spin": "r-count-spin",
+    "click": "r-button-2", "beatbox": "r-click-beatbox", "typing": "r-type",
 }
 DIGITS = re.compile(r"[0-9۰-۹٠-٩]")
 
 
 def resolve(name):
     name = ALIASES.get(name, name)
+    if name in PACK:
+        if pack_file(name):
+            return name
+        name = STAND_IN.get(name)
     return name if name in SOUNDS and (DIR / f"{name}.wav").exists() else None
 
 
 def _load(name):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(DIR / f"{name}.wav"), "-f", "f32le", "-ac", "2",
+    src = pack_file(name) if name in PACK else DIR / f"{name}.wav"
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-f", "f32le", "-ac", "2",
                           "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy()
 
@@ -65,7 +113,7 @@ def track(events, seconds, path, voice_lufs=-16.0):
             print(f"[sfx] unknown sound '{name}' skipped")
             continue
         x = cache.setdefault(sid, _load(sid))
-        info = SOUNDS[sid]
+        info = info_of(sid)
         p = int(round((at - info["sync"]) * SR))
         if p < 0:                       # not enough room before the moment: trim the start, with a tiny fade
             x = x[-p:].copy()
@@ -75,7 +123,7 @@ def track(events, seconds, path, voice_lufs=-16.0):
         m = min(len(x), n - p)
         if m <= 0:
             continue
-        mix[p:p + m] += x[:m] * 10 ** ((ref + info["under_voice_db"] + gain) / 20)
+        mix[p:p + m] += x[:m] * 10 ** ((ref + info.get("level_db", 0) + info["under_voice_db"] + gain) / 20)
         placed.append({"at": round(at, 2), "sound": sid})
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2)
@@ -118,13 +166,22 @@ def reel_events(script, durs=None):
                         at = 0.2
                     ev.append((t + min(max(at, 0), durs[i]), o["sound"], 0))
         elif i == 0:
-            ev.append((0.08, "boom-hit-soft", 0))
+            ev.append((0.08, HOOKS.get(script.get("theme"), "boom-hit-soft"), 0))
         elif DIGITS.search(sc.get("on_screen") or ""):
             ev.append((t + 0.25, NUMBERS[numbers % 3], 0))
             numbers += 1
         elif i % 2 == 0:
-            ev.append((t + 0.2, HEADLINES[(i // 2) % 2], 0))
+            heads = HEADLINES_NEWS if script.get("theme") == "khabar" else HEADLINES
+            ev.append((t + 0.2, heads[(i // 2) % len(heads)], 0))
         t += durs[i]
     ev.append((t, "whoosh-slow-soft", 0))           # into the end card
     ev.append((t + 0.3, "boom-hit-soft", 0))        # logo lands
     return [(at, name, g + LIFT.get(resolve(name), 4)) for at, name, g in ev]
+
+
+if __name__ == "__main__":          # python -m pipeline.sfx : check that every pack sound can be fetched
+    got = [n for n in PACK if pack_file(n)]
+    print(f"[sfx] pack: {len(got)}/{len(PACK)} sounds fetched")
+    for n in got:
+        print("  ", n, len(_load(n)) / SR, "s")
+    raise SystemExit(0 if len(got) == len(PACK) else 1)

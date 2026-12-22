@@ -1,0 +1,192 @@
+{
+ "r-button-1": {
+  "id": "1779ehLo1JNN_eCJ4obI3_I8-7fiuk8SJ",
+  "ext": "mp3",
+  "sync": 0.03,
+  "meets": "instant",
+  "dur": 0.186,
+  "level_db": -2.5,
+  "under_voice_db": -3,
+  "use_for": "interface click, button press"
+ },
+ "r-button-2": {
+  "id": "1AJQaYsTCbuUoU7_CSow5xcCEaZYejoIo",
+  "ext": "wav",
+  "sync": 0.05,
+  "meets": "instant",
+  "dur": 0.267,
+  "level_db": -9.6,
+  "under_voice_db": -3,
+  "use_for": "interface click, item selected"
+ },
+ "r-button-3": {
+  "id": "1PSI7j43zQYTvhBq1F6LbzGOpndpN5BPT",
+  "ext": "wav",
+  "sync": 0.13,
+  "meets": "instant",
+  "dur": 0.167,
+  "level_db": -9.4,
+  "under_voice_db": -3,
+  "use_for": "tiny click, icon appears"
+ },
+ "r-move-1": {
+  "id": "119_1DKk4fb1UtIkhBdC9SkIeGJ5Md3Tt",
+  "ext": "mp3",
+  "sync": 0.0,
+  "meets": "move-peak",
+  "dur": 0.65,
+  "level_db": -8.7,
+  "under_voice_db": -3,
+  "use_for": "card or shape moves or transforms"
+ },
+ "r-move-2": {
+  "id": "1JMlncm_HsueOLbxJ_l0rbbVdzootGqMK",
+  "ext": "mp3",
+  "sync": 0.59,
+  "meets": "move-peak",
+  "dur": 1.486,
+  "level_db": -6.2,
+  "under_voice_db": -3,
+  "use_for": "card or shape moves or transforms"
+ },
+ "r-move-warp": {
+  "id": "1sQ3Q_HFFMiNIvkhIvF6qKFEzHWTcvBvG",
+  "ext": "mp3",
+  "sync": 0.1,
+  "meets": "move-peak",
+  "dur": 2.043,
+  "level_db": -4.5,
+  "under_voice_db": -3,
+  "use_for": "warp or morph transition"
+ },
+ "r-wipe": {
+  "id": "1hjjAOjLZs_bvhl2Ta_JDouVZxrkzink0",
+  "ext": "mp3",
+  "sync": 1.08,
+  "meets": "move-peak",
+  "dur": 2.09,
+  "level_db": 8.1,
+  "under_voice_db": -3,
+  "use_for": "wipe between scenes"
+ },
+ "r-move-3": {
+  "id": "1L7KwKk_9yFOR-V-8CSAxL4LaY7sDmVs0",
+  "ext": "wav",
+  "sync": 0.0,
+  "meets": "move-peak",
+  "dur": 0.534,
+  "level_db": -9.0,
+  "under_voice_db": -3,
+  "use_for": "quick move or splash"
+ },
+ "r-riser": {
+  "id": "10tOc1RknrLGC2IHv2JBgtkZPk6yW5mv2",
+  "ext": "mp3",
+  "sync": 2.24,
+  "meets": "arrival",
+  "dur": 2.438,
+  "level_db": -6.0,
+  "under_voice_db": -3,
+  "use_for": "build-up into a reveal"
+ },
+ "r-riser-glass": {
+  "id": "1fID8gV1LmjoRQu96SFPrBu2Zr4UtzbOf",
+  "ext": "wav",
+  "sync": 1.12,
+  "meets": "arrival",
+  "dur": 3.303,
+  "level_db": -2.3,
+  "under_voice_db": -3,
+  "use_for": "bright glass build-up into a reveal"
+ },
+ "r-impact-drop": {
+  "id": "194aDFFQVkFFQtJA5w_vZ3pEJqrbgFkaJ",
+  "ext": "wav",
+  "sync": 0.0,
+  "meets": "instant",
+  "dur": 4.2,
+  "level_db": -12.2,
+  "under_voice_db": -6,
+  "use_for": "big title or reveal, bass drop"
+ },
+ "r-impact-wobble": {
+  "id": "12JWK_kdMdqTBSil6O7lv-9tGnSiO2O0q",
+  "ext": "wav",
+  "sync": 0.005,
+  "meets": "instant",
+  "dur": 3.867,
+  "level_db": -14.0,
+  "under_voice_db": -6,
+  "use_for": "big title or reveal, wobbling bass"
+ },
+ "r-count": {
+  "id": "1mFFEWN_e6T5Vf8yNiikIA-WUsFjn1aVe",
+  "ext": "wav",
+  "sync": 0.01,
+  "meets": "action-start",
+  "dur": 1.533,
+  "level_db": 3.6,
+  "under_voice_db": -3,
+  "use_for": "number counts up or down"
+ },
+ "r-count-spin": {
+  "id": "1DO3psnoQihC70ctVDxlD3uuAMyUcxSUT",
+  "ext": "wav",
+  "sync": 0.11,
+  "meets": "action-start",
+  "dur": 0.734,
+  "level_db": 11.7,
+  "under_voice_db": -3,
+  "use_for": "numbers spin into place"
+ },
+ "r-power-up": {
+  "id": "1iQmssW7ADNspPt_9ll4-q9pwE7fCFmoH",
+  "ext": "wav",
+  "sync": 0.0,
+  "meets": "action-start",
+  "dur": 1.401,
+  "level_db": -6.5,
+  "under_voice_db": -3,
+  "use_for": "something switches on or levels up"
+ },
+ "r-speed": {
+  "id": "10SYZCOTBBG3daIejcK5aXg5fZM-ihSVy",
+  "ext": "wav",
+  "sync": 0.52,
+  "meets": "move-peak",
+  "dur": 2.486,
+  "level_db": -3.2,
+  "under_voice_db": -3,
+  "use_for": "fast speed-ramp or transform"
+ },
+ "r-enter": {
+  "id": "1474Wjy931N7V3onFMwR21THcKoNbXGCH",
+  "ext": "wav",
+  "sync": 0.07,
+  "meets": "instant",
+  "dur": 0.801,
+  "level_db": -2.9,
+  "under_voice_db": -3,
+  "use_for": "Enter key press"
+ },
+ "r-type": {
+  "id": "1RZpz2lqcdR8GQPXVNP1heuNJIfP3rh2O",
+  "ext": "wav",
+  "sync": 0.02,
+  "meets": "action-start",
+  "dur": 0.433,
+  "level_db": -10.4,
+  "under_voice_db": -3,
+  "use_for": "typing and deleting letters"
+ },
+ "r-click-beatbox": {
+  "id": "1Lf-8XQFBocGAZvI7D3f_QU7Q9evrD0oN",
+  "ext": "mp3",
+  "sync": 0.03,
+  "meets": "instant",
+  "dur": 0.581,
+  "level_db": -2.1,
+  "under_voice_db": -3,
+  "use_for": "punchy beatbox click on a pop or cut"
+ }
+}

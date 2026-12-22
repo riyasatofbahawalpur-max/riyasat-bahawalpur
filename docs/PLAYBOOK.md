@@ -68,11 +68,16 @@ lands. **You add the story sounds**: give 2–4 scenes per reel an `"sfx"` field
 - Names: `drum` `boom` `drop` (big reveal) · `thud` · `riser` (put `at` on the reveal; it builds up to it) ·
   `camera` · `coin` `money` · `page` `book` `pen` (history, letters, library) · `water` `drip` · `bell` (bazaar, shop) ·
   `clock` (time passing) · `door` `lock` (closed palace, secrets) · `knock` · `count` `number` · `typing`.
-  Any file name in `assets/sfx/sounds.json` works too.
-- One `drum`, `boom` or `drop` per reel, on the main reveal. Never a comic or techy sound on graves, shrines or loss.
+  Any name in `assets/sfx/sounds.json` or `assets/sfx/pack.json` works too.
+- From Zee's shared Rensei pack (modern motion-graphics sounds): `bassdrop` `wobble` (big reveal) · `riser` `glass` ·
+  `wipe` `warp` `speed` (energetic moves) · `count` `spin` · `power` · `click` `beatbox` · `typing`. Best on news,
+  food, sport, rally and property reels; on forts, shrines and palaces prefer the natural sounds above.
+- One `drum`, `boom`, `drop`, `bassdrop` or `wobble` per reel, on the main reveal. Never a comic or techy sound on graves, shrines or loss.
 - After rendering, check `sfx_used` in the reel's `script.json`: your sounds are listed at the right seconds, and the
   run log has no `[sfx] unknown sound`.
-- Only CC0 / clearly free-for-commercial-use sounds go in this public repo. Never sounds from "free packs" without a
+- The pack's audio is fetched from the shared Drive link at render time (Zee has the OK to use it). Never commit those
+  audio files here. If the log says `[sfx] … not available`, a stand-in played: tell Zee the Drive link may be down.
+- Otherwise only CC0 / clearly free-for-commercial-use sounds go in this public repo. Never sounds from "free packs" without a
   licence or files named `ES_…` (Epidemic Sound, paid).
 
 ## News day (P = today)
