@@ -1,7 +1,7 @@
 {
  "topic": "Uch Sharif",
  "approved_by": "Claude (frame-by-frame review, 2026-12-22)",
- "excluded": "Uzbek/AI reels matching 'uch' (A,B,C,F,G,H,I,J,K,N), Indian vlog (D), AI paper-craft animation (M), shrine-interior and religious videos (O,R,T), food stalls (Q,S), P (creator word-captions over the subject); E and L cropped with band to remove creator watermark",
+ "excluded": "Uzbek/AI reels matching 'uch' (A,B,C,F,G,H,I,J,K,N), Indian vlog (D), AI paper-craft animation (M), shrine-interior and religious videos (O,R,T), food stalls (Q,S), P (creator word-captions over the subject); E and L cropped with band to remove creator watermark; L used only at 30.3-33.0 s (rest of L has creator text: 'Mysterious and Mystical', 'Save it for your next travel')",
  "clips": [
   {
    "id": "E000",
@@ -52,9 +52,73 @@
    ]
   },
   {
+   "id": "E003",
+   "file": "E.mp4",
+   "t": 7.4,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
    "id": "E004",
    "file": "E.mp4",
    "t": 9.3,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "id": "E006",
+   "file": "E.mp4",
+   "t": 13.7,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "id": "E007",
+   "file": "E.mp4",
+   "t": 15.8,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "id": "E008a",
+   "file": "E.mp4",
+   "t": 17.9,
    "src_dur": 50.53,
    "focus_x": 0.5,
    "rotate": 0,
@@ -87,6 +151,38 @@
    "id": "E009",
    "file": "E.mp4",
    "t": 20.04,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "id": "E010",
+   "file": "E.mp4",
+   "t": 22.15,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "id": "E011",
+   "file": "E.mp4",
+   "t": 24.26,
    "src_dur": 50.53,
    "focus_x": 0.5,
    "rotate": 0,
@@ -134,7 +230,7 @@
   {
    "id": "E014",
    "file": "E.mp4",
-   "t": 31.5,
+   "t": 30.59,
    "src_dur": 50.53,
    "focus_x": 0.5,
    "rotate": 0,
@@ -180,9 +276,41 @@
    ]
   },
   {
+   "id": "E017",
+   "file": "E.mp4",
+   "t": 36.92,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
    "id": "E018",
    "file": "E.mp4",
    "t": 39.03,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
+   ]
+  },
+  {
+   "id": "E019",
+   "file": "E.mp4",
+   "t": 41.14,
    "src_dur": 50.53,
    "focus_x": 0.5,
    "rotate": 0,
@@ -212,25 +340,41 @@
    ]
   },
   {
-   "id": "L012",
-   "file": "L.mp4",
-   "t": 25.0,
-   "src_dur": 45.63,
+   "id": "E022",
+   "file": "E.mp4",
+   "t": 47.0,
+   "src_dur": 50.53,
    "focus_x": 0.5,
    "rotate": 0,
-   "creator": "@khemabadosh",
-   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
    "platform": "instagram",
    "fit": "fill",
    "band": [
     0.0,
-    0.8
+    0.76
+   ]
+  },
+  {
+   "id": "E023",
+   "file": "E.mp4",
+   "t": 48.6,
+   "src_dur": 50.53,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@syed.noor.hussain",
+   "url": "https://www.instagram.com/p/C9FU6MQiIKE/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.76
    ]
   },
   {
    "id": "L015",
    "file": "L.mp4",
-   "t": 30.6,
+   "t": 30.2,
    "src_dur": 45.63,
    "focus_x": 0.5,
    "rotate": 0,
@@ -246,23 +390,7 @@
   {
    "id": "L015b",
    "file": "L.mp4",
-   "t": 30.9,
-   "src_dur": 45.63,
-   "focus_x": 0.5,
-   "rotate": 0,
-   "creator": "@khemabadosh",
-   "url": "https://www.instagram.com/p/DSut_P_CeuY/",
-   "platform": "instagram",
-   "fit": "fill",
-   "band": [
-    0.0,
-    0.8
-   ]
-  },
-  {
-   "id": "L019",
-   "file": "L.mp4",
-   "t": 39.6,
+   "t": 30.3,
    "src_dur": 45.63,
    "focus_x": 0.5,
    "rotate": 0,
@@ -278,16 +406,19 @@
  ],
  "scenes": {
   "1": [
-   "L012",
-   "L015"
+   "L015",
+   "E020",
+   "E011"
   ],
   "2": [
    "E000",
-   "E013"
+   "E013",
+   "E006"
   ],
   "3": [
    "E009",
-   "E014"
+   "E023",
+   "E019"
   ],
   "4": [
    "E001",
@@ -296,23 +427,28 @@
   ],
   "5": [
    "E002",
-   "E012"
+   "E012",
+   "E017"
   ],
   "6": [
    "E015",
-   "E008"
+   "E010",
+   "E003"
   ],
   "7": [
-   "E020",
-   "L015b"
+   "L015b",
+   "E022",
+   "E014"
   ],
   "8": [
+   "E007",
    "E018",
-   "E000"
+   "E008a"
   ],
   "9": [
-   "L019",
-   "E008"
+   "E008",
+   "E013",
+   "E001"
   ]
  },
  "general": [
