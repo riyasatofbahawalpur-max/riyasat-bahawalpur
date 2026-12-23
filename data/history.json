@@ -168,5 +168,14 @@
   "episode": "Sair — Uch Sharif",
   "theme": "sair",
   "format": "walls_talk"
+ },
+ {
+  "date": "2026-12-26",
+  "post_date": "2026-12-26",
+  "made": "2026-12-23 15:46 UTC",
+  "topic": "Islamia University Bahawalpur",
+  "episode": "Students — Islamia University Bahawalpur",
+  "theme": "property_students",
+  "format": "numbers"
  }
 ]
