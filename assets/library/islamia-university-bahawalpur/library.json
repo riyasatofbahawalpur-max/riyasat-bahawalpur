@@ -1,0 +1,469 @@
+{
+ "topic": "Islamia University Bahawalpur",
+ "approved_by": "Claude (frame-by-frame review, 2026-12-23)",
+ "excluded": "dance/skit/prank reels (A,B,C,D,F,G,H,J,K,L,M,S), selfie reel (Q), and videos of other 'IUB' universities in Bangladesh (O,P). Abbasia campus heritage building not found in this scout. R and E re-encoded to 720p and trimmed to 40 s / 37 s (times unchanged).",
+ "clips": [
+  {
+   "id": "E015",
+   "file": "E.mp4",
+   "t": 31.0,
+   "src_dur": 37.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@awaisontv",
+   "url": "https://www.instagram.com/p/DULNY3rDOj8/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.0,
+    0.86
+   ]
+  },
+  {
+   "id": "I000",
+   "file": "I.mp4",
+   "t": 1.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I002",
+   "file": "I.mp4",
+   "t": 5.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I004",
+   "file": "I.mp4",
+   "t": 9.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I006",
+   "file": "I.mp4",
+   "t": 13.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I010",
+   "file": "I.mp4",
+   "t": 21.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I013",
+   "file": "I.mp4",
+   "t": 27.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I016",
+   "file": "I.mp4",
+   "t": 33.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I019",
+   "file": "I.mp4",
+   "t": 39.0,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "I021",
+   "file": "I.mp4",
+   "t": 39.7,
+   "src_dur": 43.7,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUGSl84DA_k/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N000",
+   "file": "N.mp4",
+   "t": 1.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N001",
+   "file": "N.mp4",
+   "t": 3.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N002",
+   "file": "N.mp4",
+   "t": 5.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N003",
+   "file": "N.mp4",
+   "t": 7.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N005",
+   "file": "N.mp4",
+   "t": 11.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N008",
+   "file": "N.mp4",
+   "t": 17.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N009",
+   "file": "N.mp4",
+   "t": 19.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N010",
+   "file": "N.mp4",
+   "t": 21.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N011",
+   "file": "N.mp4",
+   "t": 23.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N012",
+   "file": "N.mp4",
+   "t": 25.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N015",
+   "file": "N.mp4",
+   "t": 31.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N016",
+   "file": "N.mp4",
+   "t": 33.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "N019",
+   "file": "N.mp4",
+   "t": 38.0,
+   "src_dur": 42.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@wanderlust_of_asad",
+   "url": "https://www.instagram.com/p/DUf_JEHjQcO/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.2,
+    1.0
+   ]
+  },
+  {
+   "id": "R005",
+   "file": "R.mp4",
+   "t": 11.0,
+   "src_dur": 40.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@aurangzaibahmed_",
+   "url": "https://www.instagram.com/p/DhDm0NcN_Ey/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "id": "R008",
+   "file": "R.mp4",
+   "t": 17.0,
+   "src_dur": 40.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@aurangzaibahmed_",
+   "url": "https://www.instagram.com/p/DhDm0NcN_Ey/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.29,
+    1.0
+   ]
+  },
+  {
+   "id": "R018",
+   "file": "R.mp4",
+   "t": 36.0,
+   "src_dur": 40.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@aurangzaibahmed_",
+   "url": "https://www.instagram.com/p/DhDm0NcN_Ey/",
+   "platform": "instagram",
+   "fit": "fill",
+   "band": [
+    0.29,
+    1.0
+   ]
+  }
+ ],
+ "scenes": {
+  "1": [
+   "R008",
+   "R018",
+   "N008"
+  ],
+  "2": [
+   "I000",
+   "E015",
+   "N000"
+  ],
+  "3": [
+   "N001",
+   "I004"
+  ],
+  "4": [
+   "I010",
+   "N009"
+  ],
+  "5": [
+   "N010",
+   "N011",
+   "I013"
+  ],
+  "6": [
+   "I002",
+   "N016",
+   "N019"
+  ],
+  "7": [
+   "N012",
+   "N015",
+   "I016"
+  ],
+  "8": [
+   "N005",
+   "I021",
+   "R005"
+  ]
+ },
+ "general": [
+  "I019",
+  "N002",
+  "N003",
+  "I006"
+ ]
+}
