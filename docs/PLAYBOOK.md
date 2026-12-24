@@ -15,6 +15,23 @@ Weekday themes (`pipeline/config.py THEMES`): Mon khabar · Tue khana · Wed tar
 Sat property_students · Sun then_now. Pick a topic that fits the theme AND has good real footage. If the theme
 can't get good real footage this week, use tareekh/sair on a place instead — never ship weak footage.
 
+## Surprise first (Zee's rule, 25 Dec 2026)
+The reel that did best (17,000 views on Facebook, 1,500 on Instagram, Zee's figures) most likely was Sadiq Garh Palace, which opened with
+"نوابوں کے زمانے میں… اس محل میں لفٹ چلتی تھی۔" Zee wants more hooks like it: a true thing nobody expects, so people stop and
+want to know more. It is one reel, so treat it as a strong hint, not proof.
+1. **Before choosing a topic, open `content/stories.json`.** Take an unused story whose `themes` fit the day (`suggested_for`
+   is a suggestion, not a booking). Read its `careful` note and its sources again, scout the footage, and set `used` to the
+   post date when you queue the script. Its `hook` is a starting point.
+2. **No story fits? Look for one for a few minutes** while researching the day's topic: something that seems out of place
+   (a ship in a desert), came from far away, was first, or vanished. Prefer what other pages have not told. Add good finds to the
+   file with sources, and tall tales to `do_not_use`.
+3. **Still nothing, or no real footage of the actual place? Make the normal reel for the theme.** Never force or stretch a surprise,
+   and never let one outrank the theme on Monday news or the business days. Food days rarely have one, and that is fine.
+4. **The hook line:** one odd, concrete detail in under about 10 words, stated plainly. Not a date, not praise ("beautiful",
+   "historic"), not a riddle about nothing. Show the place while it is said. Scene 2 deepens it; the explanation comes late.
+5. **It must be true.** Two sources for the surprising part, or say "کہا جاتا ہے". Where sources disagree, leave the detail out.
+6. In the delivery message, name the surprise in one line, so Zee can compare views later.
+
 ## Tools that work from a Claude session
 - `gh api repos/riyasatofbahawalpur-max/riyasat-bahawalpur/...` (REST only — GraphQL / `gh run list` /
   `gh workflow run` fail). Dispatch:

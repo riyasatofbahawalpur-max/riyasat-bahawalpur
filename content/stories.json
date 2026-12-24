@@ -1,0 +1,124 @@
+{
+ "_about": "Surprising true stories for hooks. How to use: docs/PLAYBOOK.md, 'Surprise first'. Set used to the post date when a story's reel is queued. Read the sources again before writing; coverage is what a web search showed, not a full check of Instagram, TikTok or Facebook.",
+ "stories": [
+  {
+   "id": "deer-from-america",
+   "topic": "Lal Suhanra Blackbuck",
+   "themes": ["sair", "tareekh"],
+   "suggested_for": "2027-01-01",
+   "used": null,
+   "hook": "چولستان کا یہ ہرن… امریکہ سے واپس آیا ہے۔",
+   "story": "Bahawalpur's ruler gave blackbuck to Texas when they were common here. They then vanished from the wild in Cholistan. In April 1970 ten (3 males, 7 females) came back from Texas through WWF, to Lal Suhanra.",
+   "careful": "Sources disagree on the gift (50 in 1930, or 35 in 1940): give no year or number for it, and say 'کہا جاتا ہے'. The ten in April 1970 is solid. Dawn says Holland paid for or sent animals in the 1960s: do not say Texas was the only source.",
+   "coverage": "Many videos of the deer. None found that tells the America story.",
+   "footage": "Blackbuck at Lal Suhanra. One deer clip (D005) is already in assets/library/lal-suhanra-national-park; scout for more.",
+   "sources": [
+    "https://researcherslinks.com/articles/re-introduction-of-blackbuck-in-pakistan-9378",
+    "https://bbrc.in/population-status-distribution-threats-and-conservation-of-the-blackbuck-antilope-cervicapra-in-south-asia-an-updated-review/",
+    "https://threatenedtaxa.org/index.php/JoTT/article/download/8038/10486?inline=1",
+    "https://www.dawn.com/news/1875028"
+   ]
+  },
+  {
+   "id": "nawabs-ship",
+   "topic": "Sutlej Queen",
+   "themes": ["tareekh", "modern_food"],
+   "suggested_for": "2026-12-30",
+   "used": null,
+   "hook": "صحرا کے کنارے… ایک نواب کے پاس اپنا تین منزلہ جہاز تھا۔",
+   "story": "The Nawab's river steamer, the Sutlej Queen, sailed the Sutlej near Bahawalpur. When the river dried it was moved to the Indus, renamed Indus Queen, and carried people between Chachran and Kot Mithan. Today its shell rusts at Kot Mithan, and a full-size copy stands on the lawns of Noor Mahal.",
+   "careful": "The wreck is at Kot Mithan, Rajanpur district, not Bahawalpur: say so. Sources disagree on the year built, which Nawab, how it was handed over and the date of the fire: leave those out. Not a 'warship'. Say who runs Noor Mahal only if needed (blocked topic), and do not advertise the restaurant.",
+   "coverage": "Several YouTube videos exist, so tell it from the desert-ship angle, wreck against copy.",
+   "footage": "Copy at Noor Mahal and wreck at Kot Mithan. Both seen in YouTube results; needs a scout.",
+   "sources": [
+    "https://www.dawn.com/news/1965122",
+    "https://www.thenews.com.pk/tns/detail/559468-dying-with-indus-queen",
+    "https://www.dawn.com/news/605745",
+    "https://thenewstoday.com.pk/indus-queen-sailing-from-history-into-heritage/"
+   ]
+  },
+  {
+   "id": "first-test-match",
+   "topic": "Dring Stadium",
+   "themes": ["pride", "tareekh"],
+   "suggested_for": "2027-01-06",
+   "used": null,
+   "hook": "آج کے پاکستان کی زمین پر پہلا ٹیسٹ میچ… نہ لاہور میں ہوا، نہ کراچی میں۔",
+   "story": "It was at Bahawalpur's Dring Stadium, Pakistan v India, 15 to 18 January 1955. Hanif Mohammad made 142, his first Test hundred. It was drawn, and no Test has been played there since.",
+   "careful": "Always say 'آج کے پاکستان': the first home Test of that series was in Dhaka. No politics about India.",
+   "coverage": "One YouTube documentary on the stadium found; no short reel found.",
+   "footage": "Stadium today (also called Bahawal Stadium); needs a scout. No old match footage unless the rights are clear.",
+   "sources": [
+    "https://thenews.com.pk/tns/detail/810774-the-dring-stadium",
+    "https://www.thenews.com.pk/tns/detail/1331052-test-cricket-grounds-of-pakistan-part-6-one-test-wonders-and-forgotten-hosts",
+    "https://en.wikipedia.org/wiki/Dring_Stadium,_Bahawalpur"
+   ]
+  },
+  {
+   "id": "own-stamps",
+   "topic": "Bahawalpur State Stamps",
+   "themes": ["tareekh"],
+   "suggested_for": "2027-01-13",
+   "used": null,
+   "hook": "پاکستان بننے کے بعد بھی… بہاولپور کے خطوں پر اپنا ٹکٹ لگتا تھا۔",
+   "story": "The state issued its first regular stamp on 1 December 1947, then a set of Nawabs and buildings in April 1948. They worked for post inside the state until 1953.",
+   "careful": "Only for post inside the state; post going out needed Pakistan's stamps. Keep it about design and history, never about a separate province.",
+   "coverage": "One YouTube episode found; no short reel found.",
+   "footage": "Weakest of the list: real stamps shown on camera, plus the buildings printed on them from approved libraries. Skip if a scout finds no stamps.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Bahawalpur",
+    "https://www.dcstamps.com/bahawalpur-princely-state-of-pakistan-1947-1955/"
+   ]
+  },
+  {
+   "id": "city-under-the-sand",
+   "topic": "Ganweriwala",
+   "themes": ["sair", "tareekh"],
+   "suggested_for": "2027-01-15",
+   "used": null,
+   "hook": "چولستان کی ریت کے نیچے… ایک پورا شہر سویا ہوا ہے۔",
+   "story": "Ganweriwala is one of the largest known cities of the Indus civilisation, by the dry Hakra river. It was barely dug until a 35-day excavation in February and March 2024.",
+   "careful": "Sources give 42 to 80 hectares: do not state a size as certain. Wikipedia still says it was never excavated; Dawn reported the 2024 dig.",
+   "coverage": "One video found.",
+   "footage": "The site is remote. Needs real clips of the site itself, not just any desert. Skip if a scout finds none.",
+   "sources": [
+    "https://www.dawn.com/news/1824982/first-phase-of-ganweriwala-excavation-ends",
+    "https://en.wikipedia.org/wiki/Ganweriwal",
+    "https://tribune.com.pk/story/2558321/ganweriwala-excavation-halts-unexpectedly"
+   ]
+  },
+  {
+   "id": "pelican-emblem",
+   "topic": "Pelican of Bahawalpur",
+   "themes": ["tareekh"],
+   "suggested_for": "2027-01-20",
+   "used": null,
+   "hook": "صحرا کی ریاست… اور نشان ایک پانی کا پرندہ۔",
+   "story": "The pelican stood on the state's coat of arms above the words 'Sadiq Dost'. In an old legend it feeds its chicks with its own flesh, which the Nawab took as a model for a ruler. Pelicans can still be seen at Darbar Mahal.",
+   "careful": "The feeding story is a legend: say so. The emblem was also used by the state's forces: leave that out.",
+   "coverage": "None found in a web search.",
+   "footage": "Coat of arms on Bahawalpur buildings; Darbar Mahal library first.",
+   "sources": ["https://dawn.com/news/1074669", "https://heraldry-wiki.com/wiki/Bahawalpur_(State)"]
+  },
+  {
+   "id": "wooden-car",
+   "topic": "Bahawalpur Museum",
+   "themes": ["tareekh", "sair"],
+   "suggested_for": null,
+   "used": null,
+   "hook": "نواب کی یہ گاڑی… لکڑی کی بنی ہے۔",
+   "story": "A 1930s Ford with a wooden body, number BWP-546, from Nawab Sadiq Muhammad Khan V's motor house. It was put on show at Bahawalpur Museum with a 1938 steam engine from Panjnad Headworks.",
+   "careful": "The body is wood, not the whole car: make that clear by scene 2. The report is from 2016: confirm the car is still on show.",
+   "coverage": "Several videos of the Nawab's cars; this car's own story was not found.",
+   "footage": "Museum yard; needs a scout.",
+   "sources": ["https://www.dawn.com/news/1276856"]
+  }
+ ],
+ "do_not_use": [
+  {"claim": "The Nawab used Rolls-Royces to collect rubbish", "why": "No evidence found; the same tale is told about several Indian rulers."},
+  {"claim": "A secret tunnel or railway links Derawar Fort to Sadiq Garh Palace", "why": "Only a watchman's word in Dawn. Never state it as fact."},
+  {"claim": "Derawar's bricks were passed hand to hand from Uch", "why": "No good source found yet. Usable only if one turns up."},
+  {"claim": "The Nawab's silver bed from Paris", "why": "True, but it has nude figures and is no longer in Bahawalpur."},
+  {"claim": "The gold-leaf royal dessert 'Sultana'", "why": "One article, which itself calls the story mythical."}
+ ]
+}
