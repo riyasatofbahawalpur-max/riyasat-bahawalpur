@@ -1,0 +1,176 @@
+{
+ "episode": "Then & Now — Bahawalpur Railway Station",
+ "topic": "Bahawalpur Railway Station",
+ "theme": "then_now",
+ "format": "then_now",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ایک زمانے میں… بہاولپور اسٹیشن پر ایک پٹڑی… صرف نواب کے لیے تھی۔",
+   "on_screen": "نواب کی پٹڑی",
+   "visual": "Old Bahawalpur railway station building and platforms, wide shot",
+   "search_queries": [
+    "Bahawalpur railway station",
+    "Bahawalpur railway station old building"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "اٹھارہ سو اٹھہتر میں… دریائے ستلج پر ایمپریس برج کھلا… آٹھ دروں والا لوہے کا پل۔",
+   "on_screen": "۱۸۷۸",
+   "visual": "Train crossing the iron truss Empress Bridge (Adamwahan bridge) over the Sutlej river",
+   "search_queries": [
+    "Empress Bridge Sutlej train",
+    "Adamwahan bridge train Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": [
+    {
+     "sound": "clock",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "vo": "تب… ریاست کے آخری نواب، صادق محمد خان عباسی کا… اپنا ریلوے سیلون تھا۔",
+   "on_screen": "نواب کا سیلون",
+   "visual": "Vintage railway carriage or old coach at a Bahawalpur area station",
+   "search_queries": [
+    "Nawab of Bahawalpur railway saloon",
+    "Bahawalpur old train coach"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": "camera"
+  },
+  {
+   "n": 4,
+   "vo": "انیس سو سڑسٹھ میں… نواب صاحب انگلینڈ میں دنیا سے رخصت ہوئے۔",
+   "on_screen": "۱۹۶۷",
+   "visual": "Quiet empty platform or old railway tracks near Bahawalpur, still and calm",
+   "search_queries": [
+    "Bahawalpur railway track",
+    "Bahawalpur station empty platform"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": "none"
+  },
+  {
+   "n": 5,
+   "vo": "پھر وہ سیلون… ڈیرہ نواب صاحب کے ایک ویران ریلوے گیراج میں کھڑا رہا۔",
+   "on_screen": "ویران گیراج",
+   "visual": "Old deserted railway shed or abandoned tracks, Dera Nawab Sahib / Bahawalpur",
+   "search_queries": [
+    "Dera Nawab Sahib railway station",
+    "Dera Nawab Sahib railway"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ]
+  },
+  {
+   "n": 6,
+   "vo": "دو ہزار تین… دوپہر کے وقت… اسے آگ لگ گئی۔ وجہ… معلوم نہ ہو سکی۔",
+   "on_screen": "۲۰۰۳ — آگ",
+   "visual": "Old railway building or worn tracks, sombre, no people",
+   "search_queries": [
+    "Dera Nawab Sahib station old",
+    "Bahawalpur old railway building"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": "none"
+  },
+  {
+   "n": 7,
+   "vo": "اور آج… بہاولپور اسٹیشن کی نئی عمارت… دو ہزار انیس میں کھلی۔",
+   "on_screen": "نئی عمارت ۲۰۱۹",
+   "visual": "Modern new building of Bahawalpur railway station, front facade",
+   "search_queries": [
+    "Bahawalpur model railway station new building",
+    "Bahawalpur railway station 2019"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": [
+    {
+     "sound": "drop",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "vo": "خیبر میل… تیزگام… عوام ایکسپریس… آج بھی یہاں رکتی ہیں۔",
+   "on_screen": "آج بھی ریل",
+   "visual": "Express train arriving at Bahawalpur railway station platform",
+   "search_queries": [
+    "train arriving Bahawalpur railway station",
+    "Khyber Mail Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ]
+  },
+  {
+   "n": 9,
+   "vo": "سیلون نہیں رہا… مگر ریل آج بھی آتی ہے… اسی اسٹیشن پر… جہاں کبھی ایک پٹڑی صرف نواب کے لیے تھی۔",
+   "on_screen": "وہی اسٹیشن",
+   "visual": "Bahawalpur railway station at evening, train leaving, cinematic",
+   "search_queries": [
+    "Bahawalpur railway station night",
+    "Bahawalpur railway station cinematic"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ]
+  }
+ ],
+ "caption": "جس اسٹیشن پر کبھی ایک پٹڑی صرف نواب کے لیے تھی… 🚂\nBahawalpur Railway Station — tab aur ab.\n\n#RiyasatBahawalpur #Bahawalpur #BahawalpurRailwayStation #EmpressBridge #PakistanRailways #بہاولپور #ThenAndNow #Pakistan",
+ "sources": [
+  "https://irfca.org/gallery/Foreign/ghilzai/Saloon+Siding+of+the+Nawab+of+Bahawalpur+at+Bahawalpur+Railway+Station.jpg.html",
+  "https://www.dawn.com/news/79401",
+  "https://en.wikipedia.org/wiki/Empress_Bridge",
+  "https://en.wikipedia.org/wiki/Bahawalpur_railway_station"
+ ],
+ "match_words": [
+  "bahawalpur railway",
+  "bahawalpur station",
+  "bahawalpur junction",
+  "empress bridge",
+  "adamwahan",
+  "dera nawab sahib railway",
+  "بہاولپور ریلوے",
+  "بہاولپور اسٹیشن",
+  "ایمپریس برج"
+ ]
+}
