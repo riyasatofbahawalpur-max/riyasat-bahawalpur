@@ -7,7 +7,7 @@ import os, json, subprocess, string, io, re
 from pathlib import Path
 import requests
 from PIL import Image, ImageDraw, ImageFont
-from . import config, gemini, research
+from . import clips, config, gemini, research
 
 SAMPLE_EVERY = 2          # seconds between sampled frames
 MAX_FRAMES_PER_VIDEO = 24
@@ -53,8 +53,8 @@ def youtube_candidates(queries, per_query=6):
     return sorted(found.values(), key=lambda c: -c["hits"])
 
 
-def _apify_ig(payload):
-    url = ("https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/run-sync-get-dataset-items"
+def _apify_ig(payload, actor="apify~instagram-hashtag-scraper"):
+    url = (f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items"
            f"?token={config.APIFY_TOKEN}&timeout=240")
     try:
         items = requests.post(url, json=payload, timeout=300).json()
@@ -129,6 +129,41 @@ def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
     return out
 
 
+def link_candidates(links):
+    """Clips we already know by their address (the script's "links"). First without any service or login; what a site
+    refuses that way is looked up through Apify, a fraction of a cent each, if there is credit. Nothing is forced."""
+    out, left = [], []
+    for u in list(dict.fromkeys(links)):
+        r = _run(["yt-dlp", "--no-warnings", "-J", u], timeout=90)
+        try:
+            j = json.loads(r.stdout)
+        except Exception:
+            print(f"[footage] link refused without login: {u} ({(r.stderr or '').strip()[-160:]})", flush=True)
+            left.append(u)
+            continue
+        posts = [e for e in (j or {}).get("entries") or [j] if e and (e.get("duration") or e.get("formats"))]
+        if not posts:
+            print(f"[footage] no video in {u}", flush=True)       # a photo post
+        for e in posts[:3]:                                        # a post can hold several videos
+            names = [str(x) for x in (e.get("uploader") if "tiktok" in u else None, e.get("channel"), e.get("uploader_id"), e.get("uploader"), j.get("channel"), j.get("uploader")) if x]
+            who = next((x for x in names if not x.isdigit()), "creator")       # Facebook gives a number before the page's name
+            out.append({"platform": (e.get("extractor_key") or "web").lower(), "id": e.get("id"), "url": u, "ytdlp": True,
+                        "item": e.get("playlist_index"), "title": (e.get("description") or e.get("title") or "")[:160],
+                        "creator": "@" + str(who).lstrip("@"), "hits": 1, "pop": 0,
+                        "duration": e.get("duration") or 0, "dur": e.get("duration") or 0})
+    ig = [u for u in left if "instagram.com/" in u]
+    if ig and config.APIFY_TOKEN:
+        items = _apify_ig({"directUrls": ig, "resultsType": "posts", "resultsLimit": 1}, "apify~instagram-scraper")
+        for it in items:
+            if it.get("videoUrl"):
+                out.append({"platform": "instagram", "id": it.get("shortCode") or it.get("id"), "url": it.get("url"),
+                            "video_url": it["videoUrl"], "title": (it.get("caption") or "")[:160],
+                            "creator": "@" + (it.get("ownerUsername") or "instagram"), "hits": 1, "pop": 0,
+                            "dur": it.get("videoDuration") or 0})
+    print(f"[footage] {len(out)} of {len(links)} known links can be used", flush=True)
+    return out
+
+
 # ---------- 2. download ----------
 
 def download(c, folder):
@@ -137,9 +172,13 @@ def download(c, folder):
     if dest.exists() and dest.stat().st_size > 50_000:
         return dest
     try:
-        if c["platform"] == "youtube":
-            r = _run(["yt-dlp", "--no-warnings"] + _yt_extra() + ["-f",
-                      "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b",
+        if c["platform"] == "youtube" or c.get("ytdlp"):
+            # "height<=720" would give a tall reel at 360x640, so known links are sorted by their short side instead
+            want = (["-S", "res:1080,vcodec:h264", "-f", "bv*/b"] if c.get("ytdlp") else
+                    ["-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b"])
+            if c.get("item"):
+                want += ["--playlist-items", str(c["item"])]
+            r = _run(["yt-dlp", "--no-warnings"] + _yt_extra() + want + [
                       "--download-sections", "*0-720", "--max-filesize", "300M",
                       "--remux-video", "mp4", "-o", str(dest), c["url"]], timeout=900)
             if r.returncode != 0:
@@ -307,7 +346,8 @@ def collect(script, workdir, max_videos=None):
     MATCH_WORDS[topic_name] = script.get("match_words", [])
     ig = instagram_candidates(tags, kw, per_tag=30 if max_videos >= 20 else 12, topic=topic_name)
     print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
-    cands = ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
+    known = link_candidates(script["links"]) if script.get("links") else []
+    cands = known + ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
     yt_blocked = 0
@@ -434,7 +474,7 @@ def gather(script, workdir):
 
 
 
-# ---------- approved footage library ----------
+# ---------- approved footage (kept only until the reel is finished, see clips.py) ----------
 
 def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-")
@@ -447,11 +487,13 @@ def library_dir(topic):
 def use_library(script):
     """If shots for this place were approved before, use them (no AI picking needed)."""
     d = library_dir(script.get("topic", ""))
+    if not (d / "library.json").exists():
+        d = clips.fetch(_slug(script.get("topic", ""))) or d
     f = d / "library.json"
     if not f.exists():
         return False
     lib = json.loads(f.read_text())
-    clips = {c["id"]: c for c in lib["clips"]}
+    by_id = {c["id"]: c for c in lib["clips"]}
 
     def shot(c):
         return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
@@ -461,13 +503,13 @@ def use_library(script):
     general = list(lib.get("general", []))
     gi = 0
     for sc in script["scenes"]:
-        ids = [i for i in lib.get("scenes", {}).get(str(sc["n"]), []) if i in clips]
+        ids = [i for i in lib.get("scenes", {}).get(str(sc["n"]), []) if i in by_id]
         while len(ids) < 2 and general:
             ids.append(general[gi % len(general)])
             gi += 1
-        sc["shots"] = [shot(clips[i]) for i in ids] or [{"type": "card"}]
+        sc["shots"] = [shot(by_id[i]) for i in ids] or [{"type": "card"}]
     script["pending_downloads"] = []
-    print(f"[footage] using approved library for '{script.get('topic')}' ({len(clips)} clips)", flush=True)
+    print(f"[footage] using approved library for '{script.get('topic')}' ({len(by_id)} clips)", flush=True)
     return True
 
 
@@ -496,8 +538,10 @@ def scout(script, workdir, outdir):
         sheet.save(outdir / f"sheet_{k // (cols * rows):02d}.jpg", quality=80)
     for v in vids:
         dst = outdir / "src" / f"{v['letter']}.mp4"
+        rate = int(85e6 * 8 / max(1, v["dur"]) / 1000)             # GitHub takes no file over 100 MB
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["path"], "-an", "-vf",
                         "scale='min(1080,iw)':-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                        "-maxrate", f"{rate}k", "-bufsize", f"{rate}k",
                         str(dst)], timeout=600)
     (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
         "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"]} for v in vids}},
