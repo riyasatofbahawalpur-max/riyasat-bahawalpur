@@ -23,8 +23,6 @@ Zee does not want old footage or old research kept. **Every reel gets new resear
 before. Nothing downloaded goes on `main` or on the `reels` branch: git keeps every file ever committed there. Clips live on a
 throwaway branch `clips-<topic-slug>` and are deleted as soon as the reel is approved (step 8). Only the finished reel, its
 caption and credits, `data/credits.csv` and `data/history.json` stay. Never build a footage library.
-The 12 folders still in `assets/library/` are from before this rule and are only there until the free Apify credit is back on
-14 Jan 2027. Don't add to them, and use one only when no fresh clips can be found; say so to Zee when you do.
 
 ## Surprise first (Zee's rule, 25 Dec 2026)
 The reel that did best (17,000 views on Facebook, 1,500 on Instagram, Zee's figures) most likely was Sadiq Garh Palace, which opened with
