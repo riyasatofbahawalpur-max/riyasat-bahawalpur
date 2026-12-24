@@ -18,6 +18,14 @@ Sat property_students · Sun modern_business (malls, growing businesses, new ope
 a format, and an old-and-new idea can go on a Wednesday. Pick a topic that fits the theme AND has good real footage. If the theme
 can't get good real footage this week, use tareekh/sair on a place instead — never ship weak footage.
 
+## Fresh for every reel (Zee's rule, 25 Dec 2026)
+Zee does not want old footage or old research kept. **Every reel gets new research and new clips**, also when the place was used
+before. Nothing downloaded goes on `main` or on the `reels` branch: git keeps every file ever committed there. Clips live on a
+throwaway branch `clips-<topic-slug>` and are deleted as soon as the reel is approved (step 8). Only the finished reel, its
+caption and credits, `data/credits.csv` and `data/history.json` stay. Never build a footage library.
+The 12 folders still in `assets/library/` are from before this rule and are only there until the free Apify credit is back on
+14 Jan 2027. Don't add to them, and use one only when no fresh clips can be found; say so to Zee when you do.
+
 ## Surprise first (Zee's rule, 25 Dec 2026)
 The reel that did best (17,000 views on Facebook, 1,500 on Instagram, Zee's figures) most likely was Sadiq Garh Palace, which opened with
 "نوابوں کے زمانے میں… اس محل میں لفٹ چلتی تھی۔" Zee wants more hooks like it: a true thing nobody expects, so people stop and
@@ -46,8 +54,15 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
 - Before every push: `git fetch --depth=50 origin main && git rebase origin/main` (other sessions commit too),
   then `git -c push.negotiate=true push origin HEAD:main`.
 - Only one workflow run at a time (concurrency group) — dispatch, wait, then the next.
-- Apify's free $5 credit resets on the 14th of each month (it ran out in December 2026, so nothing until 14 Jan 2027). When
-  it is used up, scouting finds no Instagram reels: prefer places that already have a library, and tell Zee.
+- **Footage sources (Zee's rule: free tools do the work, Apify does very little).**
+  1. *Known addresses, free, always first:* find public Instagram, TikTok or Facebook videos of the exact place with several web
+     searches (English, Urdu and Roman Urdu names, `site:instagram.com/reel`, `site:tiktok.com`) and put them in the script's
+     `"links"`. GitHub fetches most of them without a login. With 6 or more that work, Apify isn't used at all.
+  2. *Apify, only as a backup search:* with fewer than 6, the scout makes one search of 25 results by itself (about 6 cents).
+     Never raise the limits in `pipeline/footage.py`, and don't repeat a scout without better links. The free $5 is shared with
+     the Google review check and comes back on the 14th of each month (it ran out in December 2026: nothing until 14 Jan 2027).
+  YouTube refuses GitHub's downloads. If a site refuses a link or a page, leave it: never work around it.
+  If there still aren't enough good clips, choose another topic for the theme, and tell Zee.
 - Gemini speech free limit is ~10 requests/day on `gemini-3.1-flash-tts-preview`; a reel uses 1 request.
   Don't run `mode=voices` (uses 5). Daily limits reset around **1 PM PKT**. If the run stops with
   "[voice] STOPPED: Gemini speech is not available", the voice quota is used up: don't render with the
@@ -61,17 +76,18 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
    a format from `FORMATS` not used in the last few entries of `data/history.json`, `on_screen` 2–5 Urdu
    words with Urdu digits, `visual`, `search_queries`, `instagram_hashtags` (place-specific tags first),
    `caption` (Urdu hook line, Roman Urdu line, hashtags incl. #RiyasatBahawalpur #Bahawalpur, no CTA),
-   `sfx` on 2–4 scenes (see "Sound effects"), `topic` (the place name — it is also the footage library name), `theme`, `format`, `episode`.
-3. If `assets/library/<topic-slug>/` doesn't exist: push the script, dispatch **`mode=scout`, `for_date=P`**,
-   wait (~10–15 min), fetch the reels branch, open `scout_<slug>/sheet_*.jpg` and `index.json`.
+   `sfx` on 2–4 scenes (see "Sound effects"), `topic` (the place name — it also names the clips branch), `links` (addresses of public videos of this place, see "Footage sources"; aim for 8 or more), `theme`, `format`, `episode`.
+3. Push the script, dispatch **`mode=scout`, `for_date=P`**, wait (~5–15 min), then get the clips:
+   `git clone -q --depth 1 -b clips-<topic-slug> https://github.com/riyasatofbahawalpur-max/riyasat-bahawalpur /tmp/clips`
+   and open `sheet_*.jpg` and `index.json`. `<topic-slug>` = topic in lower case, everything except letters and digits as `-`.
 4. **Review every sheet frame by frame.** Approve only shots that clearly show THIS place in Bahawalpur:
    no other cities (e.g. Noor Mahal hotel in Karnal, India), no song/lip-sync reels, no faces filling the frame,
    no heavy creator text over the subject (or crop it away with `band`), no watermarks covering the subject.
    Sideways clips get `rotate` (90/270); landscape clips get `"fit": "blur"`.
-5. Write `assets/library/<slug>/library.json` (format: `assets/library/noor-mahal/library.json`): `clips`
-   with id = frame label, `file` = `<letter>.mp4`, `t`, `src_dur`, credit fields; `scenes` {"1": [ids…]} with
-   2–3 clips per scene matching the scene's `visual`; `general` = backup clips. Copy the needed
-   `scout_<slug>/src/<letter>.mp4` files into the library folder (only the letters used). Keep it under ~40 MB.
+5. Write `library.json` in that clone, next to `index.json`: {"clips": [...], "scenes": {...}, "general": [...]}. Each clip has
+   `id` = frame label, `file` = `src/<letter>.mp4`, `t` = start second, `src_dur`, `platform`, `creator`, `url` (all from
+   `index.json`), and if needed `focus_x`, `rotate`, `fit`, `band`. `scenes` is {"1": [ids…]} with 2–3 clips per scene matching
+   its `visual`; `general` = backup clips. Commit and push it to the same `clips-<topic-slug>` branch.
    If a scene has no good footage, rewrite that scene's line to fit footage you DO have.
 6. Push, dispatch **`mode=reel`, `for_date=P`**, wait (~8–12 min).
 7. **QA yourself**: `qa_report.json` problems empty; look at `preview_frames.jpg` and pull 4–6 frames with
@@ -80,6 +96,9 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
    Fix and re-render if anything is off (at most 2 re-renders a day — voice quota).
 8. **Deliver**: send `reel.mp4`, `caption.txt`, `credits.md` to Zee with SendUserFile, saying which day it is
    for (e.g. "Sunday 20 Dec reel"), and a one-line summary. Push notification on.
+   Then **delete the clips**: `gh api -X DELETE repos/riyasatofbahawalpur-max/riyasat-bahawalpur/git/refs/heads/clips-<topic-slug>`.
+   Do it only after your QA passed, because a re-render needs them. The 3:17 PM run deletes any that were forgotten, 3 days after
+   the search, unless the script is still waiting in the queue.
 
 ## Modern Bahawalpur days (Thu modern_food, Sun modern_business)
 Zee's rule: **choose by the Google Business Profile reviews, never by promoters.** Instagram/TikTok/Facebook promo pages,
@@ -131,8 +150,8 @@ lands. **You add the story sounds**: give 2–4 scenes per reel an `"sfx"` field
 ## News day (P = today)
 Research Bahawalpur news from the last 24–48 h (Google News, APP, Dawn, local pages). Skip politics, religion,
 crime, accidents and anything in `BLOCKED_TOPICS`. Write `content/queue/P_news.json` (theme khabar, format
-story_loop or numbers, every fact sourced). News rarely has an approved library: use the topic's place library
-if one fits, else let the pipeline search footage, and review the result hard at QA.
+story_loop or numbers, every fact sourced). Put the addresses of public videos of the place or event in `links`,
+scout as for any reel, and review the result hard at QA.
 If nothing safe and real happened, make a evergreen reel instead.
 
 ## Never

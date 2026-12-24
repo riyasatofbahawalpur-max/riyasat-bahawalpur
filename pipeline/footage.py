@@ -1,18 +1,20 @@
 """Find real footage of each scene in other creators' videos, pick the exact moments, and keep credits.
 
-Order of sources: YouTube (yt-dlp) -> Instagram reels via Apify (if token) -> Wikimedia Commons photos -> branded text card.
+Order of sources: the script's own links (yt-dlp, free) -> one small Instagram search via Apify if those are too few -> YouTube -> Wikimedia Commons photos -> branded text card.
 A scene is never left empty.
 """
-import os, json, subprocess, string, io, re
-from pathlib import Path
+import json, subprocess, string, io, re
 import requests
 from PIL import Image, ImageDraw, ImageFont
-from . import config, gemini, research
+from . import clips, config, gemini, research
 
 SAMPLE_EVERY = 2          # seconds between sampled frames
 MAX_FRAMES_PER_VIDEO = 24
 MAX_VIDEOS = 8
 LETTERS = string.ascii_uppercase
+ENOUGH_FREE = 6           # with this many videos from the script's "links", Apify isn't used at all
+IG_RESULTS = 25           # Apify: one search of 25 results is about 6 cents of the free $5 a month
+IG_MAX_USD = 0.08         # hard cap per search
 
 
 def _run(cmd, timeout=600):
@@ -53,15 +55,22 @@ def youtube_candidates(queries, per_query=6):
     return sorted(found.values(), key=lambda c: -c["hits"])
 
 
-def _apify_ig(payload, actor="apify~instagram-hashtag-scraper"):
-    url = (f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items"
-           f"?token={config.APIFY_TOKEN}&timeout=240")
+def _apify_ig(word):
+    """One small keyword search. Apify charges per result, so IG_RESULTS is what keeps the free monthly credit alive."""
+    url = "https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/run-sync-get-dataset-items"
     try:
-        items = requests.post(url, json=payload, timeout=300).json()
-        return items if isinstance(items, list) else []
+        r = requests.post(url, params={"timeout": 240, "maxTotalChargeUsd": IG_MAX_USD}, timeout=300,
+                          headers={"Authorization": f"Bearer {config.APIFY_TOKEN}"},
+                          json={"hashtags": [word], "keywordSearch": True, "resultsType": "reels", "resultsLimit": IG_RESULTS})
+        items = r.json()
     except Exception as e:
         print("[footage] apify instagram failed:", e)
         return []
+    if not isinstance(items, list):
+        print(f"[footage] Apify gave nothing ({r.status_code}): {str(items)[:160]}", flush=True)     # e.g. credit used up
+        return []
+    print(f"[footage] Apify search for '{word}': {len(items)} results, about ${len(items) * 0.0026:.2f} of the free credit", flush=True)
+    return items
 
 
 GENERIC = {"fort", "palace", "park", "national", "the", "and", config.CITY_NAME.lower(), "gate", "mahal", "library",
@@ -95,17 +104,11 @@ def _only_topic(text, topic):
     return not any(re.search(r"\b" + re.escape(p) + r"\b", t) for p in others)
 
 
-def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
-    per_tag = int(os.getenv("IG_PER_TAG") or per_tag)
-    """Instagram reels by hashtag and by keyword search (Apify, no login needed)."""
-    if not config.APIFY_TOKEN:
+def instagram_candidates(topic):
+    """Backup when the free links are too few: Instagram reels by keyword (Apify finds them, the download is free)."""
+    if not (config.APIFY_TOKEN and topic):
         return []
-    items = []
-    if hashtags:
-        items += _apify_ig({"hashtags": hashtags[:4], "resultsType": "reels", "resultsLimit": per_tag})
-    if keywords:
-        items += _apify_ig({"hashtags": list(keywords)[:2], "keywordSearch": True,
-                            "resultsType": "reels", "resultsLimit": per_tag})
+    items = _apify_ig(topic if config.CITY_NAME.lower() in topic.lower() else f"{topic} {config.CITY_NAME}")
     out, seen = [], set()
     for it in items:
         vid = it.get("shortCode") or it.get("id")
@@ -129,16 +132,15 @@ def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
 
 
 def link_candidates(links):
-    """Clips we already know by their address (the script's "links"). First without any service or login; what a site
-    refuses that way is looked up through Apify, a fraction of a cent each, if there is credit. Nothing is forced."""
-    out, left = [], []
+    """Clips we already know by their address (the script's "links"). Fetched without any paid
+    service or login. What a site refuses that way is left alone."""
+    out = []
     for u in list(dict.fromkeys(links)):
         r = _run(["yt-dlp", "--no-warnings", "-J", u], timeout=90)
         try:
             j = json.loads(r.stdout)
         except Exception:
             print(f"[footage] link refused without login: {u} ({(r.stderr or '').strip()[-160:]})", flush=True)
-            left.append(u)
             continue
         posts = [e for e in (j or {}).get("entries") or [j] if e and (e.get("duration") or e.get("formats"))]
         if not posts:
@@ -150,15 +152,6 @@ def link_candidates(links):
                         "item": e.get("playlist_index"), "title": (e.get("description") or e.get("title") or "")[:160],
                         "creator": "@" + str(who).lstrip("@"), "hits": 1, "pop": 0,
                         "duration": e.get("duration") or 0, "dur": e.get("duration") or 0})
-    ig = [u for u in left if "instagram.com/" in u]
-    if ig and config.APIFY_TOKEN:
-        items = _apify_ig({"directUrls": ig, "resultsType": "posts", "resultsLimit": 1}, "apify~instagram-scraper")
-        for it in items:
-            if it.get("videoUrl"):
-                out.append({"platform": "instagram", "id": it.get("shortCode") or it.get("id"), "url": it.get("url"),
-                            "video_url": it["videoUrl"], "title": (it.get("caption") or "")[:160],
-                            "creator": "@" + (it.get("ownerUsername") or "instagram"), "hits": 1, "pop": 0,
-                            "dur": it.get("videoDuration") or 0})
     print(f"[footage] {len(out)} of {len(links)} known links can be used", flush=True)
     return out
 
@@ -335,20 +328,18 @@ def collect(script, workdir, max_videos=None):
     """Search, download and sample frames from candidate videos."""
     scenes = script["scenes"]
     max_videos = max_videos or 12
-    queries, tags = [], []
+    queries = []
     for s in scenes:
         queries += s.get("search_queries", [])
-        tags += s.get("instagram_hashtags", [])
     queries = list(dict.fromkeys(q for q in queries if q))[:8]
-    tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:4]
 
     topic_name = script.get("topic", "")
-    tags = [t for t in tags if t.lower() not in (config.CITY_NAME.lower(), "pakistan", "punjab")] or tags
-    kw = [f"{topic_name} {config.CITY_NAME}", topic_name] if topic_name else []
     MATCH_WORDS[topic_name] = script.get("match_words", [])
-    ig = instagram_candidates(tags, kw, per_tag=30 if max_videos >= 20 else 12, topic=topic_name)
-    print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
-    known = link_candidates(script["links"]) if script.get("links") else []
+    known = link_candidates(script.get("links", []))
+    ig = []
+    if len(known) < ENOUGH_FREE:
+        ig = instagram_candidates(topic_name)
+        print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
     cands = known + ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
@@ -478,7 +469,7 @@ def gather(script, workdir):
 
 
 
-# ---------- approved footage library ----------
+# ---------- approved footage (kept only until the reel is finished, see clips.py) ----------
 
 def _slug(t):
     return re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-")
@@ -490,18 +481,19 @@ def library_dir(topic):
 
 def use_library(script):
     """If shots for this place were approved before, use them (no AI picking needed)."""
-    d = library_dir(script.get("topic", ""))
+    fresh = None if config.ONLY_APPROVED else clips.fetch(_slug(script.get("topic", "")))         # fresh clips win
+    d = fresh or library_dir(script.get("topic", ""))
     f = d / "library.json"
     if not f.exists():
         return False
     lib = json.loads(f.read_text())
-    clips = {c["id"]: c for c in lib["clips"]}
+    by_id = {c["id"]: c for c in lib["clips"]}
     if config.MIN_CLIP_SEC:
-        for i, c in list(clips.items()):
+        for i, c in list(by_id.items()):
             if probe(d / c["file"])[0] < config.MIN_CLIP_SEC:
                 print(f"[footage] {i} is shorter than {config.MIN_CLIP_SEC}s, not used", flush=True)
-                del clips[i]
-        lib["general"] = [i for i in lib.get("general", []) if i in clips]
+                del by_id[i]
+        lib["general"] = [i for i in lib.get("general", []) if i in by_id]
 
     def shot(c):
         return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
@@ -511,13 +503,13 @@ def use_library(script):
     general = list(lib.get("general", []))
     gi = 0
     for sc in script["scenes"]:
-        ids = [i for i in lib.get("scenes", {}).get(str(sc["n"]), []) if i in clips]
+        ids = [i for i in lib.get("scenes", {}).get(str(sc["n"]), []) if i in by_id]
         while len(ids) < 2 and general:
             ids.append(general[gi % len(general)])
             gi += 1
-        sc["shots"] = [shot(clips[i]) for i in ids] or [{"type": "card"}]
+        sc["shots"] = [shot(by_id[i]) for i in ids] or [{"type": "card"}]
     script["pending_downloads"] = []
-    print(f"[footage] using approved library for '{script.get('topic')}' ({len(clips)} clips)", flush=True)
+    print(f"[footage] using approved library for '{script.get('topic')}' ({len(by_id)} clips)", flush=True)
     return True
 
 
@@ -548,7 +540,9 @@ def scout(script, workdir, outdir):
         dst = outdir / "src" / f"{v['letter']}.mp4"
         rate = int(85e6 * 8 / max(1, v["dur"]) / 1000)             # GitHub takes no file over 100 MB
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["path"], "-an", "-vf",
-                        "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                        ("scale='min(1080,iw)':-2" if config.CITY == "bahawalpur" else
+                         "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'"),
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
                         "-maxrate", f"{rate}k", "-bufsize", f"{rate}k",
                         str(dst)], timeout=600)
     (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
