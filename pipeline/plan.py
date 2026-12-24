@@ -125,7 +125,7 @@ def write_business_script(theme):
     b = max(pool, key=lambda b: places.weighted(b["rating"], b["reviews"]))
     fmt = pick_format()
     src = (f"TOPIC: {b['name']} ({b['category']}), {b['address']}\n"
-           f"GOOGLE BUSINESS PROFILE, checked {b['checked']}: {b['rating']} stars from {b['reviews']} reviews. {b['maps_url']}\n"
+           f"GOOGLE BUSINESS PROFILE, checked {b['checked']}: {b['rating']} stars from {b['reviews']} reviews.\n"
            "WHAT RECENT GOOGLE REVIEWS SAY (opinions; paraphrase, never quote or name anyone):\n- "
            + "\n- ".join(b["people_say"]) + "\n\n" + research.gather_sources(b["name"]))
     s = gemini.ask_json(SCRIPT_RULES + BUSINESS_RULES + f"\nTHEME: {theme}\nFORMAT: {fmt} — {FORMATS[fmt]}\n\nSOURCES:\n{src}")
