@@ -9,7 +9,7 @@ Every day at 3:17 PM (Pakistan time) GitHub runs this repo and:
 5. **QA**: checks resolution, length, black frames, sound level, every text box inside the safe area, every Urdu letter exists in the font, credit present, and Gemini reviews a frame from every scene (right footage? text readable? clean?). Bad footage gets swapped and re-rendered automatically.
 6. **Delivers** the reel, caption and a creator list with ready-to-send permission messages (Telegram and/or email). Everything is also saved in the run's *Artifacts*.
 
-Weekly themes: Mon khabar · Tue khana · Wed tareekh · Thu pride · Fri sair · Sat property/students · Sun then vs now.
+Weekly themes: Mon khabar · Tue khana · Wed tareekh and pride in turns · Thu Modern Bahawalpur (restaurants, cafes) · Fri sair · Sat property/students · Sun Modern Bahawalpur (malls, growing businesses, openings).
 
 ## Setup (one time)
 

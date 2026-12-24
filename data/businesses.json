@@ -1,0 +1,268 @@
+[
+ {
+  "name": "Khairpuri Food Point",
+  "place_id": "0x393b90b0484187a1:0x237f53681d8133c5",
+  "category": "Pakistani restaurant",
+  "address": "Multan Rd, Old City, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.3,
+  "reviews": 3706,
+  "newest_read": 30,
+  "newest_avg": 4.57,
+  "newest_bad": 0,
+  "people_say": [
+   "the daal is praised again and again",
+   "good service",
+   "popular for dinner"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Kebabish Continental",
+  "place_id": "0x393b97c042f83519:0x8bb512735db6e215",
+  "category": "Restaurant",
+  "address": "Railway Rd, Welcome Colony, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.4,
+  "reviews": 1015,
+  "newest_read": 30,
+  "newest_avg": 4.53,
+  "newest_bad": 0,
+  "people_say": [
+   "good for families and friends in the evening",
+   "good taste and environment",
+   "limited parking"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Infinity Castle Dining",
+  "place_id": "0x393b970055f40523:0x15d8eaddd2fd9497",
+  "category": "Restaurant",
+  "address": "Ahmedpur Rd, opposite Aleena Hospital, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.7,
+  "reviews": 166,
+  "newest_read": 30,
+  "newest_avg": 4.6,
+  "newest_bad": 1,
+  "people_say": [
+   "remarkable ambience, crockery and presentation",
+   "friendly staff",
+   "good variety"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Hao Chi Wok",
+  "place_id": "0x393b910027fd2d49:0x2bf9c8a0d1c8f823",
+  "category": "Pan-Asian restaurant",
+  "address": "Flux Mall, Civil Hospital Rd, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.6,
+  "reviews": 196,
+  "newest_read": 30,
+  "newest_avg": 4.4,
+  "newest_bad": 3,
+  "people_say": [
+   "Chinese and Korean dishes: chilli prawns, chicken chowmein",
+   "nice atmosphere",
+   "service gets mixed comments"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Ajwa Garden Bahawalpur",
+  "place_id": "0x393b970071d77b45:0x39245b48d32433e7",
+  "category": "Restaurant",
+  "address": "Ahmedpur Rd, near Dubai Chowk, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.7,
+  "reviews": 1245,
+  "newest_read": 30,
+  "newest_avg": 4.53,
+  "newest_bad": 1,
+  "people_say": [
+   "food worth waiting for",
+   "good service",
+   "popular for dinner"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Chanak",
+  "place_id": "0x393b97002e40bad1:0xb1a9636fdb4b21fa",
+  "category": "Family restaurant",
+  "address": "Model Town, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.6,
+  "reviews": 635,
+  "newest_read": 30,
+  "newest_avg": 4.2,
+  "newest_bad": 3,
+  "people_say": [
+   "a family place that is economical",
+   "soothing, homely and peaceful",
+   "neat and tidy"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Savor Grill",
+  "place_id": "0x393b91781340027b:0x66266de4b25f6271",
+  "category": "Cafe",
+  "address": "Girls College Rd, near Pul Dewan, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.4,
+  "reviews": 261,
+  "newest_read": 30,
+  "newest_avg": 4.13,
+  "newest_bad": 3,
+  "people_say": [
+   "the seating area and atmosphere are the highlight",
+   "ludo to play while you sit",
+   "a little expensive"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Snacks Bar",
+  "place_id": "snacks-bar-model-town",
+  "category": "Cafe",
+  "address": "Commercial Market, Cantt Plaza, Model Town A, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.7,
+  "reviews": 265,
+  "newest_read": 30,
+  "newest_avg": 4.33,
+  "newest_bad": 4,
+  "people_say": [
+   "fresh, full of flavour",
+   "pizza and a beautiful ambience",
+   "a few find it expensive"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "Bakers 31 Bahawalpur Cantt",
+  "place_id": "0x393b91358d2250dd:0xb6897d376003b320",
+  "category": "Bakery",
+  "address": "Johar Rd, Bahawalpur Cantt",
+  "verdict": "pass",
+  "rating": 4.4,
+  "reviews": 450,
+  "newest_read": 30,
+  "newest_avg": 4.17,
+  "newest_bad": 3,
+  "people_say": [
+   "indoor and outdoor seating",
+   "good prices",
+   "ice cream was added",
+   "service gets mixed comments"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_food"
+ },
+ {
+  "name": "SS World Family Park",
+  "place_id": "0x393b9735722a0ceb:0xee78bb7fe8e1f259",
+  "category": "Amusement park",
+  "address": "Ghaznavi Rd, Model Town A, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.3,
+  "reviews": 7062,
+  "newest_read": 30,
+  "newest_avg": 4.3,
+  "newest_bad": 2,
+  "people_say": [
+   "a lively family outing",
+   "fun and exciting things to do",
+   "busy at weekends"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_business"
+ },
+ {
+  "name": "Imtiaz Mega Bahawalpur",
+  "place_id": "0x393b9100befa63c7:0xdf2a1de9e2260f5e",
+  "category": "Supermarket",
+  "address": "SS Tower, Noor Mahal Rd, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.3,
+  "reviews": 4432,
+  "newest_read": 30,
+  "newest_avg": 4.33,
+  "newest_bad": 1,
+  "people_say": [
+   "almost everything under one roof",
+   "reasonable prices",
+   "one of the most popular places in the city"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_business"
+ },
+ {
+  "name": "Haqqi Centre",
+  "place_id": "0x393b90c186354743:0x103eb62c182180d9",
+  "category": "Shopping mall",
+  "address": "University Chowk, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.4,
+  "reviews": 889,
+  "newest_read": 30,
+  "newest_avg": 4.2,
+  "newest_bad": 3,
+  "people_say": [
+   "good clothing brands in one place",
+   "neat and clean",
+   "limited parking gets mixed comments"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_business"
+ },
+ {
+  "name": "Sozoo Water Park",
+  "place_id": "0x393b9b2886913fd3:0x6d69aa1c9d7da737",
+  "category": "Water park",
+  "address": "Eastern Bypass, behind Civil Hospital, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.8,
+  "reviews": 892,
+  "newest_read": 30,
+  "newest_avg": 4.13,
+  "newest_bad": 5,
+  "people_say": [
+   "good slides, reasonable price",
+   "for families and individuals",
+   "a summer place: save it for hot months"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_business"
+ },
+ {
+  "name": "LimeLight Bahawalpur",
+  "place_id": "0x393b974f5ee3fabf:0xf7db6b1d097b69a9",
+  "category": "Clothing store",
+  "address": "Railway Rd, Kausar Colony, Bahawalpur",
+  "verdict": "pass",
+  "rating": 4.2,
+  "reviews": 309,
+  "newest_read": 30,
+  "newest_avg": 4.17,
+  "newest_bad": 3,
+  "people_say": [
+   "liked for its designs",
+   "a national brand branch: use only if no local business is left"
+  ],
+  "checked": "2026-12-25",
+  "kind": "modern_business"
+ }
+]

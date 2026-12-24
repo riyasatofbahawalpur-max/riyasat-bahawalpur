@@ -6,15 +6,20 @@ on:
   workflow_dispatch:
     inputs:
       theme:
-        description: "Force a theme (khabar, khana, tareekh, pride, sair, property_students, then_now). Leave empty for today's theme."
+        description: "Force a theme (khabar, khana, tareekh, pride, modern_food, sair, property_students, modern_business, then_now). Leave empty for today's theme."
         required: false
         default: ""
       mode:
-        description: "reel (default), scout (collect footage candidates for approval) or voices"
+        description: "reel (default), scout (collect footage candidates for approval), reviews (check businesses on Google) or voices"
         required: false
         default: "reel"
       for_date:
         description: "Posting date this reel is for (YYYY-MM-DD). Leave empty for today."
+        required: false
+        default: ""
+
+      search:
+        description: "For mode=reviews: what to look for, comma separated (e.g. cafe, burger). Start with = for one exact place (=Laviva)."
         required: false
         default: ""
 
@@ -66,6 +71,9 @@ jobs:
           DELIVER_TO: ${{ secrets.DELIVER_TO }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
           FOR_DATE: ${{ github.event.inputs.for_date }}
+          IN_MODE: ${{ github.event.inputs.mode }}
+          IN_THEME: ${{ github.event.inputs.theme }}
+          IN_SEARCH: ${{ github.event.inputs.search }}
           SCHEDULED: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: |
           if [ -z "$GEMINI_MODEL" ]; then unset GEMINI_MODEL; fi
@@ -73,6 +81,8 @@ jobs:
             python -u -m pipeline.main --voices
           elif [ "${{ github.event.inputs.mode }}" = "scout" ]; then
             python -u -m pipeline.main --scout
+          elif [ "$IN_MODE" = "reviews" ]; then
+            python -u -m pipeline.places "$IN_SEARCH" --kind "${IN_THEME:-modern_food}"
           elif [ -n "${{ github.event.inputs.theme }}" ]; then
             python -u -m pipeline.main --theme "${{ github.event.inputs.theme }}"
           else
@@ -88,7 +98,7 @@ jobs:
           retention-days: 30
 
       - name: Publish reel to the "reels" branch
-        if: success()
+        if: success() && github.event.inputs.mode != 'reviews'
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
@@ -114,4 +124,4 @@ jobs:
           git config user.email "riyasat-bot@users.noreply.github.com"
           git add data content
           git diff --cached --quiet || git commit -m "Reel log $(date -u +%F)"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done
