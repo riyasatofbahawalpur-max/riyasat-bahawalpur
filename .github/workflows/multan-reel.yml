@@ -65,7 +65,7 @@ jobs:
             IN_DATE=$(jq -r '.for_date // ""' cities/multan/run.json)
           fi
           case "$IN_MODE" in reel|scout) ;; *) IN_MODE=draft ;; esac
-          { echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd 'A-Za-z0-9_-')"; echo "FOR_DATE=$(printf %s "$IN_DATE" | tr -cd '0-9-')"; } >> "$GITHUB_ENV"
+          { echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd 'A-Za-z0-9_,-')"; echo "FOR_DATE=$(printf %s "$IN_DATE" | tr -cd '0-9-')"; } >> "$GITHUB_ENV"
 
       - name: Unpack the approved clips
         if: env.MODE != 'scout'

@@ -166,8 +166,10 @@ def download(c, folder):
         return dest
     try:
         if c["platform"] == "youtube" or c.get("ytdlp"):
-            r = _run(["yt-dlp", "--no-warnings"] + _yt_extra() + ["-f",
-                      "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b",
+            # "height<=720" would give a tall reel at 360x640, so known links are sorted by their short side instead
+            want = (["-S", "res:1080,vcodec:h264", "-f", "bv*/b"] if c.get("ytdlp") else
+                    ["-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b"])
+            r = _run(["yt-dlp", "--no-warnings"] + _yt_extra() + want + [
                       "--download-sections", "*0-720", "--max-filesize", "300M",
                       "--remux-video", "mp4", "-o", str(dest), c["url"]], timeout=900)
             if r.returncode != 0:
