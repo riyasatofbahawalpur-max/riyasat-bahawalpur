@@ -359,7 +359,7 @@ def _quadrants(own):
     out = []
     for s, (x, y) in zip(shots, spots):
         fr = list(_decode(s, OPEN / FPS, w, h))
-        cy = h - 150 if y == 0 else CAP_Y + 125
+        cy = h - 240 if y == 0 else CAP_Y + 125
         cr = credit_layer(s["credit"], None, at=(x + (70 if x == 0 else 16), cy), size=22)
         out.append((fr, x, y, cr))
     return out
