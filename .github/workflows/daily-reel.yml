@@ -99,7 +99,7 @@ jobs:
           retention-days: 30
 
       - name: Publish reel to the "reels" branch
-        if: success()
+        if: success() && github.event.inputs.mode != 'reviews'
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}

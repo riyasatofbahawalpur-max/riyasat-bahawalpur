@@ -214,6 +214,10 @@ def _check(maps, exact, wide, kind, top):
         for p in maps.search(f"{s} in Bahawalpur"):
             if place_id(p["url"]):
                 found.setdefault(place_id(p["url"]), p)
+    print("DEBUG", maps.page.evaluate("() => { const a = document.querySelector('a.hfpxzc'); return a.parentElement.innerText + ' || ' + [...a.parentElement.querySelectorAll('[aria-label]')].map(x => x.tagName + ':' + x.getAttribute('role') + ':' + x.ariaLabel).join(' | ') }"))
+    first = maps.details(next(iter(found.values())))
+    print("DEBUG2", {k: v for k, v in first.items() if k != "reviews"}, len(first["reviews"]), [{**r, "text": r["text"][:40]} for r in first["reviews"][:3]])
+    print("DEBUG3", repr(maps.page.locator("div[role=main]").last.inner_text()[:900]))
     pool = [p for p in found.values() if in_city(p) and is_open(p)]
     print(f"[places] {len(found)} places found, {len(pool)} open and in Bahawalpur")
     for p in sorted(pool, key=lambda p: -(p.get("reviewsCount") or 0)):
