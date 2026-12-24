@@ -28,11 +28,12 @@ Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal
 5. **Look at every frame:** `CITY=multan python -m pipeline.vault get scout_<topic-slug> DIR --key vault_key.pem`, then open the
    `sheet_*.jpg` files. Keep only shots that clearly show this place in Multan. No other city, no face filling the frame, no big
    text or logo over the subject, no AI-made pictures.
-6. **Cut each approved shot into its own file of at least 3 seconds**, inside one continuous take of the original, and write
+6. **Cut each approved shot into its own file of 2 to 5 seconds** (short takes can play a little slower), inside one continuous take of the original, and write
    `library.json` next to them: `clips` (`id`, `file`, `t`, `src_dur`, `focus_x`, `platform`, `creator`, `url`, `orig` = where in the
    creator's video it starts), `scenes` (scene number -> 2 or 3 ids that match the line) and `general`. Use at least 3 creators
    where possible: the opening shows four different shots.
    If a scene has no fitting shot, rewrite its line. Never let a picture claim something it doesn't show.
+   `python -m pipeline.cut cuts.json DIR` does the cutting and writes `library.json`; the top of `pipeline/cut.py` shows the shape.
 7. **Save them:** `CITY=multan python -m pipeline.vault put <topic-slug> DIR --key vault_key.pem`, then `... vault drop scout_<topic-slug>`.
 8. **Make it:** the same dispatch with `mode=draft` (test, nothing ticked off) or `mode=reel` and `for_date`. About 6 minutes.
 9. **Check it yourself:** `vault get <date>_<topic-slug> DIR`. Read `qa_report.json`, look at frames, and compare every credit with the clip.

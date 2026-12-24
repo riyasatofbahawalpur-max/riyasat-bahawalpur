@@ -22,7 +22,7 @@
  "INK": "#14202B",
  "END_CARD_SEC": 2.2,
  "SFX_CUTS": {"default": ["swish-soft", "whoosh-fast-soft", "foley-wood-touch", "whoosh-fast-soft"]},
- "MIN_CLIP_SEC": 3,
+ "MIN_CLIP_SEC": 1.4,
  "ONLY_APPROVED": true,
  "CREDITS_LOG": false
 }

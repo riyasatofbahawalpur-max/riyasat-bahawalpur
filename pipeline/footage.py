@@ -144,7 +144,7 @@ def link_candidates(links):
         if not posts:
             print(f"[footage] no video in {u}", flush=True)       # a photo post
         for e in posts[:3]:                                        # a post can hold several videos
-            names = [str(x) for x in (e.get("channel"), e.get("uploader_id"), e.get("uploader"), j.get("channel"), j.get("uploader")) if x]
+            names = [str(x) for x in (e.get("uploader") if "tiktok" in u else None, e.get("channel"), e.get("uploader_id"), e.get("uploader"), j.get("channel"), j.get("uploader")) if x]
             who = next((x for x in names if not x.isdigit()), "creator")       # Facebook gives a number before the page's name
             out.append({"platform": (e.get("extractor_key") or "web").lower(), "id": e.get("id"), "url": u, "ytdlp": True,
                         "item": e.get("playlist_index"), "title": (e.get("description") or e.get("title") or "")[:160],
@@ -546,8 +546,10 @@ def scout(script, workdir, outdir):
         sheet.save(outdir / f"sheet_{k // (cols * rows):02d}.jpg", quality=80)
     for v in vids:
         dst = outdir / "src" / f"{v['letter']}.mp4"
+        rate = int(85e6 * 8 / max(1, v["dur"]) / 1000)             # GitHub takes no file over 100 MB
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["path"], "-an", "-vf",
                         "scale='min(1080,iw)':-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                        "-maxrate", f"{rate}k", "-bufsize", f"{rate}k",
                         str(dst)], timeout=600)
     (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
         "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"]} for v in vids}},
