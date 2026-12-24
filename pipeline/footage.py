@@ -144,7 +144,8 @@ def link_candidates(links):
         if not posts:
             print(f"[footage] no video in {u}", flush=True)       # a photo post
         for e in posts[:3]:                                        # a post can hold several videos
-            who = e.get("channel") or e.get("uploader_id") or e.get("uploader") or j.get("channel") or j.get("uploader") or "creator"
+            names = [str(x) for x in (e.get("channel"), e.get("uploader_id"), e.get("uploader"), j.get("channel"), j.get("uploader")) if x]
+            who = next((x for x in names if not x.isdigit()), "creator")       # Facebook gives a number before the page's name
             out.append({"platform": (e.get("extractor_key") or "web").lower(), "id": e.get("id"), "url": u, "ytdlp": True,
                         "item": e.get("playlist_index"), "title": (e.get("description") or e.get("title") or "")[:160],
                         "creator": "@" + str(who).lstrip("@"), "hits": 1, "pop": 0,

@@ -146,6 +146,7 @@ def make_music_rubab(path, seconds, seed=7):
         at += step
     tt = np.arange(n) / SR
     mix = mix + drums + 0.10 * np.sin(2 * np.pi * sa / 2 * tt)
+    mix = np.tanh(mix * 0.24 / max(1e-6, np.sqrt(np.mean(mix ** 2))))     # as loud as the other bed, peaks rounded off
     mix *= 0.7 / max(1e-6, np.max(np.abs(mix)))
     d = int(0.013 * SR)
     return _write(path, np.stack([mix, np.concatenate([np.zeros(d), mix[:-d]])], axis=1))
