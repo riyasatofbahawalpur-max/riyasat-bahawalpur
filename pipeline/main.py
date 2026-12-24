@@ -75,7 +75,8 @@ def run(theme=None, test=False):
     outdir.mkdir(parents=True, exist_ok=True)
     print(f"[main] episode: {script.get('episode')} -> {outdir}")
 
-    voice.narrate(script["scenes"], work / "voice", C.GEMINI_VOICE or C.THEME_VOICES.get(script.get("theme")))
+    voice.narrate(script["scenes"], work / "voice", C.GEMINI_VOICE or C.THEME_VOICES.get(script.get("theme")),
+                  saved=footage.library_dir(script.get("topic", "")) if C.ONLY_APPROVED else None)
 
     if test:
         tf = json.loads((C.ROOT / "test_footage.json").read_text())
@@ -127,6 +128,8 @@ def run(theme=None, test=False):
     vf = work / "voice" / "vo_full.mp3"
     if vf.exists():
         shutil.copy(vf, outdir / "voice_full.mp3")      # clean narration, handy for checks
+        if C.ONLY_APPROVED:                              # put both next to the clips and the next edit needs no voice request
+            (outdir / "voice.txt").write_text(voice.spoken(script["scenes"]), encoding="utf-8")
     (outdir / "caption.txt").write_text(script.get("caption", ""))
     cmd_text, sources = credits_md(script)
     (outdir / "credits.md").write_text(cmd_text + "\n\nFACT SOURCES:\n" + "\n".join(f"- {s}" for s in script.get("sources", [])))

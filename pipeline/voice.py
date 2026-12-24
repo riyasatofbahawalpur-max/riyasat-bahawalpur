@@ -5,6 +5,7 @@ Backup engine: Microsoft edge-tts (used automatically if Gemini speech is unavai
 Subtitle word timings: from edge-tts when it is used; for Gemini, estimated from the audio itself
 (speech/silence detection + word lengths), which keeps the gold word-by-word highlight in sync.
 """
+import shutil
 import asyncio, os, json, re, subprocess, time, wave
 from pathlib import Path
 from . import config
@@ -292,17 +293,25 @@ def _silences(path, noise="-38dB", d=0.35):
     return [(a, b) for a, b in zip(st, en)]
 
 
-def narrate_whole(scenes, workdir, voice_name):
+def narrate_whole(scenes, workdir, voice_name, saved=None):
     """One Gemini request for the whole reel (free-tier speech has a small daily request limit),
     then cut it into scenes at the longest pauses. Returns True if it worked."""
     full = workdir / "vo_full.mp3"
     text = "\n\n".join(sc["vo"].strip() for sc in scenes)
     t0 = time.time()
-    model = _run_limited(gemini_tts, 600, text, full, voice_name)
+    if saved:                                    # the same words were read before: a new edit costs no voice request
+        shutil.copy(saved, full)
+        model = "saved"
+    else:
+        model = _run_limited(gemini_tts, 600, text, full, voice_name)
     dur = _duration(full)
     print(f"[voice] whole narration in one request: {dur:.1f}s audio in {time.time() - t0:.0f}s", flush=True)
     n = len(scenes)
-    gaps = [g for g in _silences(full, d=0.25) if g[0] > 0.3 and g[1] < dur - 0.3]
+    inside = lambda found: [g for g in found if g[0] > 0.3 and g[1] < dur - 0.3]
+    gaps = inside(_silences(full, d=0.25))
+    if C.CITY != "bahawalpur":                   # some readings have a breath or hiss in the pauses: use the level that hears them best
+        nth = lambda gs: sorted((y - x for x, y in gs), reverse=True)[n - 2] if len(gs) >= n - 1 else 0
+        gaps = max([gaps] + [inside(_silences(full, noise=f"{db}dB", d=0.25)) for db in (-34, -30, -27)], key=nth)
     chars = [max(1, len(sc["vo"])) for sc in scenes]
     import math
     # pick the n-1 pauses that are long (paragraph breaks) AND give each scene a length that fits its text
@@ -358,12 +367,20 @@ def _no_backup():
                          "resets around 1 PM Pakistan time). Not making the reel with the Microsoft voice. Run it again later.")
 
 
-def narrate(scenes, workdir, voice_name=None):
+def spoken(scenes):
+    return "\n".join(sc["vo"].strip() for sc in scenes)
+
+
+def narrate(scenes, workdir, voice_name=None, saved=None):
+    """saved: a folder that may hold voice_full.mp3 and voice.txt from an earlier version with exactly the same words."""
     workdir.mkdir(parents=True, exist_ok=True)
     reel_voice = voice_name or pick_voice()
-    if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
+    old = saved and (saved / "voice_full.mp3").exists() and (saved / "voice.txt").exists() and saved / "voice_full.mp3"
+    if old and (saved / "voice.txt").read_text(encoding="utf-8").strip() != spoken(scenes).strip():
+        old = None
+    if old or C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
         try:
-            engine = narrate_whole(scenes, workdir, reel_voice)
+            engine = narrate_whole(scenes, workdir, reel_voice, old)
             print(f"[voice] engine: {engine}", flush=True)
             (workdir / "voice.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1))
             return scenes

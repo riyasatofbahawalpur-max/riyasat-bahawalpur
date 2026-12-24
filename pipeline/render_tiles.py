@@ -243,7 +243,7 @@ def counter_layer(k, total, boxes):
     s, gap, x, y = 24, 10, S["left"], S["top"] + 22
     for i in range(total):
         box = [x + i * (s + gap), y, x + i * (s + gap) + s, y + s]
-        d.rectangle(box, fill=BLUE + (255,) if i < k else INK + (70,), outline=WHITE + (255,), width=3)
+        d.rectangle(box, fill=WHITE + (255,) if i < k else INK + (90,), outline=WHITE + (255,), width=3)
     boxes.append(("counter", (x, y, x + total * (s + gap) - gap, y + s)))
     return _np(base._shadow(img, 5, 120, 2))
 

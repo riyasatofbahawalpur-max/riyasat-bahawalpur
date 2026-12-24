@@ -37,6 +37,8 @@ Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal
 7. **Save them:** `CITY=multan python -m pipeline.vault put <topic-slug> DIR --key vault_key.pem` (it also clears that place's search).
 8. **Make it:** the same dispatch with `mode=draft` (test, nothing ticked off) or `mode=reel` and `for_date`. About 6 minutes.
 9. **Check it yourself:** `vault get <date>_<topic-slug> DIR`. Read `qa_report.json`, look at frames, and compare every credit with the clip.
+   To change the pictures but not the words, copy `voice_full.mp3` and `voice.txt` from the result next to `library.json` and
+   save it again: the next version reuses the voice and costs no request.
 10. **Give Zee** `reel.mp4`, `caption.txt` and `credits.md`, and add new creators to `creators.md`.
 
 ## Limits shared with Bahawalpur
