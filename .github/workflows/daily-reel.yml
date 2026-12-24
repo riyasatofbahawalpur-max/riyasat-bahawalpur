@@ -82,6 +82,7 @@ jobs:
           elif [ "${{ github.event.inputs.mode }}" = "scout" ]; then
             python -u -m pipeline.main --scout
           elif [ "$IN_MODE" = "reviews" ]; then
+            pip install -q playwright && python -m playwright install --with-deps chromium > /dev/null
             python -u -m pipeline.places "$IN_SEARCH" --kind "${IN_THEME:-modern_food}"
           elif [ -n "${{ github.event.inputs.theme }}" ]; then
             python -u -m pipeline.main --theme "${{ github.event.inputs.theme }}"

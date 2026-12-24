@@ -57,12 +57,16 @@ HANDLE = "@riyasat.bahawalpur"
 THEMES = {
     0: "khabar",    # local news explained
     1: "khana",     # food spot
-    2: "tareekh",   # history
-    3: "pride",     # Bahawalpur pride: local people/creators
+    2: "tareekh",   # history; takes turns with "pride", see ALTERNATE
+    3: "modern_food",      # Modern Bahawalpur: restaurants and cafes, chosen by Google reviews
     4: "sair",      # places & culture
     5: "property_students",
-    6: "then_now",  # then vs now
+    6: "modern_business",  # Modern Bahawalpur: malls, growing businesses, new openings
 }
+# Themes that share a day: whichever was made longer ago goes next
+ALTERNATE = {"tareekh": ["tareekh", "pride"]}
+# Themes about businesses: only places that passed the Google review check (pipeline/places.py)
+BUSINESS_THEMES = ("modern_food", "modern_business")
 
 # Topics the page never touches (legal safety in Pakistan)
 BLOCKED_TOPICS = [

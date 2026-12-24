@@ -56,7 +56,8 @@ CUTS = {
 }
 HEADLINES = ["impact-light-soft", "foley-paper-touch"]
 HEADLINES_NEWS = ["r-button-2", "r-button-1", "r-click-beatbox"]
-HOOKS = {"khabar": "r-impact-drop", "property_students": "r-impact-drop", "pride": "r-impact-wobble"}
+HOOKS = {"khabar": "r-impact-drop", "property_students": "r-impact-drop", "modern_food": "r-impact-drop",
+         "modern_business": "r-impact-drop", "pride": "r-impact-wobble"}
 NUMBERS = ["data-number-land", "foley-wood-touch", "impact-light-soft"]
 # the narrator and music play almost all the time, so quiet sounds need a lift to be heard on a phone
 LIFT = {"props-page-turn": 10, "foley-paper-touch": 6, "foley-wood-touch": 5, "impact-light-soft": 5,

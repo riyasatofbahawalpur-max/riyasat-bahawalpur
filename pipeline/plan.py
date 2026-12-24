@@ -1,7 +1,7 @@
 import re
 """Decide today's reel and write its script (or take one waiting in content/queue)."""
 import json, datetime, random
-from . import config, research, gemini
+from . import config, research, gemini, places
 
 HISTORY = config.DATA / "history.json"
 
@@ -43,6 +43,15 @@ Caption: Urdu first line hook, one line of Roman Urdu, then hashtags including #
 Return ONLY JSON:
 {{"episode": str, "theme": str, "scenes": [{{"n": int, "vo": str, "on_screen": str, "visual": str, "search_queries": [str], "instagram_hashtags": [str]}}],
  "caption": str, "sources": [str]}}
+"""
+
+
+BUSINESS_RULES = """
+BUSINESS RULES (this reel is about a real business):
+- This is not an advert. Tell what the place is and what ordinary customers say about it on Google.
+- Never say "best", "number one" or "sab se behtareen" as the page's own claim. Say what the reviews show, e.g. "Google par hazaron logon ki rating 4.5".
+- Ignore claims by the business itself, promoters and influencers. No phone numbers, deals, discounts or invitations to visit.
+- Never say anything negative about this or any other business.
 """
 
 
@@ -107,6 +116,33 @@ def write_topic_script(theme):
     return s
 
 
+def write_business_script(theme):
+    """Modern Bahawalpur without Claude: only a place that passed the Google review check, never a random one."""
+    used = {h.get("topic") for h in load_history()}
+    pool = [b for b in places.approved(theme) if b["name"] not in used]
+    if not pool:
+        return {"skip": True, "reason": "no unused business has passed the Google review check"}
+    b = max(pool, key=lambda b: places.weighted(b["rating"], b["reviews"]))
+    fmt = pick_format()
+    src = (f"TOPIC: {b['name']} ({b['category']}), {b['address']}\n"
+           f"GOOGLE BUSINESS PROFILE, checked {b['checked']}: {b['rating']} stars from {b['reviews']} reviews. {b['maps_url']}\n"
+           "WHAT RECENT GOOGLE REVIEWS SAY (opinions; paraphrase, never quote or name anyone):\n- "
+           + "\n- ".join(b["people_say"]) + "\n\n" + research.gather_sources(b["name"]))
+    s = gemini.ask_json(SCRIPT_RULES + BUSINESS_RULES + f"\nTHEME: {theme}\nFORMAT: {fmt} — {FORMATS[fmt]}\n\nSOURCES:\n{src}")
+    s["format"], s["topic"] = fmt, b["name"]
+    s["episode"] = f"Modern Bahawalpur — {b['name']}"
+    return s
+
+
+def share_day(theme):
+    """History and city pride share Wednesday: the one made longer ago goes next."""
+    group = config.ALTERNATE.get(theme)
+    if not group:
+        return theme
+    hist = [h.get("theme") for h in load_history()]
+    return min(group, key=lambda t: max((i for i, x in enumerate(hist) if x == t), default=-1))
+
+
 def queued_for(post_date):
     """Queue files: 'YYYY-MM-DD_name.json' is only for that posting date; undated files are used first-come."""
     files = sorted(config.QUEUE.glob("*.json")) if config.QUEUE.exists() else []
@@ -127,13 +163,18 @@ def get_script(theme_override=None, post_date=None):
         print(f"[plan] using queued script {f.name}")
         return s
     day = datetime.datetime.strptime(post_date, "%Y-%m-%d")
-    theme = theme_override or config.THEMES[day.weekday()]
+    theme = theme_override or share_day(config.THEMES[day.weekday()])
     print(f"[plan] theme today: {theme}")
     # try today's theme twice, then fall back to themes with rich sources, so a day is never skipped
     order = [theme, theme, "sair", "tareekh", "tareekh"]
     for th in order:
         try:
-            s = write_news_script() if th == "khabar" else write_topic_script(th)
+            if th == "khabar":
+                s = write_news_script()
+            elif th in config.BUSINESS_THEMES:
+                s = write_business_script(th)
+            else:
+                s = write_topic_script(th)
         except Exception as e:
             print("[plan] error:", e)
             s = None
