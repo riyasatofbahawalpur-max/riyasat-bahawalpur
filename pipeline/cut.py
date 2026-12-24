@@ -4,7 +4,7 @@ python3 -m pipeline.cut cuts.json OUT
 cuts.json: {"topic": "...", "sources": {"A": {"file": "path.mp4", "creator": "@name", "url": "...", "platform": "instagram"}},
             "clips": [{"id": "A01", "src": "A", "from": 3.2, "to": 6.4, "box": [x0, y0, x1, y1], "speed": 1.0, "what": "..."}],
             "scenes": {"1": ["A01", ...]}, "general": ["A01"], "excluded": "..."}
-box = the part of the picture to keep, as fractions; it is filled to 9:16 around its middle. speed 0.8 = a little slower."""
+box = the part of the picture to keep, as fractions; it is filled to 9:16 around its middle. "fit": "square" suits landscape videos. speed 0.8 = a little slower."""
 import json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -29,6 +29,12 @@ def cut(c, src, out):
     even = lambda v: max(2, int(v) // 2 * 2)
     vf = (f"crop={even(cw)}:{even(ch)}:{int(cx)}:{int(cy)},scale={config.W}:{config.H}:flags=lanczos,setsar=1,"
           f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS}")
+    if c.get("fit") == "square":           # a landscape video: a big square picture over a blurred, darker copy of itself
+        side = min(bw, bh)
+        sx, sy = int((x0 + x1) / 2 * w - side / 2), int((y0 + y1) / 2 * h - side / 2)
+        vf = (f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS},crop={even(side)}:{even(side)}:{sx}:{sy},split[a][b];"
+              f"[a]scale=-2:{config.H // 4},crop={config.W // 4}:{config.H // 4},boxblur=12:2,eq=brightness=-0.12,scale={config.W}:{config.H}[bg];"
+              f"[b]scale={config.W}:{config.W}:flags=lanczos,unsharp=5:5:0.5[fg];[bg][fg]overlay=0:{(config.H - config.W) // 2},setsar=1")
     p = out / f"{c['id']}.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(c["from"]), "-t", str(c["to"] - c["from"]), "-i", str(src["file"]),
                     "-an", "-vf", vf, "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(p)], check=True)

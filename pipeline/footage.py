@@ -548,7 +548,7 @@ def scout(script, workdir, outdir):
         dst = outdir / "src" / f"{v['letter']}.mp4"
         rate = int(85e6 * 8 / max(1, v["dur"]) / 1000)             # GitHub takes no file over 100 MB
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", v["path"], "-an", "-vf",
-                        "scale='min(1080,iw)':-2", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                        "scale='if(gt(iw,ih),-2,min(1080,iw))':'if(gt(iw,ih),min(1080,ih),-2)'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
                         "-maxrate", f"{rate}k", "-bufsize", f"{rate}k",
                         str(dst)], timeout=600)
     (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
