@@ -133,17 +133,22 @@ def link_candidates(links):
     refuses that way is looked up through Apify, a fraction of a cent each, if there is credit. Nothing is forced."""
     out, left = [], []
     for u in list(dict.fromkeys(links)):
-        r = _run(["yt-dlp", "--no-warnings", "--no-playlist", "-J", u], timeout=90)
+        r = _run(["yt-dlp", "--no-warnings", "-J", u], timeout=90)
         try:
             j = json.loads(r.stdout)
         except Exception:
             print(f"[footage] link refused without login: {u} ({(r.stderr or '').strip()[-160:]})", flush=True)
             left.append(u)
             continue
-        out.append({"platform": (j.get("extractor_key") or "web").lower(), "id": j.get("id"), "url": u, "ytdlp": True,
-                    "title": (j.get("description") or j.get("title") or "")[:160], "duration": j.get("duration") or 0,
-                    "creator": "@" + str(j.get("channel") or j.get("uploader_id") or j.get("uploader") or "creator").lstrip("@"),
-                    "hits": 1, "pop": 0, "dur": j.get("duration") or 0})
+        posts = [e for e in (j or {}).get("entries") or [j] if e and (e.get("duration") or e.get("formats"))]
+        if not posts:
+            print(f"[footage] no video in {u}", flush=True)       # a photo post
+        for e in posts[:3]:                                        # a post can hold several videos
+            who = e.get("channel") or e.get("uploader_id") or e.get("uploader") or j.get("channel") or j.get("uploader") or "creator"
+            out.append({"platform": (e.get("extractor_key") or "web").lower(), "id": e.get("id"), "url": u, "ytdlp": True,
+                        "item": e.get("playlist_index"), "title": (e.get("description") or e.get("title") or "")[:160],
+                        "creator": "@" + str(who).lstrip("@"), "hits": 1, "pop": 0,
+                        "duration": e.get("duration") or 0, "dur": e.get("duration") or 0})
     ig = [u for u in left if "instagram.com/" in u]
     if ig and config.APIFY_TOKEN:
         items = _apify_ig({"directUrls": ig, "resultsType": "posts", "resultsLimit": 1}, "apify~instagram-scraper")
@@ -169,6 +174,8 @@ def download(c, folder):
             # "height<=720" would give a tall reel at 360x640, so known links are sorted by their short side instead
             want = (["-S", "res:1080,vcodec:h264", "-f", "bv*/b"] if c.get("ytdlp") else
                     ["-f", "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b"])
+            if c.get("item"):
+                want += ["--playlist-items", str(c["item"])]
             r = _run(["yt-dlp", "--no-warnings"] + _yt_extra() + want + [
                       "--download-sections", "*0-720", "--max-filesize", "300M",
                       "--remux-video", "mp4", "-o", str(dest), c["url"]], timeout=900)
