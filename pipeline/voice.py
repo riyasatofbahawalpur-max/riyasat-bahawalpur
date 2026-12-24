@@ -11,9 +11,8 @@ from . import config
 
 C = config
 STYLE = os.getenv("VOICE_STYLE") or (
-    "Narrate this in natural, native Pakistani Urdu, like a warm storyteller from Bahawalpur telling a story "
-    "to friends at night: unhurried, expressive, intimate, with small dramatic pauses at '…' and a slight smile "
-    "in the voice. Pronounce every word the Pakistani Urdu way — not Hindi, and no English accent. "
+    f"Narrate this in natural, native Pakistani Urdu, {C.STORYTELLER} "
+    "Pronounce every word the Pakistani Urdu way — not Hindi, and no English accent. "
     "Leave a clear one-second pause between paragraphs. Say only the text, nothing else:")
 TTS_MODELS = [m for m in [os.getenv("GEMINI_TTS_MODEL"), "gemini-3.1-flash-tts-preview",
                           "gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"] if m]
@@ -359,9 +358,9 @@ def _no_backup():
                          "resets around 1 PM Pakistan time). Not making the reel with the Microsoft voice. Run it again later.")
 
 
-def narrate(scenes, workdir):
+def narrate(scenes, workdir, voice_name=None):
     workdir.mkdir(parents=True, exist_ok=True)
-    reel_voice = pick_voice()
+    reel_voice = voice_name or pick_voice()
     if C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
         try:
             engine = narrate_whole(scenes, workdir, reel_voice)

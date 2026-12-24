@@ -1,0 +1,89 @@
+{
+ "episode": "Ghanta Ghar",
+ "title": "Ghanta Ghar: the clocks that slept 26 years",
+ "topic": "Ghanta Ghar",
+ "theme": "kal_aaj",
+ "format": "then_now",
+ "match_words": [
+  "گھنٹہ گھر",
+  "clock tower"
+ ],
+ "careful": "The 1985 and 2011 clock dates come from Wikipedia only. Don't say the clocks show the right time today, because no source confirms it.",
+ "links": [
+  "https://www.instagram.com/p/DgKKHreDw7f/",
+  "https://www.instagram.com/reel/Dgk6zJ9JaDK/",
+  "https://www.instagram.com/reel/DXUiy9PjJqT/",
+  "https://www.instagram.com/p/DFW6nJ3CxiC/"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ملتان کا ایک گھنٹہ گھر… جس کی گھڑیاں چھبیس سال تک خاموش رہیں۔",
+   "on_screen": "۲۶ سال خاموش",
+   "visual": "Clock face of Ghanta Ghar Multan, close",
+   "search_queries": [
+    "Ghanta Ghar Multan",
+    "Clock Tower Multan restored"
+   ],
+   "instagram_hashtags": [
+    "ghantagharmultan",
+    "multanghantaghar"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "پہلے یہاں ایک حویلی ہوا کرتی تھی… احمد خان سدوزئی کی حویلی۔",
+   "on_screen": "یہاں حویلی تھی",
+   "visual": "Old brick arches of the building"
+  },
+  {
+   "n": 3,
+   "vo": "۱۸۸۴ میں اسی کے کھنڈر پر یہ عمارت بننی شروع ہوئی… اور چار سال بعد اس کے دروازے کھل گئے۔",
+   "on_screen": "۱۸۸۴ سے ۱۸۸۸",
+   "visual": "Full front view in daylight"
+  },
+  {
+   "n": 4,
+   "vo": "تب اس کے ہال کا نام رپن ہال تھا… اور مینار کا نام نارتھ بروک ٹاور۔",
+   "on_screen": "پرانے نام",
+   "visual": "Tower from below, looking up"
+  },
+  {
+   "n": 5,
+   "vo": "۱۹۴۷ کے بعد وہی ہال… جناح ہال کہلایا۔",
+   "on_screen": "جناح ہال",
+   "visual": "Windows and front door, or the hall inside"
+  },
+  {
+   "n": 6,
+   "vo": "پھر ۱۹۸۵ میں گھڑیاں رک گئیں… اور ۲۰۱۱ میں مرمت کے بعد دوبارہ چلیں۔",
+   "on_screen": "۱۹۸۵ سے ۲۰۱۱",
+   "visual": "Clock and tower top, slow zoom"
+  },
+  {
+   "n": 7,
+   "vo": "اب ایک سال کی محنت سے پوری عمارت سنواری گئی ہے… اور اسی کام میں ڈیڑھ سو کاریگروں نے تربیت پائی۔",
+   "on_screen": "۱۵۰ کاریگر",
+   "visual": "Restored brickwork, craftsmen if available"
+  },
+  {
+   "n": 8,
+   "vo": "آج رات ہوتی ہے… تو اس کی محرابیں روشنی میں نہا جاتی ہیں۔",
+   "on_screen": "نئی روشنیاں",
+   "visual": "Building lit up at night"
+  },
+  {
+   "n": 9,
+   "vo": "نام بدلے… زمانے بدلے… مگر شہر کا دل آج بھی یہیں دھڑکتا ہے… یہ ہے ملتان کا گھنٹہ گھر۔",
+   "on_screen": "ملتان کا دل",
+   "visual": "Wide night view with traffic around it"
+  }
+ ],
+ "caption": "ملتان کا وہ گھنٹہ گھر جس کی گھڑیاں ۲۶ سال خاموش رہیں 🕰️\nHaveli se Ghanta Ghar tak, naam badle, zamane badle.\n\n#MultanNagri #Multan #GhantaGhar #GhantaGharMultan #AndroonMultan #ملتان #گھنٹہ_گھر #Pakistan",
+ "sources": [
+  "https://multan.punjab.gov.pk/node/145",
+  "https://en.wikipedia.org/wiki/Clock_Tower,_Multan",
+  "https://minutemirror.com.pk/multan-clock-tower-restoration-completed-returned-to-original-glory-496652/",
+  "https://www.nation.com.pk/22-Nov-2026/pwca-advances-southern-punjab-heritage-conservation"
+ ]
+}

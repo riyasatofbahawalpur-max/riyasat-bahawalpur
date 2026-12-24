@@ -56,9 +56,9 @@ def send(outdir, script, qa_summary):
     caption = (outdir / "caption.txt").read_text()
     credits = (outdir / "credits.md").read_text()
     link = run_url()
-    head = f"Riyasat Bahawalpur — {script.get('episode', '')}\nQA: {qa_summary}\n"
+    head = f"{C.PAGE_NAME} — {script.get('episode', '')}\nQA: {qa_summary}\n"
     sent_t = telegram(video, caption, head + "\n" + credits + (f"\nFiles: {link}" if link else ""))
-    sent_e = email(video, f"Riyasat Bahawalpur reel — {script.get('episode', '')}",
+    sent_e = email(video, f"{C.PAGE_NAME} reel — {script.get('episode', '')}",
                    head + "\nCAPTION:\n" + caption + "\n\n" + credits + (f"\n\nAll files: {link}" if link else ""))
     if not (sent_t or sent_e):
         print("[deliver] no delivery channel set; download the reel from the GitHub Actions run artifacts:", link)

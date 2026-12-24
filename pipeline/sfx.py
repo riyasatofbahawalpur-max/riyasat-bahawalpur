@@ -3,6 +3,7 @@ the moment (cut, headline, reveal), and is set a few dB under the narrator."""
 import json, os, random, re, subprocess, wave
 from pathlib import Path
 import numpy as np
+from . import config
 
 SR = 48000
 DIR = Path(__file__).resolve().parent.parent / "assets" / "sfx"
@@ -146,7 +147,8 @@ def reel_events(script, durs=None):
     durs: real length of each scene file (a little longer than planned), so sounds don't drift.
     "none", a name ("camera"), or [{"sound": "drum", "at": 1.2}] with seconds into the scene."""
     rng = random.Random(sum(map(ord, script.get("episode", "") + script.get("topic", ""))))
-    pool = CUTS.get(script.get("theme"), CUTS["default"])
+    cuts = config.SFX_CUTS or CUTS
+    pool = cuts.get(script.get("theme"), cuts["default"])
     k = rng.randrange(len(pool))
     ev, t, numbers = [], 0.0, 0
     scenes = script["scenes"]

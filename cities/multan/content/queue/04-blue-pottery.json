@@ -1,0 +1,91 @@
+{
+ "episode": "Blue pottery",
+ "title": "Blue pottery: the blue that comes from fire",
+ "topic": "Blue Pottery",
+ "theme": "hunar",
+ "format": "story_loop",
+ "match_words": [
+  "کاشی",
+  "kashigari",
+  "kashi",
+  "blue pottery"
+ ],
+ "careful": "One line leaves the history out on purpose: sources tie its start to China, Iran and different dates.",
+ "links": [
+  "https://www.instagram.com/reel/DdF1UScoMSq/",
+  "https://www.instagram.com/reel/Dc7qXs7ohNe/",
+  "https://www.instagram.com/p/DfpchEVTcLp/",
+  "https://www.instagram.com/reel/DflWbkLhA3x/",
+  "https://www.instagram.com/p/DfXp2LHtJ_C/",
+  "https://www.instagram.com/reel/C9fCmI7oOfn/"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "یہ نیلا رنگ آگ سے نکلتا ہے… ایک بار نہیں… دو بار۔",
+   "on_screen": "آگ سے نکلا نیلا",
+   "visual": "Finished blue pot, very close",
+   "search_queries": [
+    "Multan blue pottery making",
+    "kashigari Multan"
+   ],
+   "instagram_hashtags": [
+    "multanibluepottery",
+    "bluepotterymultan"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "یہ ہے ملتان کی کاشی گری… وہ ہنر جو اس شہر کی پہچان ہے۔",
+   "on_screen": "کاشی گری",
+   "visual": "Shelves full of blue pottery"
+  },
+  {
+   "n": 3,
+   "vo": "کہانی مٹی سے شروع ہوتی ہے… جو تھرپارکر، سوات اور کوئٹہ سے یہاں آتی ہے۔",
+   "on_screen": "تین جگہ کی مٹی",
+   "visual": "Raw clay, clay slip"
+  },
+  {
+   "n": 4,
+   "vo": "مٹی چھانی جاتی ہے… گوندھی جاتی ہے… پھر ہاتھوں میں برتن کی شکل لیتی ہے۔",
+   "on_screen": "مٹی سے برتن",
+   "visual": "Hands shaping or casting a pot"
+  },
+  {
+   "n": 5,
+   "vo": "پہلی آگ کے بعد برتن بالکل سادہ نکلتا ہے… اور تب کاریگر کا برش چلتا ہے۔",
+   "on_screen": "پہلی آگ",
+   "visual": "Plain fired pots, painter picks up brush"
+  },
+  {
+   "n": 6,
+   "vo": "پھول… بیلیں… اور بال جیسی باریک لکیریں… سب ہاتھ سے۔",
+   "on_screen": "سب ہاتھ سے",
+   "visual": "Brush painting blue flowers"
+  },
+  {
+   "n": 7,
+   "vo": "پھر برتن پر شیشے جیسی تہہ چڑھتی ہے… اور وہ دوبارہ بھٹی میں جاتا ہے… تقریباً بارہ سو ڈگری پر۔",
+   "on_screen": "۱۲۰۰ ڈگری",
+   "visual": "Glazing, then the kiln"
+  },
+  {
+   "n": 8,
+   "vo": "آنچ آہستہ آہستہ بڑھائی جاتی ہے… جلدی کی… تو برتن تڑخ جاتا ہے۔",
+   "on_screen": "جلدی منع ہے",
+   "visual": "Kiln fire, waiting"
+  },
+  {
+   "n": 9,
+   "vo": "اور جب بھٹی کھلتی ہے… تو سامنے ہوتا ہے وہی نیلا رنگ… جو آگ سے نکلتا ہے۔",
+   "on_screen": "ملتان کا نیلا",
+   "visual": "Pots taken out, shining blue"
+  }
+ ],
+ "caption": "یہ نیلا رنگ آگ سے نکلتا ہے… ایک بار نہیں، دو بار 🔥\nMultan ki kashigari: mitti se neele phoolon tak.\n\n#MultanNagri #Multan #BluePottery #MultaniBluePottery #Kashigari #ملتان #کاشی_گری #Pakistan",
+ "sources": [
+  "https://www.app.com.pk/?p=1022871",
+  "https://dailytimes.com.pk/1249913/blu-pottery-reviving-a-dying-ancient-art/"
+ ]
+}

@@ -59,6 +59,20 @@ def layout(scene):
     return issues
 
 
+def shots(scene):
+    """Guard for the late credit problem: the shots fill the scene exactly, and no clip is asked for more than it has."""
+    used = scene.get("used") or []
+    if not used:
+        return []
+    issues = []
+    if abs(sum(u["dur"] for u in used) - scene["dur"]) > 0.05:
+        issues.append(f"shots cover {sum(u['dur'] for u in used):.2f}s of a {scene['dur']:.2f}s scene")
+    for i, u in enumerate(used, 1):
+        if u["dur"] > u.get("room", 9999) + 0.01:
+            issues.append(f"shot {i} needs {u['dur']:.2f}s but its clip has {u['room']:.2f}s, so a credit would show late")
+    return issues
+
+
 def frame_at(video, t):
     out = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
                           "-vf", "scale=540:-2", "-f", "image2pipe", "-vcodec", "mjpeg", "-"],
@@ -66,12 +80,12 @@ def frame_at(video, t):
     return out
 
 
-VISUAL_PROMPT = """You are the QA editor for "Riyasat Bahawalpur" reels (brand: maroon/cream, Urdu Nastaliq text, small logo top-left, creator credit top-right).
+VISUAL_PROMPT = f"""You are the QA editor for "{config.PAGE_NAME}" reels (brand: {config.BRAND_NOTE}).
 For each numbered frame, check against its scene:
 1. footage_match: does the footage really show what the scene describes (right place/thing)?
 2. text_ok: is all on-screen Urdu text readable, correctly joined (not broken letters or boxes), not cut off, not covering the main subject badly?
 3. clean: footage is upright (not sideways or upside down), no other page's big logo/watermark, no person talking to camera filling the frame, not blurry/dark.
-Return JSON {"scenes":[{"n":int,"footage_match":bool,"text_ok":bool,"clean":bool,"notes":str}]}
+Return JSON {{"scenes":[{{"n":int,"footage_match":bool,"text_ok":bool,"clean":bool,"notes":str}}]}}
 SCENES:
 """
 

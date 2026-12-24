@@ -1,0 +1,88 @@
+{
+ "episode": "Electric buses",
+ "title": "Electric buses: the city for 20 rupees",
+ "topic": "Electric Buses",
+ "theme": "kal_aaj",
+ "format": "numbers",
+ "match_words": [
+  "electric bus",
+  "الیکٹرک بس"
+ ],
+ "careful": "Fares and routes change, so check them again the day it is made. Name no politician, and skip clips of the launch.",
+ "links": [
+  "https://www.instagram.com/p/Dgt7LMUgguU/",
+  "https://www.instagram.com/reel/DhNlEfNpZMG/",
+  "https://www.instagram.com/p/DhQaMWhNHQA/"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ملتان کی ایک سواری… جس میں کہیں بھی اتریں… کرایہ صرف بیس روپے۔",
+   "on_screen": "صرف ۲۰ روپے",
+   "visual": "Electric bus arriving at a stop",
+   "search_queries": [
+    "Multan electric bus",
+    "Multan electric bus route"
+   ],
+   "instagram_hashtags": [
+    "multanelectricbus",
+    "electricbusmultan"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "ستمبر ۲۰۲۶ میں ساٹھ الیکٹرک بسیں شہر کی سڑکوں پر آئیں۔",
+   "on_screen": "۶۰ بسیں",
+   "visual": "Several buses on the road"
+  },
+  {
+   "n": 3,
+   "vo": "نہ دھواں… نہ انجن کا شور… اندر اے سی، انٹرنیٹ اور موبائل چارجنگ۔",
+   "on_screen": "اے سی، انٹرنیٹ، چارجنگ",
+   "visual": "Inside the bus, seats and ports"
+  },
+  {
+   "n": 4,
+   "vo": "پھر یکم دسمبر کو سات نئے روٹ کھلے… کل ملا کر اکانوے کلومیٹر۔",
+   "on_screen": "۷ روٹ · ۹۱ کلومیٹر",
+   "visual": "Route sign on a bus"
+  },
+  {
+   "n": 5,
+   "vo": "سورج میانی سے قلعہ قاسم باغ… چھ کلومیٹر۔ ریلوے اسٹیشن سے ایئرپورٹ… سات کلومیٹر۔",
+   "on_screen": "اسٹیشن سے ایئرپورٹ",
+   "visual": "Railway station or airport road"
+  },
+  {
+   "n": 6,
+   "vo": "اور سب سے لمبا نیا روٹ… ناگ شاہ سے شجاع آباد… پورے اٹھائیس کلومیٹر۔",
+   "on_screen": "۲۸ کلومیٹر",
+   "visual": "Bus on an open road"
+  },
+  {
+   "n": 7,
+   "vo": "کرایہ پھر بھی وہی… بیس روپے۔",
+   "on_screen": "کرایہ وہی",
+   "visual": "Fare or ticket machine"
+  },
+  {
+   "n": 8,
+   "vo": "اور خواتین، طلبہ، بزرگ اور خصوصی افراد کے لیے… کرایہ ہے صفر۔",
+   "on_screen": "ان کے لیے مفت",
+   "visual": "Passengers from behind, no faces close"
+  },
+  {
+   "n": 9,
+   "vo": "ساٹھ بسیں… سات نئے روٹ… اور کرایہ… صرف بیس روپے۔ یہ ہے ملتان کی نئی سواری۔",
+   "on_screen": "ملتان کی نئی سواری",
+   "visual": "Bus passing a landmark"
+  }
+ ],
+ "caption": "صرف ۲۰ روپے… اور پورا شہر آپ کا 🚌\nMultan ki electric bus: 60 buses, 7 naye route, ek hi kiraya.\n\n#MultanNagri #Multan #MultanElectricBus #MultanCity #MultanUpdates #ملتان #الیکٹرک_بس #Pakistan",
+ "sources": [
+  "https://pakbiz.com/maryam-nawaz-launches-multans-rs20-electric-bus-service-free-for-women-students-seniors/",
+  "https://www.24newshd.tv/17-Sep-2026/maryam-nawaz-launches-electric-bus-service-multan",
+  "https://www.pakwheels.com/blog/multan-electric-bus-service-routes-timings/",
+  "https://propakistani.pk/2026/12/01/punjab-launches-electric-buses-on-7-new-routes/"
+ ]
+}

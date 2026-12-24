@@ -53,8 +53,8 @@ def youtube_candidates(queries, per_query=6):
     return sorted(found.values(), key=lambda c: -c["hits"])
 
 
-def _apify_ig(payload):
-    url = ("https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/run-sync-get-dataset-items"
+def _apify_ig(payload, actor="apify~instagram-hashtag-scraper"):
+    url = (f"https://api.apify.com/v2/acts/{actor}/run-sync-get-dataset-items"
            f"?token={config.APIFY_TOKEN}&timeout=240")
     try:
         items = requests.post(url, json=payload, timeout=300).json()
@@ -64,7 +64,7 @@ def _apify_ig(payload):
         return []
 
 
-GENERIC = {"fort", "palace", "park", "national", "the", "and", "bahawalpur", "gate", "mahal", "library",
+GENERIC = {"fort", "palace", "park", "national", "the", "and", config.CITY_NAME.lower(), "gate", "mahal", "library",
            "museum", "desert", "city", "garden", "bazaar", "market", "university", "college"}
 MATCH_WORDS = {}            # topic -> extra words (e.g. Urdu name), filled from the script
 
@@ -83,17 +83,14 @@ def _mentions(text, topic):
     return bool(key) and all(w in t for w in key)
 
 
-OTHER_PLACES = ["noor mahal", "noormahal", "darbar mahal", "gulzar mahal", "sadiq garh", "sadiqgarh", "derawar",
-                "uch sharif", "uch", "bukhari", "jalaluddin", "bara dari", "baradari", "lal suhanra", "cholistan",
-                "farid gate", "fareed gate", "central library", "museum", "zoo", "multan", "lahore", "islamabad"]
+OTHER_PLACES = config.OTHER_PLACES
 
 
 def _only_topic(text, topic):
     """True if the caption doesn't also name other places (multi-place 'trip' reels show the wrong spots)."""
     t = (text or "").lower().replace("#", " ")
     tp = topic.lower()
-    near = {"derawar": ["cholistan"], "lal suhanra": ["cholistan"], "cholistan": ["derawar"]}
-    ok = [n for k, v in near.items() if k in tp for n in v]
+    ok = [n for k, v in config.NEAR.items() if k in tp for n in v]
     others = [p for p in OTHER_PLACES if p not in tp and p.replace(" ", "") not in tp.replace(" ", "") and p not in ok]
     return not any(re.search(r"\b" + re.escape(p) + r"\b", t) for p in others)
 
@@ -117,15 +114,46 @@ def instagram_candidates(hashtags, keywords=(), per_tag=12, topic=""):
         seen.add(vid)
         score = (it.get("videoViewCount") or it.get("videoPlayCount") or 0) + 20 * (it.get("likesCount") or 0)
         cap = (it.get("caption") or "") + " " + " ".join(it.get("hashtags") or [])
+        if config.CITY_WORDS and not any(w in cap.lower() for w in config.CITY_WORDS):
+            continue          # "sohan halwa" alone could be any city's
         if topic and not _mentions(cap, topic):
             continue          # only reels that are really about this place
         if topic and not _only_topic(cap, topic):
-            continue          # skip "Bahawalpur trip" reels that show many places
+            continue          # skip "city trip" reels that show many places
         out.append({"platform": "instagram", "id": vid, "url": it.get("url"), "video_url": it["videoUrl"],
                     "title": (it.get("caption") or "")[:160], "creator": "@" + (it.get("ownerUsername") or "instagram"),
                     "hits": 1, "pop": score, "dur": it.get("videoDuration") or 0})
     # popular, longer reels first (more usable B-roll)
     out.sort(key=lambda c: -(c["pop"] + 2000 * min(c["dur"] or 0, 60)))
+    return out
+
+
+def link_candidates(links):
+    """Clips we already know by their address (the script's "links"). First without any service or login; what a site
+    refuses that way is looked up through Apify, a fraction of a cent each, if there is credit. Nothing is forced."""
+    out, left = [], []
+    for u in list(dict.fromkeys(links)):
+        r = _run(["yt-dlp", "--no-warnings", "--no-playlist", "-J", u], timeout=90)
+        try:
+            j = json.loads(r.stdout)
+        except Exception:
+            print(f"[footage] link refused without login: {u} ({(r.stderr or '').strip()[-160:]})", flush=True)
+            left.append(u)
+            continue
+        out.append({"platform": (j.get("extractor_key") or "web").lower(), "id": j.get("id"), "url": u, "ytdlp": True,
+                    "title": (j.get("description") or j.get("title") or "")[:160], "duration": j.get("duration") or 0,
+                    "creator": "@" + str(j.get("channel") or j.get("uploader_id") or j.get("uploader") or "creator").lstrip("@"),
+                    "hits": 1, "pop": 0, "dur": j.get("duration") or 0})
+    ig = [u for u in left if "instagram.com/" in u]
+    if ig and config.APIFY_TOKEN:
+        items = _apify_ig({"directUrls": ig, "resultsType": "posts", "resultsLimit": 1}, "apify~instagram-scraper")
+        for it in items:
+            if it.get("videoUrl"):
+                out.append({"platform": "instagram", "id": it.get("shortCode") or it.get("id"), "url": it.get("url"),
+                            "video_url": it["videoUrl"], "title": (it.get("caption") or "")[:160],
+                            "creator": "@" + (it.get("ownerUsername") or "instagram"), "hits": 1, "pop": 0,
+                            "dur": it.get("videoDuration") or 0})
+    print(f"[footage] {len(out)} of {len(links)} known links can be used", flush=True)
     return out
 
 
@@ -137,7 +165,7 @@ def download(c, folder):
     if dest.exists() and dest.stat().st_size > 50_000:
         return dest
     try:
-        if c["platform"] == "youtube":
+        if c["platform"] == "youtube" or c.get("ytdlp"):
             r = _run(["yt-dlp", "--no-warnings"] + _yt_extra() + ["-f",
                       "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/b",
                       "--download-sections", "*0-720", "--max-filesize", "300M",
@@ -195,14 +223,14 @@ def contact_sheets(frames, cols=6, rows=6):
     return sheets
 
 
-DESCRIBE_PROMPT = """These are contact sheets of frames from real videos about {topic}, Bahawalpur. Each frame has a yellow label (e.g. B017).
+DESCRIBE_PROMPT = """These are contact sheets of frames from real videos about {topic}, CITY_NAME. Each frame has a yellow label (e.g. B017).
 For EVERY labelled frame return a short factual description and flags. Be precise about place and camera view.
 Return JSON {{"frames": [{{"label": str, "desc": str (max 12 words, e.g. "interior hall with chandeliers, red carpet"),
  "inside": bool, "night": bool, "people_close": bool (a person's face/body fills much of the frame),
  "text_overlay": bool (big burned-in text, logos or watermarks), "rotated": 0|90|270 (degrees clockwise the image must be turned to be upright),
  "subject_x": float 0..1 (horizontal position of the main subject), "quality": int 1..10 (sharp, well lit, beautiful)}}]}}"""
 
-MATCH_PROMPT = """You are the footage editor for "Riyasat Bahawalpur" reels about {topic}.
+MATCH_PROMPT = """You are the footage editor for "PAGE_NAME" reels about {topic}.
 Below: SCENES (what each needs) and FRAMES (descriptions of real footage). Choose frames for each scene.
 Rules: must genuinely fit the scene; prefer quality >= 6, no people_close, no text_overlay; different scenes get different frames;
 prefer variety (different videos). If a scene's exact need isn't available, pick the closest beautiful shot of {topic}
@@ -214,6 +242,9 @@ SCENES:
 {scenes}
 FRAMES:
 {frames}"""
+
+DESCRIBE_PROMPT = DESCRIBE_PROMPT.replace("CITY_NAME", config.CITY_NAME)
+MATCH_PROMPT = MATCH_PROMPT.replace("PAGE_NAME", config.PAGE_NAME)
 
 
 def describe_frames(sheets_with_labels, topic, budget_sec=600):
@@ -269,7 +300,7 @@ def choose_moments(scenes, desc, topic):
 def commons_fallback(scene, folder, topic="", used_urls=None):
     folder.mkdir(parents=True, exist_ok=True)
     used_urls = used_urls if used_urls is not None else set()
-    for q in [scene["visual"] + " Bahawalpur", f"{topic} Bahawalpur", topic]:
+    for q in [f"{scene['visual']} {config.CITY_NAME}", f"{topic} {config.CITY_NAME}", topic]:
         for img in research.commons_images(q, limit=8):
             if img.get("url") in used_urls:
                 continue
@@ -302,12 +333,13 @@ def collect(script, workdir, max_videos=None):
     tags = list(dict.fromkeys(t.strip("#").replace(" ", "") for t in tags if t))[:4]
 
     topic_name = script.get("topic", "")
-    tags = [t for t in tags if t.lower() not in ("bahawalpur", "pakistan", "punjab")] or tags
-    kw = [topic_name + " Bahawalpur", topic_name] if topic_name else []
+    tags = [t for t in tags if t.lower() not in (config.CITY_NAME.lower(), "pakistan", "punjab")] or tags
+    kw = [f"{topic_name} {config.CITY_NAME}", topic_name] if topic_name else []
     MATCH_WORDS[topic_name] = script.get("match_words", [])
     ig = instagram_candidates(tags, kw, per_tag=30 if max_videos >= 20 else 12, topic=topic_name)
     print(f"[footage] {len(ig)} Instagram reels really about '{topic_name}'", flush=True)
-    cands = ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
+    known = link_candidates(script["links"]) if script.get("links") else []
+    cands = known + ig[:max_videos] + youtube_candidates(queries)[:MAX_VIDEOS]
     print(f"[footage] {len(cands)} candidate videos")
     vids, frames, pending = [], [], []
     yt_blocked = 0
@@ -335,6 +367,8 @@ def gather(script, workdir):
     scenes = script["scenes"]
     if use_library(script):
         return script
+    if config.ONLY_APPROVED:
+        raise SystemExit(f"[footage] STOPPED: no approved footage for '{script.get('topic')}' yet. Scout it first.")
     vids, frames, pending = collect(script, workdir)
     by_label = {f["label"]: f for f in frames}
 
@@ -441,7 +475,7 @@ def _slug(t):
 
 
 def library_dir(topic):
-    return config.ROOT / "assets" / "library" / _slug(topic)
+    return config.LIBRARY / _slug(topic)
 
 
 def use_library(script):
@@ -452,6 +486,12 @@ def use_library(script):
         return False
     lib = json.loads(f.read_text())
     clips = {c["id"]: c for c in lib["clips"]}
+    if config.MIN_CLIP_SEC:
+        for i, c in list(clips.items()):
+            if probe(d / c["file"])[0] < config.MIN_CLIP_SEC:
+                print(f"[footage] {i} is shorter than {config.MIN_CLIP_SEC}s, not used", flush=True)
+                del clips[i]
+        lib["general"] = [i for i in lib.get("general", []) if i in clips]
 
     def shot(c):
         return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),

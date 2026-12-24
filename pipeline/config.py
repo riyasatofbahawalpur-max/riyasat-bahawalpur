@@ -53,6 +53,37 @@ DELIVER_TO = os.getenv("DELIVER_TO", GMAIL_USER)
 
 HANDLE = "@riyasat.bahawalpur"
 
+# ---- everything that belongs to one city ----
+# These are Bahawalpur's values. Another city keeps its own in cities/<city>/city.json, under the same names, and is
+# chosen with CITY=<city>. Bahawalpur never reads that folder, so a change for another city can't reach its reels.
+CITY = os.getenv("CITY") or "bahawalpur"
+CITY_NAME = "Bahawalpur"
+PAGE_NAME = "Riyasat Bahawalpur"
+HASHTAGS = "#RiyasatBahawalpur #Bahawalpur"
+FLAVOUR = "a little Saraiki flavour is fine"
+STORYTELLER = ("like a warm storyteller from Bahawalpur telling a story to friends at night: unhurried, expressive, "
+               "intimate, with small dramatic pauses at '…' and a slight smile in the voice.")
+NEWS_TAG_URL = "https://www.app.com.pk/tag/bahawalpur-news/"
+BRAND_NOTE = "maroon/cream, Urdu Nastaliq text, small logo top-left, creator credit top-right"
+EXTRA_RULES = ""                          # extra writing rules for this city
+OTHER_PLACES = ["noor mahal", "noormahal", "darbar mahal", "gulzar mahal", "sadiq garh", "sadiqgarh", "derawar",
+                "uch sharif", "uch", "bukhari", "jalaluddin", "bara dari", "baradari", "lal suhanra", "cholistan",
+                "farid gate", "fareed gate", "central library", "museum", "zoo", "multan", "lahore", "islamabad"]
+CITY_WORDS = []                           # if set, a found clip must name the city, not only the topic
+NEAR = {"derawar": ["cholistan"], "lal suhanra": ["cholistan"], "cholistan": ["derawar"]}
+PERMISSION = ("Assalam o Alaikum {creator}! Main Riyasat Bahawalpur page chalata hoon. "
+              "Aap ki video ka ek chhota hissa ({parts}) humari \"{episode}\" reel mein use hua hai, "
+              "screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to "
+              "hum ise hata denge. Shukriya!")
+STYLE = "render"                          # the module that edits the reel
+THEME_VOICES = {}                         # theme -> voice; empty = the daily rotation in GEMINI_VOICES
+SFX_CUTS = {}                             # theme (or "default") -> sounds on scene changes; empty = the kit in sfx.py
+MIN_CLIP_SEC = 0                          # saved clips shorter than this are not used
+ONLY_APPROVED = False                     # True: only make queued scripts with approved footage, never invent a reel
+CREDITS_LOG = True                        # write creators to data/credits.csv (public)
+LIBRARY = ASSETS / "library"
+TOPICS = ROOT / "content" / "topics.json"
+
 # Weekly themes (Mon=0)
 THEMES = {
     0: "khabar",    # local news explained
@@ -73,6 +104,20 @@ BLOCKED_TOPICS = [
     "politics", "political parties", "elections", "religion", "sectarian", "blasphemy",
     "army", "military", "courts", "crime", "murder", "rape", "terror", "protest",
 ]
+
+if CITY != "bahawalpur":
+    import json as _json
+    CITY_DIR = ROOT / "cities" / CITY
+    for _k, _v in _json.loads((CITY_DIR / "city.json").read_text(encoding="utf-8")).items():
+        if _k not in globals():
+            raise KeyError(f"cities/{CITY}/city.json: unknown setting {_k}")
+        globals()[_k] = {int(k): v for k, v in _v.items()} if _k == "THEMES" else tuple(
+            int(_v[i:i + 2], 16) for i in (1, 3, 5)) if isinstance(_v, str) and _v[:1] == "#" and len(_v) == 7 else _v
+    BRAND, DATA = CITY_DIR / "brand", CITY_DIR / "data"
+    QUEUE, DONE = CITY_DIR / "content" / "queue", CITY_DIR / "content" / "done"
+    TOPICS = CITY_DIR / "content" / "topics.json"
+    PRIVATE = WORK / "private"            # approved clips, unpacked at run time and never committed
+    LIBRARY = PRIVATE / "library"
 
 for p in (WORK, OUT, DONE, DATA):
     p.mkdir(parents=True, exist_ok=True)

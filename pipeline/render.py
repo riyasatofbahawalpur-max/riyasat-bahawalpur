@@ -158,12 +158,28 @@ def word_lines(scene, max_words=5):
 
 # ---------------- shots ----------------
 
-def plan_shots(scene):
-    """Split the scene into ~2.3s shots. Reuse a clip at a later moment if there aren't enough picks."""
+def playable(shot):
+    """Seconds of picture this shot can really give (photos never run out). Trusts the file, not the saved note."""
+    if shot["type"] != "video":
+        return float("inf")
+    if shot["path"] not in _seconds:
+        try:
+            _seconds[shot["path"]] = sfx.media_seconds(shot["path"])
+        except ValueError:                      # unreadable file: go by the saved length
+            _seconds[shot["path"]] = shot.get("src_dur", 9999)
+    return min(shot.get("src_dur", 9999), _seconds[shot["path"]])
+
+
+_seconds = {}
+
+
+def plan_shots(scene, shot_len=SHOT_LEN):
+    """Split the scene into ~2.3s shots. Reuse a clip at a later moment if there aren't enough picks.
+    Every shot's "dur" is what the clip can really show, so credits and cuts never drift apart."""
     usable = [s for s in scene["shots"] if s.get("type") in ("video", "image")]
     if not usable:
         return []
-    n = max(1, math.ceil(scene["dur"] / SHOT_LEN - 0.25))
+    n = max(1, math.ceil(scene["dur"] / shot_len - 0.25))
     d = scene["dur"] / n
     seq = []
     for i in range(n):
@@ -175,6 +191,34 @@ def plan_shots(scene):
                 base["t"] = max(0.0, base.get("src_dur", d) - d - 0.3)
         base["dur"] = d
         seq.append(base)
+    if all(playable(s) >= s["dur"] + 0.2 for s in seq):
+        return seq
+    return _fit_short_clips(usable, scene["dur"], d)
+
+
+def _fit_short_clips(usable, total, want):
+    """Some clips are shorter than their turn: give each a share it can really fill, and bring in one more shot when
+    they can't fill the scene together. Never a frozen picture, never a name over someone else's clip."""
+    pool = [(s, min(want * 1.35, playable(s) - 0.2)) for s in usable]
+    for least in (1.0, 0.5):                    # leave out clips that would only flash by, if others can carry it
+        good = [p for p in pool if p[1] >= least]
+        if good:
+            break
+    else:
+        raise RuntimeError("every clip in this scene is shorter than 0.7 seconds")
+    turns, have = [], 0.0
+    while have < total:
+        turns.append(good[len(turns) % len(good)])
+        have += turns[-1][1]
+    seq, seen = [], {}
+    for s, room in turns:
+        shot = dict(s, dur=room * total / have)
+        if s["type"] == "video":
+            t = seen.get(id(s), s["t"])         # a clip that comes round again goes on from where it stopped
+            last = max(0.0, playable(s) - shot["dur"] - 0.2)
+            shot["t"] = min(t, last) if t <= last + 0.3 or id(s) not in seen else 0.0
+            seen[id(s)] = shot["t"] + shot["dur"]
+        seq.append(shot)
     return seq
 
 
@@ -210,7 +254,8 @@ def render_scene(scene, workdir, issues):
     scene["dur"] = round(scene["audio_dur"] + 0.25, 3)
     shots = plan_shots(scene)
     card = not shots
-    scene["used"] = [{"credit": s["credit"], "type": s["type"], "t": s.get("t", 0), "dur": s["dur"]} for s in shots]
+    scene["used"] = [{"credit": s["credit"], "type": s["type"], "t": s.get("t", 0), "dur": s["dur"],
+                      "room": min(playable(s), 9999)} for s in shots]
     boxes = []
 
     overlays = []   # (png path, start, end, fade_in)
@@ -256,7 +301,7 @@ def render_scene(scene, workdir, issues):
     for i, sh in enumerate(shots):
         d = sh["dur"]
         if sh["type"] == "video":
-            start = min(sh["t"], max(0, sh.get("src_dur", 9999) - d - 0.2))
+            start = min(sh["t"], max(0, playable(sh) - d - 0.2))
             cmd += ["-ss", f"{start:.2f}", "-t", f"{d + 0.4:.2f}", "-i", sh["path"]]
         else:
             cmd += ["-loop", "1", "-framerate", str(C.FPS), "-t", f"{d + 0.4:.2f}", "-i", sh["path"]]
@@ -305,8 +350,8 @@ def end_card(workdir):
     return out
 
 
-def assemble(script, workdir, out_path):
-    parts = [Path(s["file"]) for s in script["scenes"]] + [end_card(workdir)]
+def assemble(script, workdir, out_path, make_end=None, make_music=None):
+    parts = [Path(s["file"]) for s in script["scenes"]] + [(make_end or end_card)(workdir)]
     lst = workdir / "concat.txt"
     lst.write_text("".join(f"file '{p}'\n" for p in parts))
     joined = workdir / "joined.mp4"
@@ -322,7 +367,7 @@ def assemble(script, workdir, out_path):
     if music:
         track = random.choice(music)
     else:
-        track = audio.make_music(workdir / "music.wav", total + 1.0, seed=sum(map(ord, script.get("episode", ""))))
+        track = (make_music or audio.make_music)(workdir / "music.wav", total + 1.0, seed=sum(map(ord, script.get("episode", ""))))
     script["music"] = Path(track).name
     fx = workdir / "sfx.wav"
     fx_gain = 1.0

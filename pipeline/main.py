@@ -5,11 +5,12 @@ python -m pipeline.main --theme tareekh # force a theme
 python -m pipeline.main --test          # local test: silent voice + footage from test_footage.json, no AI/delivery
 """
 import sys
-import argparse, csv, datetime, json, os, re, shutil
+import argparse, csv, datetime, importlib, json, os, re, shutil
 from pathlib import Path
-from . import config, plan, voice, footage, render, qa, deliver
+from . import config, plan, voice, footage, qa, deliver
 
 C = config
+render = importlib.import_module(f".{C.STYLE}", __package__)     # each city can have its own editing style
 
 
 def slug(s):
@@ -38,10 +39,7 @@ def credits_md(script):
             lines += [f"   licence: {cr.get('license', '')} — free to use with credit, no message needed", ""]
             continue
         lines += ["   Message to send:",
-                  f"   Assalam o Alaikum {cr.get('creator')}! Main Riyasat Bahawalpur page chalata hoon. "
-                  f"Aap ki video ka ek chhota hissa ({parts}) humari \"{script.get('episode', '')}\" reel mein use hua hai, "
-                  "screen par aap ke naam ke credit ke sath. Kya hum ise post kar sakte hain? Agar aap na chahein to "
-                  "hum ise hata denge. Shukriya!", ""]
+                  "   " + C.PERMISSION.format(creator=cr.get("creator"), parts=parts, episode=script.get("episode", "")), ""]
     if script.get("pending_downloads"):
         lines += ["COULD NOT DOWNLOAD (grab with your downloader if needed):"]
         lines += [f" - {p['creator']}: {p['url']}" for p in script["pending_downloads"]]
@@ -72,7 +70,7 @@ def run(theme=None, test=False):
     outdir.mkdir(parents=True, exist_ok=True)
     print(f"[main] episode: {script.get('episode')} -> {outdir}")
 
-    voice.narrate(script["scenes"], work / "voice")
+    voice.narrate(script["scenes"], work / "voice", C.GEMINI_VOICE or C.THEME_VOICES.get(script.get("theme")))
 
     if test:
         tf = json.loads((C.ROOT / "test_footage.json").read_text())
@@ -82,6 +80,8 @@ def run(theme=None, test=False):
     else:
         footage.gather(script, work)
 
+    if hasattr(render, "prepare"):
+        render.prepare(script)
     issues = []
     for sc in script["scenes"]:
         render.render_scene(sc, work / "render", issues)
@@ -107,6 +107,8 @@ def run(theme=None, test=False):
     sheet = qa.contact_sheet(script, outdir / "preview_frames.jpg")
 
     problems = list(tech["issues"]) + issues
+    for sc in script["scenes"]:
+        problems += [f"scene {sc['n']}: {x}" for x in qa.shots(sc)]
     for n, li in layout_issues.items():
         problems += [f"scene {n}: {x}" for x in li]
     for n, v in vis.items():
@@ -127,17 +129,18 @@ def run(theme=None, test=False):
         {k: v for k, v in script.items() if k != "_queue_file"}, ensure_ascii=False, indent=1, default=str))
 
     # ---- bookkeeping ----
-    cpath = C.DATA / "credits.csv"
-    new = not cpath.exists()
-    with open(cpath, "a", newline="") as f:
-        w = csv.writer(f)
-        if new:
-            w.writerow(["date", "episode", "creator", "platform", "url", "status"])
-        for s in sources:
-            cr = s["cr"]
-            w.writerow([today, script.get("episode"), cr.get("creator"), cr.get("platform"), cr.get("url"),
-                        "free licence" if cr.get("platform") == "wikimedia" else "permission pending"])
-    if not test:
+    if C.CREDITS_LOG:
+        cpath = C.DATA / "credits.csv"
+        new = not cpath.exists()
+        with open(cpath, "a", newline="") as f:
+            w = csv.writer(f)
+            if new:
+                w.writerow(["date", "episode", "creator", "platform", "url", "status"])
+            for s in sources:
+                cr = s["cr"]
+                w.writerow([today, script.get("episode"), cr.get("creator"), cr.get("platform"), cr.get("url"),
+                            "free licence" if cr.get("platform") == "wikimedia" else "permission pending"])
+    if not test and os.getenv("DRAFT") != "1":            # a draft can be made again: nothing is ticked off or sent
         plan.save_history({"date": today, "post_date": today,
                            "made": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "topic": script.get("topic"), "episode": script.get("episode"),
                            "theme": script.get("theme"), "format": script.get("format")})

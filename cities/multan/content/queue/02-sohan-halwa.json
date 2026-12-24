@@ -1,0 +1,85 @@
+{
+ "episode": "Sohan halwa",
+ "title": "Sohan halwa: a pan that never rests",
+ "topic": "Sohan Halwa",
+ "theme": "zaiqa",
+ "format": "pov",
+ "match_words": [
+  "سوہن حلوہ",
+  "sohan halwa",
+  "sohanhalwa"
+ ],
+ "careful": "The confectioner Sohan is a legend, so the script says so. Leave out which shop was first, because the sources give different years.",
+ "links": [
+  "https://www.instagram.com/reel/DgaCnnwob-_/",
+  "https://www.instagram.com/reel/DfTveHbN29D/"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "آپ ملتان کی ایک بھٹی کے سامنے کھڑے ہیں… اور یہ کڑاہی صبح سے چل رہی ہے۔",
+   "on_screen": "صبح سے چل رہی ہے",
+   "visual": "Big sohan halwa pan on fire, steam",
+   "search_queries": [
+    "Multan sohan halwa making",
+    "sohan halwa factory Multan"
+   ],
+   "instagram_hashtags": [
+    "multanisohanhalwa",
+    "sohanhalwa"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "اندر اُگائی ہوئی گندم کا آٹا ہے… دودھ ہے… اور چینی۔",
+   "on_screen": "گندم، دودھ، چینی",
+   "visual": "Mixture in the pan"
+  },
+  {
+   "n": 3,
+   "vo": "کاریگر کے ہاتھ میں بانس کا لمبا ڈنڈا ہے… جسے کھرپی کہتے ہیں۔",
+   "on_screen": "کھرپی",
+   "visual": "Worker stirring with a long stick"
+  },
+  {
+   "n": 4,
+   "vo": "وہ اسے ہلاتا رہتا ہے… ہلاتا رہتا ہے… پورے سات سے آٹھ گھنٹے۔",
+   "on_screen": "۷ سے ۸ گھنٹے",
+   "visual": "Close view of stirring, arms and pan"
+  },
+  {
+   "n": 5,
+   "vo": "رنگ گہرا سنہرا ہوتا ہے… پھر اس میں گھی اترتا ہے… اور خوشبو پوری گلی میں پھیل جاتی ہے۔",
+   "on_screen": "گھی کی خوشبو",
+   "visual": "Ghee poured in, golden halwa bubbling"
+  },
+  {
+   "n": 6,
+   "vo": "پھر میوے پڑتے ہیں… اور گرم حلوہ تھالوں میں ڈال دیا جاتا ہے۔",
+   "on_screen": "میوے ہی میوے",
+   "visual": "Halwa poured in round trays, nuts on top"
+  },
+  {
+   "n": 7,
+   "vo": "مگر ابھی نہیں… اسے جمنے میں تین سے چار گھنٹے اور لگیں گے۔",
+   "on_screen": "ابھی اور انتظار",
+   "visual": "Trays cooling in rows"
+  },
+  {
+   "n": 8,
+   "vo": "کہتے ہیں اس کا نام سوہن نامی ایک حلوائی پر پڑا… کہانی ہے، پکا ثبوت نہیں۔",
+   "on_screen": "سوہن کون تھا؟",
+   "visual": "Shop counter, tins and boxes"
+  },
+  {
+   "n": 9,
+   "vo": "پھر پہلا ٹکڑا ٹوٹتا ہے… اور آپ سمجھ جاتے ہیں… کہ یہ کڑاہی صبح سے کیوں چل رہی تھی۔",
+   "on_screen": "پہلا ٹکڑا",
+   "visual": "Piece of halwa snapped by hand"
+  }
+ ],
+ "caption": "یہ کڑاہی صبح سے چل رہی ہے… اور اب بھی وقت نہیں ہوا 🍯\nMultan ka sohan halwa: 7 se 8 ghante, ek kaarigar, ek karahi.\n\n#MultanNagri #Multan #SohanHalwa #MultaniSohanHalwa #MultanFood #ملتان #سوہن_حلوہ #Pakistan",
+ "sources": [
+  "https://artsandculture.google.com/story/3gVx-TrV_Za6Kg"
+ ]
+}

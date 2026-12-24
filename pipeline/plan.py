@@ -1,6 +1,6 @@
 import re
 """Decide today's reel and write its script (or take one waiting in content/queue)."""
-import json, datetime, random
+import json, datetime, os, random
 from . import config, research, gemini, places
 
 HISTORY = config.DATA / "history.json"
@@ -21,8 +21,8 @@ def today_pk():
 
 
 SCRIPT_RULES = f"""
-You write short vertical-video (Reels/TikTok/Shorts) scripts for "Riyasat Bahawalpur", a page about the city of Bahawalpur, Pakistan.
-Voice: warm, proud, simple Urdu (a little Saraiki flavour is fine). Never tabloid, never "breaking news" style.
+You write short vertical-video (Reels/TikTok/Shorts) scripts for "{config.PAGE_NAME}", a page about the city of {config.CITY_NAME}, Pakistan.
+Voice: warm, proud, simple Urdu ({config.FLAVOUR}). Never tabloid, never "breaking news" style.
 Length: 35–50 seconds of narration in total, 6–8 scenes, each scene 1–2 short sentences.
 STORY RULES (these matter most):
 - Scene 1 opens a curiosity loop in under 3 seconds: the most UNEXPECTED concrete fact in the sources, stated plainly in under 10 words (e.g. "In the Nawabs' time, a lift ran in this palace"), so people think "wait, what?". Not a date, not praise. If the sources hold no real surprise, use a question or contradiction instead; never exaggerate one. Never start with "Assalam o Alaikum", "aaj hum", or the place name alone.
@@ -33,17 +33,17 @@ STORY RULES (these matter most):
 - Use the FORMAT given below.
 Only state facts that appear in the SOURCES below. If a fact is not in the sources, leave it out. Never invent numbers, dates, prices or names.
 For food, places and culture you MAY describe general, widely known sights, tastes and atmosphere (e.g. busy evening streets, sweet smell of halwa, colourful khussas) without specific claims — the real footage carries these scenes.
-Only skip if the sources show nothing at all connecting the topic to Bahawalpur.
+Only skip if the sources show nothing at all connecting the topic to {config.CITY_NAME}.
 Never touch: {", ".join(config.BLOCKED_TOPICS)}. If the topic would need these, return {{"skip": true, "reason": "..."}}.
 "on_screen" is 2–5 words of Urdu shown big on screen. Use Urdu digits (۱۸۷۲) and Urdu words only, no English letters.
 "visual" describes in English exactly what real footage this scene needs (e.g. "interior of Noor Mahal durbar hall with chandeliers").
-"search_queries": 2–3 English YouTube search queries likely to find real footage of that exact place/thing in Bahawalpur.
+"search_queries": 2–3 English YouTube search queries likely to find real footage of that exact place/thing in {config.CITY_NAME}.
 "instagram_hashtags": 2–3 hashtags (no #) likely to have reels of the place.
-Caption: Urdu first line hook, one line of Roman Urdu, then hashtags including #RiyasatBahawalpur #Bahawalpur. No call to action in the caption either.
+Caption: Urdu first line hook, one line of Roman Urdu, then hashtags including {config.HASHTAGS}. No call to action in the caption either.
 Return ONLY JSON:
 {{"episode": str, "theme": str, "scenes": [{{"n": int, "vo": str, "on_screen": str, "visual": str, "search_queries": [str], "instagram_hashtags": [str]}}],
  "caption": str, "sources": [str]}}
-"""
+""" + config.EXTRA_RULES
 
 
 BUSINESS_RULES = """
@@ -76,20 +76,20 @@ def pick_format():
 
 
 def pick_topic(theme):
-    topics = json.loads((config.ROOT / "content" / "topics.json").read_text())
+    topics = json.loads(config.TOPICS.read_text())
     used = {h.get("topic") for h in load_history()}
     pool = [t for t in topics.get(theme, []) if t not in used] or topics.get(theme, [])
     return random.choice(pool)
 
 
 def write_news_script():
-    items = research.google_news("Bahawalpur") + research.app_news()
+    items = research.google_news(config.CITY_NAME) + research.app_news()
     if not items:
         return None
     listing = "\n".join(f"{i}. {x['title']} ({x.get('source','')})" for i, x in enumerate(items))
     choice = gemini.ask_json(
-        "From these Bahawalpur news headlines, pick the ONE story most useful/interesting for ordinary "
-        "people of Bahawalpur (civic works, transport, weather, education, events, prices). "
+        f"From these {config.CITY_NAME} news headlines, pick the ONE story most useful/interesting for ordinary "
+        f"people of {config.CITY_NAME} (civic works, transport, weather, education, events, prices). "
         f"Reject anything about: {', '.join(config.BLOCKED_TOPICS)}. "
         'Return JSON {"index": int} or {"index": -1} if none qualify.\n\n' + listing)
     idx = choice.get("index", -1)
@@ -148,13 +148,20 @@ def queued_for(post_date):
     files = sorted(config.QUEUE.glob("*.json")) if config.QUEUE.exists() else []
     dated = [f for f in files if f.name.startswith(post_date + "_")]
     undated = [f for f in files if not re.match(r"\d{4}-\d{2}-\d{2}_", f.name)]
-    return dated + undated
+    pick = os.getenv("PICK", "").strip()                  # run one queued script by (part of) its file name
+    return [f for f in files if pick in f.name] if pick else dated + undated
 
 
 def get_script(theme_override=None, post_date=None):
     post_date = post_date or today_pk().strftime("%Y-%m-%d")
     # 1. A script prepared for this date (or an undated one) goes first
     queued = queued_for(post_date)
+    if config.ONLY_APPROVED:                                  # the first script whose clips are approved goes next
+        from . import footage
+        ready = [q for q in queued if (footage.library_dir(json.loads(q.read_text())["topic"]) / "library.json").exists()]
+        if queued and not ready:
+            raise SystemExit("[plan] STOPPED: scripts are queued, but none has approved footage yet.")
+        queued = ready
     if queued:
         f = queued[0]
         s = json.loads(f.read_text())
@@ -162,6 +169,8 @@ def get_script(theme_override=None, post_date=None):
         s.setdefault("topic", s.get("episode"))
         print(f"[plan] using queued script {f.name}")
         return s
+    if config.ONLY_APPROVED:
+        raise SystemExit(f"[plan] STOPPED: no script is queued for {post_date}, and this page never invents one.")
     day = datetime.datetime.strptime(post_date, "%Y-%m-%d")
     theme = theme_override or share_day(config.THEMES[day.weekday()])
     print(f"[plan] theme today: {theme}")

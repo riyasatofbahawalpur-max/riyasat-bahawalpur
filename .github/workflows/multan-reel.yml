@@ -1,0 +1,100 @@
+name: Multan Nagri reel
+
+# Separate from Bahawalpur: its own queue, clips, history and place in line, so neither page waits for the other.
+# This repository is public, so clips and reels are never uploaded as artifacts: they go out locked (pipeline/vault.py).
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "draft (test reel, nothing ticked off), reel (the real one) or scout (look for clips)"
+        required: false
+        default: "draft"
+      pick:
+        description: "Which queued script, by part of its file name (e.g. ghanta-ghar). Empty = the next one with approved clips."
+        required: false
+        default: ""
+      for_date:
+        description: "Posting date (YYYY-MM-DD). Empty = today."
+        required: false
+        default: ""
+  push:
+    branches: [multan]
+    paths: ["cities/multan/run.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: multan-reel
+  cancel-in-progress: false
+
+env:
+  CITY: multan
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg and Urdu text shaping
+        run: |
+          sudo apt-get update -qq -o Acquire::Retries=3
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg libraqm0 libfribidi0 libharfbuzz0b
+
+      - name: Install Python packages
+        run: |
+          pip install -q -r requirements.txt opencv-python-headless
+          pip install -q -U "yt-dlp[default]"
+          python -c "from PIL import features; assert features.check('raqm'), 'Urdu shaping (raqm) missing'"
+
+      - name: What to make
+        env:
+          IN_MODE: ${{ github.event.inputs.mode }}
+          IN_PICK: ${{ github.event.inputs.pick }}
+          IN_DATE: ${{ github.event.inputs.for_date }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            IN_MODE=$(jq -r '.mode // "draft"' cities/multan/run.json)
+            IN_PICK=$(jq -r '.pick // ""' cities/multan/run.json)
+            IN_DATE=$(jq -r '.for_date // ""' cities/multan/run.json)
+          fi
+          case "$IN_MODE" in reel|scout) ;; *) IN_MODE=draft ;; esac
+          { echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd 'A-Za-z0-9_-')"; echo "FOR_DATE=$(printf %s "$IN_DATE" | tr -cd '0-9-')"; } >> "$GITHUB_ENV"
+
+      - name: Unpack the approved clips
+        if: env.MODE != 'scout'
+        env:
+          VAULT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VAULT_SECRET: ${{ secrets.MULTAN_KEY || secrets.GEMINI_API_KEY }}
+        run: python -u -m pipeline.vault open
+
+      - name: Make it
+        timeout-minutes: 30
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          if [ "$MODE" = "scout" ]; then python -u -m pipeline.main --scout
+          elif [ "$MODE" = "reel" ]; then python -u -m pipeline.main
+          else DRAFT=1 python -u -m pipeline.main; fi
+
+      - name: Save the result, locked
+        env:
+          VAULT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VAULT_SECRET: ${{ secrets.MULTAN_KEY || secrets.GEMINI_API_KEY }}
+        run: python -u -m pipeline.vault save
+
+      - name: Save the history
+        if: env.MODE == 'reel'
+        run: |
+          git config user.name "riyasat-bot"
+          git config user.email "riyasat-bot@users.noreply.github.com"
+          git add cities/multan/data cities/multan/content
+          git diff --cached --quiet || git commit -m "Multan reel log $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done

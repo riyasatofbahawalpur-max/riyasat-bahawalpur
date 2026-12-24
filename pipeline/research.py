@@ -1,11 +1,12 @@
 """Gather facts: local news (Google News RSS + APP), and Wikipedia summaries for evergreen topics."""
 import re, html, urllib.parse, xml.etree.ElementTree as ET
 import requests
+from . import config
 
-UA = {"User-Agent": "Mozilla/5.0 (RiyasatBahawalpur research bot)"}
+UA = {"User-Agent": f"Mozilla/5.0 ({config.PAGE_NAME.replace(' ', '')} research bot)"}
 
 
-def google_news(query="Bahawalpur", limit=25):
+def google_news(query=config.CITY_NAME, limit=25):
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query)
            + "+when:3d&hl=en-PK&gl=PK&ceid=PK:en")
     try:
@@ -28,9 +29,9 @@ def google_news(query="Bahawalpur", limit=25):
 
 
 def app_news(limit=15):
-    """Associated Press of Pakistan keeps a Bahawalpur tag page."""
+    """Associated Press of Pakistan keeps a tag page for each city."""
     try:
-        r = requests.get("https://www.app.com.pk/tag/bahawalpur-news/", headers=UA, timeout=30)
+        r = requests.get(config.NEWS_TAG_URL, headers=UA, timeout=30)
     except Exception as e:
         print("[research] APP failed:", e)
         return []
@@ -121,16 +122,16 @@ def web_search(query, limit=6):
 def gather_sources(topic, pages=3):
     """Wikipedia + web search snippets + text of the top pages, as one SOURCES block."""
     parts = []
-    wiki = wikipedia(topic + " Bahawalpur")
-    if wiki and "bahawalpur" in wiki.get("text", "").lower():
+    wiki = wikipedia(f"{topic} {config.CITY_NAME}")
+    if wiki and config.CITY_NAME.lower() in wiki.get("text", "").lower():
         parts.append(f"WIKIPEDIA ({wiki['url']}):\n{wiki['text'][:4000]}")
-    hits = web_search(topic + " Bahawalpur")
+    hits = web_search(f"{topic} {config.CITY_NAME}")
     for h in hits:
         parts.append(f"SEARCH RESULT: {h['title']} ({h['url']})\n{h['snippet']}")
     for h in hits[:pages]:
         t = page_text(h["url"], 3500)
-        if "bahawalpur" in t.lower():
+        if config.CITY_NAME.lower() in t.lower():
             parts.append(f"PAGE ({h['url']}):\n{t}")
-    for n in google_news(topic + " Bahawalpur")[:5]:
+    for n in google_news(f"{topic} {config.CITY_NAME}")[:5]:
         parts.append(f"NEWS: {n['title']} ({n['source']})")
     return "\n\n".join(parts)
