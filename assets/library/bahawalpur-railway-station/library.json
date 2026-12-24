@@ -1,0 +1,385 @@
+{
+ "topic": "Bahawalpur Railway Station",
+ "approved_by": "Claude (frame-by-frame review, 2026-12-24)",
+ "excluded": "cruise-ship reel (A), AI-generated British-soldier/Indian bridge reels (L, M, @indianhistorysscc), photoshoot reels with people filling the frame (E, J except clean shots), shots with burned-in creator claims (K003 'Built in 1856', K000), letterboxed film-look reel (T), selfie/talking shots (I013, I015, H003-H005, H013-H015, H020-H021); fast-cut clips whose shot is under ~2 s",
+ "clips": [
+  {
+   "id": "G014",
+   "file": "G014.mp4",
+   "t": 0.5,
+   "src_dur": 0.77,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpur.city.vlog",
+   "url": "https://www.instagram.com/p/DMGJFNdNtLy/",
+   "platform": "instagram"
+  },
+  {
+   "id": "Q006",
+   "file": "Q006.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@mirza_tuaha_009",
+   "url": "https://www.instagram.com/p/DTp1lsegvHd/",
+   "platform": "instagram"
+  },
+  {
+   "id": "F001",
+   "file": "F001.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@heyhaseeb2550",
+   "url": "https://www.instagram.com/p/DZ5H5WLBIq6/",
+   "platform": "instagram"
+  },
+  {
+   "id": "R010",
+   "file": "R010.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@heyhaseeb2550",
+   "url": "https://www.instagram.com/p/DSMUpGRChqV/",
+   "platform": "instagram"
+  },
+  {
+   "id": "N004",
+   "file": "N004.mp4",
+   "t": 0.5,
+   "src_dur": 6.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@villagevirsapk",
+   "url": "https://www.instagram.com/p/Ddq1LbfM8XX/",
+   "platform": "instagram"
+  },
+  {
+   "id": "G013",
+   "file": "G013.mp4",
+   "t": 0.75,
+   "src_dur": 2.77,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpur.city.vlog",
+   "url": "https://www.instagram.com/p/DMGJFNdNtLy/",
+   "platform": "instagram"
+  },
+  {
+   "id": "O003",
+   "file": "O003.mp4",
+   "t": 0.15,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@karachibrolls",
+   "url": "https://www.instagram.com/p/DgqJn-8h9vt/",
+   "platform": "instagram"
+  },
+  {
+   "id": "Q005",
+   "file": "Q005.mp4",
+   "t": 1.55,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@mirza_tuaha_009",
+   "url": "https://www.instagram.com/p/DTp1lsegvHd/",
+   "platform": "instagram"
+  },
+  {
+   "id": "K012",
+   "file": "K012.mp4",
+   "t": 0.55,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@hussnaintraveller",
+   "url": "https://www.instagram.com/p/DfzsTISIflX/",
+   "platform": "instagram",
+   "band": [
+    0.3,
+    1.0
+   ]
+  },
+  {
+   "id": "K015",
+   "file": "K015.mp4",
+   "t": 0.6,
+   "src_dur": 3.5,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@hussnaintraveller",
+   "url": "https://www.instagram.com/p/DfzsTISIflX/",
+   "platform": "instagram",
+   "band": [
+    0.3,
+    1.0
+   ]
+  },
+  {
+   "id": "N015",
+   "file": "N015.mp4",
+   "t": 0.1,
+   "src_dur": 5.99,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@villagevirsapk",
+   "url": "https://www.instagram.com/p/Ddq1LbfM8XX/",
+   "platform": "instagram"
+  },
+  {
+   "id": "N020",
+   "file": "N020.mp4",
+   "t": 0.5,
+   "src_dur": 6.03,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@villagevirsapk",
+   "url": "https://www.instagram.com/p/Ddq1LbfM8XX/",
+   "platform": "instagram"
+  },
+  {
+   "id": "S007",
+   "file": "S007.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@iubians_ki_batain",
+   "url": "https://www.instagram.com/p/DJOQTZ_oGLo/",
+   "platform": "instagram"
+  },
+  {
+   "id": "G001",
+   "file": "G001.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpur.city.vlog",
+   "url": "https://www.instagram.com/p/DMGJFNdNtLy/",
+   "platform": "instagram"
+  },
+  {
+   "id": "Q001",
+   "file": "Q001.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@mirza_tuaha_009",
+   "url": "https://www.instagram.com/p/DTp1lsegvHd/",
+   "platform": "instagram"
+  },
+  {
+   "id": "Q009",
+   "file": "Q009.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@mirza_tuaha_009",
+   "url": "https://www.instagram.com/p/DTp1lsegvHd/",
+   "platform": "instagram"
+  },
+  {
+   "id": "O004",
+   "file": "O004.mp4",
+   "t": 1.0,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@karachibrolls",
+   "url": "https://www.instagram.com/p/DgqJn-8h9vt/",
+   "platform": "instagram"
+  },
+  {
+   "id": "P022",
+   "file": "P022.mp4",
+   "t": 0.5,
+   "src_dur": 3.5,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@ch.uzair_95",
+   "url": "https://www.instagram.com/p/DcsOkF4ozGn/",
+   "platform": "instagram"
+  },
+  {
+   "id": "P021",
+   "file": "P021.mp4",
+   "t": 0.5,
+   "src_dur": 5.57,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@ch.uzair_95",
+   "url": "https://www.instagram.com/p/DcsOkF4ozGn/",
+   "platform": "instagram"
+  },
+  {
+   "id": "P012",
+   "file": "P012.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@ch.uzair_95",
+   "url": "https://www.instagram.com/p/DcsOkF4ozGn/",
+   "platform": "instagram"
+  },
+  {
+   "id": "G002",
+   "file": "G002.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpur.city.vlog",
+   "url": "https://www.instagram.com/p/DMGJFNdNtLy/",
+   "platform": "instagram"
+  },
+  {
+   "id": "G003",
+   "file": "G003.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpur.city.vlog",
+   "url": "https://www.instagram.com/p/DMGJFNdNtLy/",
+   "platform": "instagram"
+  },
+  {
+   "id": "G004",
+   "file": "G004.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@bahawalpur.city.vlog",
+   "url": "https://www.instagram.com/p/DMGJFNdNtLy/",
+   "platform": "instagram"
+  },
+  {
+   "id": "H006",
+   "file": "H006.mp4",
+   "t": 0.1,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@laajbatool",
+   "url": "https://www.instagram.com/p/C6l1jZNCeT3/",
+   "platform": "instagram"
+  },
+  {
+   "id": "O015",
+   "file": "O015.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@karachibrolls",
+   "url": "https://www.instagram.com/p/DgqJn-8h9vt/",
+   "platform": "instagram"
+  },
+  {
+   "id": "Q003",
+   "file": "Q003.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@mirza_tuaha_009",
+   "url": "https://www.instagram.com/p/DTp1lsegvHd/",
+   "platform": "instagram"
+  },
+  {
+   "id": "S002",
+   "file": "S002.mp4",
+   "t": 0.5,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@iubians_ki_batain",
+   "url": "https://www.instagram.com/p/DJOQTZ_oGLo/",
+   "platform": "instagram"
+  },
+  {
+   "id": "F005",
+   "file": "F005.mp4",
+   "t": 0.1,
+   "src_dur": 6.0,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@heyhaseeb2550",
+   "url": "https://www.instagram.com/p/DZ5H5WLBIq6/",
+   "platform": "instagram"
+  },
+  {
+   "id": "N010",
+   "file": "N010.mp4",
+   "t": 0.3,
+   "src_dur": 5.99,
+   "focus_x": 0.5,
+   "rotate": 0,
+   "creator": "@villagevirsapk",
+   "url": "https://www.instagram.com/p/Ddq1LbfM8XX/",
+   "platform": "instagram"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "G014",
+   "Q006"
+  ],
+  "2": [
+   "F001",
+   "R010",
+   "N004"
+  ],
+  "3": [
+   "G013",
+   "O003"
+  ],
+  "4": [
+   "N010",
+   "Q005"
+  ],
+  "5": [
+   "K012",
+   "K015"
+  ],
+  "6": [
+   "N015",
+   "N020"
+  ],
+  "7": [
+   "S007",
+   "G001",
+   "Q001"
+  ],
+  "8": [
+   "Q009",
+   "O004",
+   "P022"
+  ],
+  "9": [
+   "P012",
+   "P021"
+  ]
+ },
+ "general": [
+  "G002",
+  "G003",
+  "G004",
+  "H006",
+  "O015",
+  "Q003",
+  "S002",
+  "F005"
+ ]
+}
