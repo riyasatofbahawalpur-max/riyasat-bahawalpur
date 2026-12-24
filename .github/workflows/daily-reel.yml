@@ -36,6 +36,44 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - name: TEST which key names are filled in (names only)
+        env:
+          HAS_APIFY_TOKEN: ${{ secrets.APIFY_TOKEN != '' }}
+          HAS_APIFY_TOKEN1: ${{ secrets.APIFY_TOKEN1 != '' }}
+          HAS_APIFY_TOKEN_1: ${{ secrets.APIFY_TOKEN_1 != '' }}
+          HAS_APIFY_TOKEN2: ${{ secrets.APIFY_TOKEN2 != '' }}
+          HAS_APIFY_TOKEN_2: ${{ secrets.APIFY_TOKEN_2 != '' }}
+          HAS_APIFY_TOKEN3: ${{ secrets.APIFY_TOKEN3 != '' }}
+          HAS_APIFY_TOKEN_3: ${{ secrets.APIFY_TOKEN_3 != '' }}
+          HAS_APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN != '' }}
+          HAS_APIFY_API_TOKEN1: ${{ secrets.APIFY_API_TOKEN1 != '' }}
+          HAS_APIFY_API_TOKEN_1: ${{ secrets.APIFY_API_TOKEN_1 != '' }}
+          HAS_APIFY_API_TOKEN2: ${{ secrets.APIFY_API_TOKEN2 != '' }}
+          HAS_APIFY_API_TOKEN_2: ${{ secrets.APIFY_API_TOKEN_2 != '' }}
+          HAS_APIFY_API_TOKEN3: ${{ secrets.APIFY_API_TOKEN3 != '' }}
+          HAS_APIFY_API_TOKEN_3: ${{ secrets.APIFY_API_TOKEN_3 != '' }}
+          HAS_API_TOKEN: ${{ secrets.API_TOKEN != '' }}
+          HAS_API_TOKEN1: ${{ secrets.API_TOKEN1 != '' }}
+          HAS_API_TOKEN_1: ${{ secrets.API_TOKEN_1 != '' }}
+          HAS_API_TOKEN2: ${{ secrets.API_TOKEN2 != '' }}
+          HAS_API_TOKEN_2: ${{ secrets.API_TOKEN_2 != '' }}
+          HAS_API_TOKEN3: ${{ secrets.API_TOKEN3 != '' }}
+          HAS_API_TOKEN_3: ${{ secrets.API_TOKEN_3 != '' }}
+          HAS_APIFY_KEY: ${{ secrets.APIFY_KEY != '' }}
+          HAS_APIFY_KEY1: ${{ secrets.APIFY_KEY1 != '' }}
+          HAS_APIFY_KEY_1: ${{ secrets.APIFY_KEY_1 != '' }}
+          HAS_APIFY_KEY2: ${{ secrets.APIFY_KEY2 != '' }}
+          HAS_APIFY_KEY_2: ${{ secrets.APIFY_KEY_2 != '' }}
+          HAS_APIFY_KEY3: ${{ secrets.APIFY_KEY3 != '' }}
+          HAS_APIFY_KEY_3: ${{ secrets.APIFY_KEY_3 != '' }}
+          HAS_APIFY_API_KEY: ${{ secrets.APIFY_API_KEY != '' }}
+          HAS_APIFY_API_KEY1: ${{ secrets.APIFY_API_KEY1 != '' }}
+          HAS_APIFY_API_KEY_1: ${{ secrets.APIFY_API_KEY_1 != '' }}
+          HAS_APIFY_API_KEY2: ${{ secrets.APIFY_API_KEY2 != '' }}
+          HAS_APIFY_API_KEY_2: ${{ secrets.APIFY_API_KEY_2 != '' }}
+          HAS_APIFY_API_KEY3: ${{ secrets.APIFY_API_KEY3 != '' }}
+          HAS_APIFY_API_KEY_3: ${{ secrets.APIFY_API_KEY_3 != '' }}
+        run: env | grep "^HAS_.*=true" | sort
 
       - uses: actions/setup-python@v5
         with:
@@ -64,6 +102,8 @@ jobs:
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE }}
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          APIFY_TOKEN_2: ${{ secrets.APIFY_TOKEN_2 || secrets.APIFY_TOKEN2 }}
+          APIFY_TOKEN_3: ${{ secrets.APIFY_TOKEN_3 || secrets.APIFY_TOKEN3 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
