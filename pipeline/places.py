@@ -10,7 +10,7 @@ The footage search uses the same free Apify credit, so check rarely: the saved l
 """
 import argparse, datetime, json, re, time
 import requests
-from . import config
+from . import apify, config
 
 FILE = config.DATA / "businesses.json"
 ACTOR = "https://api.apify.com/v2/acts/compass~crawler-google-places/runs"
@@ -27,11 +27,9 @@ NEWEST = 30
 
 
 def _apify(payload, wait=600):
-    head = {"Authorization": f"Bearer {config.APIFY_TOKEN}"}
-    r = requests.post(ACTOR, params={"maxTotalChargeUsd": MAX_USD}, headers=head, json=payload, timeout=60)
-    if "monthly usage" in r.text:
-        raise SystemExit("[places] Apify's free monthly credit is used up, so nothing new can be checked "
-                         f"until {(re.findall(r'until ([^.]+)', r.text) or ['it resets'])[0]}. "
+    r, head = apify.post(ACTOR, {"maxTotalChargeUsd": MAX_USD}, payload, 60)
+    if head is None:
+        raise SystemExit("[places] No Apify key works right now, so nothing new can be checked. "
                          "Use the places already in data/businesses.json.")
     if r.status_code >= 300:
         raise RuntimeError(f"Apify refused the check ({r.status_code}): {r.text[:200]}")
@@ -128,7 +126,7 @@ def approved(kind, today=None):
 
 
 def check(searches, kind, top=6):
-    if not config.APIFY_TOKEN:
+    if not config.APIFY_TOKENS:
         raise SystemExit("[places] APIFY_TOKEN is missing, so Google reviews can't be read")
     exact = [s[1:].strip() for s in searches if s.startswith("=")]
     wide = [s.strip() for s in searches if s.strip() and not s.startswith("=")]

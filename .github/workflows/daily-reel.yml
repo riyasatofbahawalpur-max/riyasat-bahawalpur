@@ -64,6 +64,8 @@ jobs:
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE }}
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          APIFY_TOKEN_2: ${{ secrets.APIFY_TOKEN2 }}
+          APIFY_TOKEN_3: ${{ secrets.APIFY_TOKEN3 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}

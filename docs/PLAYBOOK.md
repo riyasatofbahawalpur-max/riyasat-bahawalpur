@@ -59,8 +59,9 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
      searches (English, Urdu and Roman Urdu names, `site:instagram.com/reel`, `site:tiktok.com`) and put them in the script's
      `"links"`. GitHub fetches most of them without a login. With 6 or more that work, Apify isn't used at all.
   2. *Apify, only as a backup search:* with fewer than 6, the scout makes one search of 25 results by itself (about 6 cents).
-     Never raise the limits in `pipeline/footage.py`, and don't repeat a scout without better links. The free $5 is shared with
-     the Google review check and comes back on the 14th of each month (it ran out in December 2026: nothing until 14 Jan 2027).
+     Never raise the limits in `pipeline/footage.py`, and don't repeat a scout without better links. Three keys are tried in order (secrets
+     `APIFY_TOKEN`, `APIFY_TOKEN2`, `APIFY_TOKEN3`): the next is used only when one is refused or out of credit. The run log
+     names the key by number. The Google review check uses the same keys and credit. Key 1 is empty until 14 Jan 2027.
   YouTube refuses GitHub's downloads. If a site refuses a link or a page, leave it: never work around it.
   If there still aren't enough good clips, choose another topic for the theme, and tell Zee.
 - Gemini speech free limit is ~10 requests/day on `gemini-3.1-flash-tts-preview`; a reel uses 1 request.

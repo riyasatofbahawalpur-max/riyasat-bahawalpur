@@ -16,7 +16,7 @@ Weekly themes: Mon khabar · Tue khana · Wed tareekh and pride in turns · Thu 
 1. Upload this folder to the new GitHub repo `riyasat-bahawalpur`.
 2. Repo → **Settings → Secrets and variables → Actions → New repository secret**:
    - `GEMINI_API_KEY` (required): from aistudio.google.com, new Gmail.
-   - `APIFY_TOKEN` (optional): from Apify → Settings → API & Integrations. Backup search for Instagram reels when the free links are too few, and the Google review check.
+   - `APIFY_TOKEN`, then `APIFY_TOKEN2` and `APIFY_TOKEN3` as spares (optional): from Apify → Settings → API & Integrations. Backup search for Instagram reels when the free links are too few, and the Google review check.
    - Delivery, at least one:
      - Telegram: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`
      - Email: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (a Google *App password*, not your normal password), `DELIVER_TO`
