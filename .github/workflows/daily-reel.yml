@@ -97,8 +97,14 @@ jobs:
           path: output/
           retention-days: 30
 
+      - name: Put scouted clips on their own throwaway branch
+        if: success() && github.event.inputs.mode == 'scout'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -u -m pipeline.clips publish
+
       - name: Publish reel to the "reels" branch
-        if: success() && github.event.inputs.mode != 'reviews'
+        if: success() && github.event.inputs.mode != 'reviews' && github.event.inputs.mode != 'scout'
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
@@ -125,3 +131,9 @@ jobs:
           git add data content
           git diff --cached --quiet || git commit -m "Reel log $(date -u +%F)"
           for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done
+
+      - name: Delete clips of finished reels
+        if: always() && github.event_name == 'schedule'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -u -m pipeline.clips clean
