@@ -1,0 +1,1907 @@
+{
+ "episode": "Then & Now — Bahawalpur Railway Station",
+ "topic": "Bahawalpur Railway Station",
+ "theme": "then_now",
+ "format": "then_now",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ایک زمانے میں… بہاولپور اسٹیشن پر ایک پٹڑی… صرف نواب کے لیے تھی۔",
+   "on_screen": "نواب کی پٹڑی",
+   "visual": "Old Bahawalpur railway station building and platforms, wide shot",
+   "search_queries": [
+    "Bahawalpur railway station",
+    "Bahawalpur railway station old building"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_01.mp3",
+   "audio_dur": 5.805,
+   "words": [
+    {
+     "text": "ایک",
+     "start": 0.0,
+     "end": 0.26
+    },
+    {
+     "text": "زمانے",
+     "start": 0.26,
+     "end": 0.693
+    },
+    {
+     "text": "میں…",
+     "start": 0.693,
+     "end": 1.039
+    },
+    {
+     "text": "بہاولپور",
+     "start": 1.674,
+     "end": 2.328
+    },
+    {
+     "text": "اسٹیشن",
+     "start": 2.328,
+     "end": 2.819
+    },
+    {
+     "text": "پر",
+     "start": 2.819,
+     "end": 2.983
+    },
+    {
+     "text": "ایک",
+     "start": 2.983,
+     "end": 3.228
+    },
+    {
+     "text": "پٹڑی…",
+     "start": 3.228,
+     "end": 3.637
+    },
+    {
+     "text": "صرف",
+     "start": 4.216,
+     "end": 4.514
+    },
+    {
+     "text": "نواب",
+     "start": 4.514,
+     "end": 4.911
+    },
+    {
+     "text": "کے",
+     "start": 4.911,
+     "end": 5.11
+    },
+    {
+     "text": "لیے",
+     "start": 5.11,
+     "end": 5.408
+    },
+    {
+     "text": "تھی۔",
+     "start": 5.408,
+     "end": 5.805
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/G014.mp4",
+     "t": 0.5,
+     "src_dur": 0.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/Q006.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     }
+    }
+   ],
+   "dur": 6.055,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.018333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.018333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.018333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      264,
+      433,
+      764.71875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      308,
+      1421,
+      721,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "اٹھارہ سو اٹھہتر میں… دریائے ستلج پر ایمپریس برج کھلا… آٹھ دروں والا لوہے کا پل۔",
+   "on_screen": "۱۸۷۸",
+   "visual": "Train crossing the iron truss Empress Bridge (Adamwahan bridge) over the Sutlej river",
+   "search_queries": [
+    "Empress Bridge Sutlej train",
+    "Adamwahan bridge train Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": [
+    {
+     "sound": "clock",
+     "at": 0.3
+    }
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_02.mp3",
+   "audio_dur": 7.2405,
+   "words": [
+    {
+     "text": "اٹھارہ",
+     "start": 0.0,
+     "end": 0.554
+    },
+    {
+     "text": "سو",
+     "start": 0.554,
+     "end": 0.739
+    },
+    {
+     "text": "اٹھہتر",
+     "start": 0.739,
+     "end": 1.294
+    },
+    {
+     "text": "میں…",
+     "start": 1.294,
+     "end": 1.663
+    },
+    {
+     "text": "دریائے",
+     "start": 2.216,
+     "end": 2.757
+    },
+    {
+     "text": "ستلج",
+     "start": 2.757,
+     "end": 3.118
+    },
+    {
+     "text": "پر",
+     "start": 3.118,
+     "end": 3.298
+    },
+    {
+     "text": "ایمپریس",
+     "start": 3.298,
+     "end": 3.929
+    },
+    {
+     "text": "برج",
+     "start": 3.929,
+     "end": 4.2
+    },
+    {
+     "text": "کھلا…",
+     "start": 4.2,
+     "end": 4.65
+    },
+    {
+     "text": "آٹھ",
+     "start": 5.06,
+     "end": 5.387
+    },
+    {
+     "text": "دروں",
+     "start": 5.387,
+     "end": 5.823
+    },
+    {
+     "text": "والا",
+     "start": 5.823,
+     "end": 6.259
+    },
+    {
+     "text": "لوہے",
+     "start": 6.259,
+     "end": 6.695
+    },
+    {
+     "text": "کا",
+     "start": 6.695,
+     "end": 6.913
+    },
+    {
+     "text": "پل۔",
+     "start": 6.913,
+     "end": 7.24
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/R010.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@heyhaseeb2550",
+      "url": "https://www.instagram.com/p/DSMUpGRChqV/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/N004.mp4",
+     "t": 0.5,
+     "src_dur": 6.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     }
+    }
+   ],
+   "dur": 7.49,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@heyhaseeb2550",
+      "url": "https://www.instagram.com/p/DSMUpGRChqV/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.8725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.8725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@heyhaseeb2550",
+      "url": "https://www.instagram.com/p/DSMUpGRChqV/"
+     },
+     "type": "video",
+     "t": 2.9725,
+     "dur": 1.8725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     },
+     "type": "video",
+     "t": 2.9725,
+     "dur": 1.8725
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      639,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      270,
+      1421,
+      759,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "تب… ریاست کے آخری نواب، صادق محمد خان عباسی کا… اپنا ریلوے سیلون تھا۔",
+   "on_screen": "نواب کا سیلون",
+   "visual": "Vintage railway carriage or old coach at a Bahawalpur area station",
+   "search_queries": [
+    "Nawab of Bahawalpur railway saloon",
+    "Bahawalpur old train coach"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": "camera",
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_03.mp3",
+   "audio_dur": 6.852125,
+   "words": [
+    {
+     "text": "تب…",
+     "start": 0.0,
+     "end": 0.305
+    },
+    {
+     "text": "ریاست",
+     "start": 0.305,
+     "end": 0.812
+    },
+    {
+     "text": "کے",
+     "start": 0.812,
+     "end": 1.015
+    },
+    {
+     "text": "آخری",
+     "start": 1.015,
+     "end": 1.421
+    },
+    {
+     "text": "نواب،",
+     "start": 1.421,
+     "end": 1.929
+    },
+    {
+     "text": "صادق",
+     "start": 1.929,
+     "end": 2.335
+    },
+    {
+     "text": "محمد",
+     "start": 2.335,
+     "end": 3.309
+    },
+    {
+     "text": "خان",
+     "start": 3.309,
+     "end": 3.613
+    },
+    {
+     "text": "عباسی",
+     "start": 3.613,
+     "end": 4.121
+    },
+    {
+     "text": "کا…",
+     "start": 4.121,
+     "end": 4.425
+    },
+    {
+     "text": "اپنا",
+     "start": 4.425,
+     "end": 5.431
+    },
+    {
+     "text": "ریلوے",
+     "start": 5.431,
+     "end": 5.938
+    },
+    {
+     "text": "سیلون",
+     "start": 5.938,
+     "end": 6.446
+    },
+    {
+     "text": "تھا۔",
+     "start": 6.446,
+     "end": 6.852
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/G013.mp4",
+     "t": 0.75,
+     "src_dur": 2.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/O003.mp4",
+     "t": 0.15,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@karachibrolls",
+      "url": "https://www.instagram.com/p/DgqJn-8h9vt/"
+     }
+    }
+   ],
+   "dur": 7.102,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     },
+     "type": "video",
+     "t": 0.75,
+     "dur": 2.3673333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@karachibrolls",
+      "url": "https://www.instagram.com/p/DgqJn-8h9vt/"
+     },
+     "type": "video",
+     "t": 0.15,
+     "dur": 2.3673333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     },
+     "type": "video",
+     "t": 0.10266666666666674,
+     "dur": 2.3673333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      236,
+      433,
+      793.015625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      422,
+      1421,
+      607,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "انیس سو سڑسٹھ میں… نواب صاحب انگلینڈ میں دنیا سے رخصت ہوئے۔",
+   "on_screen": "۱۹۶۷",
+   "visual": "Quiet empty platform or old railway tracks near Bahawalpur, still and calm",
+   "search_queries": [
+    "Bahawalpur railway track",
+    "Bahawalpur station empty platform"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": "none",
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_04.mp3",
+   "audio_dur": 4.548708,
+   "words": [
+    {
+     "text": "انیس",
+     "start": 0.0,
+     "end": 0.382
+    },
+    {
+     "text": "سو",
+     "start": 0.382,
+     "end": 0.573
+    },
+    {
+     "text": "سڑسٹھ",
+     "start": 0.573,
+     "end": 1.051
+    },
+    {
+     "text": "میں…",
+     "start": 1.051,
+     "end": 1.434
+    },
+    {
+     "text": "نواب",
+     "start": 2.002,
+     "end": 2.311
+    },
+    {
+     "text": "صاحب",
+     "start": 2.311,
+     "end": 2.619
+    },
+    {
+     "text": "انگلینڈ",
+     "start": 2.619,
+     "end": 3.159
+    },
+    {
+     "text": "میں",
+     "start": 3.159,
+     "end": 3.391
+    },
+    {
+     "text": "دنیا",
+     "start": 3.391,
+     "end": 3.7
+    },
+    {
+     "text": "سے",
+     "start": 3.7,
+     "end": 3.854
+    },
+    {
+     "text": "رخصت",
+     "start": 3.854,
+     "end": 4.163
+    },
+    {
+     "text": "ہوئے۔",
+     "start": 4.163,
+     "end": 4.549
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/N010.mp4",
+     "t": 0.3,
+     "src_dur": 5.99,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/Q005.mp4",
+     "t": 1.55,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     }
+    }
+   ],
+   "dur": 4.799,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     },
+     "type": "video",
+     "t": 0.3,
+     "dur": 2.3995
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     },
+     "type": "video",
+     "t": 1.55,
+     "dur": 2.3995
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      370,
+      433,
+      658.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      670,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      267,
+      1421,
+      762,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "پھر وہ سیلون… ڈیرہ نواب صاحب کے ایک ویران ریلوے گیراج میں کھڑا رہا۔",
+   "on_screen": "ویران گیراج",
+   "visual": "Old deserted railway shed or abandoned tracks, Dera Nawab Sahib / Bahawalpur",
+   "search_queries": [
+    "Dera Nawab Sahib railway station",
+    "Dera Nawab Sahib railway"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_05.mp3",
+   "audio_dur": 4.933083,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.315
+    },
+    {
+     "text": "وہ",
+     "start": 0.315,
+     "end": 0.526
+    },
+    {
+     "text": "سیلون…",
+     "start": 0.526,
+     "end": 1.156
+    },
+    {
+     "text": "ڈیرہ",
+     "start": 1.462,
+     "end": 1.785
+    },
+    {
+     "text": "نواب",
+     "start": 1.785,
+     "end": 2.108
+    },
+    {
+     "text": "صاحب",
+     "start": 2.108,
+     "end": 2.431
+    },
+    {
+     "text": "کے",
+     "start": 2.431,
+     "end": 2.592
+    },
+    {
+     "text": "ایک",
+     "start": 2.592,
+     "end": 2.834
+    },
+    {
+     "text": "ویران",
+     "start": 2.834,
+     "end": 3.238
+    },
+    {
+     "text": "ریلوے",
+     "start": 3.238,
+     "end": 3.641
+    },
+    {
+     "text": "گیراج",
+     "start": 3.641,
+     "end": 4.045
+    },
+    {
+     "text": "میں",
+     "start": 4.045,
+     "end": 4.287
+    },
+    {
+     "text": "کھڑا",
+     "start": 4.287,
+     "end": 4.61
+    },
+    {
+     "text": "رہا۔",
+     "start": 4.61,
+     "end": 4.933
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/K012.mp4",
+     "t": 0.55,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hussnaintraveller",
+      "url": "https://www.instagram.com/p/DfzsTISIflX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/K015.mp4",
+     "t": 0.6,
+     "src_dur": 3.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.3,
+      1.0
+     ],
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hussnaintraveller",
+      "url": "https://www.instagram.com/p/DfzsTISIflX/"
+     }
+    }
+   ],
+   "dur": 5.183,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hussnaintraveller",
+      "url": "https://www.instagram.com/p/DfzsTISIflX/"
+     },
+     "type": "video",
+     "t": 0.55,
+     "dur": 1.7276666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hussnaintraveller",
+      "url": "https://www.instagram.com/p/DfzsTISIflX/"
+     },
+     "type": "video",
+     "t": 0.6,
+     "dur": 1.7276666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hussnaintraveller",
+      "url": "https://www.instagram.com/p/DfzsTISIflX/"
+     },
+     "type": "video",
+     "t": 2.8776666666666664,
+     "dur": 1.7276666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      271,
+      433,
+      758.65625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      632,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      328,
+      1421,
+      701,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "دو ہزار تین… دوپہر کے وقت… اسے آگ لگ گئی۔ وجہ… معلوم نہ ہو سکی۔",
+   "on_screen": "۲۰۰۳ — آگ",
+   "visual": "Old railway building or worn tracks, sombre, no people",
+   "search_queries": [
+    "Dera Nawab Sahib station old",
+    "Bahawalpur old railway building"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": "none",
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_06.mp3",
+   "audio_dur": 7.109375,
+   "words": [
+    {
+     "text": "دو",
+     "start": 0.0,
+     "end": 0.262
+    },
+    {
+     "text": "ہزار",
+     "start": 0.262,
+     "end": 0.785
+    },
+    {
+     "text": "تین…",
+     "start": 0.785,
+     "end": 1.309
+    },
+    {
+     "text": "دوپہر",
+     "start": 1.906,
+     "end": 2.321
+    },
+    {
+     "text": "کے",
+     "start": 2.321,
+     "end": 2.487
+    },
+    {
+     "text": "وقت…",
+     "start": 2.487,
+     "end": 2.819
+    },
+    {
+     "text": "اسے",
+     "start": 3.367,
+     "end": 3.592
+    },
+    {
+     "text": "آگ",
+     "start": 3.592,
+     "end": 3.743
+    },
+    {
+     "text": "لگ",
+     "start": 3.743,
+     "end": 3.893
+    },
+    {
+     "text": "گئی۔",
+     "start": 3.893,
+     "end": 4.193
+    },
+    {
+     "text": "وجہ…",
+     "start": 4.936,
+     "end": 5.342
+    },
+    {
+     "text": "معلوم",
+     "start": 5.949,
+     "end": 6.395
+    },
+    {
+     "text": "نہ",
+     "start": 6.395,
+     "end": 6.574
+    },
+    {
+     "text": "ہو",
+     "start": 6.574,
+     "end": 6.752
+    },
+    {
+     "text": "سکی۔",
+     "start": 6.752,
+     "end": 7.109
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/N015.mp4",
+     "t": 0.1,
+     "src_dur": 5.99,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/N020.mp4",
+     "t": 0.5,
+     "src_dur": 6.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     }
+    }
+   ],
+   "dur": 7.359,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     },
+     "type": "video",
+     "t": 0.1,
+     "dur": 2.453
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 2.453
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@villagevirsapk",
+      "url": "https://www.instagram.com/p/Ddq1LbfM8XX/"
+     },
+     "type": "video",
+     "t": 3.153,
+     "dur": 2.453
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      272,
+      433,
+      756.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      670,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      358,
+      1421,
+      671,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "اور آج… بہاولپور اسٹیشن کی نئی عمارت… دو ہزار انیس میں کھلی۔",
+   "on_screen": "نئی عمارت ۲۰۱۹",
+   "visual": "Modern new building of Bahawalpur railway station, front facade",
+   "search_queries": [
+    "Bahawalpur model railway station new building",
+    "Bahawalpur railway station 2019"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "sfx": [
+    {
+     "sound": "drop",
+     "at": 0.4
+    }
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_07.mp3",
+   "audio_dur": 5.12975,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.25
+    },
+    {
+     "text": "آج…",
+     "start": 0.25,
+     "end": 0.499
+    },
+    {
+     "text": "بہاولپور",
+     "start": 1.181,
+     "end": 1.798
+    },
+    {
+     "text": "اسٹیشن",
+     "start": 1.798,
+     "end": 2.26
+    },
+    {
+     "text": "کی",
+     "start": 2.26,
+     "end": 2.415
+    },
+    {
+     "text": "نئی",
+     "start": 2.415,
+     "end": 2.646
+    },
+    {
+     "text": "عمارت…",
+     "start": 2.646,
+     "end": 3.109
+    },
+    {
+     "text": "دو",
+     "start": 3.602,
+     "end": 3.772
+    },
+    {
+     "text": "ہزار",
+     "start": 3.772,
+     "end": 4.111
+    },
+    {
+     "text": "انیس",
+     "start": 4.111,
+     "end": 4.451
+    },
+    {
+     "text": "میں",
+     "start": 4.451,
+     "end": 4.705
+    },
+    {
+     "text": "کھلی۔",
+     "start": 4.705,
+     "end": 5.13
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/S007.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@iubians_ki_batain",
+      "url": "https://www.instagram.com/p/DJOQTZ_oGLo/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/G001.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/Q001.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     }
+    }
+   ],
+   "dur": 5.38,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@iubians_ki_batain",
+      "url": "https://www.instagram.com/p/DJOQTZ_oGLo/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7933333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/DMGJFNdNtLy/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7933333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7933333333333332
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      200,
+      433,
+      828.765625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      388,
+      1421,
+      641,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "خیبر میل… تیزگام… عوام ایکسپریس… آج بھی یہاں رکتی ہیں۔",
+   "on_screen": "آج بھی ریل",
+   "visual": "Express train arriving at Bahawalpur railway station platform",
+   "search_queries": [
+    "train arriving Bahawalpur railway station",
+    "Khyber Mail Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_08.mp3",
+   "audio_dur": 5.131708,
+   "words": [
+    {
+     "text": "خیبر",
+     "start": 0.0,
+     "end": 0.386
+    },
+    {
+     "text": "میل…",
+     "start": 0.386,
+     "end": 0.773
+    },
+    {
+     "text": "تیزگام…",
+     "start": 0.773,
+     "end": 1.688
+    },
+    {
+     "text": "عوام",
+     "start": 1.688,
+     "end": 2.075
+    },
+    {
+     "text": "ایکسپریس…",
+     "start": 2.075,
+     "end": 2.944
+    },
+    {
+     "text": "آج",
+     "start": 2.944,
+     "end": 3.138
+    },
+    {
+     "text": "بھی",
+     "start": 3.138,
+     "end": 3.972
+    },
+    {
+     "text": "یہاں",
+     "start": 3.972,
+     "end": 4.359
+    },
+    {
+     "text": "رکتی",
+     "start": 4.359,
+     "end": 4.745
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.745,
+     "end": 5.132
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/Q009.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/O004.mp4",
+     "t": 1.0,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@karachibrolls",
+      "url": "https://www.instagram.com/p/DgqJn-8h9vt/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/P022.mp4",
+     "t": 0.5,
+     "src_dur": 3.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     }
+    }
+   ],
+   "dur": 5.382,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mirza_tuaha_009",
+      "url": "https://www.instagram.com/p/DTp1lsegvHd/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7939999999999998
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@karachibrolls",
+      "url": "https://www.instagram.com/p/DgqJn-8h9vt/"
+     },
+     "type": "video",
+     "t": 1.0,
+     "dur": 1.7939999999999998
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.7939999999999998
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      271,
+      433,
+      757.640625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      628,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      373,
+      1421,
+      656,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "سیلون نہیں رہا… مگر ریل آج بھی آتی ہے… اسی اسٹیشن پر… جہاں کبھی ایک پٹڑی صرف نواب کے لیے تھی۔",
+   "on_screen": "وہی اسٹیشن",
+   "visual": "Bahawalpur railway station at evening, train leaving, cinematic",
+   "search_queries": [
+    "Bahawalpur railway station night",
+    "Bahawalpur railway station cinematic"
+   ],
+   "instagram_hashtags": [
+    "bahawalpurrailwaystation",
+    "bahawalpurstation",
+    "empressbridge"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/voice/vo_09.mp3",
+   "audio_dur": 9.613583,
+   "words": [
+    {
+     "text": "سیلون",
+     "start": 0.0,
+     "end": 0.423
+    },
+    {
+     "text": "نہیں",
+     "start": 0.423,
+     "end": 0.761
+    },
+    {
+     "text": "رہا…",
+     "start": 0.761,
+     "end": 1.87
+    },
+    {
+     "text": "مگر",
+     "start": 1.87,
+     "end": 2.124
+    },
+    {
+     "text": "ریل",
+     "start": 2.124,
+     "end": 2.378
+    },
+    {
+     "text": "آج",
+     "start": 2.378,
+     "end": 3.147
+    },
+    {
+     "text": "بھی",
+     "start": 3.147,
+     "end": 3.401
+    },
+    {
+     "text": "آتی",
+     "start": 3.401,
+     "end": 3.654
+    },
+    {
+     "text": "ہے…",
+     "start": 3.654,
+     "end": 3.908
+    },
+    {
+     "text": "اسی",
+     "start": 3.908,
+     "end": 4.976
+    },
+    {
+     "text": "اسٹیشن",
+     "start": 4.976,
+     "end": 5.483
+    },
+    {
+     "text": "پر…",
+     "start": 5.483,
+     "end": 6.341
+    },
+    {
+     "text": "جہاں",
+     "start": 6.341,
+     "end": 6.679
+    },
+    {
+     "text": "کبھی",
+     "start": 6.679,
+     "end": 7.017
+    },
+    {
+     "text": "ایک",
+     "start": 7.017,
+     "end": 7.271
+    },
+    {
+     "text": "پٹڑی",
+     "start": 7.271,
+     "end": 8.261
+    },
+    {
+     "text": "صرف",
+     "start": 8.261,
+     "end": 8.515
+    },
+    {
+     "text": "نواب",
+     "start": 8.515,
+     "end": 8.853
+    },
+    {
+     "text": "کے",
+     "start": 8.853,
+     "end": 9.022
+    },
+    {
+     "text": "لیے",
+     "start": 9.022,
+     "end": 9.276
+    },
+    {
+     "text": "تھی۔",
+     "start": 9.276,
+     "end": 9.614
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/P012.mp4",
+     "t": 0.5,
+     "src_dur": 6.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/assets/library/bahawalpur-railway-station/P021.mp4",
+     "t": 0.5,
+     "src_dur": 5.57,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     }
+    }
+   ],
+   "dur": 9.864,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9728
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     },
+     "type": "video",
+     "t": 0.5,
+     "dur": 1.9728
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     },
+     "type": "video",
+     "t": 3.0728,
+     "dur": 1.9728
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     },
+     "type": "video",
+     "t": 3.0728,
+     "dur": 1.9728
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@ch.uzair_95",
+      "url": "https://www.instagram.com/p/DcsOkF4ozGn/"
+     },
+     "type": "video",
+     "t": 3.7272,
+     "dur": 1.9728
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      277,
+      433,
+      751.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      695,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      313,
+      1421,
+      716,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-27_bahawalpur-railway-station/render/scene_09.mp4"
+  }
+ ],
+ "caption": "جس اسٹیشن پر کبھی ایک پٹڑی صرف نواب کے لیے تھی… 🚂\nBahawalpur Railway Station — tab aur ab.\n\n#RiyasatBahawalpur #Bahawalpur #BahawalpurRailwayStation #EmpressBridge #PakistanRailways #بہاولپور #ThenAndNow #Pakistan",
+ "sources": [
+  "https://irfca.org/gallery/Foreign/ghilzai/Saloon+Siding+of+the+Nawab+of+Bahawalpur+at+Bahawalpur+Railway+Station.jpg.html",
+  "https://www.dawn.com/news/79401",
+  "https://en.wikipedia.org/wiki/Empress_Bridge",
+  "https://en.wikipedia.org/wiki/Bahawalpur_railway_station"
+ ],
+ "match_words": [
+  "bahawalpur railway",
+  "bahawalpur station",
+  "bahawalpur junction",
+  "empress bridge",
+  "adamwahan",
+  "dera nawab sahib railway",
+  "بہاولپور ریلوے",
+  "بہاولپور اسٹیشن",
+  "ایمپریس برج"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 6.07,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 6.37,
+   "sound": "time-clock"
+  },
+  {
+   "at": 13.57,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 13.77,
+   "sound": "mechanical-shutter-heavy"
+  },
+  {
+   "at": 20.7,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 25.5,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 25.7,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 30.7,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 38.07,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 38.47,
+   "sound": "boom-drop-soft"
+  },
+  {
+   "at": 43.47,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 48.87,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 49.07,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 58.73,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 59.03,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}

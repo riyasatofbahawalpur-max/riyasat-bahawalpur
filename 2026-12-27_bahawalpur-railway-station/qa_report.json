@@ -1,0 +1,76 @@
+{
+ "technical": {
+  "duration": 61.385,
+  "mean_volume_db": -16.9,
+  "issues": []
+ },
+ "fixed": [
+  "scene 2: footage swapped (Footage shows an old building/platform area instead of the iron truss Empress Bridge over the river.)"
+ ],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows Bahawalpur railway station platform and tracks correctly."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Train crossing the iron truss bridge over river correctly depicted."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Vintage railway carriage and station setting match scene description."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Quiet daytime railway tracks/station view."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Abandoned garage space with motorbikes matching scene description."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Sombre old wall and grilled window representing fire damage era."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Modern facade of Bahawalpur railway station shown clearly."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Station platform and historic building structure matching today's view."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Evening cinematic shot at Bahawalpur railway station."
+  }
+ }
+}
