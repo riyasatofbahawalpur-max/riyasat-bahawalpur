@@ -98,8 +98,9 @@ def _framed(shot):
     return shot.get("fit") == "blur"
 
 
-def _place(img, move, k, n):
-    """Cut the 1080x1920 frame out of the larger picture with this shot's move. k of n frames."""
+def _place(img, move, k, n, again=0):
+    """Cut the 1080x1920 frame out of the larger picture with this shot's move. k of n frames.
+    A clip that comes back in the same scene comes back closer, on another part of the picture."""
     x = k / max(1, n - 1)
     punch = 0.055 * (1 - ease(k / 9))                       # every shot lands with a small punch
     if move == 0:
@@ -108,6 +109,9 @@ def _place(img, move, k, n):
         z, dx, dy = 1.03, (x - 0.5) * 0.075 * W, 0
     else:
         z, dx, dy = 1.06 - 0.05 * x, 0, (0.5 - x) * 0.03 * H
+    if again:
+        z *= 1.32
+        dx, dy = dx + (0.10 if again % 2 else -0.10) * W, dy + (0.07 if again % 2 else -0.05) * H
     z += punch
     m = np.float32([[z, 0, W / 2 - z * (BW / 2 + dx)], [0, z, H / 2 - z * (BH / 2 + dy)]])
     return cv2.warpAffine(img, m, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
@@ -148,7 +152,8 @@ def _wall(name):
         if name == "blue":
             _tile[name] = _pattern(270, BLUE, WHITE, pale, 2.4)
         else:
-            t = _pattern(210, WHITE, BLUE, TURQ, 2.2)
+            soft = tuple(int(a + (b - a) * .28) for a, b in zip(BLUE, WHITE))     # quiet lines, so the logo reads on it
+            t = _pattern(210, BLUE, soft, soft, 2.2)
             wall = np.tile(t, (3, 6, 1))[:420, 90:90 + W]
             _tile[name] = wall
     return _tile[name]
@@ -229,7 +234,7 @@ def logo_layer(boxes):
     x, y = S["right"] - logo.width, S["top"] + 4
     img.alpha_composite(logo, (x, y))
     boxes.append(("logo", (x, y, x + logo.width, y + logo.height)))
-    return _np(base._shadow(img, 7, 170, 2))
+    return _np(base._shadow(base._shadow(img, 14, 200, 0), 5, 220, 2))      # readable on white walls too
 
 
 def counter_layer(k, total, boxes):
@@ -400,7 +405,7 @@ def render_scene(scene, workdir, issues):
     if not shots:
         raise RuntimeError(f"scene {n} has no footage; this page shows real footage only")
     scene["used"] = [{"credit": s["credit"], "type": s["type"], "t": s.get("t", 0), "dur": s["dur"],
-                      "room": min(base.playable(s), 9999)} for s in shots]
+                      "room": min(base.playable(s), 9999), "orig": s.get("orig")} for s in shots]
     boxes = []
     logo, counter = logo_layer(boxes), counter_layer(k_scene + 1, _plan["total"], boxes)
     head = headline_layer(scene["on_screen"], first, boxes, issues, n) if scene.get("on_screen") else None
@@ -433,13 +438,13 @@ def render_scene(scene, workdir, issues):
             img = next(src, img)
             if framed:
                 fr = np.empty((H, W, 3), np.uint8)
-                fr[:420], fr[1500:] = _wall("white"), _wall("white")
+                fr[:420], fr[1500:] = _wall("frame"), _wall("frame")
                 z = 1.0 - 0.07 * ease(k / 10) - 0.05 * k / max(1, length)
                 m = int(1240 * (1 - z) / 2)
                 fr[420:1500] = cv2.resize(img[80 - min(80, m):1160 + min(80, m), 80 - min(80, m):1160 + min(80, m)], (W, 1080))
-                fr[416:424], fr[1496:1504] = BLUE[::-1], BLUE[::-1]
+                fr[414:424], fr[1496:1506] = WHITE[:3][::-1], WHITE[:3][::-1]
             else:
-                fr = _place(img, (n + i) % 3, k, length)
+                fr = _place(img, (n + i) % 3, k, length, sum(o["path"] == s["path"] for o in shots[:i]))
             opening = quads and f < OPEN
             if opening:
                 fr = _opening(fr, quads, f)

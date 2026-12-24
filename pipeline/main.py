@@ -4,6 +4,7 @@ python -m pipeline.main                 # normal daily run
 python -m pipeline.main --theme tareekh # force a theme
 python -m pipeline.main --test          # local test: silent voice + footage from test_footage.json, no AI/delivery
 """
+import math
 import sys
 import argparse, csv, datetime, importlib, json, os, re, shutil
 from pathlib import Path
@@ -29,7 +30,11 @@ def credits_md(script):
             cr = sh["credit"]
             key = cr.get("url")
             seen.setdefault(key, {"cr": cr, "parts": []})
-            if sh["type"] == "video":
+            if sh.get("orig"):                                    # which part of the creator's own video it is
+                part = f"{fmt(sh['orig'][0])}–{fmt(math.ceil(sh['orig'][1]))}"
+                if part not in seen[key]["parts"]:
+                    seen[key]["parts"].append(part)
+            elif sh["type"] == "video":
                 seen[key]["parts"].append(f"{fmt(sh['t'])}–{fmt(sh['t'] + sh['dur'])}")
     for i, v in enumerate(seen.values(), 1):
         cr = v["cr"]

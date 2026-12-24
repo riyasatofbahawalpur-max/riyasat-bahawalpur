@@ -164,18 +164,24 @@ def cmd_get(name, dest, pem):
     print(f"[vault] {len(files)} bundle(s) opened into {dest}")
 
 
-def cmd_put(slug, folder, pem):
-    if not (Path(folder) / "library.json").exists():
-        raise SystemExit("library.json is missing in that folder")
+def cmd_put(pem, *pairs):
+    """put SLUG DIR [SLUG DIR ...]"""
+    todo = list(zip(pairs[::2], pairs[1::2]))
+    for slug, folder in todo:
+        if not (Path(folder) / "library.json").exists():
+            raise SystemExit(f"library.json is missing in {folder}")
     d, old = checkout()
-    _pack(folder, sorted(p.name for p in Path(folder).iterdir()), d / "library" / f"{slug}.enc", my_key(d, pem))
+    for slug, folder in todo:
+        _pack(folder, sorted(p.name for p in Path(folder).iterdir()), d / "library" / f"{slug}.enc", my_key(d, pem))
+        for f in d.glob(f"out/scout_{slug}*.enc"):           # the search it came from is done with
+            f.unlink()
     publish(d, old, "Private results")
-    print(f"[vault] approved clips saved for {slug}")
+    print("[vault] approved clips saved for " + ", ".join(s for s, _ in todo))
 
 
-def cmd_drop(name):
+def cmd_drop(*names):
     d, old = checkout()
-    gone = [f for f in d.glob("out/*.enc") if f.stem == name or f.stem.startswith(name + "--")]
+    gone = [f for f in d.glob("out/*.enc") if any(f.stem == n or f.stem.startswith(n + "--") for n in names)]
     for f in gone:
         f.unlink()
     if gone:
@@ -192,4 +198,4 @@ if __name__ == "__main__":
     if config.CITY == "bahawalpur":
         raise SystemExit("[vault] set CITY first; Bahawalpur does not use this")
     {"open": cmd_open, "save": cmd_save, "list": cmd_list, "get": lambda: cmd_get(*a.args, a.key),
-     "put": lambda: cmd_put(*a.args, a.key), "drop": lambda: cmd_drop(*a.args)}[a.cmd]()
+     "put": lambda: cmd_put(a.key, *a.args), "drop": lambda: cmd_drop(*a.args)}[a.cmd]()

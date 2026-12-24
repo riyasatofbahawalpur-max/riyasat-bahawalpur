@@ -82,7 +82,10 @@ jobs:
         run: |
           if [ "$MODE" = "scout" ]; then python -u -m pipeline.main --scout
           elif [ "$MODE" = "reel" ]; then python -u -m pipeline.main
-          else DRAFT=1 python -u -m pipeline.main; fi
+          else                                    # tests: several places can be named, separated by commas
+            for one in $(echo "${PICK:- }" | tr ',' ' '); do PICK="$one" DRAFT=1 python -u -m pipeline.main; done
+            if [ -z "$PICK" ]; then DRAFT=1 python -u -m pipeline.main; fi
+          fi
 
       - name: Save the result, locked
         env:

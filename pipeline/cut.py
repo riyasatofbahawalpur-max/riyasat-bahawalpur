@@ -29,17 +29,17 @@ def cut(c, src, out):
     even = lambda v: max(2, int(v) // 2 * 2)
     vf = (f"crop={even(cw)}:{even(ch)}:{int(cx)}:{int(cy)},scale={config.W}:{config.H}:flags=lanczos,setsar=1,"
           f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS}")
-    if c.get("fit") == "square":           # a landscape video: a big square picture over a blurred, darker copy of itself
+    if c.get("fit") == "square":           # a landscape video: a square picture, which the style sets between two rows of tiles
         side = min(bw, bh)
         sx, sy = int((x0 + x1) / 2 * w - side / 2), int((y0 + y1) / 2 * h - side / 2)
-        vf = (f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS},crop={even(side)}:{even(side)}:{sx}:{sy},split[a][b];"
-              f"[a]scale=-2:{config.H // 4},crop={config.W // 4}:{config.H // 4},boxblur=12:2,eq=brightness=-0.12,scale={config.W}:{config.H}[bg];"
-              f"[b]scale={config.W}:{config.W}:flags=lanczos,unsharp=5:5:0.5[fg];[bg][fg]overlay=0:{(config.H - config.W) // 2},setsar=1")
+        vf = (f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS},crop={even(side)}:{even(side)}:{sx}:{sy},"
+              f"scale={config.W}:{config.W}:flags=lanczos,unsharp=5:5:0.5,setsar=1")
     p = out / f"{c['id']}.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(c["from"]), "-t", str(c["to"] - c["from"]), "-i", str(src["file"]),
                     "-an", "-vf", vf, "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(p)], check=True)
     return {"id": c["id"], "file": p.name, "t": 0.1, "src_dur": round(size(p)[2], 2), "focus_x": 0.5, "platform": src["platform"],
-            "creator": src["creator"], "url": src["url"], "orig": round(c["from"], 2), "what": c.get("what", "")}
+            "creator": src["creator"], "url": src["url"], "orig": [round(c["from"], 2), round(c["to"], 2)],
+            "fit": "blur" if c.get("fit") == "square" else "fill", "what": c.get("what", "")}
 
 
 def main(spec, out):
