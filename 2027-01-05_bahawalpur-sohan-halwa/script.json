@@ -1,0 +1,2131 @@
+{
+ "episode": "Khana — Bahawalpur ka sohan halwa",
+ "topic": "Bahawalpur Sohan Halwa",
+ "theme": "khana",
+ "format": "three_secrets",
+ "scenes": [
+  {
+   "vo": "سوہن حلوہ… صرف ملتان کا نہیں۔ بہاولپور کا اپنا ہے۔",
+   "on_screen": "صرف ملتان کا نہیں",
+   "visual": "Halwa close up",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_01.mp3",
+   "audio_dur": 5.648667,
+   "words": [
+    {
+     "text": "سوہن",
+     "start": 0.0,
+     "end": 0.585
+    },
+    {
+     "text": "حلوہ…",
+     "start": 0.585,
+     "end": 1.316
+    },
+    {
+     "text": "صرف",
+     "start": 1.679,
+     "end": 1.95
+    },
+    {
+     "text": "ملتان",
+     "start": 1.95,
+     "end": 2.401
+    },
+    {
+     "text": "کا",
+     "start": 2.401,
+     "end": 2.581
+    },
+    {
+     "text": "نہیں۔",
+     "start": 2.581,
+     "end": 3.033
+    },
+    {
+     "text": "بہاولپور",
+     "start": 3.568,
+     "end": 4.547
+    },
+    {
+     "text": "کا",
+     "start": 4.547,
+     "end": 4.792
+    },
+    {
+     "text": "اپنا",
+     "start": 4.792,
+     "end": 5.281
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.281,
+     "end": 5.649
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 45.65,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 0.08,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.11,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 40.35,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    }
+   ],
+   "dur": 5.899,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 45.65,
+     "dur": 2.0945
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.0945
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 40.35,
+     "dur": 1.14
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      169,
+      433,
+      861.0,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      627,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      354,
+      1421,
+      675,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_01.mp4"
+  },
+  {
+   "vo": "اور اس کے تین راز ہیں۔",
+   "on_screen": "تین راز",
+   "visual": "Big iron pan",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_02.mp3",
+   "audio_dur": 1.949583,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.294
+    },
+    {
+     "text": "اس",
+     "start": 0.294,
+     "end": 0.773
+    },
+    {
+     "text": "کے",
+     "start": 0.773,
+     "end": 0.969
+    },
+    {
+     "text": "تین",
+     "start": 0.969,
+     "end": 1.263
+    },
+    {
+     "text": "راز",
+     "start": 1.263,
+     "end": 1.558
+    },
+    {
+     "text": "ہیں۔",
+     "start": 1.558,
+     "end": 1.95
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 49.35,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.71,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 34.61,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.57,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 40.35,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    }
+   ],
+   "dur": 2.2,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 49.35,
+     "dur": 0.7100000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 34.61,
+     "dur": 0.57
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 40.35,
+     "dur": 0.7333333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      361,
+      433,
+      668.8125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      627,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      281,
+      1421,
+      748,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_02.mp4"
+  },
+  {
+   "vo": "پہلا راز… صبر۔ دودھ… چینی… اور گندم کا نشاستہ۔ بس یہ تین چیزیں… گھنٹوں پکتی ہیں۔",
+   "on_screen": "پہلا راز: صبر",
+   "visual": "Pan being stirred",
+   "sfx": [
+    {
+     "sound": "clock",
+     "at": 4.2
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_03.mp3",
+   "audio_dur": 10.034375,
+   "words": [
+    {
+     "text": "پہلا",
+     "start": 0.0,
+     "end": 0.456
+    },
+    {
+     "text": "راز…",
+     "start": 0.456,
+     "end": 1.415
+    },
+    {
+     "text": "صبر۔",
+     "start": 1.415,
+     "end": 2.668
+    },
+    {
+     "text": "دودھ…",
+     "start": 2.668,
+     "end": 3.239
+    },
+    {
+     "text": "چینی…",
+     "start": 3.239,
+     "end": 4.138
+    },
+    {
+     "text": "اور",
+     "start": 4.138,
+     "end": 4.48
+    },
+    {
+     "text": "گندم",
+     "start": 4.48,
+     "end": 4.937
+    },
+    {
+     "text": "کا",
+     "start": 4.937,
+     "end": 5.165
+    },
+    {
+     "text": "نشاستہ۔",
+     "start": 5.165,
+     "end": 5.963
+    },
+    {
+     "text": "بس",
+     "start": 5.963,
+     "end": 6.819
+    },
+    {
+     "text": "یہ",
+     "start": 6.819,
+     "end": 7.047
+    },
+    {
+     "text": "تین",
+     "start": 7.047,
+     "end": 7.39
+    },
+    {
+     "text": "چیزیں…",
+     "start": 7.39,
+     "end": 8.074
+    },
+    {
+     "text": "گھنٹوں",
+     "start": 8.074,
+     "end": 9.122
+    },
+    {
+     "text": "پکتی",
+     "start": 9.122,
+     "end": 9.578
+    },
+    {
+     "text": "ہیں۔",
+     "start": 9.578,
+     "end": 10.034
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 35.35,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.51,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 37.01,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/D.mp4",
+     "t": 34.45,
+     "src_dur": 65.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 4.41,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 15.95,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    }
+   ],
+   "dur": 10.284,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 35.35,
+     "dur": 1.51
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 37.01,
+     "dur": 1.0
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     },
+     "type": "video",
+     "t": 34.45,
+     "dur": 2.1960000000000006
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 15.95,
+     "dur": 2.1960000000000006
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 35.35,
+     "dur": 1.51
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      284,
+      433,
+      744.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      627,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      390,
+      1421,
+      639,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_03.mp4"
+  },
+  {
+   "vo": "چمچ رکا… تو حلوہ گیا۔ اسی لیے کڑاہی کے پاس… ہر وقت کوئی نہ کوئی کھڑا رہتا ہے۔",
+   "on_screen": "چمچ نہ رکے",
+   "visual": "Cooks around the pan",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_04.mp3",
+   "audio_dur": 6.767625,
+   "words": [
+    {
+     "text": "چمچ",
+     "start": 0.0,
+     "end": 0.289
+    },
+    {
+     "text": "رکا…",
+     "start": 0.289,
+     "end": 0.675
+    },
+    {
+     "text": "تو",
+     "start": 0.675,
+     "end": 1.354
+    },
+    {
+     "text": "حلوہ",
+     "start": 1.354,
+     "end": 1.74
+    },
+    {
+     "text": "گیا۔",
+     "start": 1.74,
+     "end": 2.623
+    },
+    {
+     "text": "اسی",
+     "start": 2.623,
+     "end": 2.912
+    },
+    {
+     "text": "لیے",
+     "start": 2.912,
+     "end": 3.201
+    },
+    {
+     "text": "کڑاہی",
+     "start": 3.201,
+     "end": 3.683
+    },
+    {
+     "text": "کے",
+     "start": 3.683,
+     "end": 3.876
+    },
+    {
+     "text": "پاس…",
+     "start": 3.876,
+     "end": 4.262
+    },
+    {
+     "text": "ہر",
+     "start": 4.262,
+     "end": 4.454
+    },
+    {
+     "text": "وقت",
+     "start": 4.454,
+     "end": 4.744
+    },
+    {
+     "text": "کوئی",
+     "start": 4.744,
+     "end": 5.129
+    },
+    {
+     "text": "نہ",
+     "start": 5.129,
+     "end": 5.322
+    },
+    {
+     "text": "کوئی",
+     "start": 5.322,
+     "end": 5.707
+    },
+    {
+     "text": "کھڑا",
+     "start": 5.707,
+     "end": 6.093
+    },
+    {
+     "text": "رہتا",
+     "start": 6.093,
+     "end": 6.478
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.478,
+     "end": 6.768
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 35.35,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.51,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 37.01,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 15.95,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 4.75,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.54,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    }
+   ],
+   "dur": 7.018,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 35.35,
+     "dur": 1.51
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 37.01,
+     "dur": 1.0
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 15.95,
+     "dur": 2.4
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      310,
+      433,
+      719.90625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      627,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      397,
+      1421,
+      632,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_04.mp4"
+  },
+  {
+   "vo": "دوسرا راز… دیسی گھی۔ یہ آخر میں ڈلتا ہے… اور اس کے ساتھ… کاجو، بادام اور اخروٹ۔",
+   "on_screen": "دوسرا راز: دیسی گھی",
+   "visual": "Nuts going on the halwa",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 1.0
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_05.mp3",
+   "audio_dur": 8.195333,
+   "words": [
+    {
+     "text": "دوسرا",
+     "start": 0.0,
+     "end": 0.51
+    },
+    {
+     "text": "راز…",
+     "start": 0.51,
+     "end": 1.307
+    },
+    {
+     "text": "دیسی",
+     "start": 1.307,
+     "end": 1.715
+    },
+    {
+     "text": "گھی۔",
+     "start": 1.715,
+     "end": 2.812
+    },
+    {
+     "text": "یہ",
+     "start": 2.812,
+     "end": 3.016
+    },
+    {
+     "text": "آخر",
+     "start": 3.016,
+     "end": 3.322
+    },
+    {
+     "text": "میں",
+     "start": 3.322,
+     "end": 3.627
+    },
+    {
+     "text": "ڈلتا",
+     "start": 3.627,
+     "end": 4.405
+    },
+    {
+     "text": "ہے…",
+     "start": 4.405,
+     "end": 4.711
+    },
+    {
+     "text": "اور",
+     "start": 4.711,
+     "end": 5.016
+    },
+    {
+     "text": "اس",
+     "start": 5.016,
+     "end": 5.22
+    },
+    {
+     "text": "کے",
+     "start": 5.22,
+     "end": 5.749
+    },
+    {
+     "text": "ساتھ…",
+     "start": 5.749,
+     "end": 6.259
+    },
+    {
+     "text": "کاجو،",
+     "start": 6.259,
+     "end": 6.768
+    },
+    {
+     "text": "بادام",
+     "start": 6.768,
+     "end": 7.278
+    },
+    {
+     "text": "اور",
+     "start": 7.278,
+     "end": 7.584
+    },
+    {
+     "text": "اخروٹ۔",
+     "start": 7.584,
+     "end": 8.195
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 43.48,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 45.65,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 1.08,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/D.mp4",
+     "t": 34.45,
+     "src_dur": 65.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     }
+    }
+   ],
+   "dur": 8.445,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 43.48,
+     "dur": 2.01
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 45.65,
+     "dur": 2.11125
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 1.08,
+     "dur": 2.0
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     },
+     "type": "video",
+     "t": 34.45,
+     "dur": 2.11125
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      162,
+      433,
+      867.671875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      627,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      368,
+      1421,
+      661,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_05.mp4"
+  },
+  {
+   "vo": "تیسرا راز… ایک نہیں، کئی حلوے۔ کوئی خشک اور کرکرا… کوئی نرم… ایسا کہ منہ میں گھل جائے۔",
+   "on_screen": "تیسرا راز: کئی حلوے",
+   "visual": "Slabs and crumbly halwa",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_06.mp3",
+   "audio_dur": 8.086125,
+   "words": [
+    {
+     "text": "تیسرا",
+     "start": 0.0,
+     "end": 0.462
+    },
+    {
+     "text": "راز…",
+     "start": 0.462,
+     "end": 0.831
+    },
+    {
+     "text": "ایک",
+     "start": 0.831,
+     "end": 1.37
+    },
+    {
+     "text": "نہیں،",
+     "start": 1.37,
+     "end": 2.273
+    },
+    {
+     "text": "کئی",
+     "start": 2.273,
+     "end": 2.55
+    },
+    {
+     "text": "حلوے۔",
+     "start": 2.55,
+     "end": 3.556
+    },
+    {
+     "text": "کوئی",
+     "start": 3.556,
+     "end": 3.926
+    },
+    {
+     "text": "خشک",
+     "start": 3.926,
+     "end": 4.203
+    },
+    {
+     "text": "اور",
+     "start": 4.203,
+     "end": 4.48
+    },
+    {
+     "text": "کرکرا…",
+     "start": 4.48,
+     "end": 5.501
+    },
+    {
+     "text": "کوئی",
+     "start": 5.501,
+     "end": 5.87
+    },
+    {
+     "text": "نرم…",
+     "start": 5.87,
+     "end": 6.239
+    },
+    {
+     "text": "ایسا",
+     "start": 6.239,
+     "end": 6.609
+    },
+    {
+     "text": "کہ",
+     "start": 6.609,
+     "end": 6.793
+    },
+    {
+     "text": "منہ",
+     "start": 6.793,
+     "end": 7.07
+    },
+    {
+     "text": "میں",
+     "start": 7.07,
+     "end": 7.347
+    },
+    {
+     "text": "گھل",
+     "start": 7.347,
+     "end": 7.624
+    },
+    {
+     "text": "جائے۔",
+     "start": 7.624,
+     "end": 8.086
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 11.58,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/D.mp4",
+     "t": 23.01,
+     "src_dur": 65.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 15.95,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 0.08,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.11,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    }
+   ],
+   "dur": 8.336,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 11.58,
+     "dur": 2.084
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     },
+     "type": "video",
+     "t": 23.01,
+     "dur": 2.01
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 15.95,
+     "dur": 2.0840000000000005
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.0840000000000005
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      154,
+      433,
+      874.484375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      632,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      380,
+      1421,
+      649,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_06.mp4"
+  },
+  {
+   "vo": "سردیاں آتی ہیں… تو شہر کی دکانیں حلوے سے بھر جاتی ہیں۔ یہاں تو… حلوے کا میلہ بھی لگتا ہے۔",
+   "on_screen": "حلوے کا میلہ",
+   "visual": "Halwa fest lights and dancers",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_07.mp3",
+   "audio_dur": 6.641208,
+   "words": [
+    {
+     "text": "سردیاں",
+     "start": 0.0,
+     "end": 0.517
+    },
+    {
+     "text": "آتی",
+     "start": 0.517,
+     "end": 0.775
+    },
+    {
+     "text": "ہیں…",
+     "start": 0.775,
+     "end": 1.12
+    },
+    {
+     "text": "تو",
+     "start": 1.12,
+     "end": 1.292
+    },
+    {
+     "text": "شہر",
+     "start": 1.292,
+     "end": 1.551
+    },
+    {
+     "text": "کی",
+     "start": 1.551,
+     "end": 1.723
+    },
+    {
+     "text": "دکانیں",
+     "start": 1.723,
+     "end": 2.24
+    },
+    {
+     "text": "حلوے",
+     "start": 2.24,
+     "end": 2.584
+    },
+    {
+     "text": "سے",
+     "start": 2.584,
+     "end": 2.756
+    },
+    {
+     "text": "بھر",
+     "start": 2.756,
+     "end": 3.015
+    },
+    {
+     "text": "جاتی",
+     "start": 3.015,
+     "end": 3.359
+    },
+    {
+     "text": "ہیں۔",
+     "start": 3.359,
+     "end": 3.704
+    },
+    {
+     "text": "یہاں",
+     "start": 3.704,
+     "end": 4.66
+    },
+    {
+     "text": "تو…",
+     "start": 4.66,
+     "end": 4.918
+    },
+    {
+     "text": "حلوے",
+     "start": 4.918,
+     "end": 5.263
+    },
+    {
+     "text": "کا",
+     "start": 5.263,
+     "end": 5.435
+    },
+    {
+     "text": "میلہ",
+     "start": 5.435,
+     "end": 5.78
+    },
+    {
+     "text": "بھی",
+     "start": 5.78,
+     "end": 6.038
+    },
+    {
+     "text": "لگتا",
+     "start": 6.038,
+     "end": 6.383
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.383,
+     "end": 6.641
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/D.mp4",
+     "t": 0.08,
+     "src_dur": 65.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/D.mp4",
+     "t": 11.78,
+     "src_dur": 65.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 26.68,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.51,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 24.41,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.47,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    }
+   ],
+   "dur": 6.891,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.3129999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     },
+     "type": "video",
+     "t": 11.78,
+     "dur": 2.3129999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 26.68,
+     "dur": 1.51
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      260,
+      433,
+      769.53125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      529,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      310,
+      1421,
+      719,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_07.mp4"
+  },
+  {
+   "vo": "شہر کی پرانی گلیوں میں… کچھ خاندان نسلوں سے… آج بھی یہی حلوہ بنا رہے ہیں۔",
+   "on_screen": "نسلوں کا ہنر",
+   "visual": "Old sweet shop at night",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_08.mp3",
+   "audio_dur": 5.843333,
+   "words": [
+    {
+     "text": "شہر",
+     "start": 0.0,
+     "end": 0.278
+    },
+    {
+     "text": "کی",
+     "start": 0.278,
+     "end": 0.464
+    },
+    {
+     "text": "پرانی",
+     "start": 0.464,
+     "end": 0.927
+    },
+    {
+     "text": "گلیوں",
+     "start": 0.927,
+     "end": 1.391
+    },
+    {
+     "text": "میں…",
+     "start": 1.391,
+     "end": 1.762
+    },
+    {
+     "text": "کچھ",
+     "start": 1.762,
+     "end": 2.04
+    },
+    {
+     "text": "خاندان",
+     "start": 2.04,
+     "end": 2.597
+    },
+    {
+     "text": "نسلوں",
+     "start": 2.597,
+     "end": 3.061
+    },
+    {
+     "text": "سے…",
+     "start": 3.061,
+     "end": 3.339
+    },
+    {
+     "text": "آج",
+     "start": 3.339,
+     "end": 3.524
+    },
+    {
+     "text": "بھی",
+     "start": 3.524,
+     "end": 4.267
+    },
+    {
+     "text": "یہی",
+     "start": 4.267,
+     "end": 4.545
+    },
+    {
+     "text": "حلوہ",
+     "start": 4.545,
+     "end": 4.916
+    },
+    {
+     "text": "بنا",
+     "start": 4.916,
+     "end": 5.194
+    },
+    {
+     "text": "رہے",
+     "start": 5.194,
+     "end": 5.472
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.472,
+     "end": 5.843
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 7.01,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 3.35,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.51,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/I.mp4",
+     "t": 13.08,
+     "src_dur": 36.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.6,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     }
+    }
+   ],
+   "dur": 6.093,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 7.01,
+     "dur": 1.8
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 3.35,
+     "dur": 2.0309999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@rana_amman665",
+      "url": "https://www.instagram.com/p/DhKkBoxx9O5/"
+     },
+     "type": "video",
+     "t": 13.08,
+     "dur": 2.0309999999999997
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      288,
+      433,
+      741.515625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      632,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      251,
+      1421,
+      778,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_08.mp4"
+  },
+  {
+   "vo": "مہمان لوٹتا ہے… تو ہاتھ میں ایک ڈبہ ہوتا ہے… بہاولپور کا… اپنا سوہن حلوہ۔",
+   "on_screen": "اپنا سوہن حلوہ",
+   "visual": "Gift bag, plate of halwa",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/voice/vo_09.mp3",
+   "audio_dur": 7.139833,
+   "words": [
+    {
+     "text": "مہمان",
+     "start": 0.0,
+     "end": 1.361
+    },
+    {
+     "text": "لوٹتا",
+     "start": 1.361,
+     "end": 2.722
+    },
+    {
+     "text": "ہے…",
+     "start": 2.722,
+     "end": 3.539
+    },
+    {
+     "text": "تو",
+     "start": 4.104,
+     "end": 4.2
+    },
+    {
+     "text": "ہاتھ",
+     "start": 4.2,
+     "end": 4.391
+    },
+    {
+     "text": "میں",
+     "start": 4.391,
+     "end": 4.535
+    },
+    {
+     "text": "ایک",
+     "start": 4.535,
+     "end": 4.678
+    },
+    {
+     "text": "ڈبہ",
+     "start": 4.678,
+     "end": 4.822
+    },
+    {
+     "text": "ہوتا",
+     "start": 4.822,
+     "end": 5.013
+    },
+    {
+     "text": "ہے…",
+     "start": 5.013,
+     "end": 5.157
+    },
+    {
+     "text": "بہاولپور",
+     "start": 5.403,
+     "end": 5.654
+    },
+    {
+     "text": "کا…",
+     "start": 5.654,
+     "end": 5.748
+    },
+    {
+     "text": "اپنا",
+     "start": 6.163,
+     "end": 6.463
+    },
+    {
+     "text": "سوہن",
+     "start": 6.463,
+     "end": 6.764
+    },
+    {
+     "text": "حلوہ۔",
+     "start": 6.764,
+     "end": 7.14
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/H.mp4",
+     "t": 15.51,
+     "src_dur": 40.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgZ53hOCxav/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/D.mp4",
+     "t": 25.18,
+     "src_dur": 65.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-sohan-halwa/src/E.mp4",
+     "t": 40.35,
+     "src_dur": 57.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     }
+    }
+   ],
+   "dur": 7.39,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgZ53hOCxav/"
+     },
+     "type": "video",
+     "t": 15.51,
+     "dur": 2.84
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@usama_sheikh_the_foodie",
+      "url": "https://www.instagram.com/p/DgFUZtSOR3r/"
+     },
+     "type": "video",
+     "t": 25.18,
+     "dur": 2.01
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yousaf_qureshi10",
+      "url": "https://www.instagram.com/p/DgEYCUhqy10/"
+     },
+     "type": "video",
+     "t": 40.35,
+     "dur": 1.14
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      250,
+      433,
+      779.140625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      529,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      312,
+      1421,
+      717,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-05_bahawalpur-sohan-halwa/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "sohan halwa",
+  "halwa"
+ ],
+ "caption": "سوہن حلوہ صرف ملتان کا نہیں… بہاولپور کا اپنا ہے 🍯\nTeen raaz: sabr, desi ghee, aur har mizaaj ka alag halwa.\n\n#RiyasatBahawalpur #Bahawalpur #SohanHalwa #BahawalpurFood #بہاولپور #سوہن_حلوہ #WinterFood",
+ "sources": [
+  "https://tribune.com.pk/story/2274935"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 5.9,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 8.1,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 12.3,
+   "sound": "time-clock"
+  },
+  {
+   "at": 18.4,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 25.43,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 26.43,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 33.9,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 42.27,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 42.47,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 49.17,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 55.27,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 55.47,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 62.67,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 62.97,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}

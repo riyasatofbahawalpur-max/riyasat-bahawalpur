@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 65.242,
+  "mean_volume_db": -17.0,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Halwa close up matches scene. Text is clean, clear and readable."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Big iron pan with halwa correctly shown. Text is well-formatted."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Plate of halwa shown for sabr (though scene description mentioned pan being stirred, footage shows the dish/plate well)."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Pan stirring/cooking shown correctly. Clean frame."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Halwa close-up with nuts/ghee. Text correctly displayed."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Crumbly halwa in pan shown. Clean and readable."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Festive lights and dancers shown for halwa fest. Good quality."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Old sweet shop at night clearly visible. All text elements correct."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Plate of halwa with spoon shown. Clean and matches the scene."
+  }
+ }
+}
