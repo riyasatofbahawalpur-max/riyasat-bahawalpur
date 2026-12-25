@@ -76,6 +76,10 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
    words with Urdu digits, `visual`, `search_queries`, `instagram_hashtags` (place-specific tags first),
    `caption` (Urdu hook line, Roman Urdu line, hashtags incl. #RiyasatBahawalpur #Bahawalpur, no CTA),
    `sfx` on 2–4 scenes (see "Sound effects"), `topic` (the place name — it also names the clips branch), `links` (addresses of public videos of this place, see "Footage sources"; aim for 8 or more), `theme`, `format`, `episode`.
+   **Many reels in one go:** `for_date` in scout mode takes several dates, comma separated (one run, about 3 min a place). GitHub keeps
+   one run plus one waiting; a third dispatch cancels the waiting one. A `library.json` clip can also carry `len` (seconds until the
+   creator's next cut, so the reel never shows the next shot), `band` + `fit: "blur"` for wide videos, and `zoom` (1.4 to 1.5) to make
+   those pictures bigger. Short clips are slowed up to 1.5 times, never frozen. The `reels` branch keeps the 40 newest reels.
 3. Push the script, dispatch **`mode=scout`, `for_date=P`**, wait (~5–15 min), then get the clips:
    `git clone -q --depth 1 -b clips-<topic-slug> https://github.com/riyasatofbahawalpur-max/riyasat-bahawalpur /tmp/clips`
    and open `sheet_*.jpg` and `index.json`. `<topic-slug>` = topic in lower case, everything except letters and digits as `-`.
