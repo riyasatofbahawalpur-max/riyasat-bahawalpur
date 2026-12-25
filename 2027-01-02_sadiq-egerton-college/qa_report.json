@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 56.644,
+  "mean_volume_db": -16.8,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Old college building shown matches scene 1. Text is clear and properly formatted."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "College grounds/front area shown. Headline and caption match scene context."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "College name board / building front clearly visible. Text correct."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Corridors view matches scene description. Urdu text is readable."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Main building exterior view. Text formatting and layout are clean."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Lawns and trees context depicted with students holding flowers. All good."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Grounds/sky view matches 'Flying Horse' reference. Clean framing."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Students today hanging out on lawns. Proper alignment and readability."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Dusk/outdoor scenery near college pond area. Clean composition and text."
+  }
+ }
+}

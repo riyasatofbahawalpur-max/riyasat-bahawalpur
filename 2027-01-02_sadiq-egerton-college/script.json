@@ -1,0 +1,1953 @@
+{
+ "episode": "Taleem — SE College",
+ "topic": "Sadiq Egerton College",
+ "theme": "property_students",
+ "format": "then_now",
+ "scenes": [
+  {
+   "vo": "اس کالج کی پہلی کلاس میں… صرف سات طالب علم تھے۔",
+   "on_screen": "صرف سات",
+   "visual": "Old college building",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_01.mp3",
+   "audio_dur": 4.559958,
+   "words": [
+    {
+     "text": "اس",
+     "start": 0.0,
+     "end": 0.193
+    },
+    {
+     "text": "کالج",
+     "start": 0.193,
+     "end": 0.579
+    },
+    {
+     "text": "کی",
+     "start": 0.579,
+     "end": 0.772
+    },
+    {
+     "text": "پہلی",
+     "start": 0.772,
+     "end": 1.158
+    },
+    {
+     "text": "کلاس",
+     "start": 1.158,
+     "end": 1.544
+    },
+    {
+     "text": "میں…",
+     "start": 1.544,
+     "end": 1.93
+    },
+    {
+     "text": "صرف",
+     "start": 2.472,
+     "end": 2.84
+    },
+    {
+     "text": "سات",
+     "start": 2.84,
+     "end": 3.209
+    },
+    {
+     "text": "طالب",
+     "start": 3.209,
+     "end": 3.7
+    },
+    {
+     "text": "علم",
+     "start": 3.7,
+     "end": 4.069
+    },
+    {
+     "text": "تھے۔",
+     "start": 4.069,
+     "end": 4.56
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 37.48,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.13,
+      0.87
+     ],
+     "len": 1.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 0.08,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 4.81,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 37.48,
+     "dur": 1.8200000000000018
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.405
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      273,
+      433,
+      756.78125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      269,
+      1421,
+      760,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_01.mp4"
+  },
+  {
+   "vo": "سن اٹھارہ سو چھیاسی… بہاولپور کا ایس ای کالج۔ تب آس پاس بس دو کالج اور تھے… دونوں لاہور میں۔",
+   "on_screen": "سال 1886",
+   "visual": "College front",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_02.mp3",
+   "audio_dur": 7.947833,
+   "words": [
+    {
+     "text": "سن",
+     "start": 0.0,
+     "end": 0.169
+    },
+    {
+     "text": "اٹھارہ",
+     "start": 0.169,
+     "end": 0.677
+    },
+    {
+     "text": "سو",
+     "start": 0.677,
+     "end": 0.846
+    },
+    {
+     "text": "چھیاسی…",
+     "start": 0.846,
+     "end": 1.438
+    },
+    {
+     "text": "بہاولپور",
+     "start": 2.021,
+     "end": 2.707
+    },
+    {
+     "text": "کا",
+     "start": 2.707,
+     "end": 2.878
+    },
+    {
+     "text": "ایس",
+     "start": 2.878,
+     "end": 3.135
+    },
+    {
+     "text": "ای",
+     "start": 3.135,
+     "end": 3.307
+    },
+    {
+     "text": "کالج۔",
+     "start": 3.307,
+     "end": 3.735
+    },
+    {
+     "text": "تب",
+     "start": 4.373,
+     "end": 4.558
+    },
+    {
+     "text": "آس",
+     "start": 4.558,
+     "end": 4.744
+    },
+    {
+     "text": "پاس",
+     "start": 4.744,
+     "end": 5.022
+    },
+    {
+     "text": "بس",
+     "start": 5.022,
+     "end": 5.208
+    },
+    {
+     "text": "دو",
+     "start": 5.208,
+     "end": 5.394
+    },
+    {
+     "text": "کالج",
+     "start": 5.394,
+     "end": 5.765
+    },
+    {
+     "text": "اور",
+     "start": 5.765,
+     "end": 6.044
+    },
+    {
+     "text": "تھے…",
+     "start": 6.044,
+     "end": 6.415
+    },
+    {
+     "text": "دونوں",
+     "start": 6.977,
+     "end": 7.324
+    },
+    {
+     "text": "لاہور",
+     "start": 7.324,
+     "end": 7.671
+    },
+    {
+     "text": "میں۔",
+     "start": 7.671,
+     "end": 7.948
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 5.58,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 4.68,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 29.75,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 8.198,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 5.58,
+     "dur": 1.7000000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 4.68,
+     "dur": 2.0495
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 29.75,
+     "dur": 2.0495
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 5.58,
+     "dur": 1.7000000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      285,
+      433,
+      744.109375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      661,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      246,
+      1421,
+      783,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_02.mp4"
+  },
+  {
+   "vo": "ایس ای کا مطلب ہے… صادق ایجرٹن۔ ایک نواب کا نام… اور ایک انگریز گورنر کا۔",
+   "on_screen": "صادق ایجرٹن",
+   "visual": "College name board",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_03.mp3",
+   "audio_dur": 6.2315,
+   "words": [
+    {
+     "text": "ایس",
+     "start": 0.0,
+     "end": 0.222
+    },
+    {
+     "text": "ای",
+     "start": 0.222,
+     "end": 0.37
+    },
+    {
+     "text": "کا",
+     "start": 0.37,
+     "end": 0.517
+    },
+    {
+     "text": "مطلب",
+     "start": 0.517,
+     "end": 0.813
+    },
+    {
+     "text": "ہے…",
+     "start": 0.813,
+     "end": 1.614
+    },
+    {
+     "text": "صادق",
+     "start": 1.614,
+     "end": 1.91
+    },
+    {
+     "text": "ایجرٹن۔",
+     "start": 1.91,
+     "end": 2.665
+    },
+    {
+     "text": "ایک",
+     "start": 2.665,
+     "end": 3.555
+    },
+    {
+     "text": "نواب",
+     "start": 3.555,
+     "end": 3.851
+    },
+    {
+     "text": "کا",
+     "start": 3.851,
+     "end": 3.999
+    },
+    {
+     "text": "نام…",
+     "start": 3.999,
+     "end": 4.295
+    },
+    {
+     "text": "اور",
+     "start": 4.295,
+     "end": 4.975
+    },
+    {
+     "text": "ایک",
+     "start": 4.975,
+     "end": 5.197
+    },
+    {
+     "text": "انگریز",
+     "start": 5.197,
+     "end": 5.64
+    },
+    {
+     "text": "گورنر",
+     "start": 5.64,
+     "end": 6.01
+    },
+    {
+     "text": "کا۔",
+     "start": 6.01,
+     "end": 6.231
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 1.08,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 37.48,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.13,
+      0.87
+     ],
+     "len": 1.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 6.481,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 1.08,
+     "dur": 2.160333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 37.48,
+     "dur": 1.8200000000000014
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 1.08,
+     "dur": 2.160333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      256,
+      433,
+      773.359375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      238,
+      1421,
+      791,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_03.mp4"
+  },
+  {
+   "vo": "شروع میں یہاں فیس نہیں تھی۔ الٹا… ریاست طالب علموں کو وظیفہ دیتی تھی۔",
+   "on_screen": "فیس نہیں، وظیفہ",
+   "visual": "Corridors",
+   "sfx": [
+    {
+     "sound": "coin",
+     "at": 3.4
+    }
+   ],
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_04.mp3",
+   "audio_dur": 5.235417,
+   "words": [
+    {
+     "text": "شروع",
+     "start": 0.0,
+     "end": 0.264
+    },
+    {
+     "text": "میں",
+     "start": 0.264,
+     "end": 0.462
+    },
+    {
+     "text": "یہاں",
+     "start": 0.462,
+     "end": 0.725
+    },
+    {
+     "text": "فیس",
+     "start": 0.725,
+     "end": 0.923
+    },
+    {
+     "text": "نہیں",
+     "start": 0.923,
+     "end": 1.187
+    },
+    {
+     "text": "تھی۔",
+     "start": 1.187,
+     "end": 1.451
+    },
+    {
+     "text": "الٹا…",
+     "start": 2.113,
+     "end": 2.468
+    },
+    {
+     "text": "ریاست",
+     "start": 2.854,
+     "end": 3.265
+    },
+    {
+     "text": "طالب",
+     "start": 3.265,
+     "end": 3.593
+    },
+    {
+     "text": "علموں",
+     "start": 3.593,
+     "end": 4.004
+    },
+    {
+     "text": "کو",
+     "start": 4.004,
+     "end": 4.168
+    },
+    {
+     "text": "وظیفہ",
+     "start": 4.168,
+     "end": 4.578
+    },
+    {
+     "text": "دیتی",
+     "start": 4.578,
+     "end": 4.907
+    },
+    {
+     "text": "تھی۔",
+     "start": 4.907,
+     "end": 5.235
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 23.48,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.6,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 26.91,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 25.55,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.21,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    }
+   ],
+   "dur": 5.485,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 23.48,
+     "dur": 1.8350000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 26.91,
+     "dur": 1.8199999999999983
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 25.55,
+     "dur": 1.21
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      220,
+      433,
+      808.125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      223,
+      1421,
+      806,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_04.mp4"
+  },
+  {
+   "vo": "عمارتیں بدلتی رہیں… پھر انیس سو اکیاون میں… کالج اس عمارت میں آیا۔",
+   "on_screen": "نیا گھر، 1951",
+   "visual": "Main building",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 4.6
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_05.mp3",
+   "audio_dur": 4.963792,
+   "words": [
+    {
+     "text": "عمارتیں",
+     "start": 0.0,
+     "end": 0.523
+    },
+    {
+     "text": "بدلتی",
+     "start": 0.523,
+     "end": 0.896
+    },
+    {
+     "text": "رہیں…",
+     "start": 0.896,
+     "end": 1.269
+    },
+    {
+     "text": "پھر",
+     "start": 1.872,
+     "end": 2.065
+    },
+    {
+     "text": "انیس",
+     "start": 2.065,
+     "end": 2.322
+    },
+    {
+     "text": "سو",
+     "start": 2.322,
+     "end": 2.451
+    },
+    {
+     "text": "اکیاون",
+     "start": 2.451,
+     "end": 2.838
+    },
+    {
+     "text": "میں…",
+     "start": 2.838,
+     "end": 3.095
+    },
+    {
+     "text": "کالج",
+     "start": 3.545,
+     "end": 3.861
+    },
+    {
+     "text": "اس",
+     "start": 3.861,
+     "end": 4.018
+    },
+    {
+     "text": "عمارت",
+     "start": 4.018,
+     "end": 4.412
+    },
+    {
+     "text": "میں",
+     "start": 4.412,
+     "end": 4.649
+    },
+    {
+     "text": "آیا۔",
+     "start": 4.649,
+     "end": 4.964
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 14.41,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.3,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 26.45,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 5.214,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 14.41,
+     "dur": 1.7380000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 26.45,
+     "dur": 1.738
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 14.41,
+     "dur": 1.738
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      264,
+      433,
+      765.53125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      279,
+      1421,
+      750,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_05.mp4"
+  },
+  {
+   "vo": "اسی کالج سے پڑھے… احمد ندیم قاسمی… اردو کے بڑے شاعر اور افسانہ نگار۔",
+   "on_screen": "احمد ندیم قاسمی",
+   "visual": "Lawns and trees",
+   "sfx": [
+    {
+     "sound": "pen",
+     "at": 0.8
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_06.mp3",
+   "audio_dur": 5.870417,
+   "words": [
+    {
+     "text": "اسی",
+     "start": 0.0,
+     "end": 0.243
+    },
+    {
+     "text": "کالج",
+     "start": 0.243,
+     "end": 0.566
+    },
+    {
+     "text": "سے",
+     "start": 0.566,
+     "end": 0.728
+    },
+    {
+     "text": "پڑھے…",
+     "start": 0.728,
+     "end": 1.132
+    },
+    {
+     "text": "احمد",
+     "start": 1.619,
+     "end": 1.966
+    },
+    {
+     "text": "ندیم",
+     "start": 1.966,
+     "end": 2.313
+    },
+    {
+     "text": "قاسمی…",
+     "start": 2.313,
+     "end": 2.834
+    },
+    {
+     "text": "اردو",
+     "start": 3.536,
+     "end": 3.882
+    },
+    {
+     "text": "کے",
+     "start": 3.882,
+     "end": 4.055
+    },
+    {
+     "text": "بڑے",
+     "start": 4.055,
+     "end": 4.314
+    },
+    {
+     "text": "شاعر",
+     "start": 4.314,
+     "end": 4.66
+    },
+    {
+     "text": "اور",
+     "start": 4.66,
+     "end": 4.92
+    },
+    {
+     "text": "افسانہ",
+     "start": 4.92,
+     "end": 5.438
+    },
+    {
+     "text": "نگار۔",
+     "start": 5.438,
+     "end": 5.87
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 7.75,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 23.85,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 16.61,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 6.12,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 7.75,
+     "dur": 2.235
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 23.85,
+     "dur": 1.1
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 16.61,
+     "dur": 2.1
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      239,
+      433,
+      789.765625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      273,
+      1421,
+      756,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_06.mp4"
+  },
+  {
+   "vo": "اور ہاکی کے… سمیع اللہ… جنہیں دنیا فلائنگ ہارس کہتی تھی۔",
+   "on_screen": "فلائنگ ہارس",
+   "visual": "Grounds",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_07.mp3",
+   "audio_dur": 4.524708,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.217
+    },
+    {
+     "text": "ہاکی",
+     "start": 0.217,
+     "end": 0.506
+    },
+    {
+     "text": "کے…",
+     "start": 0.506,
+     "end": 0.722
+    },
+    {
+     "text": "سمیع",
+     "start": 1.25,
+     "end": 1.518
+    },
+    {
+     "text": "اللہ…",
+     "start": 1.518,
+     "end": 1.854
+    },
+    {
+     "text": "جنہیں",
+     "start": 2.407,
+     "end": 2.8
+    },
+    {
+     "text": "دنیا",
+     "start": 2.8,
+     "end": 3.113
+    },
+    {
+     "text": "فلائنگ",
+     "start": 3.113,
+     "end": 3.584
+    },
+    {
+     "text": "ہارس",
+     "start": 3.584,
+     "end": 3.897
+    },
+    {
+     "text": "کہتی",
+     "start": 3.897,
+     "end": 4.211
+    },
+    {
+     "text": "تھی۔",
+     "start": 4.211,
+     "end": 4.525
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 32.25,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 34.75,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 4.775,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 32.25,
+     "dur": 2.3875
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 34.75,
+     "dur": 2.0
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      276,
+      433,
+      753.0625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      347,
+      1421,
+      682,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_07.mp4"
+  },
+  {
+   "vo": "آج یہاں کلاسیں بھری ہوئی ہیں… لان میں دوست بیٹھے ہیں… اور لائبریری میں ہزاروں کتابیں ہیں۔",
+   "on_screen": "آج کا کالج",
+   "visual": "Students today",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_08.mp3",
+   "audio_dur": 6.054833,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.137
+    },
+    {
+     "text": "یہاں",
+     "start": 0.137,
+     "end": 0.411
+    },
+    {
+     "text": "کلاسیں",
+     "start": 0.411,
+     "end": 0.822
+    },
+    {
+     "text": "بھری",
+     "start": 0.822,
+     "end": 1.096
+    },
+    {
+     "text": "ہوئی",
+     "start": 1.096,
+     "end": 1.37
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.37,
+     "end": 1.644
+    },
+    {
+     "text": "لان",
+     "start": 2.234,
+     "end": 2.432
+    },
+    {
+     "text": "میں",
+     "start": 2.432,
+     "end": 2.631
+    },
+    {
+     "text": "دوست",
+     "start": 2.631,
+     "end": 2.895
+    },
+    {
+     "text": "بیٹھے",
+     "start": 2.895,
+     "end": 3.226
+    },
+    {
+     "text": "ہیں…",
+     "start": 3.226,
+     "end": 3.49
+    },
+    {
+     "text": "اور",
+     "start": 4.081,
+     "end": 4.278
+    },
+    {
+     "text": "لائبریری",
+     "start": 4.278,
+     "end": 4.805
+    },
+    {
+     "text": "میں",
+     "start": 4.805,
+     "end": 5.002
+    },
+    {
+     "text": "ہزاروں",
+     "start": 5.002,
+     "end": 5.397
+    },
+    {
+     "text": "کتابیں",
+     "start": 5.397,
+     "end": 5.792
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.792,
+     "end": 6.055
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 13.25,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 16.98,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 7.58,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/B.mp4",
+     "t": 0.08,
+     "src_dur": 28.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.71,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     }
+    }
+   ],
+   "dur": 6.305,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 13.25,
+     "dur": 2.1016666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 16.98,
+     "dur": 2.0
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@notebook629_",
+      "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+     },
+     "type": "video",
+     "t": 7.58,
+     "dur": 1.9
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      323,
+      433,
+      705.125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      661,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      207,
+      1421,
+      822,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_08.mp4"
+  },
+  {
+   "vo": "مگر کہانی شروع ہوئی تھی… ایک چھوٹی سی کلاس سے… جہاں طالب علم تھے… صرف سات۔",
+   "on_screen": "شروعات سات سے",
+   "visual": "College at dusk",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/voice/vo_09.mp3",
+   "audio_dur": 6.335792,
+   "words": [
+    {
+     "text": "مگر",
+     "start": 0.0,
+     "end": 0.206
+    },
+    {
+     "text": "کہانی",
+     "start": 0.206,
+     "end": 0.55
+    },
+    {
+     "text": "شروع",
+     "start": 0.55,
+     "end": 0.825
+    },
+    {
+     "text": "ہوئی",
+     "start": 0.825,
+     "end": 1.099
+    },
+    {
+     "text": "تھی…",
+     "start": 1.099,
+     "end": 1.374
+    },
+    {
+     "text": "ایک",
+     "start": 1.922,
+     "end": 2.138
+    },
+    {
+     "text": "چھوٹی",
+     "start": 2.138,
+     "end": 2.498
+    },
+    {
+     "text": "سی",
+     "start": 2.498,
+     "end": 2.642
+    },
+    {
+     "text": "کلاس",
+     "start": 2.642,
+     "end": 2.93
+    },
+    {
+     "text": "سے…",
+     "start": 2.93,
+     "end": 3.146
+    },
+    {
+     "text": "جہاں",
+     "start": 3.827,
+     "end": 4.107
+    },
+    {
+     "text": "طالب",
+     "start": 4.107,
+     "end": 4.387
+    },
+    {
+     "text": "علم",
+     "start": 4.387,
+     "end": 4.598
+    },
+    {
+     "text": "تھے…",
+     "start": 4.598,
+     "end": 4.878
+    },
+    {
+     "text": "صرف",
+     "start": 5.351,
+     "end": 5.773
+    },
+    {
+     "text": "سات۔",
+     "start": 5.773,
+     "end": 6.336
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 2.58,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 11.15,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-egerton-college/src/A.mp4",
+     "t": 37.48,
+     "src_dur": 39.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.13,
+      0.87
+     ],
+     "len": 1.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     }
+    }
+   ],
+   "dur": 6.586,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 2.58,
+     "dur": 2.195333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 11.15,
+     "dur": 2.195333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@travell_honey",
+      "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+     },
+     "type": "video",
+     "t": 37.48,
+     "dur": 1.8200000000000016
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      163,
+      433,
+      865.84375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      675,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      228,
+      1421,
+      801,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-02_sadiq-egerton-college/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "se college",
+  "s.e college"
+ ],
+ "caption": "بہاولپور کے اس کالج کی پہلی کلاس میں صرف 7 طالب علم تھے 🎓\nSE College Bahawalpur, 1886 se… fees nahi thi, ulta wazifa milta tha.\n\n#RiyasatBahawalpur #Bahawalpur #SECollege #SadiqEgertonCollege #AhmadNadeemQasmi #بہاولپور #StudentLife",
+ "sources": [
+  "https://www.dawn.com/news/532583/dateline-bahawalpur-sadiq-egerton-college-turns-125",
+  "https://paknetmag.blogspot.com/2009/08/centenary-of-government-s-e-college.html"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-drop"
+  },
+  {
+   "at": 4.81,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 5.06,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 13.01,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 13.21,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 19.51,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 22.91,
+   "sound": "money-coin-drop"
+  },
+  {
+   "at": 25.01,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 29.61,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 30.24,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 31.04,
+   "sound": "writing-pen-write"
+  },
+  {
+   "at": 36.38,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 36.58,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 41.18,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 47.48,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 47.68,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 54.08,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 54.38,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
