@@ -1,0 +1,108 @@
+{
+ "episode": "Naya Bahawalpur — Imtiaz Mega",
+ "topic": "Imtiaz Mega Bahawalpur",
+ "theme": "modern_business",
+ "format": "then_now",
+ "scenes": [
+  {
+   "vo": "بہاولپور کا یہ بڑا اسٹور… کبھی گلی کی ایک کریانے کی دکان تھا۔",
+   "on_screen": "گلی کی دکان",
+   "visual": "Big store front",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سن انیس سو پچپن… کراچی… بہادرآباد کی ایک چھوٹی سی گلی۔ وہاں کریانے کی ایک دکان کھلی۔",
+   "on_screen": "1955، کراچی",
+   "visual": "Shelves of groceries",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "مالک کا بیٹا… سائیکل رکشے پر… گھر گھر سودا پہنچاتا تھا۔ نام تھا… امتیاز۔",
+   "on_screen": "سائیکل رکشہ",
+   "visual": "Trolley moving",
+   "sfx": [
+    {
+     "sound": "bell",
+     "at": 2.0
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پھر ساتھ والی دکانیں ملتی گئیں… چھت اونچی ہوتی گئی… اور دکان… اسٹور بن گئی۔",
+   "on_screen": "دکان سے اسٹور",
+   "visual": "Aisles",
+   "sfx": "whoosh-medium-medium",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آج وہی نام… بہاولپور میں ہے۔ نور محل روڈ پر… ایس ایس ٹاور میں… امتیاز میگا۔",
+   "on_screen": "نور محل روڈ",
+   "visual": "Imtiaz sign",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 3.6
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اندر سبزی بھی ہے… جوتے بھی… برتن بھی… اور کراکری بھی۔ سب… ایک چھت کے نیچے۔",
+   "on_screen": "ایک چھت کے نیچے",
+   "visual": "Departments",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "گوگل پر… چار ہزار چار سو سے زیادہ ریویو ہیں… اور اوسط… چار اعشاریہ تین۔",
+   "on_screen": "4.3 ریٹنگ",
+   "visual": "Shoppers",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "لوگ لکھتے ہیں… تقریباً ہر چیز… ایک ہی جگہ مل جاتی ہے… اور دام بھی مناسب ہیں۔",
+   "on_screen": "ہر چیز ایک جگہ",
+   "visual": "Counters",
+   "sfx": [
+    {
+     "sound": "money",
+     "at": 4.2
+    }
+   ],
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "ٹرالی بھر جاتی ہے… اور یقین نہیں آتا… شروعات تھی… گلی کی ایک دکان۔",
+   "on_screen": "شروعات ایک دکان",
+   "visual": "Store wide",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "imtiaz"
+ ],
+ "caption": "بہاولپور کا یہ بڑا اسٹور کبھی گلی کی ایک کریانے کی دکان تھا 🛒\nImtiaz Mega, Noor Mahal Road… kahani shuru hui 1955 mein, Karachi ki ek gali se.\n\n#RiyasatBahawalpur #Bahawalpur #ImtiazMega #NoorMahalRoad #SSTower #بہاولپور #NayaBahawalpur",
+ "sources": [
+  "https://aurora.dawn.com/news/1142028",
+  "data/businesses.json (Google reviews checked 2026-12-25)"
+ ],
+ "links": []
+}
