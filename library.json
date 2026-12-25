@@ -1,0 +1,357 @@
+{
+ "clips": [
+  {
+   "id": "D06",
+   "file": "src/D.mp4",
+   "t": 7.15,
+   "len": 1.11,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "A19+2.6",
+   "file": "src/A.mp4",
+   "t": 77.44,
+   "len": 2.6,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "C09",
+   "file": "src/C.mp4",
+   "t": 14.75,
+   "len": 2.1,
+   "src_dur": 21.33,
+   "platform": "instagram",
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+  },
+  {
+   "id": "R01+1.6",
+   "file": "src/R.mp4",
+   "t": 6.49,
+   "len": 1.6,
+   "src_dur": 19.23,
+   "platform": "instagram",
+   "creator": "@houbarafoundation",
+   "url": "https://www.instagram.com/p/De_jlBLysAm/"
+  },
+  {
+   "id": "D05+1.5",
+   "file": "src/D.mp4",
+   "t": 5.28,
+   "len": 1.5,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "C02",
+   "file": "src/C.mp4",
+   "t": 2.71,
+   "len": 1.99,
+   "src_dur": 21.33,
+   "platform": "instagram",
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+  },
+  {
+   "id": "A14+3",
+   "file": "src/A.mp4",
+   "t": 51.44,
+   "len": 3.0,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "D17",
+   "file": "src/D.mp4",
+   "t": 29.21,
+   "len": 1.57,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "A05",
+   "file": "src/A.mp4",
+   "t": 19.12,
+   "len": 1.36,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "A16+2.5",
+   "file": "src/A.mp4",
+   "t": 62.24,
+   "len": 2.5,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "P01+2.5",
+   "file": "src/P.mp4",
+   "t": 5.67,
+   "len": 2.5,
+   "src_dur": 22.37,
+   "platform": "instagram",
+   "creator": "@houbarafoundation",
+   "url": "https://www.instagram.com/p/DewLqQVyCg0/"
+  },
+  {
+   "id": "O00+2.4",
+   "file": "src/O.mp4",
+   "t": 0.08,
+   "len": 2.4,
+   "src_dur": 24.48,
+   "platform": "instagram",
+   "creator": "@houbarafoundation",
+   "url": "https://www.instagram.com/p/DcDM4jFCsBV/"
+  },
+  {
+   "id": "M04+2.5",
+   "file": "src/M.mp4",
+   "t": 22.59,
+   "len": 2.5,
+   "src_dur": 39.39,
+   "platform": "instagram",
+   "creator": "@houbarafoundation",
+   "url": "https://www.instagram.com/p/DdvihBQyZ-R/"
+  },
+  {
+   "id": "A21+3",
+   "file": "src/A.mp4",
+   "t": 92.52,
+   "len": 3.0,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "C05",
+   "file": "src/C.mp4",
+   "t": 7.93,
+   "len": 1.36,
+   "src_dur": 21.33,
+   "platform": "instagram",
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+  },
+  {
+   "id": "G05",
+   "file": "src/G.mp4",
+   "t": 8.45,
+   "len": 1.34,
+   "src_dur": 60.77,
+   "platform": "instagram",
+   "creator": "@salmanfayaz01",
+   "url": "https://www.instagram.com/p/DY4iHdTo_LV/"
+  },
+  {
+   "id": "F00+2.4",
+   "file": "src/F.mp4",
+   "t": 0.08,
+   "len": 2.4,
+   "src_dur": 11.7,
+   "platform": "instagram",
+   "creator": "@yahya.createss",
+   "url": "https://www.instagram.com/p/DX1uWuWsEsT/"
+  },
+  {
+   "id": "D10",
+   "file": "src/D.mp4",
+   "t": 13.41,
+   "len": 1.34,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "C03",
+   "file": "src/C.mp4",
+   "t": 4.86,
+   "len": 1.28,
+   "src_dur": 21.33,
+   "platform": "instagram",
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+  },
+  {
+   "id": "D08",
+   "file": "src/D.mp4",
+   "t": 9.75,
+   "len": 1.74,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "A03",
+   "file": "src/A.mp4",
+   "t": 15.68,
+   "len": 1.44,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62,
+   "fit": "blur"
+  },
+  {
+   "id": "C07",
+   "file": "src/C.mp4",
+   "t": 10.82,
+   "len": 1.4,
+   "src_dur": 21.33,
+   "platform": "instagram",
+   "creator": "@pakistantravellers",
+   "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+  },
+  {
+   "id": "D09",
+   "file": "src/D.mp4",
+   "t": 11.65,
+   "len": 1.61,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "A23+2.6",
+   "file": "src/A.mp4",
+   "t": 103.4,
+   "len": 2.6,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "A25@3+2.4",
+   "file": "src/A.mp4",
+   "t": 120.2,
+   "len": 2.4,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "A26+3",
+   "file": "src/A.mp4",
+   "t": 122.84,
+   "len": 3.0,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "A27+2.5",
+   "file": "src/A.mp4",
+   "t": 128.48,
+   "len": 2.5,
+   "src_dur": 248.64,
+   "platform": "facebook",
+   "creator": "@Discover Pakistan",
+   "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
+   "focus_x": 0.62
+  },
+  {
+   "id": "D15",
+   "file": "src/D.mp4",
+   "t": 25.25,
+   "len": 1.91,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  },
+  {
+   "id": "D11+2.5",
+   "file": "src/D.mp4",
+   "t": 14.91,
+   "len": 2.5,
+   "src_dur": 34.63,
+   "platform": "instagram",
+   "creator": "@naba_k",
+   "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "D06",
+   "A19+2.6",
+   "C09"
+  ],
+  "2": [
+   "R01+1.6",
+   "D05+1.5",
+   "C02"
+  ],
+  "3": [
+   "A14+3",
+   "D17",
+   "A05",
+   "A16+2.5"
+  ],
+  "4": [
+   "P01+2.5",
+   "O00+2.4",
+   "M04+2.5"
+  ],
+  "5": [
+   "A21+3",
+   "C05",
+   "G05"
+  ],
+  "6": [
+   "F00+2.4",
+   "D10",
+   "C03",
+   "D08"
+  ],
+  "7": [
+   "A03",
+   "C07",
+   "D09",
+   "A23+2.6"
+  ],
+  "8": [
+   "A25@3+2.4",
+   "A26+3",
+   "A27+2.5"
+  ],
+  "9": [
+   "C09",
+   "D15",
+   "A16+2.5",
+   "D11+2.5"
+  ]
+ },
+ "general": []
+}
