@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 65.624,
+  "mean_volume_db": -16.7,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage clearly shows the ship model on the lawn with Noor Mahal behind it. Urdu text is correct, readable, and well-placed."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows the ship and red carpet with Noor Mahal in the background as required. Text is clean and correct."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Interior view showing ship's wheel and wooden cabin/seating. All text elements are accurate and readable."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows the ship standing on dry ground. Text is properly rendered and clean."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Ship illuminated at dusk. Text formatting and footage match the scene requirements perfectly."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Overhead/exterior view of the ship with seating area. Text is clean and legible."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Night view of the illuminated palace from the ship deck. Text is clear and correct."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Drone/wide shot showing Noor Mahal clearly. Text is well-positioned and legible."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "View of the lit palace from the deck at night. Urdu text is accurate and correctly formatted."
+  }
+ }
+}

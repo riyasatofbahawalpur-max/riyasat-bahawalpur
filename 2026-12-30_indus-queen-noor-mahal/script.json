@@ -1,0 +1,2051 @@
+{
+ "episode": "Tareekh — Nawab ka teen manzila jahaz",
+ "topic": "Indus Queen Noor Mahal",
+ "theme": "tareekh",
+ "format": "story_loop",
+ "scenes": [
+  {
+   "vo": "صحرا کے کنارے… ایک نواب کے پاس… اپنا تین منزلہ جہاز تھا۔",
+   "on_screen": "نواب کا جہاز",
+   "visual": "Ship on the lawn, Noor Mahal behind",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_01.mp3",
+   "audio_dur": 6.493083,
+   "words": [
+    {
+     "text": "صحرا",
+     "start": 0.0,
+     "end": 0.491
+    },
+    {
+     "text": "کے",
+     "start": 0.491,
+     "end": 0.737
+    },
+    {
+     "text": "کنارے…",
+     "start": 0.737,
+     "end": 1.474
+    },
+    {
+     "text": "ایک",
+     "start": 2.202,
+     "end": 2.702
+    },
+    {
+     "text": "نواب",
+     "start": 2.702,
+     "end": 3.368
+    },
+    {
+     "text": "کے",
+     "start": 3.368,
+     "end": 3.701
+    },
+    {
+     "text": "پاس…",
+     "start": 3.701,
+     "end": 4.367
+    },
+    {
+     "text": "اپنا",
+     "start": 4.62,
+     "end": 4.994
+    },
+    {
+     "text": "تین",
+     "start": 4.994,
+     "end": 5.275
+    },
+    {
+     "text": "منزلہ",
+     "start": 5.275,
+     "end": 5.744
+    },
+    {
+     "text": "جہاز",
+     "start": 5.744,
+     "end": 6.118
+    },
+    {
+     "text": "تھا۔",
+     "start": 6.118,
+     "end": 6.493
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 2.68,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.2,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 2.98,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 6.62,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.5,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 6.743,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 2.68,
+     "dur": 2.2476666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 2.98,
+     "dur": 1.9
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 6.62,
+     "dur": 2.2476666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      278,
+      433,
+      751.765625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      569,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      288,
+      1421,
+      741,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_01.mp4"
+  },
+  {
+   "vo": "نام تھا… ستلج کوئین۔ یعنی دریائے ستلج کی ملکہ۔",
+   "on_screen": "ستلج کی ملکہ",
+   "visual": "Red carpet to the ship",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_02.mp3",
+   "audio_dur": 5.362875,
+   "words": [
+    {
+     "text": "نام",
+     "start": 0.0,
+     "end": 0.346
+    },
+    {
+     "text": "تھا…",
+     "start": 0.346,
+     "end": 0.807
+    },
+    {
+     "text": "ستلج",
+     "start": 1.258,
+     "end": 1.688
+    },
+    {
+     "text": "کوئین۔",
+     "start": 1.688,
+     "end": 2.333
+    },
+    {
+     "text": "یعنی",
+     "start": 2.939,
+     "end": 3.401
+    },
+    {
+     "text": "دریائے",
+     "start": 3.401,
+     "end": 4.093
+    },
+    {
+     "text": "ستلج",
+     "start": 4.093,
+     "end": 4.555
+    },
+    {
+     "text": "کی",
+     "start": 4.555,
+     "end": 4.786
+    },
+    {
+     "text": "ملکہ۔",
+     "start": 4.786,
+     "end": 5.363
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 5.15,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.81,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 6.12,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 5.613,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 5.15,
+     "dur": 1.81
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 6.12,
+     "dur": 1.871
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 5.15,
+     "dur": 1.8099999999999998
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      304,
+      433,
+      725.6875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      671,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      395,
+      1421,
+      634,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_02.mp4"
+  },
+  {
+   "vo": "تب ستلج بہاولپور کے پاس سے بہتا تھا… اور شاہی خاندان… اسی جہاز میں سفر کرتا تھا۔",
+   "on_screen": "شاہی سفر",
+   "visual": "Ship's wheel and wooden cabin",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 0.6
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_03.mp3",
+   "audio_dur": 6.899417,
+   "words": [
+    {
+     "text": "تب",
+     "start": 0.354,
+     "end": 0.529
+    },
+    {
+     "text": "ستلج",
+     "start": 0.529,
+     "end": 0.878
+    },
+    {
+     "text": "بہاولپور",
+     "start": 0.878,
+     "end": 1.575
+    },
+    {
+     "text": "کے",
+     "start": 1.575,
+     "end": 1.749
+    },
+    {
+     "text": "پاس",
+     "start": 1.749,
+     "end": 2.011
+    },
+    {
+     "text": "سے",
+     "start": 2.011,
+     "end": 2.185
+    },
+    {
+     "text": "بہتا",
+     "start": 2.185,
+     "end": 2.534
+    },
+    {
+     "text": "تھا…",
+     "start": 2.534,
+     "end": 2.882
+    },
+    {
+     "text": "اور",
+     "start": 3.289,
+     "end": 3.64
+    },
+    {
+     "text": "شاہی",
+     "start": 3.64,
+     "end": 4.107
+    },
+    {
+     "text": "خاندان…",
+     "start": 4.107,
+     "end": 4.925
+    },
+    {
+     "text": "اسی",
+     "start": 5.146,
+     "end": 5.397
+    },
+    {
+     "text": "جہاز",
+     "start": 5.397,
+     "end": 5.731
+    },
+    {
+     "text": "میں",
+     "start": 5.731,
+     "end": 5.981
+    },
+    {
+     "text": "سفر",
+     "start": 5.981,
+     "end": 6.232
+    },
+    {
+     "text": "کرتا",
+     "start": 6.232,
+     "end": 6.566
+    },
+    {
+     "text": "تھا۔",
+     "start": 6.566,
+     "end": 6.899
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 7.11,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 10.11,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.87,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 13.15,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 2.98,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    }
+   ],
+   "dur": 7.149,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 7.11,
+     "dur": 1.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 10.11,
+     "dur": 2.5245
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 13.15,
+     "dur": 2.2
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      324,
+      433,
+      705.3125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      671,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      215,
+      1421,
+      814,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_03.mp4"
+  },
+  {
+   "vo": "پھر دریا سوکھ گیا… اور پانی کے بغیر… جہاز کس کام کا؟",
+   "on_screen": "دریا سوکھ گیا",
+   "visual": "Ship standing on dry ground",
+   "sfx": "none",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_04.mp3",
+   "audio_dur": 5.635167,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.33
+    },
+    {
+     "text": "دریا",
+     "start": 0.33,
+     "end": 1.192
+    },
+    {
+     "text": "سوکھ",
+     "start": 1.192,
+     "end": 1.631
+    },
+    {
+     "text": "گیا…",
+     "start": 1.631,
+     "end": 2.457
+    },
+    {
+     "text": "اور",
+     "start": 2.457,
+     "end": 2.786
+    },
+    {
+     "text": "پانی",
+     "start": 2.786,
+     "end": 3.226
+    },
+    {
+     "text": "کے",
+     "start": 3.226,
+     "end": 3.446
+    },
+    {
+     "text": "بغیر…",
+     "start": 3.446,
+     "end": 4.316
+    },
+    {
+     "text": "جہاز",
+     "start": 4.316,
+     "end": 4.756
+    },
+    {
+     "text": "کس",
+     "start": 4.756,
+     "end": 4.976
+    },
+    {
+     "text": "کام",
+     "start": 4.976,
+     "end": 5.305
+    },
+    {
+     "text": "کا؟",
+     "start": 5.305,
+     "end": 5.635
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 12.16,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.6,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 9.12,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.8,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 5.885,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 12.16,
+     "dur": 1.9616666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 9.12,
+     "dur": 1.9616666666666664
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 12.16,
+     "dur": 1.9616666666666664
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      290,
+      433,
+      739.5625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      569,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      305,
+      1421,
+      724,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_04.mp4"
+  },
+  {
+   "vo": "جہاز کو دریائے سندھ پہنچایا گیا… اور وہاں اسے نیا نام ملا… انڈس کوئین۔",
+   "on_screen": "انڈس کوئین",
+   "visual": "Ship at dusk",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_05.mp3",
+   "audio_dur": 6.718458,
+   "words": [
+    {
+     "text": "جہاز",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "کو",
+     "start": 0.383,
+     "end": 0.575
+    },
+    {
+     "text": "دریائے",
+     "start": 0.575,
+     "end": 1.15
+    },
+    {
+     "text": "سندھ",
+     "start": 1.15,
+     "end": 1.533
+    },
+    {
+     "text": "پہنچایا",
+     "start": 1.533,
+     "end": 2.204
+    },
+    {
+     "text": "گیا…",
+     "start": 2.204,
+     "end": 2.587
+    },
+    {
+     "text": "اور",
+     "start": 2.941,
+     "end": 3.25
+    },
+    {
+     "text": "وہاں",
+     "start": 3.25,
+     "end": 3.662
+    },
+    {
+     "text": "اسے",
+     "start": 3.662,
+     "end": 3.971
+    },
+    {
+     "text": "نیا",
+     "start": 3.971,
+     "end": 4.28
+    },
+    {
+     "text": "نام",
+     "start": 4.28,
+     "end": 4.589
+    },
+    {
+     "text": "ملا…",
+     "start": 4.589,
+     "end": 5.001
+    },
+    {
+     "text": "انڈس",
+     "start": 5.771,
+     "end": 6.15
+    },
+    {
+     "text": "کوئین۔",
+     "start": 6.15,
+     "end": 6.718
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 27.15,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.3,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 29.7,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 5.3,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 6.968,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 27.15,
+     "dur": 2.3
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 29.7,
+     "dur": 2.3226666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 27.15,
+     "dur": 2.3
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      294,
+      433,
+      735.46875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      569,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      218,
+      1421,
+      811,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_05.mp4"
+  },
+  {
+   "vo": "اب اس میں نواب نہیں… عام مسافر بیٹھتے تھے۔ چاچڑاں سے… کوٹ مٹھن تک… دریا کے اُس پار۔",
+   "on_screen": "عام مسافر",
+   "visual": "Round windows and chairs inside",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_06.mp3",
+   "audio_dur": 8.453417,
+   "words": [
+    {
+     "text": "اب",
+     "start": 0.0,
+     "end": 0.236
+    },
+    {
+     "text": "اس",
+     "start": 0.236,
+     "end": 0.472
+    },
+    {
+     "text": "میں",
+     "start": 0.472,
+     "end": 0.826
+    },
+    {
+     "text": "نواب",
+     "start": 0.826,
+     "end": 1.298
+    },
+    {
+     "text": "نہیں…",
+     "start": 1.298,
+     "end": 1.889
+    },
+    {
+     "text": "عام",
+     "start": 2.402,
+     "end": 2.616
+    },
+    {
+     "text": "مسافر",
+     "start": 2.616,
+     "end": 2.972
+    },
+    {
+     "text": "بیٹھتے",
+     "start": 2.972,
+     "end": 3.4
+    },
+    {
+     "text": "تھے۔",
+     "start": 3.4,
+     "end": 3.684
+    },
+    {
+     "text": "چاچڑاں",
+     "start": 4.456,
+     "end": 5.02
+    },
+    {
+     "text": "سے…",
+     "start": 5.02,
+     "end": 5.303
+    },
+    {
+     "text": "کوٹ",
+     "start": 5.644,
+     "end": 5.918
+    },
+    {
+     "text": "مٹھن",
+     "start": 5.918,
+     "end": 6.283
+    },
+    {
+     "text": "تک…",
+     "start": 6.283,
+     "end": 6.557
+    },
+    {
+     "text": "دریا",
+     "start": 6.997,
+     "end": 7.445
+    },
+    {
+     "text": "کے",
+     "start": 7.445,
+     "end": 7.669
+    },
+    {
+     "text": "اُس",
+     "start": 7.669,
+     "end": 8.005
+    },
+    {
+     "text": "پار۔",
+     "start": 8.005,
+     "end": 8.453
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/D.mp4",
+     "t": 7.68,
+     "src_dur": 38.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thelaybae.10",
+      "url": "https://www.instagram.com/p/DdGWI_Mo6aR/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 11.11,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 35.16,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 27.65,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 1.8,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 8.703,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thelaybae.10",
+      "url": "https://www.instagram.com/p/DdGWI_Mo6aR/"
+     },
+     "type": "video",
+     "t": 7.68,
+     "dur": 1.1
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 11.11,
+     "dur": 1.8
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 35.16,
+     "dur": 2.351
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 27.65,
+     "dur": 1.8
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      318,
+      433,
+      711.828125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      685,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      219,
+      1421,
+      810,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_06.mp4"
+  },
+  {
+   "vo": "آج وہ جہاز کوٹ مٹھن کے کنارے کھڑا ہے… زنگ آلود… اور خاموش۔",
+   "on_screen": "زنگ اور خاموشی",
+   "visual": "Ship in the dark",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_07.mp3",
+   "audio_dur": 6.159792,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.224
+    },
+    {
+     "text": "وہ",
+     "start": 0.224,
+     "end": 0.448
+    },
+    {
+     "text": "جہاز",
+     "start": 0.448,
+     "end": 0.895
+    },
+    {
+     "text": "کوٹ",
+     "start": 0.895,
+     "end": 1.231
+    },
+    {
+     "text": "مٹھن",
+     "start": 1.231,
+     "end": 1.679
+    },
+    {
+     "text": "کے",
+     "start": 1.679,
+     "end": 1.902
+    },
+    {
+     "text": "کنارے",
+     "start": 1.902,
+     "end": 2.462
+    },
+    {
+     "text": "کھڑا",
+     "start": 2.462,
+     "end": 2.91
+    },
+    {
+     "text": "ہے…",
+     "start": 2.91,
+     "end": 3.245
+    },
+    {
+     "text": "زنگ",
+     "start": 3.922,
+     "end": 4.269
+    },
+    {
+     "text": "آلود…",
+     "start": 4.269,
+     "end": 4.848
+    },
+    {
+     "text": "اور",
+     "start": 5.226,
+     "end": 5.537
+    },
+    {
+     "text": "خاموش۔",
+     "start": 5.537,
+     "end": 6.16
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/D.mp4",
+     "t": 6.08,
+     "src_dur": 38.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thelaybae.10",
+      "url": "https://www.instagram.com/p/DdGWI_Mo6aR/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 46.86,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.4,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 43.61,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.7,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 6.41,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thelaybae.10",
+      "url": "https://www.instagram.com/p/DdGWI_Mo6aR/"
+     },
+     "type": "video",
+     "t": 6.08,
+     "dur": 1.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 46.86,
+     "dur": 2.1550000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 43.61,
+     "dur": 2.1550000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      207,
+      433,
+      821.5625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      685,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      259,
+      1421,
+      770,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_07.mp4"
+  },
+  {
+   "vo": "تو پھر یہ کون سا جہاز ہے؟ یہ اسی کی نقل ہے… جو نور محل کے لان میں کھڑی کی گئی۔",
+   "on_screen": "یہ نقل ہے",
+   "visual": "Drone shot of the ship in front of Noor Mahal",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 2.6
+    }
+   ],
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_08.mp3",
+   "audio_dur": 7.525083,
+   "words": [
+    {
+     "text": "تو",
+     "start": 0.0,
+     "end": 0.213
+    },
+    {
+     "text": "پھر",
+     "start": 0.213,
+     "end": 0.862
+    },
+    {
+     "text": "یہ",
+     "start": 0.862,
+     "end": 1.075
+    },
+    {
+     "text": "کون",
+     "start": 1.075,
+     "end": 1.394
+    },
+    {
+     "text": "سا",
+     "start": 1.394,
+     "end": 1.607
+    },
+    {
+     "text": "جہاز",
+     "start": 1.607,
+     "end": 2.033
+    },
+    {
+     "text": "ہے؟",
+     "start": 2.033,
+     "end": 2.987
+    },
+    {
+     "text": "یہ",
+     "start": 2.987,
+     "end": 3.2
+    },
+    {
+     "text": "اسی",
+     "start": 3.2,
+     "end": 3.519
+    },
+    {
+     "text": "کی",
+     "start": 3.519,
+     "end": 3.732
+    },
+    {
+     "text": "نقل",
+     "start": 3.732,
+     "end": 4.052
+    },
+    {
+     "text": "ہے…",
+     "start": 4.052,
+     "end": 4.371
+    },
+    {
+     "text": "جو",
+     "start": 4.371,
+     "end": 4.969
+    },
+    {
+     "text": "نور",
+     "start": 4.969,
+     "end": 5.289
+    },
+    {
+     "text": "محل",
+     "start": 5.289,
+     "end": 5.608
+    },
+    {
+     "text": "کے",
+     "start": 5.608,
+     "end": 5.821
+    },
+    {
+     "text": "لان",
+     "start": 5.821,
+     "end": 6.141
+    },
+    {
+     "text": "میں",
+     "start": 6.141,
+     "end": 6.46
+    },
+    {
+     "text": "کھڑی",
+     "start": 6.46,
+     "end": 6.886
+    },
+    {
+     "text": "کی",
+     "start": 6.886,
+     "end": 7.099
+    },
+    {
+     "text": "گئی۔",
+     "start": 7.099,
+     "end": 7.525
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 2.68,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.4,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 7.62,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.5,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/B.mp4",
+     "t": 0.08,
+     "src_dur": 90.73,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     }
+    }
+   ],
+   "dur": 7.775,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 2.68,
+     "dur": 2.141666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 7.62,
+     "dur": 2.1416666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DcZP3CbRDhG/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 0.9
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 2.68,
+     "dur": 2.1416666666666666
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      315,
+      433,
+      713.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      569,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      335,
+      1421,
+      694,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_08.mp4"
+  },
+  {
+   "vo": "نہ دریا ہے… نہ لہریں… مگر صحرا کے کنارے… نواب کا جہاز آج بھی کھڑا ہے۔",
+   "on_screen": "نہ دریا، نہ لہریں",
+   "visual": "Ship and lit palace",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/voice/vo_09.mp3",
+   "audio_dur": 7.313667,
+   "words": [
+    {
+     "text": "نہ",
+     "start": 0.0,
+     "end": 0.201
+    },
+    {
+     "text": "دریا",
+     "start": 0.201,
+     "end": 0.603
+    },
+    {
+     "text": "ہے…",
+     "start": 0.603,
+     "end": 0.905
+    },
+    {
+     "text": "نہ",
+     "start": 0.905,
+     "end": 1.619
+    },
+    {
+     "text": "لہریں…",
+     "start": 1.619,
+     "end": 2.656
+    },
+    {
+     "text": "مگر",
+     "start": 2.656,
+     "end": 2.958
+    },
+    {
+     "text": "صحرا",
+     "start": 2.958,
+     "end": 3.36
+    },
+    {
+     "text": "کے",
+     "start": 3.36,
+     "end": 3.562
+    },
+    {
+     "text": "کنارے…",
+     "start": 3.562,
+     "end": 4.729
+    },
+    {
+     "text": "نواب",
+     "start": 4.729,
+     "end": 5.131
+    },
+    {
+     "text": "کا",
+     "start": 5.131,
+     "end": 5.332
+    },
+    {
+     "text": "جہاز",
+     "start": 5.332,
+     "end": 5.734
+    },
+    {
+     "text": "آج",
+     "start": 5.734,
+     "end": 6.308
+    },
+    {
+     "text": "بھی",
+     "start": 6.308,
+     "end": 6.61
+    },
+    {
+     "text": "کھڑا",
+     "start": 6.61,
+     "end": 7.012
+    },
+    {
+     "text": "ہے۔",
+     "start": 7.012,
+     "end": 7.314
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 40.61,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/D.mp4",
+     "t": 0.08,
+     "src_dur": 38.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.6,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thelaybae.10",
+      "url": "https://www.instagram.com/p/DdGWI_Mo6aR/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/indus-queen-noor-mahal/src/C.mp4",
+     "t": 49.56,
+     "src_dur": 52.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.7,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     }
+    }
+   ],
+   "dur": 7.564,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 40.61,
+     "dur": 1.891
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thelaybae.10",
+      "url": "https://www.instagram.com/p/DdGWI_Mo6aR/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.6
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 49.56,
+     "dur": 1.891
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@noormahalbahawalpur",
+      "url": "https://www.instagram.com/p/C01QwhYs13a/"
+     },
+     "type": "video",
+     "t": 40.61,
+     "dur": 1.891
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      246,
+      433,
+      783.96875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      569,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      362,
+      1421,
+      667,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-30_indus-queen-noor-mahal/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "indus queen",
+  "sutlej queen"
+ ],
+ "caption": "صحرا کے کنارے ایک نواب کا اپنا تین منزلہ جہاز 🚢\nSutlej Queen se Indus Queen tak… asli jahaz Kot Mithan mein, aur uski naqal Noor Mahal ke lawn mein.\n\n#RiyasatBahawalpur #Bahawalpur #NoorMahal #IndusQueen #SutlejQueen #بہاولپور #KotMithan #PakistanHistory",
+ "sources": [
+  "https://www.dawn.com/news/1965122",
+  "https://www.thenews.com.pk/tns/detail/559468-dying-with-indus-queen",
+  "https://www.dawn.com/news/605745"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 6.77,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 12.4,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 13.0,
+   "sound": "props-splash"
+  },
+  {
+   "at": 19.57,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 25.47,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 25.67,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 32.47,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 41.2,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 41.4,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 47.63,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 50.23,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 55.43,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 55.63,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 63.0,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 63.3,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
