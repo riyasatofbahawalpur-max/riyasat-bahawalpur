@@ -1,10 +1,97 @@
 {
+ "episode": "Naya Bahawalpur — Kebabish Continental",
  "topic": "Kebabish Continental",
- "episode": "Kebabish Continental",
  "theme": "modern_food",
- "scenes": [],
+ "format": "pov",
+ "scenes": [
+  {
+   "vo": "کھانا نیا ہے… مگر دیوار پر… پانچ سو سال پرانا بہاولپور لٹکا ہے۔",
+   "on_screen": "دیوار پر پرانا شہر",
+   "visual": "Old photograph on the restaurant wall",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "غور سے دیکھیں… یہ اُچ شریف کا مقبرہ ہے۔ پندرہویں صدی کی عمارت۔",
+   "on_screen": "اُچ شریف کا مقبرہ",
+   "visual": "Closer on the photograph",
+   "sfx": [
+    {
+     "sound": "camera",
+     "at": 0.3
+    }
+   ],
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آپ بیٹھے ہیں… ریلوے روڈ پر… کبابش کانٹی نینٹل میں۔",
+   "on_screen": "ریلوے روڈ",
+   "visual": "Front of the restaurant, neon sign",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سبز نیون روشنی… ہرے پودے… اور چھت سے لٹکتی بتیاں۔",
+   "on_screen": "سبز روشنی",
+   "visual": "Dining hall",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "ادھر باورچی خانے میں… آگ اوپر تک جاتی ہے۔ سبزیاں ہوا میں… اور چٹنی… سیدھی گرم توے پر۔",
+   "on_screen": "آگ اور ہوا",
+   "visual": "Pan flames and sauce",
+   "sfx": "whoosh-fast-medium",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پھر میز پر دو دنیائیں آتی ہیں۔ ایک طرف… اسٹیک، کریپ… اور فرنچ ٹوسٹ۔",
+   "on_screen": "پہلی دنیا",
+   "visual": "Table of continental food",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "دوسری طرف… کڑاہی، مٹن کا قیمہ… اور سیخ کباب۔ یعنی اپنا دیسی ذائقہ… اسی میز پر۔",
+   "on_screen": "دوسری دنیا",
+   "visual": "Karahi and keema",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "گوگل پر… ایک ہزار سے زیادہ ریویو… اور اوسط… چار اعشاریہ چار۔ لوگ اسے… گھر والوں کے ساتھ شام کی جگہ کہتے ہیں۔",
+   "on_screen": "4.4 ریٹنگ",
+   "visual": "Family table",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پلیٹ خالی ہو جاتی ہے… مگر نظر پھر وہیں جاتی ہے… دیوار پر… جہاں پرانا بہاولپور لٹکا ہے۔",
+   "on_screen": "نظر پھر وہیں",
+   "visual": "Photographs again",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
  "match_words": [
-  "kebabish"
+  "kebabish continental",
+  "kababish continental"
+ ],
+ "caption": "کھانا نیا ہے… مگر دیوار پر پرانا بہاولپور لٹکا ہے 🖼️\nKebabish Continental, Railway Road… deewar par Uch Sharif, mez par steak aur karahi dono.\n\n#RiyasatBahawalpur #Bahawalpur #KebabishContinental #BahawalpurFood #بہاولپور #UchSharif #NayaBahawalpur",
+ "sources": [
+  "data/businesses.json (Google reviews checked 2026-12-25)",
+  "https://en.wikipedia.org/wiki/Tomb_of_Bibi_Jawindi"
  ],
  "links": []
 }
