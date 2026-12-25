@@ -1,8 +1,10 @@
 name: Riyasat Bahawalpur daily reel
 
 on:
-  schedule:
-    - cron: "17 10 * * *"   # every day 3:17 PM Pakistan time
+  # PAUSED 2026-12-26: Zee stopped all reel making until they start it again.
+  # To restart, remove the "# " from the next two lines. While paused, old clips-* branches are not deleted either.
+  # schedule:
+  #   - cron: "17 10 * * *"   # every day 3:17 PM Pakistan time
   workflow_dispatch:
     inputs:
       theme:
