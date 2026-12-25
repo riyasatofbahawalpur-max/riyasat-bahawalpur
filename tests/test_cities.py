@@ -21,12 +21,59 @@ def multan():
     assert footage._only_topic("Ghanta Ghar Multan at night", "Ghanta Ghar")
     assert not footage._only_topic("Ghanta Ghar Faisalabad", "Ghanta Ghar")
     assert not footage._only_topic("Noor Mahal Bahawalpur", "Ghanta Ghar")
-    assert main.render.__name__.endswith("render_tiles")
+    assert main.render.__name__.endswith("render_styles") and not (ROOT / "pipeline" / "render_tiles.py").exists()
+    assert set(config.STYLES) == set(config.THEMES.values())
     for f in sorted(config.QUEUE.glob("*.json")):
         s = json.loads(f.read_text())
         assert "ahawalpur" not in f.read_text() and "بہاولپور" not in f.read_text(), f.name
         assert "#MultanNagri" in s["caption"] and s["sources"] and 7 <= len(s["scenes"]) <= 9, f.name
         assert not re.search(r"follow|comment|فالو|کمنٹ", s["caption"] + "".join(x["vo"] for x in s["scenes"]), re.I), f.name
+
+
+def styles():
+    """The topic picks the editing style, never the same one twice in a row, and shrines never get fast cuts."""
+    import datetime, itertools, random
+    from pipeline import config, styles as st
+    say = lambda theme, vo="", **k: {"topic": "x", "theme": theme, "scenes": [{"vo": vo, "on_screen": "", "visual": ""}], **k}
+    pick = lambda s, h=(), day="2027-01-10": st.pick(s, list(h), day, config.STYLES)[0]
+    used = lambda *a: [{"post_date": d, "style": s} for d, s in a]
+    assert [pick(say(t)) for t in ("androon", "kal_aaj", "zaiqa", "hunar")] == ["cinema", "scrapbook", "big_words", "pointers"]
+    # two styles fit: the one not used for longest, and never used counts as longest
+    both = say("tareekh", styles=["scrapbook", "cinema"])
+    assert pick(both) == "scrapbook"
+    assert pick(both, used(("2027-01-02", "scrapbook"), ("2027-01-09", "pointers"))) == "cinema"
+    assert pick(both, used(("2027-01-02", "scrapbook"), ("2027-01-04", "cinema"), ("2027-01-09", "pointers"))) == "scrapbook"
+    # never twice in a row, also not next to a reel that is already made for the day after
+    assert pick(say("zaiqa"), used(("2027-01-09", "big_words"))) != "big_words"
+    assert pick(say("zaiqa"), used(("2027-01-11", "big_words"), ("2027-01-05", "cinema"))) != "big_words"
+    assert pick(say("zaiqa"), used(("2027-01-10", "big_words"), ("2027-01-09", "cinema"))) == "big_words"      # the same day made again
+    # shrines and graves, however the script puts it, and even when the script asks for something else
+    for s in (say("zaiqa", "یہ مزار سات سو سال پرانا ہے"), say("zaiqa", topic="Shah Rukn-e-Alam"), say("zaiqa", sacred=True),
+              say("zaiqa", styles=["big_words"], episode="The tomb of Shah Shams"), say("kal_aaj", "پرانی قبریں")):
+        for h in ((), used(("2027-01-09", "cinema")), used(("2027-01-09", "pointers"), ("2027-01-11", "cinema"))):
+            assert pick(s, h) in st.CALM and (not h or pick(s, h) != h[0]["style"]), (s, h)
+    assert not st.is_sacred(say("zaiqa", "قبروں کا نہیں، حلوے کا ذکر".replace("قبروں کا نہیں، ", ""), topic="Sohan Halwa"))
+    try:
+        pick(say("zaiqa", styles=["tiles"]))
+        raise AssertionError("an unapproved style was accepted")
+    except ValueError:
+        pass
+    # half a year of daily reels: no two days in a row look the same, and all four styles get used
+    days, r = [str(datetime.date(2027, 1, 1) + datetime.timedelta(d)) for d in range(180)], random.Random(1)
+    for mixed in (False, True):                             # made day by day with some shrines, then a week at a time in any order
+        h = []
+        for week in range(0, 180, 7):
+            for d in r.sample(days[week:week + 7], len(days[week:week + 7])) if mixed else days[week:week + 7]:
+                s = say(config.THEMES[datetime.date.fromisoformat(d).weekday()], sacred=not mixed and r.random() < .2)
+                h.append({"post_date": d, "style": pick(s, h, d), "sacred": s["sacred"]})
+        row = [x["style"] for x in sorted(h, key=lambda x: x["post_date"])]
+        assert all(a != b for a, b in itertools.pairwise(row)), "the same style twice in a row"
+        assert all(x["style"] in st.CALM for x in h if x["sacred"])
+        count = {s: row.count(s) for s in st.ALL}
+        assert min(count.values()) >= 18, count
+        print(count)
+    for f in sorted(config.QUEUE.glob("*.json")):
+        print(f"  {f.name}: {st.pick(json.loads(f.read_text()), [], '2027-01-10', config.STYLES)}")
 
 
 def short_clips():
@@ -52,5 +99,5 @@ if __name__ == "__main__":
         globals()[sys.argv[1]]()
         print("ok", sys.argv[1])
     else:
-        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("short_clips", "")):
+        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("short_clips", "")):
             subprocess.run([sys.executable, __file__, name], check=True, env={**os.environ, "CITY": city})

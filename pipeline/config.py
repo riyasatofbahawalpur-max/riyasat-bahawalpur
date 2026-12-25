@@ -79,6 +79,7 @@ STYLE = "render"                          # the module that edits the reel
 THEME_VOICES = {}                         # theme -> voice; empty = the daily rotation in GEMINI_VOICES
 SFX_CUTS = {}                             # theme (or "default") -> sounds on scene changes; empty = the kit in sfx.py
 MIN_CLIP_SEC = 0                          # saved clips shorter than this are not used
+STYLES = {}                               # theme -> editing styles that fit, best first (render_styles.py)
 ONLY_APPROVED = False                     # True: only make queued scripts with approved footage, never invent a reel
 CREDITS_LOG = True                        # write creators to data/credits.csv (public)
 LIBRARY = ASSETS / "library"

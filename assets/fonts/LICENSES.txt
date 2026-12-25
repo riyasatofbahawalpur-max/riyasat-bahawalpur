@@ -1,0 +1,6 @@
+Gulzar: Copyright 2021 The Gulzar Project Authors (https://github.com/simoncozens/Gulzar)
+Lalezar: Copyright 2015 The Lalezar Project Authors (https://github.com/BornaIz/Lalezar)
+Alexandria: Copyright 2022 The Alexandria Project Authors (https://github.com/Gue3bara/Alexandria)
+Caveat: Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+Cinzel: Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+All under the SIL Open Font License 1.1, https://openfontlicense.org

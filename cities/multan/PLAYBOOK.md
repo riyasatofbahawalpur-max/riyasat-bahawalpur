@@ -7,13 +7,35 @@ creators. All times are Pakistan time.
 ## What belongs to Multan
 - `cities/multan/city.json`: every setting (names, colours, voices, themes, blocked places, permission message, style).
 - `cities/multan/content/queue/`: scripts waiting. `content/done/`: used ones. `data/history.json`: what was made.
-- `pipeline/render_tiles.py`: the editing style. It must stay clearly different from Bahawalpur's (`render.py`).
+- `pipeline/render_styles.py` and `pipeline/styles/`: the four editing styles and the rule that picks one. They must stay clearly
+  different from Bahawalpur's (`render.py`). The older "tile" look was turned down and is gone.
 - Branch `multan-private`: approved clips and test reels, locked. **Clips and unposted reels never go anywhere else in this
   public repository**, not in a commit, an artifact or a log. The key is `multan-project/private/vault_key.pem` in the project's files.
 
 ## Weekday themes
 Mon khabar (what is new in the city; if nothing safe and real, any other theme) · Tue zaiqa (food) · Wed tareekh (history) ·
 Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal_aaj (then and now).
+
+## Editing styles: the topic picks
+| Style | Best for | Look |
+|---|---|---|
+| `cinema` | old city, havelis, shrines, quiet places | slow film shots in a dark frame, one big title, small captions |
+| `scrapbook` | then and now, history, memories | taped photos, torn paper, pen drawings, stop motion |
+| `big_words` | food, bazaars, city pride | fast cuts on the beat, giant words with video inside |
+| `pointers` | crafts, buildings, how something is made | the picture stops, circles and labels show what is what |
+
+- Put `"styles"` in the script when the topic fits something other than its weekday theme, best first, e.g. `["big_words", "pointers"]`.
+  Without it, `STYLES` in `city.json` decides by theme.
+- The code picks the one not used for longest and never the same one as the reel posted before or after it. It writes the choice
+  into `script.json` and `history.json`.
+- Shrines and graves only get `cinema` or `pointers`, with calm sound. The code reads the script for words like مزار; also set `"sacred": true`
+  whenever a shrine or grave is shown. Don't plan more than two such reels in a row, or the two calm styles run out.
+- `cinema`: give each scene `"en"`, its line in at most 7 English words, and the first scene `"title_en"`. Best with steady clips of 3 seconds or more.
+- `pointers`: at least three scenes need a clip with `"freeze"` and `"marks"` (circles and labels; the top of `styles/pointers.py` shows how).
+  Look at the frozen picture, name only what is really there, and keep circles above 62% of the height, because captions sit below.
+- `scrapbook` circles the first mark of a clip, if it has one. A headline with a number becomes a stamp.
+- A new style needs a short sample that Zee has approved first.
+- To see a draft in another style, set `TEST_STYLE=scrapbook` together with `DRAFT=1`.
 
 ## Prepare several reels in one run, to save Claude usage and searches
 1. **Pick topics** from the list in the project's `topics-and-scripts.md`, then research each. Facts only from sources.
@@ -31,7 +53,7 @@ Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal
 6. **Cut each approved shot into its own file of 2 to 5 seconds** (short takes can play a little slower), inside one continuous take of the original, and write
    `library.json` next to them: `clips` (`id`, `file`, `t`, `src_dur`, `focus_x`, `platform`, `creator`, `url`, `orig` = where in the
    creator's video it starts), `scenes` (scene number -> 2 or 3 ids that match the line) and `general`. Use at least 3 creators
-   where possible: the opening shows four different shots.
+   where possible.
    If a scene has no fitting shot, rewrite its line. Never let a picture claim something it doesn't show.
    `python -m pipeline.cut cuts.json DIR` does the cutting and writes `library.json`; the top of `pipeline/cut.py` shows the shape.
 7. **Save them:** `CITY=multan python -m pipeline.vault put <topic-slug> DIR --key vault_key.pem` (it also clears that place's search).

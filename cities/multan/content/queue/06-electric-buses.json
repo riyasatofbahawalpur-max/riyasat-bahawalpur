@@ -2,6 +2,7 @@
  "episode": "Electric buses",
  "title": "Electric buses: the city for 20 rupees",
  "topic": "Electric Buses",
+ "styles": ["big_words", "pointers"],
  "theme": "kal_aaj",
  "format": "numbers",
  "match_words": [

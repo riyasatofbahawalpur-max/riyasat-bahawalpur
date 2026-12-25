@@ -4,7 +4,8 @@ python3 -m pipeline.cut cuts.json OUT
 cuts.json: {"topic": "...", "sources": {"A": {"file": "path.mp4", "creator": "@name", "url": "...", "platform": "instagram"}},
             "clips": [{"id": "A01", "src": "A", "from": 3.2, "to": 6.4, "box": [x0, y0, x1, y1], "speed": 1.0, "what": "..."}],
             "scenes": {"1": ["A01", ...]}, "general": ["A01"], "excluded": "..."}
-box = the part of the picture to keep, as fractions; it is filled to 9:16 around its middle. "fit": "square" suits landscape videos. speed 0.8 = a little slower."""
+box = the part of the picture to keep, as fractions; it is filled to 9:16 around its middle. "fit": "square" suits landscape videos. speed 0.8 = a little slower.
+"marks" and "freeze" (circles and labels for the pointers style, see styles/pointers.py) are copied to library.json as they are."""
 import json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -29,7 +30,7 @@ def cut(c, src, out):
     even = lambda v: max(2, int(v) // 2 * 2)
     vf = (f"crop={even(cw)}:{even(ch)}:{int(cx)}:{int(cy)},scale={config.W}:{config.H}:flags=lanczos,setsar=1,"
           f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS}")
-    if c.get("fit") == "square":           # a landscape video: a square picture, which the style sets between two rows of tiles
+    if c.get("fit") == "square":           # a landscape video: a square picture
         side = min(bw, bh)
         sx, sy = int((x0 + x1) / 2 * w - side / 2), int((y0 + y1) / 2 * h - side / 2)
         vf = (f"setpts=PTS/{c.get('speed', 1)},fps={config.FPS},crop={even(side)}:{even(side)}:{sx}:{sy},"
@@ -39,7 +40,7 @@ def cut(c, src, out):
                     "-an", "-vf", vf, "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(p)], check=True)
     return {"id": c["id"], "file": p.name, "t": 0.1, "src_dur": round(size(p)[2], 2), "focus_x": 0.5, "platform": src["platform"],
             "creator": src["creator"], "url": src["url"], "orig": [round(c["from"], 2), round(c["to"], 2)],
-            "fit": "blur" if c.get("fit") == "square" else "fill", "what": c.get("what", "")}
+            "fit": "blur" if c.get("fit") == "square" else "fill", "what": c.get("what", ""), **{k: c[k] for k in ("marks", "freeze") if c.get(k)}}
 
 
 def main(spec, out):

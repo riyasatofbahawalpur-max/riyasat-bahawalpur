@@ -87,6 +87,7 @@ def run(theme=None, test=False):
         footage.gather(script, work)
 
     if hasattr(render, "prepare"):
+        script["post_date"] = today               # the style must differ from the reels on the days beside it
         render.prepare(script)
     issues = []
     for sc in script["scenes"]:
@@ -151,7 +152,8 @@ def run(theme=None, test=False):
     if not test and os.getenv("DRAFT") != "1":            # a draft can be made again: nothing is ticked off or sent
         plan.save_history({"date": today, "post_date": today,
                            "made": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "topic": script.get("topic"), "episode": script.get("episode"),
-                           "theme": script.get("theme"), "format": script.get("format")})
+                           "theme": script.get("theme"), "format": script.get("format"),
+                           **({"style": script["style"]} if script.get("style") else {})})
         if script.get("_queue_file"):
             q = Path(script["_queue_file"])
             shutil.move(str(q), str(C.DONE / q.name))
