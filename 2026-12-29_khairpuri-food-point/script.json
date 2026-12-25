@@ -1,0 +1,1890 @@
+{
+ "episode": "Khana — Khairpuri ki daal",
+ "topic": "Khairpuri Food Point",
+ "theme": "khana",
+ "format": "myth_truth",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "بہاولپور کے اس ہوٹل میں… سالن بالٹیوں میں آتا ہے۔",
+   "on_screen": "بالٹی میں سالن",
+   "visual": "Man carrying two steel buckets of curry through the hotel",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_01.mp3",
+   "audio_dur": 4.77075,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.784
+    },
+    {
+     "text": "کے",
+     "start": 0.784,
+     "end": 0.98
+    },
+    {
+     "text": "اس",
+     "start": 0.98,
+     "end": 1.175
+    },
+    {
+     "text": "ہوٹل",
+     "start": 1.175,
+     "end": 1.567
+    },
+    {
+     "text": "میں…",
+     "start": 1.567,
+     "end": 1.959
+    },
+    {
+     "text": "سالن",
+     "start": 1.959,
+     "end": 2.901
+    },
+    {
+     "text": "بالٹیوں",
+     "start": 2.901,
+     "end": 3.889
+    },
+    {
+     "text": "میں",
+     "start": 3.889,
+     "end": 4.183
+    },
+    {
+     "text": "آتا",
+     "start": 4.183,
+     "end": 4.477
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.477,
+     "end": 4.771
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/bucket.mp4",
+     "t": 0.0,
+     "src_dur": 2.46,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/deg.mp4",
+     "t": 0.0,
+     "src_dur": 2.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    }
+   ],
+   "dur": 5.021,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.5105
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.5105
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      244,
+      433,
+      785.65625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      650,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      196,
+      1421,
+      833,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "اور جس چیز کی بار بار تعریف ہوتی ہے… وہ گوشت نہیں… ایک دال ہے۔",
+   "on_screen": "گوشت نہیں، دال",
+   "visual": "Karahi, then the daal close up",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_02.mp3",
+   "audio_dur": 6.031625,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.289
+    },
+    {
+     "text": "جس",
+     "start": 0.289,
+     "end": 0.482
+    },
+    {
+     "text": "چیز",
+     "start": 0.482,
+     "end": 0.771
+    },
+    {
+     "text": "کی",
+     "start": 0.771,
+     "end": 0.964
+    },
+    {
+     "text": "بار",
+     "start": 0.964,
+     "end": 1.253
+    },
+    {
+     "text": "بار",
+     "start": 1.253,
+     "end": 1.543
+    },
+    {
+     "text": "تعریف",
+     "start": 1.543,
+     "end": 2.025
+    },
+    {
+     "text": "ہوتی",
+     "start": 2.025,
+     "end": 2.41
+    },
+    {
+     "text": "ہے…",
+     "start": 2.41,
+     "end": 2.7
+    },
+    {
+     "text": "وہ",
+     "start": 3.265,
+     "end": 3.467
+    },
+    {
+     "text": "گوشت",
+     "start": 3.467,
+     "end": 3.87
+    },
+    {
+     "text": "نہیں…",
+     "start": 3.87,
+     "end": 4.375
+    },
+    {
+     "text": "ایک",
+     "start": 4.997,
+     "end": 5.342
+    },
+    {
+     "text": "دال",
+     "start": 5.342,
+     "end": 5.687
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.687,
+     "end": 6.032
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/karahi1.mp4",
+     "t": 0.0,
+     "src_dur": 2.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/H.mp4",
+     "t": 8.1,
+     "src_dur": 30.58,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/daalpan.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    }
+   ],
+   "dur": 6.282,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.094
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     },
+     "type": "video",
+     "t": 8.1,
+     "dur": 2.094
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.094
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      194,
+      433,
+      835.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      650,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      310,
+      1421,
+      719,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "یہ ہے ملتان روڈ… اور یہ خیرپوری فوڈ پوائنٹ۔",
+   "on_screen": "ملتان روڈ",
+   "visual": "Day view of the sign",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_03.mp3",
+   "audio_dur": 4.214208,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.185
+    },
+    {
+     "text": "ہے",
+     "start": 0.185,
+     "end": 0.37
+    },
+    {
+     "text": "ملتان",
+     "start": 0.37,
+     "end": 0.832
+    },
+    {
+     "text": "روڈ…",
+     "start": 0.832,
+     "end": 1.202
+    },
+    {
+     "text": "اور",
+     "start": 1.202,
+     "end": 2.067
+    },
+    {
+     "text": "یہ",
+     "start": 2.067,
+     "end": 2.252
+    },
+    {
+     "text": "خیرپوری",
+     "start": 2.252,
+     "end": 3.29
+    },
+    {
+     "text": "فوڈ",
+     "start": 3.29,
+     "end": 3.567
+    },
+    {
+     "text": "پوائنٹ۔",
+     "start": 3.567,
+     "end": 4.214
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/signday.mp4",
+     "t": 0.0,
+     "src_dur": 2.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/counter.mp4",
+     "t": 0.0,
+     "src_dur": 2.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    }
+   ],
+   "dur": 4.464,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.232
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.232
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      330,
+      433,
+      699.265625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      650,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      308,
+      1421,
+      721,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "گرم دال پلیٹ میں اترتی ہے… اوپر ہرا دھنیا… اور بھاپ اٹھتی رہتی ہے۔",
+   "on_screen": "گرم گرم دال",
+   "visual": "Daal ladled into the plate, green coriander on top",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_04.mp3",
+   "audio_dur": 5.666625,
+   "words": [
+    {
+     "text": "گرم",
+     "start": 0.0,
+     "end": 0.276
+    },
+    {
+     "text": "دال",
+     "start": 0.276,
+     "end": 0.552
+    },
+    {
+     "text": "پلیٹ",
+     "start": 0.552,
+     "end": 0.92
+    },
+    {
+     "text": "میں",
+     "start": 0.92,
+     "end": 1.197
+    },
+    {
+     "text": "اترتی",
+     "start": 1.197,
+     "end": 1.657
+    },
+    {
+     "text": "ہے…",
+     "start": 1.657,
+     "end": 1.933
+    },
+    {
+     "text": "اوپر",
+     "start": 2.553,
+     "end": 2.874
+    },
+    {
+     "text": "ہرا",
+     "start": 2.874,
+     "end": 3.115
+    },
+    {
+     "text": "دھنیا…",
+     "start": 3.115,
+     "end": 3.598
+    },
+    {
+     "text": "اور",
+     "start": 4.111,
+     "end": 4.357
+    },
+    {
+     "text": "بھاپ",
+     "start": 4.357,
+     "end": 4.684
+    },
+    {
+     "text": "اٹھتی",
+     "start": 4.684,
+     "end": 5.094
+    },
+    {
+     "text": "رہتی",
+     "start": 5.094,
+     "end": 5.421
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.421,
+     "end": 5.667
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/tarka.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/H.mp4",
+     "t": 5.0,
+     "src_dur": 30.58,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/daalpan.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    }
+   ],
+   "dur": 5.917,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.9723333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     },
+     "type": "video",
+     "t": 5.0,
+     "dur": 1.9723333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.9723333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      269,
+      433,
+      760.875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      650,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      241,
+      1421,
+      788,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "ادھر آٹے کے پیڑے بنتے ہیں… ادھر تندور سے… گرم روٹی نکلتی ہے۔",
+   "on_screen": "تندور کی روٹی",
+   "visual": "Tandoor and dough balls",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_05.mp3",
+   "audio_dur": 4.938125,
+   "words": [
+    {
+     "text": "ادھر",
+     "start": 0.0,
+     "end": 0.304
+    },
+    {
+     "text": "آٹے",
+     "start": 0.304,
+     "end": 0.533
+    },
+    {
+     "text": "کے",
+     "start": 0.533,
+     "end": 0.685
+    },
+    {
+     "text": "پیڑے",
+     "start": 0.685,
+     "end": 0.989
+    },
+    {
+     "text": "بنتے",
+     "start": 0.989,
+     "end": 1.294
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.294,
+     "end": 1.598
+    },
+    {
+     "text": "ادھر",
+     "start": 2.166,
+     "end": 2.523
+    },
+    {
+     "text": "تندور",
+     "start": 2.523,
+     "end": 2.97
+    },
+    {
+     "text": "سے…",
+     "start": 2.97,
+     "end": 3.239
+    },
+    {
+     "text": "گرم",
+     "start": 3.56,
+     "end": 3.836
+    },
+    {
+     "text": "روٹی",
+     "start": 3.836,
+     "end": 4.203
+    },
+    {
+     "text": "نکلتی",
+     "start": 4.203,
+     "end": 4.663
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.663,
+     "end": 4.938
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/tandoor.mp4",
+     "t": 0.0,
+     "src_dur": 2.36,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/H.mp4",
+     "t": 27.4,
+     "src_dur": 30.58,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/tray.mp4",
+     "t": 0.0,
+     "src_dur": 2.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    }
+   ],
+   "dur": 5.188,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.7293333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     },
+     "type": "video",
+     "t": 27.4,
+     "dur": 1.7293333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.7293333333333332
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      284,
+      433,
+      745.09375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      650,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      231,
+      1421,
+      798,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "گوگل پر سینتیس سو سے زیادہ لوگ… اس جگہ کو نمبر دے چکے ہیں۔ پانچ میں سے… چار اعشاریہ تین۔",
+   "on_screen": "۵ میں سے ۴٫۳",
+   "visual": "Full hall of diners",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "sfx": "count",
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_06.mp3",
+   "audio_dur": 7.562542,
+   "words": [
+    {
+     "text": "گوگل",
+     "start": 0.0,
+     "end": 0.398
+    },
+    {
+     "text": "پر",
+     "start": 0.398,
+     "end": 0.597
+    },
+    {
+     "text": "سینتیس",
+     "start": 0.597,
+     "end": 1.193
+    },
+    {
+     "text": "سو",
+     "start": 1.193,
+     "end": 1.392
+    },
+    {
+     "text": "سے",
+     "start": 1.392,
+     "end": 1.591
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.591,
+     "end": 2.088
+    },
+    {
+     "text": "لوگ…",
+     "start": 2.088,
+     "end": 2.486
+    },
+    {
+     "text": "اس",
+     "start": 2.884,
+     "end": 3.04
+    },
+    {
+     "text": "جگہ",
+     "start": 3.04,
+     "end": 3.274
+    },
+    {
+     "text": "کو",
+     "start": 3.274,
+     "end": 3.43
+    },
+    {
+     "text": "نمبر",
+     "start": 3.43,
+     "end": 3.743
+    },
+    {
+     "text": "دے",
+     "start": 3.743,
+     "end": 3.899
+    },
+    {
+     "text": "چکے",
+     "start": 3.899,
+     "end": 4.133
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.133,
+     "end": 4.446
+    },
+    {
+     "text": "پانچ",
+     "start": 5.105,
+     "end": 5.358
+    },
+    {
+     "text": "میں",
+     "start": 5.358,
+     "end": 5.548
+    },
+    {
+     "text": "سے…",
+     "start": 5.548,
+     "end": 5.738
+    },
+    {
+     "text": "چار",
+     "start": 6.143,
+     "end": 6.447
+    },
+    {
+     "text": "اعشاریہ",
+     "start": 6.447,
+     "end": 7.157
+    },
+    {
+     "text": "تین۔",
+     "start": 7.157,
+     "end": 7.563
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/hall2.mp4",
+     "t": 0.0,
+     "src_dur": 2.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/hall.mp4",
+     "t": 0.0,
+     "src_dur": 2.36,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/H.mp4",
+     "t": 23.85,
+     "src_dur": 30.58,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     }
+    }
+   ],
+   "dur": 7.813,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.95325
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.95325
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     },
+     "type": "video",
+     "t": 23.85,
+     "dur": 1.95325
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     },
+     "type": "video",
+     "t": 0.24675000000000008,
+     "dur": 1.95325
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      249,
+      433,
+      780.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      259,
+      1421,
+      770,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "اور گوگل پر لکھا ہے… یہ جگہ چوبیس گھنٹے کھلی رہتی ہے۔",
+   "on_screen": "چوبیس گھنٹے",
+   "visual": "Night view with lights and crowd",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "sfx": [
+    {
+     "sound": "clock",
+     "at": 0.3
+    }
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_07.mp3",
+   "audio_dur": 3.914042,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.212
+    },
+    {
+     "text": "گوگل",
+     "start": 0.212,
+     "end": 0.494
+    },
+    {
+     "text": "پر",
+     "start": 0.494,
+     "end": 0.635
+    },
+    {
+     "text": "لکھا",
+     "start": 0.635,
+     "end": 0.918
+    },
+    {
+     "text": "ہے…",
+     "start": 0.918,
+     "end": 1.13
+    },
+    {
+     "text": "یہ",
+     "start": 1.5,
+     "end": 1.686
+    },
+    {
+     "text": "جگہ",
+     "start": 1.686,
+     "end": 1.964
+    },
+    {
+     "text": "چوبیس",
+     "start": 1.964,
+     "end": 2.429
+    },
+    {
+     "text": "گھنٹے",
+     "start": 2.429,
+     "end": 2.893
+    },
+    {
+     "text": "کھلی",
+     "start": 2.893,
+     "end": 3.264
+    },
+    {
+     "text": "رہتی",
+     "start": 3.264,
+     "end": 3.636
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.636,
+     "end": 3.914
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/night1.mp4",
+     "t": 0.0,
+     "src_dur": 2.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/night2.mp4",
+     "t": 0.0,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     }
+    }
+   ],
+   "dur": 4.164,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.082
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.082
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      303,
+      433,
+      725.59375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      267,
+      1421,
+      762,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "رات گہری ہو جائے… تب بھی آگ جلتی ہے… اور لوگ آتے رہتے ہیں۔",
+   "on_screen": "رات کا رش",
+   "visual": "Flames in the kitchen, night crowd",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 0.2
+    }
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_08.mp3",
+   "audio_dur": 4.633958,
+   "words": [
+    {
+     "text": "رات",
+     "start": 0.0,
+     "end": 0.273
+    },
+    {
+     "text": "گہری",
+     "start": 0.273,
+     "end": 0.637
+    },
+    {
+     "text": "ہو",
+     "start": 0.637,
+     "end": 0.819
+    },
+    {
+     "text": "جائے…",
+     "start": 0.819,
+     "end": 1.274
+    },
+    {
+     "text": "تب",
+     "start": 1.684,
+     "end": 1.833
+    },
+    {
+     "text": "بھی",
+     "start": 1.833,
+     "end": 2.057
+    },
+    {
+     "text": "آگ",
+     "start": 2.057,
+     "end": 2.207
+    },
+    {
+     "text": "جلتی",
+     "start": 2.207,
+     "end": 2.505
+    },
+    {
+     "text": "ہے…",
+     "start": 2.505,
+     "end": 2.729
+    },
+    {
+     "text": "اور",
+     "start": 3.197,
+     "end": 3.45
+    },
+    {
+     "text": "لوگ",
+     "start": 3.45,
+     "end": 3.704
+    },
+    {
+     "text": "آتے",
+     "start": 3.704,
+     "end": 3.958
+    },
+    {
+     "text": "رہتے",
+     "start": 3.958,
+     "end": 4.296
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.296,
+     "end": 4.634
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/flame.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/crowd.mp4",
+     "t": 0.0,
+     "src_dur": 2.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/night2.mp4",
+     "t": 0.0,
+     "src_dur": 2.4,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     }
+    }
+   ],
+   "dur": 4.884,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.442
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@jawadsaleem_1",
+      "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.442
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      280,
+      433,
+      749.4375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      650,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      258,
+      1421,
+      771,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "کسی کو کڑاہی یاد رہتی ہے… کسی کو دال… اور وہ سالن… جو بالٹیوں میں آتا ہے۔",
+   "on_screen": "خیرپوری کی دال",
+   "visual": "Daal and roti, then the buckets again",
+   "search_queries": [
+    "Khairpuri Food Point Bahawalpur",
+    "Khairpuri daal Bahawalpur"
+   ],
+   "instagram_hashtags": [
+    "khairpurifoodpoint",
+    "khairpuridaal"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/voice/vo_09.mp3",
+   "audio_dur": 6.034458,
+   "words": [
+    {
+     "text": "کسی",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "text": "کو",
+     "start": 0.22,
+     "end": 0.367
+    },
+    {
+     "text": "کڑاہی",
+     "start": 0.367,
+     "end": 0.735
+    },
+    {
+     "text": "یاد",
+     "start": 0.735,
+     "end": 0.955
+    },
+    {
+     "text": "رہتی",
+     "start": 0.955,
+     "end": 1.249
+    },
+    {
+     "text": "ہے…",
+     "start": 1.249,
+     "end": 1.469
+    },
+    {
+     "text": "کسی",
+     "start": 1.937,
+     "end": 2.169
+    },
+    {
+     "text": "کو",
+     "start": 2.169,
+     "end": 2.323
+    },
+    {
+     "text": "دال…",
+     "start": 2.323,
+     "end": 2.632
+    },
+    {
+     "text": "اور",
+     "start": 3.322,
+     "end": 3.573
+    },
+    {
+     "text": "وہ",
+     "start": 3.573,
+     "end": 3.74
+    },
+    {
+     "text": "سالن…",
+     "start": 3.74,
+     "end": 4.159
+    },
+    {
+     "text": "جو",
+     "start": 4.542,
+     "end": 4.707
+    },
+    {
+     "text": "بالٹیوں",
+     "start": 4.707,
+     "end": 5.288
+    },
+    {
+     "text": "میں",
+     "start": 5.288,
+     "end": 5.537
+    },
+    {
+     "text": "آتا",
+     "start": 5.537,
+     "end": 5.786
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.786,
+     "end": 6.034
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/H.mp4",
+     "t": 27.4,
+     "src_dur": 30.58,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/H.mp4",
+     "t": 10.3,
+     "src_dur": 30.58,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/khairpuri-food-point/src/bucket.mp4",
+     "t": 0.0,
+     "src_dur": 2.46,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     }
+    }
+   ],
+   "dur": 6.284,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     },
+     "type": "video",
+     "t": 27.4,
+     "dur": 2.0946666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khairpurifoodpoint",
+      "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+     },
+     "type": "video",
+     "t": 10.3,
+     "dur": 2.0946666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mubeenbashir_",
+      "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.0946666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      226,
+      433,
+      802.8125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      616,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      276,
+      1421,
+      753,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-29_khairpuri-food-point/render/scene_09.mp4"
+  }
+ ],
+ "caption": "یہاں سالن بالٹیوں میں آتا ہے… اور تعریف دال کی ہوتی ہے 🍲\nKhairpuri Food Point, Multan Road — Google par 3,706 reviews, rating 4.3.\n\n#RiyasatBahawalpur #Bahawalpur #KhairpuriDaal #KhairpuriFoodPoint #BahawalpurFood #بہاولپور #DesiFood #PakistaniFood",
+ "sources": [
+  "Google Business Profile: Khairpuri Food Point, 4.3 from 3,706 reviews, daal praised again and again, read 2026-12-25 (data/businesses.json)",
+  "https://www.suchscore.com/business/khairpuri-food-point (Google hours: open 24 hours)",
+  "https://khairpuri-food-point.wheree.com/ (open 24 hours; daal roti praised)",
+  "https://pk.worldorgs.com/catalog/bahawalpur/asian-restaurant/khair-puri-hotel (reviews: daal is the speciality)",
+  "https://www.instagram.com/p/DL9-vxuIZmX/ (buckets of curry carried through the hotel)"
+ ],
+ "links": [
+  "https://www.tiktok.com/@asiffoodvibe/video/7480151988718849298",
+  "https://www.tiktok.com/@jehanzaibvloger.official/video/7320312305282026785"
+ ],
+ "match_words": [
+  "khairpuri",
+  "khair puri",
+  "khairpuri daal",
+  "خیرپوری",
+  "خیر پوری"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 5.03,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 11.33,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 11.53,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 15.8,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 21.73,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 21.93,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 26.93,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 27.13,
+   "sound": "r-count"
+  },
+  {
+   "at": 34.77,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 35.07,
+   "sound": "time-clock"
+  },
+  {
+   "at": 38.93,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 39.13,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 43.82,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 44.02,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 50.12,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 50.42,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
