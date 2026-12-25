@@ -1,0 +1,328 @@
+{
+ "clips": [
+  {
+   "id": "E00+2.5",
+   "file": "src/E.mp4",
+   "t": 0.08,
+   "len": 2.5,
+   "src_dur": 11.93,
+   "platform": "instagram",
+   "creator": "@by__yusra_",
+   "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+  },
+  {
+   "id": "G06",
+   "file": "src/G.mp4",
+   "t": 15.31,
+   "len": 2.14,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "G00",
+   "file": "src/G.mp4",
+   "t": 0.08,
+   "len": 1.34,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "G01",
+   "file": "src/G.mp4",
+   "t": 1.58,
+   "len": 1.91,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "E01@2.5+2.5",
+   "file": "src/E.mp4",
+   "t": 8.55,
+   "len": 2.5,
+   "src_dur": 11.93,
+   "platform": "instagram",
+   "creator": "@by__yusra_",
+   "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+  },
+  {
+   "id": "G07+2.4",
+   "file": "src/G.mp4",
+   "t": 17.61,
+   "len": 2.4,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "C22",
+   "file": "src/C.mp4",
+   "t": 39.69,
+   "len": 2.18,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "C21",
+   "file": "src/C.mp4",
+   "t": 37.92,
+   "len": 1.61,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "C25+1.8",
+   "file": "src/C.mp4",
+   "t": 48.93,
+   "len": 1.8,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "B00@2.2+1.9",
+   "file": "src/B.mp4",
+   "t": 2.28,
+   "len": 1.9,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "C20+2.4",
+   "file": "src/C.mp4",
+   "t": 33.18,
+   "len": 2.4,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "G08",
+   "file": "src/G.mp4",
+   "t": 23.95,
+   "len": 2.81,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "D11",
+   "file": "src/D.mp4",
+   "t": 12.45,
+   "len": 1.17,
+   "src_dur": 46.53,
+   "platform": "instagram",
+   "creator": "@fame.studioz",
+   "url": "https://www.instagram.com/p/Df6odu_KCq1/"
+  },
+  {
+   "id": "G02",
+   "file": "src/G.mp4",
+   "t": 3.65,
+   "len": 2.71,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "D12",
+   "file": "src/D.mp4",
+   "t": 14.45,
+   "len": 1.37,
+   "src_dur": 46.53,
+   "platform": "instagram",
+   "creator": "@fame.studioz",
+   "url": "https://www.instagram.com/p/Df6odu_KCq1/"
+  },
+  {
+   "id": "C06",
+   "file": "src/C.mp4",
+   "t": 9.36,
+   "len": 0.77,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "C11@1.5+2",
+   "file": "src/C.mp4",
+   "t": 17.3,
+   "len": 2.0,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "B05",
+   "file": "src/B.mp4",
+   "t": 10.28,
+   "len": 0.81,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "B10",
+   "file": "src/B.mp4",
+   "t": 19.18,
+   "len": 2.17,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "B11",
+   "file": "src/B.mp4",
+   "t": 21.51,
+   "len": 1.14,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "B04",
+   "file": "src/B.mp4",
+   "t": 7.88,
+   "len": 2.11,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "B06",
+   "file": "src/B.mp4",
+   "t": 11.25,
+   "len": 1.07,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "B00@2.4+1.7",
+   "file": "src/B.mp4",
+   "t": 2.48,
+   "len": 1.7,
+   "src_dur": 28.7,
+   "platform": "instagram",
+   "creator": "@traitsofak",
+   "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+  },
+  {
+   "id": "E00@2.9+2.8",
+   "file": "src/E.mp4",
+   "t": 2.98,
+   "len": 2.8,
+   "src_dur": 11.93,
+   "platform": "instagram",
+   "creator": "@by__yusra_",
+   "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+  },
+  {
+   "id": "G05",
+   "file": "src/G.mp4",
+   "t": 13.15,
+   "len": 2.01,
+   "src_dur": 44.87,
+   "platform": "instagram",
+   "creator": "@farrukhbharwana",
+   "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+  },
+  {
+   "id": "C20@2.2+2.3",
+   "file": "src/C.mp4",
+   "t": 35.38,
+   "len": 2.3,
+   "src_dur": 52.02,
+   "platform": "instagram",
+   "creator": "@abbaskhaskhaili",
+   "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+  },
+  {
+   "id": "E01+2.5",
+   "file": "src/E.mp4",
+   "t": 6.05,
+   "len": 2.5,
+   "src_dur": 11.93,
+   "platform": "instagram",
+   "creator": "@by__yusra_",
+   "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "E00+2.5",
+   "G06"
+  ],
+  "2": [
+   "G00",
+   "G01",
+   "E01@2.5+2.5",
+   "G07+2.4"
+  ],
+  "3": [
+   "C22",
+   "C21",
+   "C25+1.8",
+   "B00@2.2+1.9"
+  ],
+  "4": [
+   "C20+2.4",
+   "G08",
+   "D11"
+  ],
+  "5": [
+   "G02",
+   "D12",
+   "C06",
+   "C11@1.5+2"
+  ],
+  "6": [
+   "B05",
+   "B10",
+   "B11",
+   "B04",
+   "B06"
+  ],
+  "7": [
+   "B00@2.4+1.7",
+   "C21",
+   "C25+1.8"
+  ],
+  "8": [
+   "G01",
+   "E00@2.9+2.8",
+   "G05",
+   "C21"
+  ],
+  "9": [
+   "G07+2.4",
+   "C20@2.2+2.3",
+   "E01+2.5",
+   "G06"
+  ]
+ },
+ "general": []
+}
