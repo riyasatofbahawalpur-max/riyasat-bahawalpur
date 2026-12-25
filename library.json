@@ -1,0 +1,375 @@
+{
+ "clips": [
+  {
+   "id": "F07",
+   "file": "src/F.mp4",
+   "t": 40.75,
+   "len": 2.01,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  },
+  {
+   "id": "C26+2.4",
+   "file": "src/C.mp4",
+   "t": 102.75,
+   "len": 2.4,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A00+2.4",
+   "file": "src/A.mp4",
+   "t": 0.08,
+   "len": 2.4,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "F03+2.4",
+   "file": "src/F.mp4",
+   "t": 18.35,
+   "len": 2.4,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  },
+  {
+   "id": "F04+2.4",
+   "file": "src/F.mp4",
+   "t": 21.65,
+   "len": 2.4,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  },
+  {
+   "id": "C00@2+2.4",
+   "file": "src/C.mp4",
+   "t": 2.08,
+   "len": 2.4,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "C12+2.4",
+   "file": "src/C.mp4",
+   "t": 33.38,
+   "len": 2.4,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "C24+2.4",
+   "file": "src/C.mp4",
+   "t": 92.28,
+   "len": 2.4,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A08+2.4",
+   "file": "src/A.mp4",
+   "t": 40.08,
+   "len": 2.4,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "H01",
+   "file": "src/H.mp4",
+   "t": 1.55,
+   "len": 1.64,
+   "src_dur": 23.9,
+   "platform": "instagram",
+   "creator": "@manallmohsinn",
+   "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+  },
+  {
+   "id": "H04",
+   "file": "src/H.mp4",
+   "t": 6.15,
+   "len": 1.64,
+   "src_dur": 23.9,
+   "platform": "instagram",
+   "creator": "@manallmohsinn",
+   "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+  },
+  {
+   "id": "C27@2+2.5",
+   "file": "src/C.mp4",
+   "t": 111.78,
+   "len": 2.5,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A12",
+   "file": "src/A.mp4",
+   "t": 61.55,
+   "len": 1.57,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "C28+2.5",
+   "file": "src/C.mp4",
+   "t": 116.81,
+   "len": 2.5,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A02",
+   "file": "src/A.mp4",
+   "t": 8.75,
+   "len": 2.24,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "C30@3+2.5",
+   "file": "src/C.mp4",
+   "t": 131.97,
+   "len": 2.5,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A04+2.4",
+   "file": "src/A.mp4",
+   "t": 14.98,
+   "len": 2.4,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "A05+2.4",
+   "file": "src/A.mp4",
+   "t": 20.48,
+   "len": 2.4,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "E02+2.4",
+   "file": "src/E.mp4",
+   "t": 10.69,
+   "len": 2.4,
+   "src_dur": 46.68,
+   "platform": "instagram",
+   "creator": "@fvp.studio",
+   "url": "https://www.instagram.com/p/C9r88cBtc86/"
+  },
+  {
+   "id": "C00+2.4",
+   "file": "src/C.mp4",
+   "t": 0.08,
+   "len": 2.4,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "E02@2+2.4",
+   "file": "src/E.mp4",
+   "t": 12.69,
+   "len": 2.4,
+   "src_dur": 46.68,
+   "platform": "instagram",
+   "creator": "@fvp.studio",
+   "url": "https://www.instagram.com/p/C9r88cBtc86/"
+  },
+  {
+   "id": "F09",
+   "file": "src/F.mp4",
+   "t": 44.58,
+   "len": 1.94,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  },
+  {
+   "id": "E04+2.4",
+   "file": "src/E.mp4",
+   "t": 18.7,
+   "len": 2.4,
+   "src_dur": 46.68,
+   "platform": "instagram",
+   "creator": "@fvp.studio",
+   "url": "https://www.instagram.com/p/C9r88cBtc86/"
+  },
+  {
+   "id": "A09@4.5+2.5",
+   "file": "src/A.mp4",
+   "t": 49.58,
+   "len": 2.5,
+   "src_dur": 64.03,
+   "platform": "instagram",
+   "creator": "@shaizay.y",
+   "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+  },
+  {
+   "id": "I00+2.4",
+   "file": "src/I.mp4",
+   "t": 0.08,
+   "len": 2.4,
+   "src_dur": 13.83,
+   "platform": "instagram",
+   "creator": "@waqaskhan.02",
+   "url": "https://www.instagram.com/p/DbNpFjFu1Qi/"
+  },
+  {
+   "id": "H07",
+   "file": "src/H.mp4",
+   "t": 10.35,
+   "len": 0.97,
+   "src_dur": 23.9,
+   "platform": "instagram",
+   "creator": "@manallmohsinn",
+   "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+  },
+  {
+   "id": "C27@4+2.5",
+   "file": "src/C.mp4",
+   "t": 113.78,
+   "len": 2.5,
+   "src_dur": 139.77,
+   "platform": "instagram",
+   "creator": "@malik_faheem_kalyar_6",
+   "url": "https://www.instagram.com/p/DeZO9gbsZsQ/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "F06+2.4",
+   "file": "src/F.mp4",
+   "t": 34.38,
+   "len": 2.4,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  },
+  {
+   "id": "F04@3+2.4",
+   "file": "src/F.mp4",
+   "t": 24.65,
+   "len": 2.4,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  },
+  {
+   "id": "F02@4+1.7",
+   "file": "src/F.mp4",
+   "t": 16.26,
+   "len": 1.7,
+   "src_dur": 46.6,
+   "platform": "instagram",
+   "creator": "@dabang_pakistani",
+   "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "F07",
+   "C26+2.4",
+   "A00+2.4"
+  ],
+  "2": [
+   "F03+2.4",
+   "F04+2.4"
+  ],
+  "3": [
+   "C00@2+2.4",
+   "C12+2.4",
+   "C24+2.4"
+  ],
+  "4": [
+   "A08+2.4",
+   "H01",
+   "H04",
+   "C27@2+2.5",
+   "A12"
+  ],
+  "5": [
+   "C28+2.5",
+   "A02",
+   "C30@3+2.5"
+  ],
+  "6": [
+   "A04+2.4",
+   "A05+2.4",
+   "E02+2.4"
+  ],
+  "7": [
+   "C00+2.4",
+   "E02@2+2.4",
+   "F09",
+   "E04+2.4"
+  ],
+  "8": [
+   "A09@4.5+2.5",
+   "I00+2.4",
+   "H07",
+   "C27@4+2.5",
+   "F06+2.4"
+  ],
+  "9": [
+   "F04@3+2.4",
+   "A12",
+   "F02@4+1.7",
+   "A00+2.4"
+  ]
+ },
+ "general": []
+}
