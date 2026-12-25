@@ -1,0 +1,273 @@
+{
+ "clips": [
+  {
+   "id": "A06",
+   "file": "src/A.mp4",
+   "t": 37.48,
+   "len": 1.84,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/",
+   "band": [
+    0.13,
+    0.87
+   ]
+  },
+  {
+   "id": "A00+2.5",
+   "file": "src/A.mp4",
+   "t": 0.08,
+   "len": 2.5,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "B01@3.6+1.7",
+   "file": "src/B.mp4",
+   "t": 5.58,
+   "len": 1.7,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "A00@4.6+2.5",
+   "file": "src/A.mp4",
+   "t": 4.68,
+   "len": 2.5,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A05+2.4",
+   "file": "src/A.mp4",
+   "t": 29.75,
+   "len": 2.4,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A00@1+2.5",
+   "file": "src/A.mp4",
+   "t": 1.08,
+   "len": 2.5,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A03@4.5+2.6",
+   "file": "src/A.mp4",
+   "t": 23.48,
+   "len": 2.6,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "B08",
+   "file": "src/B.mp4",
+   "t": 26.91,
+   "len": 1.84,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "B07",
+   "file": "src/B.mp4",
+   "t": 25.55,
+   "len": 1.21,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "A02+2.3",
+   "file": "src/A.mp4",
+   "t": 14.41,
+   "len": 2.3,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A04+2.9",
+   "file": "src/A.mp4",
+   "t": 26.45,
+   "len": 2.9,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A01+3",
+   "file": "src/A.mp4",
+   "t": 7.75,
+   "len": 3.0,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "B06+1.1",
+   "file": "src/B.mp4",
+   "t": 23.85,
+   "len": 1.1,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "A02@2.2+2.1",
+   "file": "src/A.mp4",
+   "t": 16.61,
+   "len": 2.1,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A05@2.5+2.4",
+   "file": "src/A.mp4",
+   "t": 32.25,
+   "len": 2.4,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A05@5+2",
+   "file": "src/A.mp4",
+   "t": 34.75,
+   "len": 2.0,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "B03+2.4",
+   "file": "src/B.mp4",
+   "t": 13.25,
+   "len": 2.4,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "B04@1+2",
+   "file": "src/B.mp4",
+   "t": 16.98,
+   "len": 2.0,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "B02+1.9",
+   "file": "src/B.mp4",
+   "t": 7.58,
+   "len": 1.9,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "B00",
+   "file": "src/B.mp4",
+   "t": 0.08,
+   "len": 1.71,
+   "src_dur": 28.83,
+   "platform": "instagram",
+   "creator": "@notebook629_",
+   "url": "https://www.instagram.com/p/DgKeW47M3Oi/"
+  },
+  {
+   "id": "A00@2.5+2.4",
+   "file": "src/A.mp4",
+   "t": 2.58,
+   "len": 2.4,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  },
+  {
+   "id": "A01@3.4+3",
+   "file": "src/A.mp4",
+   "t": 11.15,
+   "len": 3.0,
+   "src_dur": 39.4,
+   "platform": "instagram",
+   "creator": "@travell_honey",
+   "url": "https://www.instagram.com/p/DCtWGM5sam2/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "A06",
+   "A00+2.5"
+  ],
+  "2": [
+   "B01@3.6+1.7",
+   "A00@4.6+2.5",
+   "A05+2.4"
+  ],
+  "3": [
+   "A00@1+2.5",
+   "A06"
+  ],
+  "4": [
+   "A03@4.5+2.6",
+   "B08",
+   "B07"
+  ],
+  "5": [
+   "A02+2.3",
+   "A04+2.9"
+  ],
+  "6": [
+   "A01+3",
+   "B06+1.1",
+   "A02@2.2+2.1"
+  ],
+  "7": [
+   "A05@2.5+2.4",
+   "A05@5+2"
+  ],
+  "8": [
+   "B03+2.4",
+   "B04@1+2",
+   "B02+1.9",
+   "B00"
+  ],
+  "9": [
+   "A00@2.5+2.4",
+   "A01@3.4+3",
+   "A06"
+  ]
+ },
+ "general": []
+}
