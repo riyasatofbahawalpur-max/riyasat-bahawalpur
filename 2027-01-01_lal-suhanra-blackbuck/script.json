@@ -1,0 +1,2028 @@
+{
+ "episode": "Sair — America se wapas aaya hiran",
+ "topic": "Lal Suhanra Blackbuck",
+ "theme": "sair",
+ "format": "walls_talk",
+ "scenes": [
+  {
+   "vo": "میں چولستان کا کالا ہرن ہوں… اور میں امریکہ سے واپس آیا ہوں۔",
+   "on_screen": "امریکہ سے واپسی",
+   "visual": "Blackbuck looking at the camera",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_01.mp3",
+   "audio_dur": 5.923375,
+   "words": [
+    {
+     "text": "میں",
+     "start": 0.0,
+     "end": 0.362
+    },
+    {
+     "text": "چولستان",
+     "start": 0.362,
+     "end": 1.208
+    },
+    {
+     "text": "کا",
+     "start": 1.208,
+     "end": 1.45
+    },
+    {
+     "text": "کالا",
+     "start": 1.45,
+     "end": 1.933
+    },
+    {
+     "text": "ہرن",
+     "start": 1.933,
+     "end": 2.296
+    },
+    {
+     "text": "ہوں…",
+     "start": 2.296,
+     "end": 2.779
+    },
+    {
+     "text": "اور",
+     "start": 3.784,
+     "end": 4.041
+    },
+    {
+     "text": "میں",
+     "start": 4.041,
+     "end": 4.298
+    },
+    {
+     "text": "امریکہ",
+     "start": 4.298,
+     "end": 4.811
+    },
+    {
+     "text": "سے",
+     "start": 4.811,
+     "end": 4.982
+    },
+    {
+     "text": "واپس",
+     "start": 4.982,
+     "end": 5.324
+    },
+    {
+     "text": "آیا",
+     "start": 5.324,
+     "end": 5.581
+    },
+    {
+     "text": "ہوں۔",
+     "start": 5.581,
+     "end": 5.923
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 7.15,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.11,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 77.44,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.6,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/C.mp4",
+     "t": 14.75,
+     "src_dur": 21.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    }
+   ],
+   "dur": 6.173,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 7.15,
+     "dur": 1.11
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 77.44,
+     "dur": 2.254
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 14.75,
+     "dur": 2.1
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      221,
+      433,
+      807.8125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      744,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      253,
+      1421,
+      776,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_01.mp4"
+  },
+  {
+   "vo": "کبھی میرے بزرگ… اسی ریت پر آزاد دوڑتے تھے۔",
+   "on_screen": "ریت کے مسافر",
+   "visual": "Blackbuck running in the open",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_02.mp3",
+   "audio_dur": 3.936,
+   "words": [
+    {
+     "text": "کبھی",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "text": "میرے",
+     "start": 0.4,
+     "end": 0.8
+    },
+    {
+     "text": "بزرگ…",
+     "start": 0.8,
+     "end": 1.544
+    },
+    {
+     "text": "اسی",
+     "start": 1.544,
+     "end": 1.844
+    },
+    {
+     "text": "ریت",
+     "start": 1.844,
+     "end": 2.144
+    },
+    {
+     "text": "پر",
+     "start": 2.144,
+     "end": 2.344
+    },
+    {
+     "text": "آزاد",
+     "start": 2.344,
+     "end": 3.036
+    },
+    {
+     "text": "دوڑتے",
+     "start": 3.036,
+     "end": 3.536
+    },
+    {
+     "text": "تھے۔",
+     "start": 3.536,
+     "end": 3.936
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/R.mp4",
+     "t": 6.49,
+     "src_dur": 19.23,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.6,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/De_jlBLysAm/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 5.28,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/C.mp4",
+     "t": 2.71,
+     "src_dur": 21.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.99,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    }
+   ],
+   "dur": 4.186,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/De_jlBLysAm/"
+     },
+     "type": "video",
+     "t": 6.49,
+     "dur": 1.6
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 5.28,
+     "dur": 1.5
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      223,
+      433,
+      805.890625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      608,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      274,
+      1421,
+      755,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_02.mp4"
+  },
+  {
+   "vo": "کہا جاتا ہے… بہاولپور کے نواب نے… کچھ ہرن امریکہ کو تحفے میں دیے۔",
+   "on_screen": "نواب کا تحفہ",
+   "visual": "Herd close up",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_03.mp3",
+   "audio_dur": 5.391625,
+   "words": [
+    {
+     "text": "کہا",
+     "start": 0.0,
+     "end": 0.27
+    },
+    {
+     "text": "جاتا",
+     "start": 0.27,
+     "end": 0.63
+    },
+    {
+     "text": "ہے…",
+     "start": 0.63,
+     "end": 0.901
+    },
+    {
+     "text": "بہاولپور",
+     "start": 1.159,
+     "end": 1.903
+    },
+    {
+     "text": "کے",
+     "start": 1.903,
+     "end": 2.088
+    },
+    {
+     "text": "نواب",
+     "start": 2.088,
+     "end": 2.46
+    },
+    {
+     "text": "نے…",
+     "start": 2.46,
+     "end": 2.739
+    },
+    {
+     "text": "کچھ",
+     "start": 3.008,
+     "end": 3.294
+    },
+    {
+     "text": "ہرن",
+     "start": 3.294,
+     "end": 3.58
+    },
+    {
+     "text": "امریکہ",
+     "start": 3.58,
+     "end": 4.152
+    },
+    {
+     "text": "کو",
+     "start": 4.152,
+     "end": 4.343
+    },
+    {
+     "text": "تحفے",
+     "start": 4.343,
+     "end": 4.724
+    },
+    {
+     "text": "میں",
+     "start": 4.724,
+     "end": 5.01
+    },
+    {
+     "text": "دیے۔",
+     "start": 5.01,
+     "end": 5.392
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 51.44,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 29.21,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.57,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 19.12,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.36,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 62.24,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    }
+   ],
+   "dur": 5.642,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 51.44,
+     "dur": 1.880666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 29.21,
+     "dur": 1.57
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 19.12,
+     "dur": 1.36
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      288,
+      433,
+      741.6875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      350,
+      1421,
+      679,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_03.mp4"
+  },
+  {
+   "vo": "پھر وقت بدلا… اور ایک دن چولستان میں… ہم میں سے کوئی باقی نہ رہا۔",
+   "on_screen": "کوئی باقی نہ رہا",
+   "visual": "Empty Cholistan grassland",
+   "sfx": "none",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_04.mp3",
+   "audio_dur": 5.699542,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.283
+    },
+    {
+     "text": "وقت",
+     "start": 0.283,
+     "end": 0.566
+    },
+    {
+     "text": "بدلا…",
+     "start": 0.566,
+     "end": 1.037
+    },
+    {
+     "text": "اور",
+     "start": 1.037,
+     "end": 2.21
+    },
+    {
+     "text": "ایک",
+     "start": 2.21,
+     "end": 2.493
+    },
+    {
+     "text": "دن",
+     "start": 2.493,
+     "end": 2.682
+    },
+    {
+     "text": "چولستان",
+     "start": 2.682,
+     "end": 3.342
+    },
+    {
+     "text": "میں…",
+     "start": 3.342,
+     "end": 3.719
+    },
+    {
+     "text": "ہم",
+     "start": 3.719,
+     "end": 3.908
+    },
+    {
+     "text": "میں",
+     "start": 3.908,
+     "end": 4.191
+    },
+    {
+     "text": "سے",
+     "start": 4.191,
+     "end": 4.379
+    },
+    {
+     "text": "کوئی",
+     "start": 4.379,
+     "end": 4.756
+    },
+    {
+     "text": "باقی",
+     "start": 4.756,
+     "end": 5.134
+    },
+    {
+     "text": "نہ",
+     "start": 5.134,
+     "end": 5.322
+    },
+    {
+     "text": "رہا۔",
+     "start": 5.322,
+     "end": 5.7
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/P.mp4",
+     "t": 5.67,
+     "src_dur": 22.37,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/DewLqQVyCg0/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/O.mp4",
+     "t": 0.08,
+     "src_dur": 24.48,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/DcDM4jFCsBV/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/M.mp4",
+     "t": 22.59,
+     "src_dur": 39.39,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/DdvihBQyZ-R/"
+     }
+    }
+   ],
+   "dur": 5.95,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/DewLqQVyCg0/"
+     },
+     "type": "video",
+     "t": 5.67,
+     "dur": 1.9833333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/DcDM4jFCsBV/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.9833333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@houbarafoundation",
+      "url": "https://www.instagram.com/p/DdvihBQyZ-R/"
+     },
+     "type": "video",
+     "t": 22.59,
+     "dur": 1.9833333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      283,
+      433,
+      745.90625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      608,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      333,
+      1421,
+      696,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_04.mp4"
+  },
+  {
+   "vo": "مگر سمندر پار… ٹیکساس میں… ہمارا خاندان بڑھتا رہا۔",
+   "on_screen": "سات سمندر پار",
+   "visual": "Herd standing",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_05.mp3",
+   "audio_dur": 4.788625,
+   "words": [
+    {
+     "text": "مگر",
+     "start": 0.0,
+     "end": 0.309
+    },
+    {
+     "text": "سمندر",
+     "start": 0.309,
+     "end": 0.823
+    },
+    {
+     "text": "پار…",
+     "start": 0.823,
+     "end": 1.235
+    },
+    {
+     "text": "ٹیکساس",
+     "start": 1.781,
+     "end": 2.109
+    },
+    {
+     "text": "میں…",
+     "start": 2.109,
+     "end": 2.328
+    },
+    {
+     "text": "ہمارا",
+     "start": 2.958,
+     "end": 3.416
+    },
+    {
+     "text": "خاندان",
+     "start": 3.416,
+     "end": 3.965
+    },
+    {
+     "text": "بڑھتا",
+     "start": 3.965,
+     "end": 4.423
+    },
+    {
+     "text": "رہا۔",
+     "start": 4.423,
+     "end": 4.789
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 92.52,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/C.mp4",
+     "t": 7.93,
+     "src_dur": 21.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.36,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/G.mp4",
+     "t": 8.45,
+     "src_dur": 60.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/DY4iHdTo_LV/"
+     }
+    }
+   ],
+   "dur": 5.039,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 92.52,
+     "dur": 2.9989999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 7.93,
+     "dur": 1.36
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      238,
+      433,
+      790.25,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      347,
+      1421,
+      682,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_05.mp4"
+  },
+  {
+   "vo": "انیس سو ستر کے آس پاس… ہم میں سے کچھ کو واپس لایا گیا۔ یہاں… لال سوہانرا۔",
+   "on_screen": "گھر واپسی",
+   "visual": "Lal Suhanra road and enclosure",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 4.6
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_06.mp3",
+   "audio_dur": 7.036667,
+   "words": [
+    {
+     "text": "انیس",
+     "start": 0.0,
+     "end": 0.385
+    },
+    {
+     "text": "سو",
+     "start": 0.385,
+     "end": 0.577
+    },
+    {
+     "text": "ستر",
+     "start": 0.577,
+     "end": 0.866
+    },
+    {
+     "text": "کے",
+     "start": 0.866,
+     "end": 1.058
+    },
+    {
+     "text": "آس",
+     "start": 1.058,
+     "end": 1.25
+    },
+    {
+     "text": "پاس…",
+     "start": 1.25,
+     "end": 1.635
+    },
+    {
+     "text": "ہم",
+     "start": 1.635,
+     "end": 1.827
+    },
+    {
+     "text": "میں",
+     "start": 1.827,
+     "end": 2.116
+    },
+    {
+     "text": "سے",
+     "start": 2.116,
+     "end": 2.308
+    },
+    {
+     "text": "کچھ",
+     "start": 2.308,
+     "end": 2.597
+    },
+    {
+     "text": "کو",
+     "start": 2.597,
+     "end": 2.789
+    },
+    {
+     "text": "واپس",
+     "start": 2.789,
+     "end": 3.174
+    },
+    {
+     "text": "لایا",
+     "start": 3.174,
+     "end": 3.558
+    },
+    {
+     "text": "گیا۔",
+     "start": 3.558,
+     "end": 3.943
+    },
+    {
+     "text": "یہاں…",
+     "start": 3.943,
+     "end": 5.979
+    },
+    {
+     "text": "لال",
+     "start": 5.979,
+     "end": 6.267
+    },
+    {
+     "text": "سوہانرا۔",
+     "start": 6.267,
+     "end": 7.037
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/F.mp4",
+     "t": 0.08,
+     "src_dur": 11.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yahya.createss",
+      "url": "https://www.instagram.com/p/DX1uWuWsEsT/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 13.41,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/C.mp4",
+     "t": 4.86,
+     "src_dur": 21.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.28,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 9.75,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.74,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    }
+   ],
+   "dur": 7.287,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@yahya.createss",
+      "url": "https://www.instagram.com/p/DX1uWuWsEsT/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 13.41,
+     "dur": 1.34
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 4.86,
+     "dur": 1.28
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      326,
+      433,
+      703.078125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      655,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      271,
+      1421,
+      758,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_06.mp4"
+  },
+  {
+   "vo": "پارک کے بورڈ پر لکھا ہے… ہمارے لیے جنگلا… امریکہ اور نیدرلینڈ کے بچوں نے… اپنے جیب خرچ سے بنوایا۔",
+   "on_screen": "بچوں کا جیب خرچ",
+   "visual": "The park's information board, then deer eating",
+   "sfx": [
+    {
+     "sound": "coin",
+     "at": 5.2
+    }
+   ],
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_07.mp3",
+   "audio_dur": 8.833958,
+   "words": [
+    {
+     "text": "پارک",
+     "start": 0.0,
+     "end": 0.332
+    },
+    {
+     "text": "کے",
+     "start": 0.332,
+     "end": 0.499
+    },
+    {
+     "text": "بورڈ",
+     "start": 0.499,
+     "end": 0.831
+    },
+    {
+     "text": "پر",
+     "start": 0.831,
+     "end": 0.997
+    },
+    {
+     "text": "لکھا",
+     "start": 0.997,
+     "end": 1.33
+    },
+    {
+     "text": "ہے…",
+     "start": 1.33,
+     "end": 1.579
+    },
+    {
+     "text": "ہمارے",
+     "start": 2.604,
+     "end": 3.044
+    },
+    {
+     "text": "لیے",
+     "start": 3.044,
+     "end": 3.308
+    },
+    {
+     "text": "جنگلا…",
+     "start": 3.308,
+     "end": 3.837
+    },
+    {
+     "text": "امریکہ",
+     "start": 4.135,
+     "end": 4.268
+    },
+    {
+     "text": "اور",
+     "start": 4.268,
+     "end": 4.335
+    },
+    {
+     "text": "نیدرلینڈ",
+     "start": 4.335,
+     "end": 4.513
+    },
+    {
+     "text": "کے",
+     "start": 4.513,
+     "end": 4.557
+    },
+    {
+     "text": "بچوں",
+     "start": 4.557,
+     "end": 4.646
+    },
+    {
+     "text": "نے…",
+     "start": 4.646,
+     "end": 4.713
+    },
+    {
+     "text": "اپنے",
+     "start": 5.106,
+     "end": 5.891
+    },
+    {
+     "text": "جیب",
+     "start": 5.891,
+     "end": 6.48
+    },
+    {
+     "text": "خرچ",
+     "start": 6.48,
+     "end": 7.068
+    },
+    {
+     "text": "سے",
+     "start": 7.068,
+     "end": 7.461
+    },
+    {
+     "text": "بنوایا۔",
+     "start": 7.461,
+     "end": 8.834
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 15.68,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.44,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/C.mp4",
+     "t": 10.82,
+     "src_dur": 21.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 11.65,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 103.4,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.6,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    }
+   ],
+   "dur": 9.084,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 15.68,
+     "dur": 1.4400000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 10.82,
+     "dur": 1.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 11.65,
+     "dur": 1.61
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 103.4,
+     "dur": 2.412
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      175,
+      433,
+      854.921875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      275,
+      1421,
+      754,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_07.mp4"
+  },
+  {
+   "vo": "آج یہاں ہمارے ریوڑ ہیں… ایک آواز آتی ہے… اور سب دوڑے چلے آتے ہیں۔",
+   "on_screen": "ایک آواز پر",
+   "visual": "The herd running in at a call",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_08.mp3",
+   "audio_dur": 5.657417,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.19
+    },
+    {
+     "text": "یہاں",
+     "start": 0.19,
+     "end": 0.569
+    },
+    {
+     "text": "ہمارے",
+     "start": 0.569,
+     "end": 1.043
+    },
+    {
+     "text": "ریوڑ",
+     "start": 1.043,
+     "end": 1.422
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.422,
+     "end": 2.623
+    },
+    {
+     "text": "ایک",
+     "start": 2.623,
+     "end": 2.908
+    },
+    {
+     "text": "آواز",
+     "start": 2.908,
+     "end": 3.287
+    },
+    {
+     "text": "آتی",
+     "start": 3.287,
+     "end": 3.572
+    },
+    {
+     "text": "ہے…",
+     "start": 3.572,
+     "end": 3.856
+    },
+    {
+     "text": "اور",
+     "start": 3.856,
+     "end": 4.14
+    },
+    {
+     "text": "سب",
+     "start": 4.14,
+     "end": 4.33
+    },
+    {
+     "text": "دوڑے",
+     "start": 4.33,
+     "end": 4.709
+    },
+    {
+     "text": "چلے",
+     "start": 4.709,
+     "end": 4.994
+    },
+    {
+     "text": "آتے",
+     "start": 4.994,
+     "end": 5.278
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.278,
+     "end": 5.657
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 120.2,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 122.84,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 128.48,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    }
+   ],
+   "dur": 5.907,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 120.2,
+     "dur": 1.969
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 122.84,
+     "dur": 1.9689999999999999
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 128.48,
+     "dur": 1.9689999999999999
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      296,
+      433,
+      733.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      621,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      202,
+      1421,
+      827,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_08.mp4"
+  },
+  {
+   "vo": "جس ریت سے ہم مٹ گئے تھے… اسی پر لوٹ آئے… امریکہ سے… اپنے گھر۔",
+   "on_screen": "اپنے گھر",
+   "visual": "Herd at sunset",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/voice/vo_09.mp3",
+   "audio_dur": 7.024042,
+   "words": [
+    {
+     "text": "جس",
+     "start": 0.0,
+     "end": 0.198
+    },
+    {
+     "text": "ریت",
+     "start": 0.198,
+     "end": 0.495
+    },
+    {
+     "text": "سے",
+     "start": 0.495,
+     "end": 0.693
+    },
+    {
+     "text": "ہم",
+     "start": 0.693,
+     "end": 0.891
+    },
+    {
+     "text": "مٹ",
+     "start": 0.891,
+     "end": 1.089
+    },
+    {
+     "text": "گئے",
+     "start": 1.089,
+     "end": 1.387
+    },
+    {
+     "text": "تھے…",
+     "start": 1.387,
+     "end": 1.783
+    },
+    {
+     "text": "اسی",
+     "start": 2.669,
+     "end": 2.904
+    },
+    {
+     "text": "پر",
+     "start": 2.904,
+     "end": 3.061
+    },
+    {
+     "text": "لوٹ",
+     "start": 3.061,
+     "end": 3.295
+    },
+    {
+     "text": "آئے…",
+     "start": 3.295,
+     "end": 3.609
+    },
+    {
+     "text": "امریکہ",
+     "start": 4.533,
+     "end": 4.963
+    },
+    {
+     "text": "سے…",
+     "start": 4.963,
+     "end": 5.177
+    },
+    {
+     "text": "اپنے",
+     "start": 6.21,
+     "end": 6.617
+    },
+    {
+     "text": "گھر۔",
+     "start": 6.617,
+     "end": 7.024
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/C.mp4",
+     "t": 14.75,
+     "src_dur": 21.33,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 25.25,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.91,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/A.mp4",
+     "t": 62.24,
+     "src_dur": 248.64,
+     "focus_x": 0.62,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/lal-suhanra-blackbuck/src/D.mp4",
+     "t": 14.91,
+     "src_dur": 34.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     }
+    }
+   ],
+   "dur": 7.274,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pakistantravellers",
+      "url": "https://www.instagram.com/p/DYxIXyuoF5m/"
+     },
+     "type": "video",
+     "t": 14.75,
+     "dur": 2.1
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@naba_k",
+      "url": "https://www.instagram.com/p/DfXJsnPOCQ-/"
+     },
+     "type": "video",
+     "t": 25.25,
+     "dur": 1.91
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Discover Pakistan",
+      "url": "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/"
+     },
+     "type": "video",
+     "t": 62.24,
+     "dur": 2.424666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      347,
+      433,
+      682.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      248,
+      1421,
+      781,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-01_lal-suhanra-blackbuck/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "blackbuck",
+  "lal suhanra",
+  "لال سوہانرا"
+ ],
+ "caption": "چولستان کا یہ ہرن امریکہ سے واپس آیا ہے 🦌\nLal Suhanra ke kaale hiran… Cholistan se America, aur phir wapas apne ghar.\n\n#RiyasatBahawalpur #Bahawalpur #LalSuhanra #Blackbuck #Cholistan #بہاولپور #WildlifePakistan #لال_سوہانرا",
+ "sources": [
+  "https://researcherslinks.com/articles/re-introduction-of-blackbuck-in-pakistan-9378",
+  "https://bbrc.in/population-status-distribution-threats-and-conservation-of-the-blackbuck-antilope-cervicapra-in-south-asia-an-updated-review/",
+  "https://www.dawn.com/news/1875028",
+  "Information board inside the park, seen in Discover Pakistan's video"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 6.2,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 10.4,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 10.6,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 16.07,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 22.03,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 22.23,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 27.07,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 31.67,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 34.37,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 39.57,
+   "sound": "money-coin-drop"
+  },
+  {
+   "at": 43.46,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 49.39,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 49.59,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 56.69,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 56.99,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
