@@ -1,0 +1,395 @@
+{
+ "clips": [
+  {
+   "id": "B18",
+   "file": "src/B.mp4",
+   "t": 38.05,
+   "len": 1.77,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "Z00+2.8",
+   "file": "src/Z.mp4",
+   "t": 0.0,
+   "len": 2.8,
+   "src_dur": 3.0,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B19@0+2.2",
+   "file": "src/B.mp4",
+   "t": 39.98,
+   "len": 2.2,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "Y00+2.8",
+   "file": "src/Y.mp4",
+   "t": 0.0,
+   "len": 2.8,
+   "src_dur": 3.0,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B13+2.5",
+   "file": "src/B.mp4",
+   "t": 26.45,
+   "len": 2.5,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "Z00@0.9+2",
+   "file": "src/Z.mp4",
+   "t": 0.9,
+   "len": 2.0,
+   "src_dur": 3.0,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B00",
+   "file": "src/B.mp4",
+   "t": 0.08,
+   "len": 3.07,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B04+2.4",
+   "file": "src/B.mp4",
+   "t": 12.88,
+   "len": 2.4,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B32",
+   "file": "src/B.mp4",
+   "t": 64.01,
+   "len": 1.27,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B24",
+   "file": "src/B.mp4",
+   "t": 49.95,
+   "len": 1.81,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B27",
+   "file": "src/B.mp4",
+   "t": 55.65,
+   "len": 2.11,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B08",
+   "file": "src/B.mp4",
+   "t": 19.28,
+   "len": 0.71,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "G03",
+   "file": "src/G.mp4",
+   "t": 6.68,
+   "len": 1.07,
+   "src_dur": 12.03,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+  },
+  {
+   "id": "G05",
+   "file": "src/G.mp4",
+   "t": 10.65,
+   "len": 1.31,
+   "src_dur": 12.03,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+  },
+  {
+   "id": "B09",
+   "file": "src/B.mp4",
+   "t": 20.15,
+   "len": 0.64,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B12",
+   "file": "src/B.mp4",
+   "t": 22.45,
+   "len": 0.91,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B06",
+   "file": "src/B.mp4",
+   "t": 17.45,
+   "len": 0.81,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B30",
+   "file": "src/B.mp4",
+   "t": 60.71,
+   "len": 1.51,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B15",
+   "file": "src/B.mp4",
+   "t": 32.08,
+   "len": 1.77,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B16",
+   "file": "src/B.mp4",
+   "t": 34.01,
+   "len": 2.17,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "A00+2.2",
+   "file": "src/A.mp4",
+   "t": 0.08,
+   "len": 2.2,
+   "src_dur": 50.3,
+   "platform": "instagram",
+   "creator": "@calman_xafar",
+   "url": "https://www.instagram.com/p/DcvhKdYqZSr/"
+  },
+  {
+   "id": "C06@2.4+2.4",
+   "file": "src/C.mp4",
+   "t": 36.25,
+   "len": 2.4,
+   "src_dur": 114.43,
+   "platform": "instagram",
+   "creator": "@calman_xafar",
+   "url": "https://www.instagram.com/p/DOBC17cii74/",
+   "band": [
+    0.02,
+    0.735
+   ]
+  },
+  {
+   "id": "C08@2.4+2.4",
+   "file": "src/C.mp4",
+   "t": 46.66,
+   "len": 2.4,
+   "src_dur": 114.43,
+   "platform": "instagram",
+   "creator": "@calman_xafar",
+   "url": "https://www.instagram.com/p/DOBC17cii74/",
+   "band": [
+    0.02,
+    0.735
+   ]
+  },
+  {
+   "id": "C02@3.4+2.3",
+   "file": "src/C.mp4",
+   "t": 15.59,
+   "len": 2.3,
+   "src_dur": 114.43,
+   "platform": "instagram",
+   "creator": "@calman_xafar",
+   "url": "https://www.instagram.com/p/DOBC17cii74/",
+   "band": [
+    0.02,
+    0.735
+   ]
+  },
+  {
+   "id": "C07@2.6+2.2",
+   "file": "src/C.mp4",
+   "t": 41.66,
+   "len": 2.2,
+   "src_dur": 114.43,
+   "platform": "instagram",
+   "creator": "@calman_xafar",
+   "url": "https://www.instagram.com/p/DOBC17cii74/",
+   "band": [
+    0.02,
+    0.735
+   ]
+  },
+  {
+   "id": "B25",
+   "file": "src/B.mp4",
+   "t": 51.91,
+   "len": 1.57,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B20",
+   "file": "src/B.mp4",
+   "t": 42.68,
+   "len": 1.91,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "G04",
+   "file": "src/G.mp4",
+   "t": 9.25,
+   "len": 1.24,
+   "src_dur": 12.03,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+  },
+  {
+   "id": "B21",
+   "file": "src/B.mp4",
+   "t": 45.41,
+   "len": 1.94,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "B17",
+   "file": "src/B.mp4",
+   "t": 36.35,
+   "len": 1.54,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  },
+  {
+   "id": "A02+2.4",
+   "file": "src/A.mp4",
+   "t": 10.14,
+   "len": 2.4,
+   "src_dur": 50.3,
+   "platform": "instagram",
+   "creator": "@calman_xafar",
+   "url": "https://www.instagram.com/p/DcvhKdYqZSr/"
+  },
+  {
+   "id": "B37+2.2",
+   "file": "src/B.mp4",
+   "t": 72.28,
+   "len": 2.2,
+   "src_dur": 74.87,
+   "platform": "instagram",
+   "creator": "@thefoodgurubwp",
+   "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "B18",
+   "Z00+2.8",
+   "B19@0+2.2"
+  ],
+  "2": [
+   "Y00+2.8",
+   "B13+2.5",
+   "Z00@0.9+2"
+  ],
+  "3": [
+   "B00",
+   "B04+2.4"
+  ],
+  "4": [
+   "B32",
+   "B24",
+   "B27"
+  ],
+  "5": [
+   "B08",
+   "G03",
+   "G05",
+   "B09",
+   "B12",
+   "B06"
+  ],
+  "6": [
+   "B30",
+   "B15",
+   "B16",
+   "B06",
+   "A00+2.2"
+  ],
+  "7": [
+   "C06@2.4+2.4",
+   "C08@2.4+2.4",
+   "C02@3.4+2.3",
+   "C07@2.6+2.2"
+  ],
+  "8": [
+   "B25",
+   "B20",
+   "G04",
+   "B21",
+   "B17"
+  ],
+  "9": [
+   "A02+2.4",
+   "B37+2.2",
+   "Y00+2.8"
+  ]
+ },
+ "general": []
+}
