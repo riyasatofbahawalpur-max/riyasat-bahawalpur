@@ -158,23 +158,49 @@ def word_lines(scene, max_words=5):
 
 # ---------------- shots ----------------
 
+SLOWEST = 1.5           # a short shot may be slowed this much before another one is added
+
+
+def _room(shot):
+    """Longest time this shot can stay on screen without freezing or running into the creator's next cut."""
+    if shot["type"] != "video":
+        return 1e9
+    room = shot.get("src_dur", 1e9) - shot.get("t", 0) - 0.1
+    if shot.get("len"):                        # "len" = seconds until the picture changes in the source
+        return max(0.3, min(room, shot["len"])) * SLOWEST
+    return max(0.3, room)
+
+
 def plan_shots(scene):
-    """Split the scene into ~2.3s shots. Reuse a clip at a later moment if there aren't enough picks."""
+    """Split the scene into ~2.3s shots. No shot runs longer than its clip, so the picture never freezes and the
+    creator's name always changes together with the picture. Clips are reused only when there aren't enough."""
     usable = [s for s in scene["shots"] if s.get("type") in ("video", "image")]
     if not usable:
         return []
     n = max(1, math.ceil(scene["dur"] / SHOT_LEN - 0.25))
-    d = scene["dur"] / n
     seq = []
-    for i in range(n):
+    while True:
+        i = len(seq)
         base = dict(usable[i % len(usable)])
         rep = i // len(usable)
-        if base["type"] == "video" and rep:
-            base["t"] = base["t"] + rep * (d + 0.6)
-            if base["t"] + d > base.get("src_dur", 1e9) - 0.2:
-                base["t"] = max(0.0, base.get("src_dur", d) - d - 0.3)
-        base["dur"] = d
+        if base["type"] == "video" and rep and not base.get("len"):      # later moment of the same clip
+            later = base["t"] + rep * (SHOT_LEN + 0.6)
+            if later + SHOT_LEN < base.get("src_dur", 1e9) - 0.2:
+                base["t"] = later
+        elif base["type"] == "video" and not base.get("len"):            # start earlier if the clip is about to end
+            base["t"] = max(0.0, min(base["t"], base.get("src_dur", 1e9) - SHOT_LEN - 0.3))
         seq.append(base)
+        if len(seq) >= n and (sum(map(_room, seq)) >= scene["dur"] or len(seq) >= 12):
+            break
+    left, todo = scene["dur"], sorted(seq, key=_room)
+    for k, sh in enumerate(todo):              # shortest clips first; the longer ones share what is left
+        sh["dur"] = min(_room(sh), left / (len(todo) - k))
+        left -= sh["dur"]
+    if left > 0.01:
+        seq[-1]["dur"] += left
+    for sh in seq:
+        if sh.get("len"):
+            sh["slow"] = min(SLOWEST, max(1.0, sh["dur"] / min(sh["len"], max(0.3, sh.get("src_dur", 1e9) - sh["t"] - 0.1))))
     return seq
 
 
@@ -183,7 +209,8 @@ def _shot_filter(idx, shot, d, zoom_in):
     z0, z1 = (1.0, 1.09) if zoom_in else (1.09, 1.0)
     zexpr = f"({z0}+({z1}-{z0})*t/{d:.3f})"
     rot = {90: "transpose=1,", 270: "transpose=2,", 180: "transpose=1,transpose=1,"}.get(int(shot.get("rotate") or 0), "")
-    head = f"[{idx}:v]{rot}setsar=1,"
+    slow = f"setpts={shot['slow']:.3f}*PTS," if shot.get("slow", 1) > 1.01 else ""
+    head = f"[{idx}:v]{slow}{rot}setsar=1,"
     band = shot.get("band")
     if band:                                   # keep only the picture band of a letterboxed video
         y0, y1 = float(band[0]), float(band[1])
@@ -210,7 +237,7 @@ def render_scene(scene, workdir, issues):
     scene["dur"] = round(scene["audio_dur"] + 0.25, 3)
     shots = plan_shots(scene)
     card = not shots
-    scene["used"] = [{"credit": s["credit"], "type": s["type"], "t": s.get("t", 0), "dur": s["dur"]} for s in shots]
+    scene["used"] = [{"credit": s["credit"], "type": s["type"], "t": s.get("t", 0), "dur": s["dur"] / s.get("slow", 1)} for s in shots]
     boxes = []
 
     overlays = []   # (png path, start, end, fade_in)
@@ -256,7 +283,7 @@ def render_scene(scene, workdir, issues):
     for i, sh in enumerate(shots):
         d = sh["dur"]
         if sh["type"] == "video":
-            start = min(sh["t"], max(0, sh.get("src_dur", 9999) - d - 0.2))
+            start = sh["t"]
             cmd += ["-ss", f"{start:.2f}", "-t", f"{d + 0.4:.2f}", "-i", sh["path"]]
         else:
             cmd += ["-loop", "1", "-framerate", str(C.FPS), "-t", f"{d + 0.4:.2f}", "-i", sh["path"]]

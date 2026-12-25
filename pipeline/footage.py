@@ -488,7 +488,7 @@ def use_library(script):
     def shot(c):
         return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
                 "focus_x": float(c.get("focus_x", 0.5)), "rotate": int(c.get("rotate", 0)),
-                "fit": c.get("fit", "fill"), "band": c.get("band"),
+                "fit": c.get("fit", "fill"), "band": c.get("band"), "len": c.get("len"),
                 "credit": {"platform": c["platform"], "creator": c["creator"], "url": c["url"]}}
     general = list(lib.get("general", []))
     gi = 0
@@ -534,6 +534,6 @@ def scout(script, workdir, outdir):
                         "-maxrate", f"{rate}k", "-bufsize", f"{rate}k",
                         str(dst)], timeout=600)
     (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
-        "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"]} for v in vids}},
+        "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"], "title": v.get("title", "")} for v in vids}},
         ensure_ascii=False, indent=1))
     print(f"[scout] {len(vids)} videos, {len(frames)} frames -> {outdir}", flush=True)

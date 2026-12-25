@@ -118,8 +118,8 @@ jobs:
           if git fetch -q --depth 1 origin reels; then git reset -q --hard origin/reels; fi
           if [ -z "$(ls -A "$GITHUB_WORKSPACE"/output 2>/dev/null)" ]; then echo "nothing new to publish"; exit 0; fi
           cp -r "$GITHUB_WORKSPACE"/output/* .
-          # keep only the 10 newest reels so the branch stays small
-          ls -1d 20*/ 2>/dev/null | sort | head -n -14 | xargs -r rm -rf
+          # keep the 40 newest reels: Zee posts late, so an older one may still be unposted
+          ls -1d 20*/ 2>/dev/null | sort | head -n -40 | xargs -r rm -rf
           ls -1d 20*/ | sort | tail -1 > LATEST.txt
           git add -A
           git -c user.name=riyasat-bot -c user.email=riyasat-bot@users.noreply.github.com commit -qm "Reel #${{ github.run_number }}" || true

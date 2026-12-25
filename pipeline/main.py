@@ -150,13 +150,14 @@ def run(theme=None, test=False):
 
 
 def run_scout():
-    """Collect footage candidates for the next queued script and publish them for approval."""
-    queued = plan.queued_for(post_date())
-    if not queued:
-        raise SystemExit("[scout] nothing in content/queue to scout for")
-    script = json.loads(queued[0].read_text())
-    name = f"scout_{slug(script.get('topic') or script.get('episode'))}"
-    footage.scout(script, C.WORK / name, C.OUT / name)
+    """Collect footage candidates for queued scripts and publish them for approval. FOR_DATE may hold several dates."""
+    for day in post_date().split(","):
+        queued = plan.queued_for(day.strip())
+        if not queued:
+            raise SystemExit(f"[scout] nothing in content/queue to scout for {day}")
+        script = json.loads(queued[0].read_text())
+        name = f"scout_{slug(script.get('topic') or script.get('episode'))}"
+        footage.scout(script, C.WORK / name, C.OUT / name)
 
 
 if __name__ == "__main__":
