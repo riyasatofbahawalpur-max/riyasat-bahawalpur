@@ -1,1 +1,103 @@
-{"topic": "Head Panjnad", "episode": "Panjnad", "theme": "sair", "scenes": [], "match_words": ["panjnad", "punjnad", "پنجند"], "links": []}
+{
+ "episode": "Sair — Jahan paanch darya milte hain",
+ "topic": "Head Panjnad",
+ "theme": "sair",
+ "format": "story_loop",
+ "scenes": [
+  {
+   "vo": "پنجاب کے پانچوں دریا… ایک جگہ آ کر… اپنا نام کھو دیتے ہیں۔",
+   "on_screen": "پانچ دریا، ایک جگہ",
+   "visual": "River from above",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "جہلم… چناب… راوی… بیاس… اور ستلج۔",
+   "on_screen": "جہلم تا ستلج",
+   "visual": "Wide water",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پہلے جہلم اور راوی… چناب میں ملتے ہیں۔ اور بیاس… ستلج میں۔",
+   "on_screen": "ملاپ",
+   "visual": "Water moving",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پھر اُچ شریف کے پاس… چناب اور ستلج بھی گلے مل جاتے ہیں۔ اب اس پانی کا نام ہے… پنجند۔ یعنی پانچ دریا۔",
+   "on_screen": "نام ہے پنجند",
+   "visual": "River bank",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 5.2
+    }
+   ],
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "یہیں دریا پر… ہیڈ پنجند کھڑا ہے۔ انیس سو بتیس میں کھلا تھا۔",
+   "on_screen": "ہیڈ پنجند، 1932",
+   "visual": "Barrage",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سینتالیس دروازے… اور ہر دروازے کے پیچھے… پانی کا شور۔",
+   "on_screen": "47 دروازے",
+   "visual": "Gates with water",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 3.0
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "یہاں سے نہریں نکلتی ہیں… جو چودہ لاکھ ایکڑ سے زیادہ زمین کو… پانی دیتی ہیں۔",
+   "on_screen": "14 لاکھ ایکڑ",
+   "visual": "Canal",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پنجند خود… صرف اکہتر کلومیٹر چلتا ہے۔ پھر مٹھن کوٹ پر… دریائے سندھ میں اتر جاتا ہے۔",
+   "on_screen": "71 کلومیٹر",
+   "visual": "Sunset on water",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پانچ نام… مگر پانی ایک۔ اور یہاں پہنچ کر… پانچوں دریا… اپنا نام کھو دیتے ہیں۔",
+   "on_screen": "پانی ایک",
+   "visual": "River wide",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "panjnad",
+  "punjnad",
+  "پنجند"
+ ],
+ "caption": "پنجاب کے پانچوں دریا یہاں آ کر اپنا نام کھو دیتے ہیں 🌊\nHead Panjnad, Uch Sharif ke paas… 47 darwaze, paanch darya, ek paani.\n\n#RiyasatBahawalpur #Bahawalpur #HeadPanjnad #Panjnad #UchSharif #بہاولپور #پنجند #PunjabRivers",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Panjnad_Headworks",
+  "https://en.wikipedia.org/wiki/Panjnad_River"
+ ],
+ "links": []
+}
