@@ -1,0 +1,251 @@
+{
+ "clips": [
+  {
+   "id": "kebabserve",
+   "file": "src/kebabserve.mp4",
+   "t": 0,
+   "src_dur": 2.66,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "hotel",
+   "file": "src/hotel.mp4",
+   "t": 0,
+   "src_dur": 2.43,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "waiter",
+   "file": "src/waiter.mp4",
+   "t": 0,
+   "src_dur": 2.63,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "lawn",
+   "file": "src/lawn.mp4",
+   "t": 0,
+   "src_dur": 2.63,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "bbq",
+   "file": "src/bbq.mp4",
+   "t": 0,
+   "src_dur": 2.6,
+   "platform": "instagram",
+   "creator": "@asiffoodvibes",
+   "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+  },
+  {
+   "id": "karahi",
+   "file": "src/karahi.mp4",
+   "t": 0,
+   "src_dur": 2.63,
+   "platform": "instagram",
+   "creator": "@asiffoodvibes",
+   "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+  },
+  {
+   "id": "logo",
+   "file": "src/logo.mp4",
+   "t": 0,
+   "src_dur": 2.43,
+   "platform": "instagram",
+   "creator": "@asiffoodvibes",
+   "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+  },
+  {
+   "id": "kebabside",
+   "file": "src/kebabside.mp4",
+   "t": 0,
+   "src_dur": 2.43,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "kebabclose",
+   "file": "src/F.mp4",
+   "t": 37.5,
+   "src_dur": 81.86,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "sign",
+   "file": "src/D.mp4",
+   "t": 8.2,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "hall1",
+   "file": "src/D.mp4",
+   "t": 18.2,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "hall2",
+   "file": "src/D.mp4",
+   "t": 20.75,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "lawnwide",
+   "file": "src/F.mp4",
+   "t": 7.2,
+   "src_dur": 81.86,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "soup",
+   "file": "src/D.mp4",
+   "t": 31.1,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "platter",
+   "file": "src/D.mp4",
+   "t": 50.3,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "diners",
+   "file": "src/D.mp4",
+   "t": 23.45,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "sauce",
+   "file": "src/F.mp4",
+   "t": 44.2,
+   "src_dur": 81.86,
+   "platform": "instagram",
+   "creator": "@fatimaxiomatic",
+   "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+  },
+  {
+   "id": "kebabhand",
+   "file": "src/D.mp4",
+   "t": 68.1,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "karahi2",
+   "file": "src/D.mp4",
+   "t": 83.0,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "soup2",
+   "file": "src/D.mp4",
+   "t": 40.0,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  },
+  {
+   "id": "biryani",
+   "file": "src/C.mp4",
+   "t": 50.75,
+   "src_dur": 57.66,
+   "platform": "instagram",
+   "creator": "@asiffoodvibes",
+   "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+  },
+  {
+   "id": "sign2",
+   "file": "src/D.mp4",
+   "t": 9.0,
+   "src_dur": 89.6,
+   "platform": "instagram",
+   "creator": "@khadija_mallic",
+   "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "kebabserve",
+   "kebabclose"
+  ],
+  "2": [
+   "hotel",
+   "sign"
+  ],
+  "3": [
+   "hall1",
+   "hall2"
+  ],
+  "4": [
+   "lawn",
+   "lawnwide",
+   "waiter"
+  ],
+  "5": [
+   "soup",
+   "bbq",
+   "karahi"
+  ],
+  "6": [
+   "kebabserve",
+   "kebabside",
+   "sauce",
+   "kebabclose"
+  ],
+  "7": [
+   "diners",
+   "platter",
+   "karahi2"
+  ],
+  "8": [
+   "kebabhand",
+   "biryani",
+   "soup2"
+  ],
+  "9": [
+   "logo",
+   "hall2",
+   "kebabclose"
+  ]
+ },
+ "general": [
+  "platter",
+  "sauce"
+ ]
+}
