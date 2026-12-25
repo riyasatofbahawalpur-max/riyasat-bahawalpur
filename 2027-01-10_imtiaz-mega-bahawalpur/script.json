@@ -1,0 +1,2108 @@
+{
+ "episode": "Naya Bahawalpur — Imtiaz Mega",
+ "topic": "Imtiaz Mega Bahawalpur",
+ "theme": "modern_business",
+ "format": "then_now",
+ "scenes": [
+  {
+   "vo": "بہاولپور کا یہ بڑا اسٹور… کبھی گلی کی ایک کریانے کی دکان تھا۔",
+   "on_screen": "گلی کی دکان",
+   "visual": "Big store front",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_01.mp3",
+   "audio_dur": 5.311833,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.843
+    },
+    {
+     "text": "کا",
+     "start": 0.843,
+     "end": 1.054
+    },
+    {
+     "text": "یہ",
+     "start": 1.054,
+     "end": 1.265
+    },
+    {
+     "text": "بڑا",
+     "start": 1.265,
+     "end": 1.581
+    },
+    {
+     "text": "اسٹور…",
+     "start": 1.581,
+     "end": 2.213
+    },
+    {
+     "text": "کبھی",
+     "start": 2.793,
+     "end": 3.153
+    },
+    {
+     "text": "گلی",
+     "start": 3.153,
+     "end": 3.423
+    },
+    {
+     "text": "کی",
+     "start": 3.423,
+     "end": 3.603
+    },
+    {
+     "text": "ایک",
+     "start": 3.603,
+     "end": 3.873
+    },
+    {
+     "text": "کریانے",
+     "start": 3.873,
+     "end": 4.412
+    },
+    {
+     "text": "کی",
+     "start": 4.412,
+     "end": 4.592
+    },
+    {
+     "text": "دکان",
+     "start": 4.592,
+     "end": 4.952
+    },
+    {
+     "text": "تھا۔",
+     "start": 4.952,
+     "end": 5.312
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 0.08,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/O.mp4",
+     "t": 0.08,
+     "src_dur": 10.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur_lens",
+      "url": "https://www.instagram.com/p/Ddn0n5qI4lt/"
+     }
+    }
+   ],
+   "dur": 5.562,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.854
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur_lens",
+      "url": "https://www.instagram.com/p/Ddn0n5qI4lt/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.854
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.854
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      305,
+      433,
+      723.9375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      255,
+      1421,
+      774,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_01.mp4"
+  },
+  {
+   "vo": "سن انیس سو پچپن… کراچی… بہادرآباد کی ایک چھوٹی سی گلی۔ وہاں کریانے کی ایک دکان کھلی۔",
+   "on_screen": "1955، کراچی",
+   "visual": "Shelves of groceries",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_02.mp3",
+   "audio_dur": 7.96725,
+   "words": [
+    {
+     "text": "سن",
+     "start": 0.0,
+     "end": 0.281
+    },
+    {
+     "text": "انیس",
+     "start": 0.281,
+     "end": 0.843
+    },
+    {
+     "text": "سو",
+     "start": 0.843,
+     "end": 1.125
+    },
+    {
+     "text": "پچپن…",
+     "start": 1.125,
+     "end": 1.827
+    },
+    {
+     "text": "کراچی…",
+     "start": 2.33,
+     "end": 2.762
+    },
+    {
+     "text": "بہادرآباد",
+     "start": 3.258,
+     "end": 3.955
+    },
+    {
+     "text": "کی",
+     "start": 3.955,
+     "end": 4.11
+    },
+    {
+     "text": "ایک",
+     "start": 4.11,
+     "end": 4.342
+    },
+    {
+     "text": "چھوٹی",
+     "start": 4.342,
+     "end": 4.729
+    },
+    {
+     "text": "سی",
+     "start": 4.729,
+     "end": 4.884
+    },
+    {
+     "text": "گلی۔",
+     "start": 4.884,
+     "end": 5.194
+    },
+    {
+     "text": "وہاں",
+     "start": 5.93,
+     "end": 6.269
+    },
+    {
+     "text": "کریانے",
+     "start": 6.269,
+     "end": 6.779
+    },
+    {
+     "text": "کی",
+     "start": 6.779,
+     "end": 6.948
+    },
+    {
+     "text": "ایک",
+     "start": 6.948,
+     "end": 7.203
+    },
+    {
+     "text": "دکان",
+     "start": 7.203,
+     "end": 7.543
+    },
+    {
+     "text": "کھلی۔",
+     "start": 7.543,
+     "end": 7.967
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 9.15,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.91,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 11.21,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 26.81,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.6,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    }
+   ],
+   "dur": 8.217,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 9.15,
+     "dur": 1.91
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 11.21,
+     "dur": 2.0542500000000006
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 26.81,
+     "dur": 1.6
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 9.15,
+     "dur": 1.91
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      252,
+      433,
+      777.0625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      278,
+      1421,
+      751,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_02.mp4"
+  },
+  {
+   "vo": "مالک کا بیٹا… سائیکل رکشے پر… گھر گھر سودا پہنچاتا تھا۔ نام تھا… امتیاز۔",
+   "on_screen": "سائیکل رکشہ",
+   "visual": "Trolley moving",
+   "sfx": [
+    {
+     "sound": "bell",
+     "at": 2.0
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_03.mp3",
+   "audio_dur": 6.751083,
+   "words": [
+    {
+     "text": "مالک",
+     "start": 0.0,
+     "end": 0.359
+    },
+    {
+     "text": "کا",
+     "start": 0.359,
+     "end": 0.538
+    },
+    {
+     "text": "بیٹا…",
+     "start": 0.538,
+     "end": 0.987
+    },
+    {
+     "text": "سائیکل",
+     "start": 1.23,
+     "end": 1.85
+    },
+    {
+     "text": "رکشے",
+     "start": 1.85,
+     "end": 2.263
+    },
+    {
+     "text": "پر…",
+     "start": 2.263,
+     "end": 2.573
+    },
+    {
+     "text": "گھر",
+     "start": 2.825,
+     "end": 3.039
+    },
+    {
+     "text": "گھر",
+     "start": 3.039,
+     "end": 3.253
+    },
+    {
+     "text": "سودا",
+     "start": 3.253,
+     "end": 3.538
+    },
+    {
+     "text": "پہنچاتا",
+     "start": 3.538,
+     "end": 4.038
+    },
+    {
+     "text": "تھا۔",
+     "start": 4.038,
+     "end": 4.323
+    },
+    {
+     "text": "نام",
+     "start": 4.926,
+     "end": 5.198
+    },
+    {
+     "text": "تھا…",
+     "start": 5.198,
+     "end": 5.561
+    },
+    {
+     "text": "امتیاز۔",
+     "start": 5.975,
+     "end": 6.751
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 13.98,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.37,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 30.65,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 34.78,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    }
+   ],
+   "dur": 7.001,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 13.98,
+     "dur": 2.333666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 30.65,
+     "dur": 1.8999999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 34.78,
+     "dur": 2.2
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      286,
+      433,
+      742.65625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      358,
+      1421,
+      671,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_03.mp4"
+  },
+  {
+   "vo": "پھر ساتھ والی دکانیں ملتی گئیں… چھت اونچی ہوتی گئی… اور دکان… اسٹور بن گئی۔",
+   "on_screen": "دکان سے اسٹور",
+   "visual": "Aisles",
+   "sfx": "whoosh-medium-medium",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_04.mp3",
+   "audio_dur": 6.171875,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "ساتھ",
+     "start": 0.255,
+     "end": 0.595
+    },
+    {
+     "text": "والی",
+     "start": 0.595,
+     "end": 0.935
+    },
+    {
+     "text": "دکانیں",
+     "start": 0.935,
+     "end": 1.445
+    },
+    {
+     "text": "ملتی",
+     "start": 1.445,
+     "end": 1.785
+    },
+    {
+     "text": "گئیں…",
+     "start": 1.785,
+     "end": 2.21
+    },
+    {
+     "text": "چھت",
+     "start": 2.689,
+     "end": 2.906
+    },
+    {
+     "text": "اونچی",
+     "start": 2.906,
+     "end": 3.268
+    },
+    {
+     "text": "ہوتی",
+     "start": 3.268,
+     "end": 3.558
+    },
+    {
+     "text": "گئی…",
+     "start": 3.558,
+     "end": 3.847
+    },
+    {
+     "text": "اور",
+     "start": 4.381,
+     "end": 4.615
+    },
+    {
+     "text": "دکان…",
+     "start": 4.615,
+     "end": 5.005
+    },
+    {
+     "text": "اسٹور",
+     "start": 5.317,
+     "end": 5.705
+    },
+    {
+     "text": "بن",
+     "start": 5.705,
+     "end": 5.861
+    },
+    {
+     "text": "گئی۔",
+     "start": 5.861,
+     "end": 6.172
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 6.88,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.07,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/F.mp4",
+     "t": 79.43,
+     "src_dur": 131.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 5.35,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.37,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/F.mp4",
+     "t": 83.08,
+     "src_dur": 131.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     }
+    }
+   ],
+   "dur": 6.422,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 6.88,
+     "dur": 2.07
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     },
+     "type": "video",
+     "t": 79.43,
+     "dur": 1.1
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 5.35,
+     "dur": 1.37
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      232,
+      433,
+      797.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      239,
+      1421,
+      790,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_04.mp4"
+  },
+  {
+   "vo": "آج وہی نام… بہاولپور میں ہے۔ نور محل روڈ پر… ایس ایس ٹاور میں… امتیاز میگا۔",
+   "on_screen": "نور محل روڈ",
+   "visual": "Imtiaz sign",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 3.6
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_05.mp3",
+   "audio_dur": 7.163833,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.189
+    },
+    {
+     "text": "وہی",
+     "start": 0.189,
+     "end": 0.472
+    },
+    {
+     "text": "نام…",
+     "start": 0.472,
+     "end": 0.849
+    },
+    {
+     "text": "بہاولپور",
+     "start": 0.849,
+     "end": 1.603
+    },
+    {
+     "text": "میں",
+     "start": 1.603,
+     "end": 1.886
+    },
+    {
+     "text": "ہے۔",
+     "start": 1.886,
+     "end": 2.169
+    },
+    {
+     "text": "نور",
+     "start": 2.169,
+     "end": 2.91
+    },
+    {
+     "text": "محل",
+     "start": 2.91,
+     "end": 3.193
+    },
+    {
+     "text": "روڈ",
+     "start": 3.193,
+     "end": 3.476
+    },
+    {
+     "text": "پر…",
+     "start": 3.476,
+     "end": 3.759
+    },
+    {
+     "text": "ایس",
+     "start": 3.759,
+     "end": 4.042
+    },
+    {
+     "text": "ایس",
+     "start": 4.042,
+     "end": 4.786
+    },
+    {
+     "text": "ٹاور",
+     "start": 4.786,
+     "end": 5.164
+    },
+    {
+     "text": "میں…",
+     "start": 5.164,
+     "end": 6.127
+    },
+    {
+     "text": "امتیاز",
+     "start": 6.127,
+     "end": 6.692
+    },
+    {
+     "text": "میگا۔",
+     "start": 6.692,
+     "end": 7.164
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/F.mp4",
+     "t": 68.25,
+     "src_dur": 131.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 41.85,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/O.mp4",
+     "t": 5.08,
+     "src_dur": 10.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur_lens",
+      "url": "https://www.instagram.com/p/Ddn0n5qI4lt/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 43.35,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.64,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    }
+   ],
+   "dur": 7.414,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     },
+     "type": "video",
+     "t": 68.25,
+     "dur": 2.2
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 41.85,
+     "dur": 1.34
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur_lens",
+      "url": "https://www.instagram.com/p/Ddn0n5qI4lt/"
+     },
+     "type": "video",
+     "t": 5.08,
+     "dur": 2.3999999999999995
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      301,
+      433,
+      727.484375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      715,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      343,
+      1421,
+      686,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_05.mp4"
+  },
+  {
+   "vo": "اندر سبزی بھی ہے… جوتے بھی… برتن بھی… اور کراکری بھی۔ سب… ایک چھت کے نیچے۔",
+   "on_screen": "ایک چھت کے نیچے",
+   "visual": "Departments",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_06.mp3",
+   "audio_dur": 6.77025,
+   "words": [
+    {
+     "text": "اندر",
+     "start": 0.0,
+     "end": 0.383
+    },
+    {
+     "text": "سبزی",
+     "start": 0.383,
+     "end": 0.765
+    },
+    {
+     "text": "بھی",
+     "start": 0.765,
+     "end": 1.052
+    },
+    {
+     "text": "ہے…",
+     "start": 1.052,
+     "end": 1.339
+    },
+    {
+     "text": "جوتے",
+     "start": 1.72,
+     "end": 2.049
+    },
+    {
+     "text": "بھی…",
+     "start": 2.049,
+     "end": 2.378
+    },
+    {
+     "text": "برتن",
+     "start": 2.764,
+     "end": 3.078
+    },
+    {
+     "text": "بھی…",
+     "start": 3.078,
+     "end": 3.392
+    },
+    {
+     "text": "اور",
+     "start": 3.771,
+     "end": 3.965
+    },
+    {
+     "text": "کراکری",
+     "start": 3.965,
+     "end": 4.354
+    },
+    {
+     "text": "بھی۔",
+     "start": 4.354,
+     "end": 4.613
+    },
+    {
+     "text": "سب…",
+     "start": 5.146,
+     "end": 5.502
+    },
+    {
+     "text": "ایک",
+     "start": 5.734,
+     "end": 5.973
+    },
+    {
+     "text": "چھت",
+     "start": 5.973,
+     "end": 6.212
+    },
+    {
+     "text": "کے",
+     "start": 6.212,
+     "end": 6.372
+    },
+    {
+     "text": "نیچے۔",
+     "start": 6.372,
+     "end": 6.77
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 11.21,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 23.48,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.67,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/F.mp4",
+     "t": 83.08,
+     "src_dur": 131.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/F.mp4",
+     "t": 101.55,
+     "src_dur": 131.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     }
+    }
+   ],
+   "dur": 7.02,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 11.21,
+     "dur": 2.34
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 23.48,
+     "dur": 1.67
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@deech321",
+      "url": "https://www.instagram.com/p/C6JZTrkt9ts/"
+     },
+     "type": "video",
+     "t": 83.08,
+     "dur": 2.34
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      166,
+      433,
+      862.765625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      275,
+      1421,
+      754,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_06.mp4"
+  },
+  {
+   "vo": "گوگل پر… چار ہزار چار سو سے زیادہ ریویو ہیں… اور اوسط… چار اعشاریہ تین۔",
+   "on_screen": "4.3 ریٹنگ",
+   "visual": "Shoppers",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_07.mp3",
+   "audio_dur": 6.423083,
+   "words": [
+    {
+     "text": "گوگل",
+     "start": 0.0,
+     "end": 0.376
+    },
+    {
+     "text": "پر…",
+     "start": 0.376,
+     "end": 0.658
+    },
+    {
+     "text": "چار",
+     "start": 0.658,
+     "end": 0.94
+    },
+    {
+     "text": "ہزار",
+     "start": 0.94,
+     "end": 1.316
+    },
+    {
+     "text": "چار",
+     "start": 1.316,
+     "end": 1.598
+    },
+    {
+     "text": "سو",
+     "start": 1.598,
+     "end": 1.786
+    },
+    {
+     "text": "سے",
+     "start": 1.786,
+     "end": 1.974
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.974,
+     "end": 2.444
+    },
+    {
+     "text": "ریویو",
+     "start": 2.444,
+     "end": 2.914
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.914,
+     "end": 3.29
+    },
+    {
+     "text": "اور",
+     "start": 3.29,
+     "end": 4.159
+    },
+    {
+     "text": "اوسط…",
+     "start": 4.159,
+     "end": 4.629
+    },
+    {
+     "text": "چار",
+     "start": 4.629,
+     "end": 5.389
+    },
+    {
+     "text": "اعشاریہ",
+     "start": 5.389,
+     "end": 6.047
+    },
+    {
+     "text": "تین۔",
+     "start": 6.047,
+     "end": 6.423
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 2.08,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 13.98,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.37,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 25.31,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    }
+   ],
+   "dur": 6.673,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 2.08,
+     "dur": 2.1
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 13.98,
+     "dur": 2.3315
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 25.31,
+     "dur": 1.34
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      304,
+      433,
+      724.015625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      392,
+      1421,
+      637,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_07.mp4"
+  },
+  {
+   "vo": "لوگ لکھتے ہیں… تقریباً ہر چیز… ایک ہی جگہ مل جاتی ہے… اور دام بھی مناسب ہیں۔",
+   "on_screen": "ہر چیز ایک جگہ",
+   "visual": "Counters",
+   "sfx": [
+    {
+     "sound": "money",
+     "at": 4.2
+    }
+   ],
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_08.mp3",
+   "audio_dur": 5.63075,
+   "words": [
+    {
+     "text": "لوگ",
+     "start": 0.0,
+     "end": 0.257
+    },
+    {
+     "text": "لکھتے",
+     "start": 0.257,
+     "end": 0.684
+    },
+    {
+     "text": "ہیں…",
+     "start": 0.684,
+     "end": 1.026
+    },
+    {
+     "text": "تقریباً",
+     "start": 1.026,
+     "end": 1.625
+    },
+    {
+     "text": "ہر",
+     "start": 1.625,
+     "end": 1.796
+    },
+    {
+     "text": "چیز…",
+     "start": 1.796,
+     "end": 2.138
+    },
+    {
+     "text": "ایک",
+     "start": 2.138,
+     "end": 2.395
+    },
+    {
+     "text": "ہی",
+     "start": 2.395,
+     "end": 2.566
+    },
+    {
+     "text": "جگہ",
+     "start": 2.566,
+     "end": 2.823
+    },
+    {
+     "text": "مل",
+     "start": 2.823,
+     "end": 2.994
+    },
+    {
+     "text": "جاتی",
+     "start": 2.994,
+     "end": 3.336
+    },
+    {
+     "text": "ہے…",
+     "start": 3.336,
+     "end": 3.592
+    },
+    {
+     "text": "اور",
+     "start": 3.592,
+     "end": 3.849
+    },
+    {
+     "text": "دام",
+     "start": 3.849,
+     "end": 4.604
+    },
+    {
+     "text": "بھی",
+     "start": 4.604,
+     "end": 4.861
+    },
+    {
+     "text": "مناسب",
+     "start": 4.861,
+     "end": 5.289
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.289,
+     "end": 5.631
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 16.51,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 37.28,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 20.11,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.84,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/K.mp4",
+     "t": 4.58,
+     "src_dur": 37.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.17,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@moomina_mahar",
+      "url": "https://www.instagram.com/p/Dfci1zXNiMb/"
+     }
+    }
+   ],
+   "dur": 5.881,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 16.51,
+     "dur": 1.61
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 37.28,
+     "dur": 1.9603333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 20.11,
+     "dur": 1.8400000000000003
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      260,
+      433,
+      768.171875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      322,
+      1421,
+      707,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_08.mp4"
+  },
+  {
+   "vo": "ٹرالی بھر جاتی ہے… اور یقین نہیں آتا… شروعات تھی… گلی کی ایک دکان۔",
+   "on_screen": "شروعات ایک دکان",
+   "visual": "Store wide",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/voice/vo_09.mp3",
+   "audio_dur": 5.861083,
+   "words": [
+    {
+     "text": "ٹرالی",
+     "start": 0.0,
+     "end": 0.437
+    },
+    {
+     "text": "بھر",
+     "start": 0.437,
+     "end": 0.699
+    },
+    {
+     "text": "جاتی",
+     "start": 0.699,
+     "end": 1.049
+    },
+    {
+     "text": "ہے…",
+     "start": 1.049,
+     "end": 1.311
+    },
+    {
+     "text": "اور",
+     "start": 1.311,
+     "end": 1.573
+    },
+    {
+     "text": "یقین",
+     "start": 1.573,
+     "end": 1.922
+    },
+    {
+     "text": "نہیں",
+     "start": 1.922,
+     "end": 2.272
+    },
+    {
+     "text": "آتا…",
+     "start": 2.272,
+     "end": 3.367
+    },
+    {
+     "text": "شروعات",
+     "start": 3.367,
+     "end": 3.891
+    },
+    {
+     "text": "تھی…",
+     "start": 3.891,
+     "end": 4.725
+    },
+    {
+     "text": "گلی",
+     "start": 4.725,
+     "end": 4.987
+    },
+    {
+     "text": "کی",
+     "start": 4.987,
+     "end": 5.162
+    },
+    {
+     "text": "ایک",
+     "start": 5.162,
+     "end": 5.424
+    },
+    {
+     "text": "دکان۔",
+     "start": 5.424,
+     "end": 5.861
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 28.71,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 30.65,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/I.mp4",
+     "t": 43.35,
+     "src_dur": 45.07,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.64,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/imtiaz-mega-bahawalpur/src/O.mp4",
+     "t": 0.08,
+     "src_dur": 10.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur_lens",
+      "url": "https://www.instagram.com/p/Ddn0n5qI4lt/"
+     }
+    }
+   ],
+   "dur": 6.111,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 28.71,
+     "dur": 1.7
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 30.65,
+     "dur": 1.9000000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@zunishamoments",
+      "url": "https://www.instagram.com/p/Dgp2zb0N-hN/"
+     },
+     "type": "video",
+     "t": 43.35,
+     "dur": 1.6199999999999986
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      168,
+      433,
+      861.65625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      286,
+      1421,
+      743,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-10_imtiaz-mega-bahawalpur/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "imtiaz"
+ ],
+ "caption": "بہاولپور کا یہ بڑا اسٹور کبھی گلی کی ایک کریانے کی دکان تھا 🛒\nImtiaz Mega, Noor Mahal Road… kahani shuru hui 1955 mein, Karachi ki ek gali se.\n\n#RiyasatBahawalpur #Bahawalpur #ImtiazMega #NoorMahalRoad #SSTower #بہاولپور #NayaBahawalpur",
+ "sources": [
+  "https://aurora.dawn.com/news/1142028",
+  "data/businesses.json (Google reviews checked 2026-12-25)"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-drop"
+  },
+  {
+   "at": 5.57,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 5.82,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 13.8,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 15.8,
+   "sound": "props-shop-bell"
+  },
+  {
+   "at": 20.83,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 21.03,
+   "sound": "whoosh-medium-medium"
+  },
+  {
+   "at": 27.27,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 30.87,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 34.68,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 41.71,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 41.96,
+   "sound": "foley-wood-touch"
+  },
+  {
+   "at": 48.39,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 52.59,
+   "sound": "money-register"
+  },
+  {
+   "at": 54.29,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 54.49,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 60.42,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 60.72,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
