@@ -1,0 +1,2120 @@
+{
+ "episode": "Khana — Pani mein tairta makhan",
+ "topic": "Bahawalpur Lassi",
+ "theme": "khana",
+ "format": "walls_talk",
+ "scenes": [
+  {
+   "vo": "بہاولپور میں مکھن… پانی میں تیرتا ملتا ہے۔",
+   "on_screen": "تیرتا مکھن",
+   "visual": "Butter pats floating in water",
+   "sfx": [
+    {
+     "sound": "drip",
+     "at": 0.6
+    }
+   ],
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_01.mp3",
+   "audio_dur": 3.484208,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.803
+    },
+    {
+     "text": "میں",
+     "start": 0.803,
+     "end": 1.104
+    },
+    {
+     "text": "مکھن…",
+     "start": 1.104,
+     "end": 1.606
+    },
+    {
+     "text": "پانی",
+     "start": 1.964,
+     "end": 2.284
+    },
+    {
+     "text": "میں",
+     "start": 2.284,
+     "end": 2.524
+    },
+    {
+     "text": "تیرتا",
+     "start": 2.524,
+     "end": 2.924
+    },
+    {
+     "text": "ملتا",
+     "start": 2.924,
+     "end": 3.244
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.244,
+     "end": 3.484
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 8.51,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 27.99,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    }
+   ],
+   "dur": 3.734,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 8.51,
+     "dur": 1.867
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 27.99,
+     "dur": 1.867
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      319,
+      433,
+      710.40625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      282,
+      1421,
+      747,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_01.mp4"
+  },
+  {
+   "vo": "مجھ سے پوچھیں… میں مٹی کی چاٹی ہوں۔ یہ مکھن… میرے ہی اندر بنتا ہے۔",
+   "on_screen": "میں ہوں چاٹی",
+   "visual": "Clay pot of lassi",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_02.mp3",
+   "audio_dur": 5.428208,
+   "words": [
+    {
+     "text": "مجھ",
+     "start": 0.0,
+     "end": 0.269
+    },
+    {
+     "text": "سے",
+     "start": 0.269,
+     "end": 0.448
+    },
+    {
+     "text": "پوچھیں…",
+     "start": 0.448,
+     "end": 1.427
+    },
+    {
+     "text": "میں",
+     "start": 1.427,
+     "end": 1.696
+    },
+    {
+     "text": "مٹی",
+     "start": 1.696,
+     "end": 1.965
+    },
+    {
+     "text": "کی",
+     "start": 1.965,
+     "end": 2.144
+    },
+    {
+     "text": "چاٹی",
+     "start": 2.144,
+     "end": 2.503
+    },
+    {
+     "text": "ہوں۔",
+     "start": 2.503,
+     "end": 3.276
+    },
+    {
+     "text": "یہ",
+     "start": 3.276,
+     "end": 3.456
+    },
+    {
+     "text": "مکھن…",
+     "start": 3.456,
+     "end": 3.904
+    },
+    {
+     "text": "میرے",
+     "start": 3.904,
+     "end": 4.263
+    },
+    {
+     "text": "ہی",
+     "start": 4.263,
+     "end": 4.442
+    },
+    {
+     "text": "اندر",
+     "start": 4.442,
+     "end": 4.801
+    },
+    {
+     "text": "بنتا",
+     "start": 4.801,
+     "end": 5.159
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.159,
+     "end": 5.428
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 2.91,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 1.81,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.94,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 7.38,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 14.11,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.41,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    }
+   ],
+   "dur": 5.678,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 2.91,
+     "dur": 1.97
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 1.81,
+     "dur": 0.94
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 7.38,
+     "dur": 0.9700000000000001
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      265,
+      433,
+      764.71875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      309,
+      1421,
+      720,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_02.mp4"
+  },
+  {
+   "vo": "پہلے دہی آتا ہے… پھر مدھانی گھومتی ہے… اور مکھن خود اوپر آ جاتا ہے۔",
+   "on_screen": "مدھانی کا کمال",
+   "visual": "Lassi poured, stall",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_03.mp3",
+   "audio_dur": 5.317875,
+   "words": [
+    {
+     "text": "پہلے",
+     "start": 0.0,
+     "end": 0.376
+    },
+    {
+     "text": "دہی",
+     "start": 0.376,
+     "end": 0.658
+    },
+    {
+     "text": "آتا",
+     "start": 0.658,
+     "end": 0.939
+    },
+    {
+     "text": "ہے…",
+     "start": 0.939,
+     "end": 1.221
+    },
+    {
+     "text": "پھر",
+     "start": 1.595,
+     "end": 1.808
+    },
+    {
+     "text": "مدھانی",
+     "start": 1.808,
+     "end": 2.233
+    },
+    {
+     "text": "گھومتی",
+     "start": 2.233,
+     "end": 2.659
+    },
+    {
+     "text": "ہے…",
+     "start": 2.659,
+     "end": 2.871
+    },
+    {
+     "text": "اور",
+     "start": 3.285,
+     "end": 3.562
+    },
+    {
+     "text": "مکھن",
+     "start": 3.562,
+     "end": 3.932
+    },
+    {
+     "text": "خود",
+     "start": 3.932,
+     "end": 4.209
+    },
+    {
+     "text": "اوپر",
+     "start": 4.209,
+     "end": 4.579
+    },
+    {
+     "text": "آ",
+     "start": 4.579,
+     "end": 4.671
+    },
+    {
+     "text": "جاتا",
+     "start": 4.671,
+     "end": 5.041
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.041,
+     "end": 5.318
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 42.58,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.87,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 43.61,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 0.11,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    }
+   ],
+   "dur": 5.568,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 42.58,
+     "dur": 0.87
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 43.61,
+     "dur": 2.1315
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 0.11,
+     "dur": 2.1315
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      266,
+      433,
+      762.609375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      307,
+      1421,
+      722,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_03.mp4"
+  },
+  {
+   "vo": "اس کے پیڑے بنتے ہیں… اور ٹھنڈے پانی میں چھوڑ دیے جاتے ہیں… تاکہ پگھل نہ جائیں۔",
+   "on_screen": "ٹھنڈا پانی",
+   "visual": "Butter lifted from water",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_04.mp3",
+   "audio_dur": 7.25275,
+   "words": [
+    {
+     "text": "اس",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "text": "کے",
+     "start": 0.2,
+     "end": 0.401
+    },
+    {
+     "text": "پیڑے",
+     "start": 0.401,
+     "end": 0.801
+    },
+    {
+     "text": "بنتے",
+     "start": 0.801,
+     "end": 1.202
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.202,
+     "end": 1.874
+    },
+    {
+     "text": "اور",
+     "start": 1.874,
+     "end": 2.175
+    },
+    {
+     "text": "ٹھنڈے",
+     "start": 2.175,
+     "end": 2.675
+    },
+    {
+     "text": "پانی",
+     "start": 2.675,
+     "end": 3.076
+    },
+    {
+     "text": "میں",
+     "start": 3.076,
+     "end": 3.377
+    },
+    {
+     "text": "چھوڑ",
+     "start": 3.377,
+     "end": 4.166
+    },
+    {
+     "text": "دیے",
+     "start": 4.166,
+     "end": 4.467
+    },
+    {
+     "text": "جاتے",
+     "start": 4.467,
+     "end": 4.868
+    },
+    {
+     "text": "ہیں…",
+     "start": 4.868,
+     "end": 5.65
+    },
+    {
+     "text": "تاکہ",
+     "start": 5.65,
+     "end": 6.051
+    },
+    {
+     "text": "پگھل",
+     "start": 6.051,
+     "end": 6.451
+    },
+    {
+     "text": "نہ",
+     "start": 6.451,
+     "end": 6.652
+    },
+    {
+     "text": "جائیں۔",
+     "start": 6.652,
+     "end": 7.253
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 8.51,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 27.99,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 10.81,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    }
+   ],
+   "dur": 7.503,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 8.51,
+     "dur": 2.016
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 27.99,
+     "dur": 2.016
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 10.81,
+     "dur": 0.9700000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 8.51,
+     "dur": 2.016
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      337,
+      433,
+      691.984375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      232,
+      1421,
+      797,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_04.mp4"
+  },
+  {
+   "vo": "اور نیچے جو بچتا ہے… وہ ہے لسی۔ مٹی اسے ٹھنڈا رکھتی ہے… بغیر کسی فریج کے۔",
+   "on_screen": "بغیر فریج کے",
+   "visual": "Lassi in steel mugs",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 1.8
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_05.mp3",
+   "audio_dur": 5.084792,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.235
+    },
+    {
+     "text": "نیچے",
+     "start": 0.235,
+     "end": 0.548
+    },
+    {
+     "text": "جو",
+     "start": 0.548,
+     "end": 0.705
+    },
+    {
+     "text": "بچتا",
+     "start": 0.705,
+     "end": 1.018
+    },
+    {
+     "text": "ہے…",
+     "start": 1.018,
+     "end": 1.535
+    },
+    {
+     "text": "وہ",
+     "start": 1.535,
+     "end": 1.692
+    },
+    {
+     "text": "ہے",
+     "start": 1.692,
+     "end": 1.849
+    },
+    {
+     "text": "لسی۔",
+     "start": 1.849,
+     "end": 2.162
+    },
+    {
+     "text": "مٹی",
+     "start": 2.162,
+     "end": 2.397
+    },
+    {
+     "text": "اسے",
+     "start": 2.397,
+     "end": 2.632
+    },
+    {
+     "text": "ٹھنڈا",
+     "start": 2.632,
+     "end": 3.023
+    },
+    {
+     "text": "رکھتی",
+     "start": 3.023,
+     "end": 3.754
+    },
+    {
+     "text": "ہے…",
+     "start": 3.754,
+     "end": 3.988
+    },
+    {
+     "text": "بغیر",
+     "start": 3.988,
+     "end": 4.302
+    },
+    {
+     "text": "کسی",
+     "start": 4.302,
+     "end": 4.537
+    },
+    {
+     "text": "فریج",
+     "start": 4.537,
+     "end": 4.85
+    },
+    {
+     "text": "کے۔",
+     "start": 4.85,
+     "end": 5.085
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 3.81,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 44.61,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 11.95,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    }
+   ],
+   "dur": 5.335,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 3.81,
+     "dur": 1.0
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 44.61,
+     "dur": 1.9175
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 11.95,
+     "dur": 1.9175
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      281,
+      433,
+      748.390625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      275,
+      1421,
+      754,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_05.mp4"
+  },
+  {
+   "vo": "پلیٹ میں مکھن… اوپر شکر… اور ساتھ… گرم گرم پراٹھا۔",
+   "on_screen": "مکھن اور شکر",
+   "visual": "Sugar on butter, paratha",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_06.mp3",
+   "audio_dur": 4.856875,
+   "words": [
+    {
+     "text": "پلیٹ",
+     "start": 0.0,
+     "end": 0.406
+    },
+    {
+     "text": "میں",
+     "start": 0.406,
+     "end": 0.711
+    },
+    {
+     "text": "مکھن…",
+     "start": 0.711,
+     "end": 1.606
+    },
+    {
+     "text": "اوپر",
+     "start": 1.606,
+     "end": 2.012
+    },
+    {
+     "text": "شکر…",
+     "start": 2.012,
+     "end": 2.418
+    },
+    {
+     "text": "اور",
+     "start": 2.418,
+     "end": 2.723
+    },
+    {
+     "text": "ساتھ…",
+     "start": 2.723,
+     "end": 3.537
+    },
+    {
+     "text": "گرم",
+     "start": 3.537,
+     "end": 3.842
+    },
+    {
+     "text": "گرم",
+     "start": 3.842,
+     "end": 4.146
+    },
+    {
+     "text": "پراٹھا۔",
+     "start": 4.146,
+     "end": 4.857
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 10.81,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 14.11,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.41,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 33.07,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 21.31,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    }
+   ],
+   "dur": 5.107,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 10.81,
+     "dur": 0.9700000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 14.11,
+     "dur": 1.41
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 33.07,
+     "dur": 1.826
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      261,
+      433,
+      767.5,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      302,
+      1421,
+      727,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_06.mp4"
+  },
+  {
+   "vo": "شہر کے پرانے بازار میں… صبح ایسے ہی ہوتی ہے۔ ساتھ دال… چاول… اور لیموں۔",
+   "on_screen": "پرانا بازار",
+   "visual": "Old bazaar breakfast",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_07.mp3",
+   "audio_dur": 6.594167,
+   "words": [
+    {
+     "text": "شہر",
+     "start": 0.0,
+     "end": 0.317
+    },
+    {
+     "text": "کے",
+     "start": 0.317,
+     "end": 0.528
+    },
+    {
+     "text": "پرانے",
+     "start": 0.528,
+     "end": 1.056
+    },
+    {
+     "text": "بازار",
+     "start": 1.056,
+     "end": 1.584
+    },
+    {
+     "text": "میں…",
+     "start": 1.584,
+     "end": 2.007
+    },
+    {
+     "text": "صبح",
+     "start": 2.007,
+     "end": 2.324
+    },
+    {
+     "text": "ایسے",
+     "start": 2.324,
+     "end": 2.746
+    },
+    {
+     "text": "ہی",
+     "start": 2.746,
+     "end": 2.958
+    },
+    {
+     "text": "ہوتی",
+     "start": 2.958,
+     "end": 3.38
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.38,
+     "end": 3.697
+    },
+    {
+     "text": "ساتھ",
+     "start": 3.697,
+     "end": 4.12
+    },
+    {
+     "text": "دال…",
+     "start": 4.12,
+     "end": 4.542
+    },
+    {
+     "text": "چاول…",
+     "start": 4.542,
+     "end": 5.393
+    },
+    {
+     "text": "اور",
+     "start": 5.393,
+     "end": 5.96
+    },
+    {
+     "text": "لیموں۔",
+     "start": 5.96,
+     "end": 6.594
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 55.68,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.37,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 5.41,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 13.41,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.3,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 18.71,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.3,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    }
+   ],
+   "dur": 6.844,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 55.68,
+     "dur": 1.3500000000000028
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 5.41,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 13.41,
+     "dur": 2.3
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      332,
+      433,
+      697.6875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      227,
+      1421,
+      802,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_07.mp4"
+  },
+  {
+   "vo": "گاؤں میں تو… لسی مہمان کو سب سے پہلے دی جاتی ہے۔ وہاں یہ بکتی نہیں… بانٹی جاتی ہے۔",
+   "on_screen": "بکتی نہیں، بنٹتی ہے",
+   "visual": "Lassi handed over",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 5.0
+    }
+   ],
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_08.mp3",
+   "audio_dur": 6.81525,
+   "words": [
+    {
+     "text": "گاؤں",
+     "start": 0.0,
+     "end": 0.377
+    },
+    {
+     "text": "میں",
+     "start": 0.377,
+     "end": 0.66
+    },
+    {
+     "text": "تو…",
+     "start": 0.66,
+     "end": 0.942
+    },
+    {
+     "text": "لسی",
+     "start": 0.942,
+     "end": 1.225
+    },
+    {
+     "text": "مہمان",
+     "start": 1.225,
+     "end": 1.696
+    },
+    {
+     "text": "کو",
+     "start": 1.696,
+     "end": 1.884
+    },
+    {
+     "text": "سب",
+     "start": 1.884,
+     "end": 2.073
+    },
+    {
+     "text": "سے",
+     "start": 2.073,
+     "end": 2.261
+    },
+    {
+     "text": "پہلے",
+     "start": 2.261,
+     "end": 2.638
+    },
+    {
+     "text": "دی",
+     "start": 2.638,
+     "end": 2.826
+    },
+    {
+     "text": "جاتی",
+     "start": 2.826,
+     "end": 3.203
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.203,
+     "end": 3.486
+    },
+    {
+     "text": "وہاں",
+     "start": 3.486,
+     "end": 3.863
+    },
+    {
+     "text": "یہ",
+     "start": 3.863,
+     "end": 4.503
+    },
+    {
+     "text": "بکتی",
+     "start": 4.503,
+     "end": 4.88
+    },
+    {
+     "text": "نہیں…",
+     "start": 4.88,
+     "end": 5.351
+    },
+    {
+     "text": "بانٹی",
+     "start": 5.351,
+     "end": 6.156
+    },
+    {
+     "text": "جاتی",
+     "start": 6.156,
+     "end": 6.533
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.533,
+     "end": 6.815
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 16.35,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 11.95,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 18.48,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.07,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 35.87,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    }
+   ],
+   "dur": 7.065,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 16.35,
+     "dur": 0.9700000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 11.95,
+     "dur": 2.0025000000000004
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 18.48,
+     "dur": 1.07
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 35.87,
+     "dur": 2.0025000000000004
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      177,
+      433,
+      851.421875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      350,
+      1421,
+      679,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_08.mp4"
+  },
+  {
+   "vo": "زمانہ بدل گیا… فریج آ گئے… مگر میں وہی چاٹی ہوں… اور مکھن آج بھی… پانی میں تیر رہا ہے۔",
+   "on_screen": "وہی چاٹی",
+   "visual": "Clay pot and butter",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/voice/vo_09.mp3",
+   "audio_dur": 7.610708,
+   "words": [
+    {
+     "text": "زمانہ",
+     "start": 0.0,
+     "end": 0.583
+    },
+    {
+     "text": "بدل",
+     "start": 0.583,
+     "end": 0.932
+    },
+    {
+     "text": "گیا…",
+     "start": 0.932,
+     "end": 1.398
+    },
+    {
+     "text": "فریج",
+     "start": 1.758,
+     "end": 2.002
+    },
+    {
+     "text": "آ",
+     "start": 2.002,
+     "end": 2.062
+    },
+    {
+     "text": "گئے…",
+     "start": 2.062,
+     "end": 2.306
+    },
+    {
+     "text": "مگر",
+     "start": 2.775,
+     "end": 3.047
+    },
+    {
+     "text": "میں",
+     "start": 3.047,
+     "end": 3.318
+    },
+    {
+     "text": "وہی",
+     "start": 3.318,
+     "end": 3.59
+    },
+    {
+     "text": "چاٹی",
+     "start": 3.59,
+     "end": 3.951
+    },
+    {
+     "text": "ہوں…",
+     "start": 3.951,
+     "end": 4.313
+    },
+    {
+     "text": "اور",
+     "start": 4.682,
+     "end": 4.965
+    },
+    {
+     "text": "مکھن",
+     "start": 4.965,
+     "end": 5.342
+    },
+    {
+     "text": "آج",
+     "start": 5.342,
+     "end": 5.53
+    },
+    {
+     "text": "بھی…",
+     "start": 5.53,
+     "end": 5.907
+    },
+    {
+     "text": "پانی",
+     "start": 6.341,
+     "end": 6.659
+    },
+    {
+     "text": "میں",
+     "start": 6.659,
+     "end": 6.897
+    },
+    {
+     "text": "تیر",
+     "start": 6.897,
+     "end": 7.135
+    },
+    {
+     "text": "رہا",
+     "start": 7.135,
+     "end": 7.373
+    },
+    {
+     "text": "ہے۔",
+     "start": 7.373,
+     "end": 7.611
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 6.01,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.74,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 1.81,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.94,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 2.91,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/H.mp4",
+     "t": 27.99,
+     "src_dur": 57.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/bahawalpur-lassi/src/J.mp4",
+     "t": 8.51,
+     "src_dur": 19.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     }
+    }
+   ],
+   "dur": 7.861,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 6.01,
+     "dur": 0.74
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 1.81,
+     "dur": 0.94
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DeOJSvTNDAu/"
+     },
+     "type": "video",
+     "t": 2.91,
+     "dur": 1.97
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@salmanfayaz01",
+      "url": "https://www.instagram.com/p/Cs1EX6Ft3nJ/"
+     },
+     "type": "video",
+     "t": 27.99,
+     "dur": 2.0
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      335,
+      433,
+      693.40625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      346,
+      1421,
+      683,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-12_bahawalpur-lassi/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "lassi"
+ ],
+ "caption": "بہاولپور میں مکھن پانی میں تیرتا ملتا ہے 🧈\nChaati ki lassi, taza makhan, upar shakkar… Bahawalpur ka purana nashta.\n\n#RiyasatBahawalpur #Bahawalpur #ChaatiKiLassi #DesiMakhan #BahawalpurFood #بہاولپور #لسی #DesiNashta",
+ "sources": [
+  "https://www.app.com.pk/?p=1232147"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.6,
+   "sound": "props-drip"
+  },
+  {
+   "at": 3.77,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 9.44,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 9.64,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 15.01,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 22.52,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 24.32,
+   "sound": "props-splash"
+  },
+  {
+   "at": 27.88,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 33.02,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 33.22,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 39.86,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 44.86,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 46.93,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 47.13,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 54.79,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 55.09,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
