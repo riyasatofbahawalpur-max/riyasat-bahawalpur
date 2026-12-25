@@ -1,0 +1,2024 @@
+{
+ "episode": "Taleem — Sadiq Public School",
+ "topic": "Sadiq Public School",
+ "theme": "property_students",
+ "format": "pov",
+ "scenes": [
+  {
+   "vo": "بہاولپور میں ایک اسکول ہے… تین ہزار چھ سو کنال کا۔",
+   "on_screen": "3600 کنال",
+   "visual": "School building",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_01.mp3",
+   "audio_dur": 5.285958,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.8
+    },
+    {
+     "text": "میں",
+     "start": 0.8,
+     "end": 1.1
+    },
+    {
+     "text": "ایک",
+     "start": 1.1,
+     "end": 1.4
+    },
+    {
+     "text": "اسکول",
+     "start": 1.4,
+     "end": 1.9
+    },
+    {
+     "text": "ہے…",
+     "start": 1.9,
+     "end": 2.2
+    },
+    {
+     "text": "تین",
+     "start": 2.899,
+     "end": 3.297
+    },
+    {
+     "text": "ہزار",
+     "start": 3.297,
+     "end": 3.827
+    },
+    {
+     "text": "چھ",
+     "start": 3.827,
+     "end": 4.092
+    },
+    {
+     "text": "سو",
+     "start": 4.092,
+     "end": 4.358
+    },
+    {
+     "text": "کنال",
+     "start": 4.358,
+     "end": 4.888
+    },
+    {
+     "text": "کا۔",
+     "start": 4.888,
+     "end": 5.286
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 0.08,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.96,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 106.19,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 3.0,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 5.536,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.8453333333333333
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 106.19,
+     "dur": 1.845333333333333
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.845333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      301,
+      433,
+      727.546875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      578,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      178,
+      1421,
+      851,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_01.mp4"
+  },
+  {
+   "vo": "آپ گیٹ سے اندر آتے ہیں… اور عمارت ابھی… بہت دور ہے۔ یہ ہے… صادق پبلک اسکول۔",
+   "on_screen": "صادق پبلک اسکول",
+   "visual": "Gate and long road",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_02.mp3",
+   "audio_dur": 8.019792,
+   "words": [
+    {
+     "text": "آپ",
+     "start": 0.0,
+     "end": 0.23
+    },
+    {
+     "text": "گیٹ",
+     "start": 0.23,
+     "end": 0.575
+    },
+    {
+     "text": "سے",
+     "start": 0.575,
+     "end": 0.805
+    },
+    {
+     "text": "اندر",
+     "start": 0.805,
+     "end": 1.265
+    },
+    {
+     "text": "آتے",
+     "start": 1.265,
+     "end": 1.609
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.609,
+     "end": 2.069
+    },
+    {
+     "text": "اور",
+     "start": 2.069,
+     "end": 2.414
+    },
+    {
+     "text": "عمارت",
+     "start": 2.414,
+     "end": 2.989
+    },
+    {
+     "text": "ابھی…",
+     "start": 2.989,
+     "end": 3.884
+    },
+    {
+     "text": "بہت",
+     "start": 3.884,
+     "end": 4.229
+    },
+    {
+     "text": "دور",
+     "start": 4.229,
+     "end": 5.491
+    },
+    {
+     "text": "ہے۔",
+     "start": 5.491,
+     "end": 5.836
+    },
+    {
+     "text": "یہ",
+     "start": 5.836,
+     "end": 6.065
+    },
+    {
+     "text": "ہے…",
+     "start": 6.065,
+     "end": 6.41
+    },
+    {
+     "text": "صادق",
+     "start": 6.41,
+     "end": 6.87
+    },
+    {
+     "text": "پبلک",
+     "start": 6.87,
+     "end": 7.33
+    },
+    {
+     "text": "اسکول۔",
+     "start": 7.33,
+     "end": 8.02
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 2.2,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.21,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 8.79,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.6,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 55.49,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 8.27,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 2.2,
+     "dur": 2.0675
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 8.79,
+     "dur": 2.0675
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 55.49,
+     "dur": 2.0675
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 2.2,
+     "dur": 2.0675
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      175,
+      433,
+      853.546875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      578,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      242,
+      1421,
+      787,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_02.mp4"
+  },
+  {
+   "vo": "چار سو اکیاون ایکڑ۔ کہا جاتا ہے… رقبے میں… پاکستان کا سب سے بڑا اسکول۔",
+   "on_screen": "451 ایکڑ",
+   "visual": "Campus from above",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 0.4
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_03.mp3",
+   "audio_dur": 6.854167,
+   "words": [
+    {
+     "text": "چار",
+     "start": 0.0,
+     "end": 0.331
+    },
+    {
+     "text": "سو",
+     "start": 0.331,
+     "end": 0.551
+    },
+    {
+     "text": "اکیاون",
+     "start": 0.551,
+     "end": 1.212
+    },
+    {
+     "text": "ایکڑ۔",
+     "start": 1.212,
+     "end": 1.764
+    },
+    {
+     "text": "کہا",
+     "start": 1.764,
+     "end": 2.776
+    },
+    {
+     "text": "جاتا",
+     "start": 2.776,
+     "end": 3.217
+    },
+    {
+     "text": "ہے…",
+     "start": 3.217,
+     "end": 3.547
+    },
+    {
+     "text": "رقبے",
+     "start": 3.547,
+     "end": 3.988
+    },
+    {
+     "text": "میں…",
+     "start": 3.988,
+     "end": 4.429
+    },
+    {
+     "text": "پاکستان",
+     "start": 4.429,
+     "end": 5.201
+    },
+    {
+     "text": "کا",
+     "start": 5.201,
+     "end": 5.421
+    },
+    {
+     "text": "سب",
+     "start": 5.421,
+     "end": 5.642
+    },
+    {
+     "text": "سے",
+     "start": 5.642,
+     "end": 5.862
+    },
+    {
+     "text": "بڑا",
+     "start": 5.862,
+     "end": 6.193
+    },
+    {
+     "text": "اسکول۔",
+     "start": 6.193,
+     "end": 6.854
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 4.58,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 87.11,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 110.57,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 7.104,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 4.58,
+     "dur": 2.368
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 87.11,
+     "dur": 2.3680000000000003
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 110.57,
+     "dur": 2.3680000000000003
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      337,
+      433,
+      692.515625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      578,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      284,
+      1421,
+      745,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_03.mp4"
+  },
+  {
+   "vo": "انیس سو تریپن میں نواب صادق محمد خان پنجم نے بنیاد رکھی۔ شروع میں… سینتیس بچے تھے… اور سات استاد۔",
+   "on_screen": "37 بچے، 7 استاد",
+   "visual": "Clock tower or main block",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_04.mp3",
+   "audio_dur": 8.8705,
+   "words": [
+    {
+     "text": "انیس",
+     "start": 0.0,
+     "end": 0.415
+    },
+    {
+     "text": "سو",
+     "start": 0.415,
+     "end": 0.622
+    },
+    {
+     "text": "تریپن",
+     "start": 0.622,
+     "end": 1.141
+    },
+    {
+     "text": "میں",
+     "start": 1.141,
+     "end": 1.452
+    },
+    {
+     "text": "نواب",
+     "start": 1.452,
+     "end": 1.867
+    },
+    {
+     "text": "صادق",
+     "start": 1.867,
+     "end": 2.282
+    },
+    {
+     "text": "محمد",
+     "start": 2.282,
+     "end": 2.697
+    },
+    {
+     "text": "خان",
+     "start": 2.697,
+     "end": 3.008
+    },
+    {
+     "text": "پنجم",
+     "start": 3.008,
+     "end": 3.423
+    },
+    {
+     "text": "نے",
+     "start": 3.423,
+     "end": 3.631
+    },
+    {
+     "text": "بنیاد",
+     "start": 3.631,
+     "end": 4.149
+    },
+    {
+     "text": "رکھی۔",
+     "start": 4.149,
+     "end": 4.668
+    },
+    {
+     "text": "شروع",
+     "start": 4.668,
+     "end": 5.862
+    },
+    {
+     "text": "میں…",
+     "start": 5.862,
+     "end": 6.277
+    },
+    {
+     "text": "سینتیس",
+     "start": 6.277,
+     "end": 6.9
+    },
+    {
+     "text": "بچے",
+     "start": 6.9,
+     "end": 7.211
+    },
+    {
+     "text": "تھے…",
+     "start": 7.211,
+     "end": 7.626
+    },
+    {
+     "text": "اور",
+     "start": 7.626,
+     "end": 7.937
+    },
+    {
+     "text": "سات",
+     "start": 7.937,
+     "end": 8.248
+    },
+    {
+     "text": "استاد۔",
+     "start": 8.248,
+     "end": 8.87
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/A.mp4",
+     "t": 109.78,
+     "src_dur": 720.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.2,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/A.mp4",
+     "t": 133.45,
+     "src_dur": 720.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.0,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 83.78,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.6,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 52.28,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.96,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 9.12,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     },
+     "type": "video",
+     "t": 109.78,
+     "dur": 2.2
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     },
+     "type": "video",
+     "t": 133.45,
+     "dur": 2.0
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 83.78,
+     "dur": 2.2800000000000002
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 52.28,
+     "dur": 1.96
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      214,
+      433,
+      815.703125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      408,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      237,
+      1421,
+      792,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_04.mp4"
+  },
+  {
+   "vo": "سامنے میدان ہے… اور میدان کے بعد… پھر ایک میدان۔",
+   "on_screen": "میدان کے بعد میدان",
+   "visual": "Grounds",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_05.mp3",
+   "audio_dur": 4.006083,
+   "words": [
+    {
+     "text": "سامنے",
+     "start": 0.0,
+     "end": 0.466
+    },
+    {
+     "text": "میدان",
+     "start": 0.466,
+     "end": 0.931
+    },
+    {
+     "text": "ہے…",
+     "start": 0.931,
+     "end": 1.211
+    },
+    {
+     "text": "اور",
+     "start": 1.211,
+     "end": 1.49
+    },
+    {
+     "text": "میدان",
+     "start": 1.49,
+     "end": 1.956
+    },
+    {
+     "text": "کے",
+     "start": 1.956,
+     "end": 2.142
+    },
+    {
+     "text": "بعد…",
+     "start": 2.142,
+     "end": 2.515
+    },
+    {
+     "text": "پھر",
+     "start": 2.515,
+     "end": 3.168
+    },
+    {
+     "text": "ایک",
+     "start": 3.168,
+     "end": 3.447
+    },
+    {
+     "text": "میدان۔",
+     "start": 3.447,
+     "end": 4.006
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 43.78,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 46.99,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.96,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 64.03,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 4.256,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 43.78,
+     "dur": 2.128
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 46.99,
+     "dur": 1.9599999999999997
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      136,
+      433,
+      893.828125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      578,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      282,
+      1421,
+      747,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_05.mp4"
+  },
+  {
+   "vo": "انہی میدانوں میں کبھی… ایک لڑکا دوڑتا تھا… نام تھا… وقار یونس۔",
+   "on_screen": "وقار یونس",
+   "visual": "Cricket ground",
+   "sfx": [
+    {
+     "sound": "speed",
+     "at": 1.2
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_06.mp3",
+   "audio_dur": 5.724292,
+   "words": [
+    {
+     "text": "انہی",
+     "start": 0.0,
+     "end": 0.399
+    },
+    {
+     "text": "میدانوں",
+     "start": 0.399,
+     "end": 1.097
+    },
+    {
+     "text": "میں",
+     "start": 1.097,
+     "end": 1.396
+    },
+    {
+     "text": "کبھی…",
+     "start": 1.396,
+     "end": 1.895
+    },
+    {
+     "text": "ایک",
+     "start": 1.895,
+     "end": 2.194
+    },
+    {
+     "text": "لڑکا",
+     "start": 2.194,
+     "end": 2.593
+    },
+    {
+     "text": "دوڑتا",
+     "start": 2.593,
+     "end": 3.092
+    },
+    {
+     "text": "تھا…",
+     "start": 3.092,
+     "end": 4.128
+    },
+    {
+     "text": "نام",
+     "start": 4.128,
+     "end": 4.428
+    },
+    {
+     "text": "تھا…",
+     "start": 4.428,
+     "end": 4.827
+    },
+    {
+     "text": "وقار",
+     "start": 4.827,
+     "end": 5.226
+    },
+    {
+     "text": "یونس۔",
+     "start": 5.226,
+     "end": 5.724
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/A.mp4",
+     "t": 29.82,
+     "src_dur": 720.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.6,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 44.28,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 98.57,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 5.974,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     },
+     "type": "video",
+     "t": 29.82,
+     "dur": 1.6
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 44.28,
+     "dur": 1.9913333333333334
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 98.57,
+     "dur": 1.9913333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      321,
+      433,
+      707.65625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      408,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      240,
+      1421,
+      789,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_06.mp4"
+  },
+  {
+   "vo": "اور رمیز راجا بھی یہیں پڑھے۔ یعنی ایک ہی اسکول سے… پاکستان کے دو کپتان۔",
+   "on_screen": "دو کپتان",
+   "visual": "Ground and students",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_07.mp3",
+   "audio_dur": 6.199625,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.309
+    },
+    {
+     "text": "رمیز",
+     "start": 0.309,
+     "end": 0.72
+    },
+    {
+     "text": "راجا",
+     "start": 0.72,
+     "end": 1.132
+    },
+    {
+     "text": "بھی",
+     "start": 1.132,
+     "end": 1.44
+    },
+    {
+     "text": "یہیں",
+     "start": 1.44,
+     "end": 1.852
+    },
+    {
+     "text": "پڑھے۔",
+     "start": 1.852,
+     "end": 2.702
+    },
+    {
+     "text": "یعنی",
+     "start": 2.702,
+     "end": 3.113
+    },
+    {
+     "text": "ایک",
+     "start": 3.113,
+     "end": 3.422
+    },
+    {
+     "text": "ہی",
+     "start": 3.422,
+     "end": 3.628
+    },
+    {
+     "text": "اسکول",
+     "start": 3.628,
+     "end": 4.142
+    },
+    {
+     "text": "سے…",
+     "start": 4.142,
+     "end": 4.451
+    },
+    {
+     "text": "پاکستان",
+     "start": 4.451,
+     "end": 5.171
+    },
+    {
+     "text": "کے",
+     "start": 5.171,
+     "end": 5.377
+    },
+    {
+     "text": "دو",
+     "start": 5.377,
+     "end": 5.582
+    },
+    {
+     "text": "کپتان۔",
+     "start": 5.582,
+     "end": 6.2
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/A.mp4",
+     "t": 93.35,
+     "src_dur": 720.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.11,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 46.99,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.96,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 34.28,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 6.45,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     },
+     "type": "video",
+     "t": 93.35,
+     "dur": 2.11
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 46.99,
+     "dur": 1.96
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 34.28,
+     "dur": 2.1500000000000004
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      346,
+      433,
+      683.234375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      408,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      260,
+      1421,
+      769,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_07.mp4"
+  },
+  {
+   "vo": "دور دور سے بچے آتے ہیں… اور یہیں ہاسٹل میں رہتے ہیں۔",
+   "on_screen": "دور دور سے بچے",
+   "visual": "Hostel",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_08.mp3",
+   "audio_dur": 3.588625,
+   "words": [
+    {
+     "text": "دور",
+     "start": 0.0,
+     "end": 0.263
+    },
+    {
+     "text": "دور",
+     "start": 0.263,
+     "end": 0.525
+    },
+    {
+     "text": "سے",
+     "start": 0.525,
+     "end": 0.7
+    },
+    {
+     "text": "بچے",
+     "start": 0.7,
+     "end": 0.963
+    },
+    {
+     "text": "آتے",
+     "start": 0.963,
+     "end": 1.225
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.225,
+     "end": 1.575
+    },
+    {
+     "text": "اور",
+     "start": 1.575,
+     "end": 1.838
+    },
+    {
+     "text": "یہیں",
+     "start": 1.838,
+     "end": 2.188
+    },
+    {
+     "text": "ہاسٹل",
+     "start": 2.188,
+     "end": 2.626
+    },
+    {
+     "text": "میں",
+     "start": 2.626,
+     "end": 2.888
+    },
+    {
+     "text": "رہتے",
+     "start": 2.888,
+     "end": 3.239
+    },
+    {
+     "text": "ہیں۔",
+     "start": 3.239,
+     "end": 3.589
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/A.mp4",
+     "t": 156.65,
+     "src_dur": 720.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.9,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 72.4,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 3.839,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     },
+     "type": "video",
+     "t": 156.65,
+     "dur": 1.8999999999999997
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 72.4,
+     "dur": 1.9195
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      226,
+      433,
+      803.71875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      408,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      270,
+      1421,
+      759,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_08.mp4"
+  },
+  {
+   "vo": "شام ہوتی ہے… آپ گیٹ کی طرف چلتے ہیں… اور راستہ ختم نہیں ہوتا۔ آخر… اسکول ہے ہی… تین ہزار چھ سو کنال کا۔",
+   "on_screen": "راستہ ختم نہیں ہوتا",
+   "visual": "Road at dusk",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/voice/vo_09.mp3",
+   "audio_dur": 9.437583,
+   "words": [
+    {
+     "text": "شام",
+     "start": 0.0,
+     "end": 0.314
+    },
+    {
+     "text": "ہوتی",
+     "start": 0.314,
+     "end": 0.733
+    },
+    {
+     "text": "ہے…",
+     "start": 0.733,
+     "end": 1.048
+    },
+    {
+     "text": "آپ",
+     "start": 1.048,
+     "end": 1.257
+    },
+    {
+     "text": "گیٹ",
+     "start": 1.257,
+     "end": 1.571
+    },
+    {
+     "text": "کی",
+     "start": 1.571,
+     "end": 1.781
+    },
+    {
+     "text": "طرف",
+     "start": 1.781,
+     "end": 2.095
+    },
+    {
+     "text": "چلتے",
+     "start": 2.095,
+     "end": 2.514
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.514,
+     "end": 2.933
+    },
+    {
+     "text": "اور",
+     "start": 2.933,
+     "end": 3.248
+    },
+    {
+     "text": "راستہ",
+     "start": 3.248,
+     "end": 3.771
+    },
+    {
+     "text": "ختم",
+     "start": 3.771,
+     "end": 4.086
+    },
+    {
+     "text": "نہیں",
+     "start": 4.086,
+     "end": 4.505
+    },
+    {
+     "text": "ہوتا۔",
+     "start": 4.505,
+     "end": 5.831
+    },
+    {
+     "text": "آخر…",
+     "start": 5.831,
+     "end": 6.25
+    },
+    {
+     "text": "اسکول",
+     "start": 6.25,
+     "end": 6.774
+    },
+    {
+     "text": "ہے",
+     "start": 6.774,
+     "end": 6.983
+    },
+    {
+     "text": "ہی…",
+     "start": 6.983,
+     "end": 7.552
+    },
+    {
+     "text": "تین",
+     "start": 7.552,
+     "end": 7.866
+    },
+    {
+     "text": "ہزار",
+     "start": 7.866,
+     "end": 8.285
+    },
+    {
+     "text": "چھ",
+     "start": 8.285,
+     "end": 8.495
+    },
+    {
+     "text": "سو",
+     "start": 8.495,
+     "end": 8.704
+    },
+    {
+     "text": "کنال",
+     "start": 8.704,
+     "end": 9.123
+    },
+    {
+     "text": "کا۔",
+     "start": 9.123,
+     "end": 9.438
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 57.09,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 10.79,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/A.mp4",
+     "t": 47.68,
+     "src_dur": 720.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.47,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/sadiq-public-school/src/B.mp4",
+     "t": 0.08,
+     "src_dur": 263.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 1.96,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     }
+    }
+   ],
+   "dur": 9.688,
+   "used": [
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 57.09,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 10.79,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiq Public School, Bahawalpur [Official]",
+      "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+     },
+     "type": "video",
+     "t": 47.68,
+     "dur": 2.4219999999999997
+    },
+    {
+     "credit": {
+      "platform": "facebook",
+      "creator": "@Sadiqian Confessions",
+      "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.96
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      177,
+      433,
+      851.96875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      578,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      326,
+      1421,
+      703,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-09_sadiq-public-school/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "sadiq public school"
+ ],
+ "caption": "بہاولپور کا وہ اسکول جو 3600 کنال پر پھیلا ہے 🏫\nSadiq Public School… 451 acre, aur yahin se nikle Pakistan ke do cricket captain.\n\n#RiyasatBahawalpur #Bahawalpur #SadiqPublicSchool #WaqarYounis #RameezRaja #بہاولپور #SPS",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sadiq_Public_School",
+  "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-drop"
+  },
+  {
+   "at": 5.57,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 13.87,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 14.27,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 21.0,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 21.25,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 30.13,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 30.33,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 34.4,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 35.6,
+   "sound": "r-speed"
+  },
+  {
+   "at": 40.4,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 40.6,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 46.87,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 50.73,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 50.93,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 60.43,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 60.73,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}

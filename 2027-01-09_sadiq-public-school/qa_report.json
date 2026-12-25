@@ -1,0 +1,76 @@
+{
+ "technical": {
+  "duration": 63.038,
+  "mean_volume_db": -17.6,
+  "issues": []
+ },
+ "fixed": [
+  "scene 8: footage swapped (English subtitle overlap at the bottom conflicts with Urdu caption text area.)"
+ ],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "School building footage matches scene; brand elements properly placed."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Gate and long road footage is clear and correct."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Aerial campus view matches description well."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Main block/entrance view matches headline."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Grounds/field aerial view matches scene description."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Cricket ground and surrounding area match scene."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Sports ground footage matches context."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Library/hostel structure matches scene description."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Dusk road/building view matches concluding scene."
+  }
+ }
+}
