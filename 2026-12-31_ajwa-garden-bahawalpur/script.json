@@ -1,0 +1,2003 @@
+{
+ "episode": "Modern Bahawalpur — Ajwa Garden",
+ "topic": "Ajwa Garden Bahawalpur",
+ "theme": "modern_food",
+ "format": "pov",
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "بہاولپور میں ایک کباب ہے… کہتے ہیں… پورا ایک میٹر لمبا۔",
+   "on_screen": "ایک میٹر کا کباب",
+   "visual": "Long Turkish kebab tray being set on the table",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_01.mp3",
+   "audio_dur": 4.979417,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.711
+    },
+    {
+     "text": "میں",
+     "start": 0.711,
+     "end": 0.977
+    },
+    {
+     "text": "ایک",
+     "start": 0.977,
+     "end": 1.244
+    },
+    {
+     "text": "کباب",
+     "start": 1.244,
+     "end": 1.599
+    },
+    {
+     "text": "ہے…",
+     "start": 1.599,
+     "end": 1.866
+    },
+    {
+     "text": "کہتے",
+     "start": 2.339,
+     "end": 2.611
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.611,
+     "end": 2.883
+    },
+    {
+     "text": "پورا",
+     "start": 3.166,
+     "end": 3.619
+    },
+    {
+     "text": "ایک",
+     "start": 3.619,
+     "end": 3.959
+    },
+    {
+     "text": "میٹر",
+     "start": 3.959,
+     "end": 4.413
+    },
+    {
+     "text": "لمبا۔",
+     "start": 4.413,
+     "end": 4.979
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/kebabserve.mp4",
+     "t": 0.0,
+     "src_dur": 2.66,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/F.mp4",
+     "t": 37.5,
+     "src_dur": 81.86,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    }
+   ],
+   "dur": 5.229,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.743
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 37.5,
+     "dur": 1.743
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.617,
+     "dur": 1.743
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      223,
+      433,
+      805.59375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      189,
+      1421,
+      840,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_01.mp4"
+  },
+  {
+   "n": 2,
+   "vo": "شام کا وقت ہے… آپ احمد پور روڈ پر ہیں… اور سامنے سرخ اور سبز بتیاں جل رہی ہیں۔",
+   "on_screen": "احمد پور روڈ",
+   "visual": "Neon sign of the restaurant at night",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_02.mp3",
+   "audio_dur": 6.219083,
+   "words": [
+    {
+     "text": "شام",
+     "start": 0.0,
+     "end": 0.286
+    },
+    {
+     "text": "کا",
+     "start": 0.286,
+     "end": 0.476
+    },
+    {
+     "text": "وقت",
+     "start": 0.476,
+     "end": 0.762
+    },
+    {
+     "text": "ہے…",
+     "start": 0.762,
+     "end": 1.048
+    },
+    {
+     "text": "آپ",
+     "start": 1.048,
+     "end": 1.238
+    },
+    {
+     "text": "احمد",
+     "start": 1.238,
+     "end": 1.619
+    },
+    {
+     "text": "پور",
+     "start": 1.619,
+     "end": 1.905
+    },
+    {
+     "text": "روڈ",
+     "start": 1.905,
+     "end": 2.19
+    },
+    {
+     "text": "پر",
+     "start": 2.19,
+     "end": 2.381
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.381,
+     "end": 2.762
+    },
+    {
+     "text": "اور",
+     "start": 2.762,
+     "end": 3.552
+    },
+    {
+     "text": "سامنے",
+     "start": 3.552,
+     "end": 4.029
+    },
+    {
+     "text": "سرخ",
+     "start": 4.029,
+     "end": 4.314
+    },
+    {
+     "text": "اور",
+     "start": 4.314,
+     "end": 4.6
+    },
+    {
+     "text": "سبز",
+     "start": 4.6,
+     "end": 4.886
+    },
+    {
+     "text": "بتیاں",
+     "start": 4.886,
+     "end": 5.362
+    },
+    {
+     "text": "جل",
+     "start": 5.362,
+     "end": 5.552
+    },
+    {
+     "text": "رہی",
+     "start": 5.552,
+     "end": 5.838
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.838,
+     "end": 6.219
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/hotel.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 8.2,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    }
+   ],
+   "dur": 6.469,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1563333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 8.2,
+     "dur": 2.1563333333333334
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.1563333333333334
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      300,
+      433,
+      728.859375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      295,
+      1421,
+      734,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_02.mp4"
+  },
+  {
+   "n": 3,
+   "vo": "دروازہ کھلتا ہے… اندر چمکتا ہوا ہال… اور دور تک سجی ہوئی میزیں۔",
+   "on_screen": "سجی ہوئی میزیں",
+   "visual": "Dining hall with laid tables",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "sfx": [
+    {
+     "sound": "door",
+     "at": 0.2
+    }
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_03.mp3",
+   "audio_dur": 5.215042,
+   "words": [
+    {
+     "text": "دروازہ",
+     "start": 0.0,
+     "end": 0.614
+    },
+    {
+     "text": "کھلتا",
+     "start": 0.614,
+     "end": 1.125
+    },
+    {
+     "text": "ہے…",
+     "start": 1.125,
+     "end": 1.432
+    },
+    {
+     "text": "اندر",
+     "start": 1.432,
+     "end": 1.841
+    },
+    {
+     "text": "چمکتا",
+     "start": 1.841,
+     "end": 2.352
+    },
+    {
+     "text": "ہوا",
+     "start": 2.352,
+     "end": 2.659
+    },
+    {
+     "text": "ہال…",
+     "start": 2.659,
+     "end": 3.068
+    },
+    {
+     "text": "اور",
+     "start": 3.068,
+     "end": 3.374
+    },
+    {
+     "text": "دور",
+     "start": 3.374,
+     "end": 3.681
+    },
+    {
+     "text": "تک",
+     "start": 3.681,
+     "end": 3.886
+    },
+    {
+     "text": "سجی",
+     "start": 3.886,
+     "end": 4.192
+    },
+    {
+     "text": "ہوئی",
+     "start": 4.192,
+     "end": 4.602
+    },
+    {
+     "text": "میزیں۔",
+     "start": 4.602,
+     "end": 5.215
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 18.2,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 20.75,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    }
+   ],
+   "dur": 5.465,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 18.2,
+     "dur": 1.8216666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 20.75,
+     "dur": 1.8216666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 20.621666666666666,
+     "dur": 1.8216666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      230,
+      433,
+      799.515625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      666,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      310,
+      1421,
+      719,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_03.mp4"
+  },
+  {
+   "n": 4,
+   "vo": "ایک طرف لان ہے… جہاں بید کی کرسیوں پر… لوگ کھانے کا انتظار کرتے ہیں۔",
+   "on_screen": "لان کی شام",
+   "visual": "Covered lawn with cane chairs",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_04.mp3",
+   "audio_dur": 4.927,
+   "words": [
+    {
+     "text": "ایک",
+     "start": 0.0,
+     "end": 0.274
+    },
+    {
+     "text": "طرف",
+     "start": 0.274,
+     "end": 0.547
+    },
+    {
+     "text": "لان",
+     "start": 0.547,
+     "end": 0.821
+    },
+    {
+     "text": "ہے…",
+     "start": 0.821,
+     "end": 1.095
+    },
+    {
+     "text": "جہاں",
+     "start": 1.095,
+     "end": 1.46
+    },
+    {
+     "text": "بید",
+     "start": 1.46,
+     "end": 1.734
+    },
+    {
+     "text": "کی",
+     "start": 1.734,
+     "end": 1.916
+    },
+    {
+     "text": "کرسیوں",
+     "start": 1.916,
+     "end": 2.463
+    },
+    {
+     "text": "پر…",
+     "start": 2.463,
+     "end": 2.737
+    },
+    {
+     "text": "لوگ",
+     "start": 2.737,
+     "end": 3.011
+    },
+    {
+     "text": "کھانے",
+     "start": 3.011,
+     "end": 3.467
+    },
+    {
+     "text": "کا",
+     "start": 3.467,
+     "end": 3.65
+    },
+    {
+     "text": "انتظار",
+     "start": 3.65,
+     "end": 4.197
+    },
+    {
+     "text": "کرتے",
+     "start": 4.197,
+     "end": 4.562
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.562,
+     "end": 4.927
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/lawn.mp4",
+     "t": 0.0,
+     "src_dur": 2.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/F.mp4",
+     "t": 7.2,
+     "src_dur": 81.86,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/waiter.mp4",
+     "t": 0.0,
+     "src_dur": 2.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    }
+   ],
+   "dur": 5.177,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.7256666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 7.2,
+     "dur": 1.7256666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.7256666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      296,
+      433,
+      733.53125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      261,
+      1421,
+      768,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_04.mp4"
+  },
+  {
+   "n": 5,
+   "vo": "پہلے گرم سوپ آتا ہے… پھر دھواں اٹھاتا باربی کیو… پھر کڑاہی۔",
+   "on_screen": "سوپ، باربی کیو، کڑاہی",
+   "visual": "Soup, smoking BBQ, karahi",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_05.mp3",
+   "audio_dur": 4.986625,
+   "words": [
+    {
+     "text": "پہلے",
+     "start": 0.0,
+     "end": 0.381
+    },
+    {
+     "text": "گرم",
+     "start": 0.381,
+     "end": 0.667
+    },
+    {
+     "text": "سوپ",
+     "start": 0.667,
+     "end": 0.952
+    },
+    {
+     "text": "آتا",
+     "start": 0.952,
+     "end": 1.238
+    },
+    {
+     "text": "ہے…",
+     "start": 1.238,
+     "end": 1.524
+    },
+    {
+     "text": "پھر",
+     "start": 1.524,
+     "end": 1.81
+    },
+    {
+     "text": "دھواں",
+     "start": 1.81,
+     "end": 2.286
+    },
+    {
+     "text": "اٹھاتا",
+     "start": 2.286,
+     "end": 2.857
+    },
+    {
+     "text": "باربی",
+     "start": 2.857,
+     "end": 3.334
+    },
+    {
+     "text": "کیو…",
+     "start": 3.334,
+     "end": 3.715
+    },
+    {
+     "text": "پھر",
+     "start": 3.715,
+     "end": 4.415
+    },
+    {
+     "text": "کڑاہی۔",
+     "start": 4.415,
+     "end": 4.987
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 31.1,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/bbq.mp4",
+     "t": 0.0,
+     "src_dur": 2.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/karahi.mp4",
+     "t": 0.0,
+     "src_dur": 2.63,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     }
+    }
+   ],
+   "dur": 5.237,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 31.1,
+     "dur": 1.7456666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.7456666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 1.7456666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      116,
+      433,
+      912.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      666,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      241,
+      1421,
+      788,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_05.mp4"
+  },
+  {
+   "n": 6,
+   "vo": "اور پھر… وہ آتا ہے۔ ترکش کباب… اتنا لمبا… کہ پلیٹ میں نہیں… لمبی ٹرے میں رکھا جاتا ہے۔",
+   "on_screen": "ترکش کباب",
+   "visual": "The long kebab tray arrives",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 0.9
+    }
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_06.mp3",
+   "audio_dur": 9.090833,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.293
+    },
+    {
+     "text": "پھر…",
+     "start": 0.293,
+     "end": 0.685
+    },
+    {
+     "text": "وہ",
+     "start": 0.685,
+     "end": 0.88
+    },
+    {
+     "text": "آتا",
+     "start": 0.88,
+     "end": 1.81
+    },
+    {
+     "text": "ہے۔",
+     "start": 1.81,
+     "end": 2.103
+    },
+    {
+     "text": "ترکش",
+     "start": 2.103,
+     "end": 3.215
+    },
+    {
+     "text": "کباب…",
+     "start": 3.215,
+     "end": 3.703
+    },
+    {
+     "text": "اتنا",
+     "start": 3.703,
+     "end": 4.795
+    },
+    {
+     "text": "لمبا…",
+     "start": 4.795,
+     "end": 5.284
+    },
+    {
+     "text": "کہ",
+     "start": 5.284,
+     "end": 5.48
+    },
+    {
+     "text": "پلیٹ",
+     "start": 5.48,
+     "end": 5.871
+    },
+    {
+     "text": "میں",
+     "start": 5.871,
+     "end": 6.164
+    },
+    {
+     "text": "نہیں…",
+     "start": 6.164,
+     "end": 6.653
+    },
+    {
+     "text": "لمبی",
+     "start": 6.653,
+     "end": 7.428
+    },
+    {
+     "text": "ٹرے",
+     "start": 7.428,
+     "end": 7.722
+    },
+    {
+     "text": "میں",
+     "start": 7.722,
+     "end": 8.015
+    },
+    {
+     "text": "رکھا",
+     "start": 8.015,
+     "end": 8.406
+    },
+    {
+     "text": "جاتا",
+     "start": 8.406,
+     "end": 8.797
+    },
+    {
+     "text": "ہے۔",
+     "start": 8.797,
+     "end": 9.091
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/kebabserve.mp4",
+     "t": 0.0,
+     "src_dur": 2.66,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/kebabside.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/F.mp4",
+     "t": 44.2,
+     "src_dur": 81.86,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/F.mp4",
+     "t": 37.5,
+     "src_dur": 81.86,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    }
+   ],
+   "dur": 9.341,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.33525
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.33525
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 44.2,
+     "dur": 2.33525
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 37.5,
+     "dur": 2.33525
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      287,
+      433,
+      742.09375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      657,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      389,
+      1421,
+      640,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_06.mp4"
+  },
+  {
+   "n": 7,
+   "vo": "گوگل پر بارہ سو سے زیادہ لوگ… اس جگہ کو نمبر دے چکے ہیں۔ پانچ میں سے… چار اعشاریہ سات۔",
+   "on_screen": "۵ میں سے ۴٫۷",
+   "visual": "Diners at tables",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "sfx": "count",
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_07.mp3",
+   "audio_dur": 7.05875,
+   "words": [
+    {
+     "text": "گوگل",
+     "start": 0.0,
+     "end": 0.369
+    },
+    {
+     "text": "پر",
+     "start": 0.369,
+     "end": 0.554
+    },
+    {
+     "text": "بارہ",
+     "start": 0.554,
+     "end": 0.924
+    },
+    {
+     "text": "سو",
+     "start": 0.924,
+     "end": 1.108
+    },
+    {
+     "text": "سے",
+     "start": 1.108,
+     "end": 1.293
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.293,
+     "end": 1.755
+    },
+    {
+     "text": "لوگ…",
+     "start": 1.755,
+     "end": 2.125
+    },
+    {
+     "text": "اس",
+     "start": 2.125,
+     "end": 2.309
+    },
+    {
+     "text": "جگہ",
+     "start": 2.309,
+     "end": 2.586
+    },
+    {
+     "text": "کو",
+     "start": 2.586,
+     "end": 2.771
+    },
+    {
+     "text": "نمبر",
+     "start": 2.771,
+     "end": 3.141
+    },
+    {
+     "text": "دے",
+     "start": 3.141,
+     "end": 3.325
+    },
+    {
+     "text": "چکے",
+     "start": 3.325,
+     "end": 3.603
+    },
+    {
+     "text": "ہیں۔",
+     "start": 3.603,
+     "end": 3.972
+    },
+    {
+     "text": "پانچ",
+     "start": 3.972,
+     "end": 4.985
+    },
+    {
+     "text": "میں",
+     "start": 4.985,
+     "end": 5.262
+    },
+    {
+     "text": "سے…",
+     "start": 5.262,
+     "end": 5.766
+    },
+    {
+     "text": "چار",
+     "start": 5.766,
+     "end": 6.043
+    },
+    {
+     "text": "اعشاریہ",
+     "start": 6.043,
+     "end": 6.689
+    },
+    {
+     "text": "سات۔",
+     "start": 6.689,
+     "end": 7.059
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 23.45,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 50.3,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 83.0,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    }
+   ],
+   "dur": 7.309,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 23.45,
+     "dur": 2.4363333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 50.3,
+     "dur": 2.4363333333333332
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 83.0,
+     "dur": 2.4363333333333332
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      249,
+      433,
+      780.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      666,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      299,
+      1421,
+      730,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_07.mp4"
+  },
+  {
+   "n": 8,
+   "vo": "کئی لوگوں نے لکھا… کھانے میں دیر لگے… تو بھی انتظار ضائع نہیں جاتا۔",
+   "on_screen": "انتظار کا مزہ",
+   "visual": "Close shots of the food being served",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_08.mp3",
+   "audio_dur": 4.951417,
+   "words": [
+    {
+     "text": "کئی",
+     "start": 0.0,
+     "end": 0.236
+    },
+    {
+     "text": "لوگوں",
+     "start": 0.236,
+     "end": 0.63
+    },
+    {
+     "text": "نے",
+     "start": 0.63,
+     "end": 0.787
+    },
+    {
+     "text": "لکھا…",
+     "start": 0.787,
+     "end": 1.181
+    },
+    {
+     "text": "کھانے",
+     "start": 1.428,
+     "end": 1.863
+    },
+    {
+     "text": "میں",
+     "start": 1.863,
+     "end": 2.124
+    },
+    {
+     "text": "دیر",
+     "start": 2.124,
+     "end": 2.385
+    },
+    {
+     "text": "لگے…",
+     "start": 2.385,
+     "end": 2.733
+    },
+    {
+     "text": "تو",
+     "start": 3.041,
+     "end": 3.2
+    },
+    {
+     "text": "بھی",
+     "start": 3.2,
+     "end": 3.439
+    },
+    {
+     "text": "انتظار",
+     "start": 3.439,
+     "end": 3.916
+    },
+    {
+     "text": "ضائع",
+     "start": 3.916,
+     "end": 4.235
+    },
+    {
+     "text": "نہیں",
+     "start": 4.235,
+     "end": 4.553
+    },
+    {
+     "text": "جاتا۔",
+     "start": 4.553,
+     "end": 4.951
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 68.1,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/C.mp4",
+     "t": 50.75,
+     "src_dur": 57.66,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 40.0,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    }
+   ],
+   "dur": 5.201,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 68.1,
+     "dur": 1.7336666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     },
+     "type": "video",
+     "t": 50.75,
+     "dur": 1.7336666666666665
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 40.0,
+     "dur": 1.7336666666666665
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      309,
+      433,
+      719.5625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      666,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      280,
+      1421,
+      749,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_08.mp4"
+  },
+  {
+   "n": 9,
+   "vo": "یہ ہے عجوہ گارڈن… جہاں میز چھوٹی پڑ جاتی ہے… اور کباب… ایک میٹر لمبا۔",
+   "on_screen": "عجوہ گارڈن",
+   "visual": "Restaurant logo, then the kebab again",
+   "search_queries": [
+    "Ajwa Garden Bahawalpur",
+    "Ajwa Garden restaurant Bahawalpur food"
+   ],
+   "instagram_hashtags": [
+    "ajwagardenbahawalpur",
+    "bahawalpurfood"
+   ],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/voice/vo_09.mp3",
+   "audio_dur": 6.789583,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.231
+    },
+    {
+     "text": "ہے",
+     "start": 0.231,
+     "end": 0.462
+    },
+    {
+     "text": "عجوہ",
+     "start": 0.462,
+     "end": 0.924
+    },
+    {
+     "text": "گارڈن…",
+     "start": 0.924,
+     "end": 1.617
+    },
+    {
+     "text": "جہاں",
+     "start": 2.17,
+     "end": 2.5
+    },
+    {
+     "text": "میز",
+     "start": 2.5,
+     "end": 2.748
+    },
+    {
+     "text": "چھوٹی",
+     "start": 2.748,
+     "end": 3.161
+    },
+    {
+     "text": "پڑ",
+     "start": 3.161,
+     "end": 3.326
+    },
+    {
+     "text": "جاتی",
+     "start": 3.326,
+     "end": 3.657
+    },
+    {
+     "text": "ہے…",
+     "start": 3.657,
+     "end": 3.905
+    },
+    {
+     "text": "اور",
+     "start": 4.339,
+     "end": 4.638
+    },
+    {
+     "text": "کباب…",
+     "start": 4.638,
+     "end": 5.137
+    },
+    {
+     "text": "ایک",
+     "start": 5.472,
+     "end": 5.802
+    },
+    {
+     "text": "میٹر",
+     "start": 5.802,
+     "end": 6.241
+    },
+    {
+     "text": "لمبا۔",
+     "start": 6.241,
+     "end": 6.79
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/logo.mp4",
+     "t": 0.0,
+     "src_dur": 2.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/D.mp4",
+     "t": 20.75,
+     "src_dur": 89.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ajwa-garden-bahawalpur/src/F.mp4",
+     "t": 37.5,
+     "src_dur": 81.86,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     }
+    }
+   ],
+   "dur": 7.04,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@asiffoodvibes",
+      "url": "https://www.instagram.com/p/DauYT-jtFgZ/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.3466666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@khadija_mallic",
+      "url": "https://www.instagram.com/p/DC6Z_Kfity6/"
+     },
+     "type": "video",
+     "t": 20.75,
+     "dur": 2.3466666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fatimaxiomatic",
+      "url": "https://www.instagram.com/p/C6gGY0HMo1W/"
+     },
+     "type": "video",
+     "t": 37.5,
+     "dur": 2.3466666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      312,
+      433,
+      716.125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      297,
+      1421,
+      732,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2026-12-31_ajwa-garden-bahawalpur/render/scene_09.mp4"
+  }
+ ],
+ "caption": "ایک میٹر لمبا کباب… بہاولپور میں 🍢\nAjwa Garden, Ahmedpur Road — Google par 1,245 reviews, rating 4.7.\n\n#RiyasatBahawalpur #Bahawalpur #AjwaGarden #BahawalpurFood #ModernBahawalpur #بہاولپور #TurkishKebab #PakistaniFood",
+ "sources": [
+  "Google Business Profile: Ajwa Garden Bahawalpur, 4.7 from 1,245 reviews, read 2026-12-25 (data/businesses.json)",
+  "https://www.instagram.com/p/C6gGY0HMo1W/ (creator's label: Turkish one meter long kebab; one source, so the reel says 'they say')",
+  "https://www.instagram.com/p/DC6Z_Kfity6/",
+  "https://www.instagram.com/p/DauYT-jtFgZ/"
+ ],
+ "match_words": [
+  "ajwa garden",
+  "عجوہ گارڈن"
+ ],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-drop"
+  },
+  {
+   "at": 5.23,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 11.73,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 11.93,
+   "sound": "mechanical-latch-heavy"
+  },
+  {
+   "at": 17.2,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 22.4,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 22.6,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 27.67,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 28.57,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 37.03,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 37.23,
+   "sound": "r-count"
+  },
+  {
+   "at": 44.37,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 49.6,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 49.8,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 56.67,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 56.97,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}

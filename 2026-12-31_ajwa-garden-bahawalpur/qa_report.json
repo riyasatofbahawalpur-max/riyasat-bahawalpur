@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 59.214,
+  "mean_volume_db": -17.2,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage matches the long Turkish kebab tray setup, text is clear and readable."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Neon sign of the restaurant at night clearly visible, Urdu text is correct."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Dining hall with laid tables matches scene description, clean framing."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Covered lawn setup with chairs shown correctly, text matches well."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "BBQ and grilling setup visible, text is properly formatted."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Kebab tray view with sauce bowl, text properly placed."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Variety of dishes served on table, text clear."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Close shot of food being served by hand, meets criteria."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Dining hall scene with Ajwa Garden headline matching branding guidelines."
+  }
+ }
+}
