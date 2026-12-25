@@ -36,6 +36,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the newest files, also for a run that waited in line (else its log entry is lost)
 
       - uses: actions/setup-python@v5
         with:

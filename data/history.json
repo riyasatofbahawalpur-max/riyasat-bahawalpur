@@ -224,6 +224,15 @@
   "format": "walls_talk"
  },
  {
+  "date": "2027-01-02",
+  "post_date": "2027-01-02",
+  "made": "2026-12-25 19:18 UTC",
+  "topic": "Sadiq Egerton College",
+  "episode": "Taleem — SE College",
+  "theme": "property_students",
+  "format": "then_now"
+ },
+ {
   "date": "2027-01-03",
   "post_date": "2027-01-03",
   "made": "2026-12-25 19:30 UTC",
@@ -231,6 +240,15 @@
   "episode": "Modern Bahawalpur — SS World Family Park",
   "theme": "modern_business",
   "format": "myth_truth"
+ },
+ {
+  "date": "2027-01-05",
+  "post_date": "2027-01-05",
+  "made": "2026-12-25 19:36 UTC",
+  "topic": "Bahawalpur Sohan Halwa",
+  "episode": "Khana — Bahawalpur ka sohan halwa",
+  "theme": "khana",
+  "format": "three_secrets"
  },
  {
   "date": "2027-01-06",
@@ -242,6 +260,15 @@
   "format": "numbers"
  },
  {
+  "date": "2027-01-07",
+  "post_date": "2027-01-07",
+  "made": "2026-12-25 20:00 UTC",
+  "topic": "Kebabish Continental",
+  "episode": "Naya Bahawalpur — Kebabish Continental",
+  "theme": "modern_food",
+  "format": "pov"
+ },
+ {
   "date": "2027-01-08",
   "post_date": "2027-01-08",
   "made": "2026-12-25 20:06 UTC",
@@ -251,6 +278,15 @@
   "format": "story_loop"
  },
  {
+  "date": "2027-01-09",
+  "post_date": "2027-01-09",
+  "made": "2026-12-25 20:18 UTC",
+  "topic": "Sadiq Public School",
+  "episode": "Taleem — Sadiq Public School",
+  "theme": "property_students",
+  "format": "pov"
+ },
+ {
   "date": "2027-01-10",
   "post_date": "2027-01-10",
   "made": "2026-12-25 20:24 UTC",
@@ -258,6 +294,15 @@
   "episode": "Naya Bahawalpur — Imtiaz Mega",
   "theme": "modern_business",
   "format": "then_now"
+ },
+ {
+  "date": "2027-01-12",
+  "post_date": "2027-01-12",
+  "made": "2026-12-25 20:35 UTC",
+  "topic": "Bahawalpur Lassi",
+  "episode": "Khana — Pani mein tairta makhan",
+  "theme": "khana",
+  "format": "walls_talk"
  },
  {
   "date": "2027-01-13",
