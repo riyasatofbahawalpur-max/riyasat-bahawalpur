@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 53.056,
+  "mean_volume_db": -17.3,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the castle, text is clear and correct."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the bridge leading to the castle."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the pirate ship structure."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the main gate / SS World entrance."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows bumper boats in water."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the swing ride (carousel)."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows park area with a visitor."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the castle lit up at night."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Footage shows the castle again, perfectly matches the theme."
+  }
+ }
+}

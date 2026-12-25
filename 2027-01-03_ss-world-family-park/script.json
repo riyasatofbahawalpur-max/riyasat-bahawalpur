@@ -1,0 +1,2052 @@
+{
+ "episode": "Modern Bahawalpur — SS World Family Park",
+ "topic": "SS World Family Park",
+ "theme": "modern_business",
+ "format": "myth_truth",
+ "scenes": [
+  {
+   "vo": "بہاولپور میں ایک محل ایسا بھی ہے… جو کسی نواب نے نہیں بنوایا۔",
+   "on_screen": "نواب کا نہیں",
+   "visual": "The castle",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_01.mp3",
+   "audio_dur": 5.059042,
+   "words": [
+    {
+     "text": "بہاولپور",
+     "start": 0.0,
+     "end": 0.847
+    },
+    {
+     "text": "میں",
+     "start": 0.847,
+     "end": 1.164
+    },
+    {
+     "text": "ایک",
+     "start": 1.164,
+     "end": 1.481
+    },
+    {
+     "text": "محل",
+     "start": 1.481,
+     "end": 1.799
+    },
+    {
+     "text": "ایسا",
+     "start": 1.799,
+     "end": 2.222
+    },
+    {
+     "text": "بھی",
+     "start": 2.222,
+     "end": 2.54
+    },
+    {
+     "text": "ہے…",
+     "start": 2.54,
+     "end": 2.857
+    },
+    {
+     "text": "جو",
+     "start": 3.249,
+     "end": 3.414
+    },
+    {
+     "text": "کسی",
+     "start": 3.414,
+     "end": 3.66
+    },
+    {
+     "text": "نواب",
+     "start": 3.66,
+     "end": 3.99
+    },
+    {
+     "text": "نے",
+     "start": 3.99,
+     "end": 4.154
+    },
+    {
+     "text": "نہیں",
+     "start": 4.154,
+     "end": 4.483
+    },
+    {
+     "text": "بنوایا۔",
+     "start": 4.483,
+     "end": 5.059
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/C.mp4",
+     "t": 58.4,
+     "src_dur": 61.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/F.mp4",
+     "t": 15.41,
+     "src_dur": 53.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.98
+     ],
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 65.77,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    }
+   ],
+   "dur": 5.309,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     },
+     "type": "video",
+     "t": 58.4,
+     "dur": 1.7696666666666667
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     },
+     "type": "video",
+     "t": 15.41,
+     "dur": 1.7696666666666667
+    },
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 65.77,
+     "dur": 1.7696666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      270,
+      433,
+      758.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      224,
+      1421,
+      805,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_01.mp4"
+  },
+  {
+   "vo": "اونچے مینار… نیلی چھتیں… سامنے لکڑی کا پل… جیسے کوئی کہانی کھل گئی ہو۔",
+   "on_screen": "کہانیوں کا محل",
+   "visual": "Bridge to the castle",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_02.mp3",
+   "audio_dur": 6.477792,
+   "words": [
+    {
+     "text": "اونچے",
+     "start": 0.0,
+     "end": 0.566
+    },
+    {
+     "text": "مینار…",
+     "start": 0.566,
+     "end": 1.245
+    },
+    {
+     "text": "نیلی",
+     "start": 1.534,
+     "end": 1.976
+    },
+    {
+     "text": "چھتیں…",
+     "start": 1.976,
+     "end": 2.639
+    },
+    {
+     "text": "سامنے",
+     "start": 2.967,
+     "end": 3.469
+    },
+    {
+     "text": "لکڑی",
+     "start": 3.469,
+     "end": 3.871
+    },
+    {
+     "text": "کا",
+     "start": 3.871,
+     "end": 4.072
+    },
+    {
+     "text": "پل…",
+     "start": 4.072,
+     "end": 4.373
+    },
+    {
+     "text": "جیسے",
+     "start": 4.797,
+     "end": 5.103
+    },
+    {
+     "text": "کوئی",
+     "start": 5.103,
+     "end": 5.408
+    },
+    {
+     "text": "کہانی",
+     "start": 5.408,
+     "end": 5.79
+    },
+    {
+     "text": "کھل",
+     "start": 5.79,
+     "end": 6.019
+    },
+    {
+     "text": "گئی",
+     "start": 6.019,
+     "end": 6.249
+    },
+    {
+     "text": "ہو۔",
+     "start": 6.249,
+     "end": 6.478
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/C.mp4",
+     "t": 32.38,
+     "src_dur": 61.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 67.99,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 30.0,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.2,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/F.mp4",
+     "t": 46.18,
+     "src_dur": 53.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.98
+     ],
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     }
+    }
+   ],
+   "dur": 6.728,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     },
+     "type": "video",
+     "t": 32.38,
+     "dur": 2.464
+    },
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 67.99,
+     "dur": 2.0
+    },
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 30.0,
+     "dur": 1.2
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      249,
+      433,
+      779.640625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      592,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      355,
+      1421,
+      674,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_02.mp4"
+  },
+  {
+   "vo": "اور ریت کے کنارے بسے اس شہر میں… لکڑی کا ایک بڑا سا جہاز… جس پر قزاقوں کا نشان ہے۔",
+   "on_screen": "قزاقوں کا جہاز",
+   "visual": "Pirate ship",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 2.2
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_03.mp3",
+   "audio_dur": 6.874792,
+   "words": [
+    {
+     "text": "اور",
+     "start": 0.0,
+     "end": 0.287
+    },
+    {
+     "text": "ریت",
+     "start": 0.287,
+     "end": 0.573
+    },
+    {
+     "text": "کے",
+     "start": 0.573,
+     "end": 0.765
+    },
+    {
+     "text": "کنارے",
+     "start": 0.765,
+     "end": 1.242
+    },
+    {
+     "text": "بسے",
+     "start": 1.242,
+     "end": 1.529
+    },
+    {
+     "text": "اس",
+     "start": 1.529,
+     "end": 1.72
+    },
+    {
+     "text": "شہر",
+     "start": 1.72,
+     "end": 2.007
+    },
+    {
+     "text": "میں…",
+     "start": 2.007,
+     "end": 2.389
+    },
+    {
+     "text": "لکڑی",
+     "start": 2.737,
+     "end": 3.14
+    },
+    {
+     "text": "کا",
+     "start": 3.14,
+     "end": 3.341
+    },
+    {
+     "text": "ایک",
+     "start": 3.341,
+     "end": 3.643
+    },
+    {
+     "text": "بڑا",
+     "start": 3.643,
+     "end": 3.945
+    },
+    {
+     "text": "سا",
+     "start": 3.945,
+     "end": 4.146
+    },
+    {
+     "text": "جہاز…",
+     "start": 4.146,
+     "end": 4.65
+    },
+    {
+     "text": "جس",
+     "start": 5.031,
+     "end": 5.225
+    },
+    {
+     "text": "پر",
+     "start": 5.225,
+     "end": 5.42
+    },
+    {
+     "text": "قزاقوں",
+     "start": 5.42,
+     "end": 6.002
+    },
+    {
+     "text": "کا",
+     "start": 6.002,
+     "end": 6.196
+    },
+    {
+     "text": "نشان",
+     "start": 6.196,
+     "end": 6.584
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.584,
+     "end": 6.875
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/D.mp4",
+     "t": 60.68,
+     "src_dur": 67.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 8.5,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/K.mp4",
+     "t": 9.58,
+     "src_dur": 24.2,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.87,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sahar_in_kitchen",
+      "url": "https://www.instagram.com/p/DFQEzLYIGUg/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/H.mp4",
+     "t": 26.31,
+     "src_dur": 32.5,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.74,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pillowmenal",
+      "url": "https://www.instagram.com/p/ClVqH0yPiBk/"
+     }
+    }
+   ],
+   "dur": 7.125,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     },
+     "type": "video",
+     "t": 60.68,
+     "dur": 2.01
+    },
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 8.5,
+     "dur": 1.8
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@sahar_in_kitchen",
+      "url": "https://www.instagram.com/p/DFQEzLYIGUg/"
+     },
+     "type": "video",
+     "t": 9.58,
+     "dur": 0.87
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@pillowmenal",
+      "url": "https://www.instagram.com/p/ClVqH0yPiBk/"
+     },
+     "type": "video",
+     "t": 26.31,
+     "dur": 0.74
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      261,
+      433,
+      768.8125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      671,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      221,
+      1421,
+      808,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_03.mp4"
+  },
+  {
+   "vo": "یہ ہے ماڈل ٹاؤن کا… ایس ایس ورلڈ۔ ایک فیملی پارک۔",
+   "on_screen": "ایس ایس ورلڈ",
+   "visual": "The gate",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_04.mp3",
+   "audio_dur": 3.981667,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.18
+    },
+    {
+     "text": "ہے",
+     "start": 0.18,
+     "end": 0.361
+    },
+    {
+     "text": "ماڈل",
+     "start": 0.361,
+     "end": 0.721
+    },
+    {
+     "text": "ٹاؤن",
+     "start": 0.721,
+     "end": 1.082
+    },
+    {
+     "text": "کا…",
+     "start": 1.082,
+     "end": 1.353
+    },
+    {
+     "text": "ایس",
+     "start": 1.353,
+     "end": 1.623
+    },
+    {
+     "text": "ایس",
+     "start": 1.623,
+     "end": 1.894
+    },
+    {
+     "text": "ورلڈ۔",
+     "start": 1.894,
+     "end": 2.345
+    },
+    {
+     "text": "ایک",
+     "start": 2.345,
+     "end": 3.08
+    },
+    {
+     "text": "فیملی",
+     "start": 3.08,
+     "end": 3.531
+    },
+    {
+     "text": "پارک۔",
+     "start": 3.531,
+     "end": 3.982
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/F.mp4",
+     "t": 0.08,
+     "src_dur": 53.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.98
+     ],
+     "len": 3.31,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/C.mp4",
+     "t": 4.88,
+     "src_dur": 61.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     }
+    }
+   ],
+   "dur": 4.232,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.1320000000000006
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     },
+     "type": "video",
+     "t": 4.88,
+     "dur": 1.4
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      242,
+      433,
+      787.4375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      727,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      278,
+      1421,
+      751,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_04.mp4"
+  },
+  {
+   "vo": "اوپر پٹری پر ریل گھومتی ہے… نیچے پانی میں… کشتیاں ایک دوسرے سے ٹکراتی ہیں۔",
+   "on_screen": "اوپر ریل، نیچے کشتی",
+   "visual": "Monorail and bumper boats",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_05.mp3",
+   "audio_dur": 5.334958,
+   "words": [
+    {
+     "text": "اوپر",
+     "start": 0.0,
+     "end": 0.356
+    },
+    {
+     "text": "پٹری",
+     "start": 0.356,
+     "end": 0.711
+    },
+    {
+     "text": "پر",
+     "start": 0.711,
+     "end": 0.889
+    },
+    {
+     "text": "ریل",
+     "start": 0.889,
+     "end": 1.156
+    },
+    {
+     "text": "گھومتی",
+     "start": 1.156,
+     "end": 1.689
+    },
+    {
+     "text": "ہے…",
+     "start": 1.689,
+     "end": 1.956
+    },
+    {
+     "text": "نیچے",
+     "start": 1.956,
+     "end": 2.312
+    },
+    {
+     "text": "پانی",
+     "start": 2.312,
+     "end": 2.667
+    },
+    {
+     "text": "میں…",
+     "start": 2.667,
+     "end": 3.023
+    },
+    {
+     "text": "کشتیاں",
+     "start": 3.023,
+     "end": 3.557
+    },
+    {
+     "text": "ایک",
+     "start": 3.557,
+     "end": 3.823
+    },
+    {
+     "text": "دوسرے",
+     "start": 3.823,
+     "end": 4.268
+    },
+    {
+     "text": "سے",
+     "start": 4.268,
+     "end": 4.446
+    },
+    {
+     "text": "ٹکراتی",
+     "start": 4.446,
+     "end": 4.979
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.979,
+     "end": 5.335
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/F.mp4",
+     "t": 42.28,
+     "src_dur": 53.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.98
+     ],
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 24.38,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.6,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 55.32,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.3,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/J.mp4",
+     "t": 21.62,
+     "src_dur": 27.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mahn00r__m0hsin",
+      "url": "https://www.instagram.com/p/DCZ013tOwhi/"
+     }
+    }
+   ],
+   "dur": 5.585,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     },
+     "type": "video",
+     "t": 42.28,
+     "dur": 1.8616666666666668
+    },
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 24.38,
+     "dur": 1.6
+    },
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 55.32,
+     "dur": 1.3
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      167,
+      433,
+      862.03125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      727,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      247,
+      1421,
+      782,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_05.mp4"
+  },
+  {
+   "vo": "کوئی جھولا آسمان کی طرف جاتا ہے… اور کہیں گھوڑے… گول گول چکر کاٹتے ہیں۔",
+   "on_screen": "جھولے ہی جھولے",
+   "visual": "Pendulum ride and carousel",
+   "sfx": [
+    {
+     "sound": "speed",
+     "at": 0.6
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_06.mp3",
+   "audio_dur": 5.133417,
+   "words": [
+    {
+     "text": "کوئی",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "text": "جھولا",
+     "start": 0.36,
+     "end": 0.811
+    },
+    {
+     "text": "آسمان",
+     "start": 0.811,
+     "end": 1.261
+    },
+    {
+     "text": "کی",
+     "start": 1.261,
+     "end": 1.441
+    },
+    {
+     "text": "طرف",
+     "start": 1.441,
+     "end": 1.711
+    },
+    {
+     "text": "جاتا",
+     "start": 1.711,
+     "end": 2.071
+    },
+    {
+     "text": "ہے…",
+     "start": 2.071,
+     "end": 2.342
+    },
+    {
+     "text": "اور",
+     "start": 2.342,
+     "end": 2.612
+    },
+    {
+     "text": "کہیں",
+     "start": 2.612,
+     "end": 2.972
+    },
+    {
+     "text": "گھوڑے…",
+     "start": 2.972,
+     "end": 3.512
+    },
+    {
+     "text": "گول",
+     "start": 3.512,
+     "end": 3.783
+    },
+    {
+     "text": "گول",
+     "start": 3.783,
+     "end": 4.053
+    },
+    {
+     "text": "چکر",
+     "start": 4.053,
+     "end": 4.323
+    },
+    {
+     "text": "کاٹتے",
+     "start": 4.323,
+     "end": 4.773
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.773,
+     "end": 5.133
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/I.mp4",
+     "t": 18.98,
+     "src_dur": 30.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chudharyshoibjp64",
+      "url": "https://www.instagram.com/p/DfOxE39o_E6/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/C.mp4",
+     "t": 19.45,
+     "src_dur": 61.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.41,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/J.mp4",
+     "t": 14.25,
+     "src_dur": 27.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mahn00r__m0hsin",
+      "url": "https://www.instagram.com/p/DCZ013tOwhi/"
+     }
+    }
+   ],
+   "dur": 5.383,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@chudharyshoibjp64",
+      "url": "https://www.instagram.com/p/DfOxE39o_E6/"
+     },
+     "type": "video",
+     "t": 18.98,
+     "dur": 1.7943333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     },
+     "type": "video",
+     "t": 19.45,
+     "dur": 1.7943333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mahn00r__m0hsin",
+      "url": "https://www.instagram.com/p/DCZ013tOwhi/"
+     },
+     "type": "video",
+     "t": 14.25,
+     "dur": 1.7943333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      166,
+      433,
+      862.828125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      603,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      221,
+      1421,
+      808,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_06.mp4"
+  },
+  {
+   "vo": "گوگل پر سات ہزار سے زیادہ لوگ رائے دے چکے ہیں… پانچ میں سے… چار اعشاریہ تین۔",
+   "on_screen": "۵ میں سے ۴٫۳",
+   "visual": "Crowd in the evening",
+   "sfx": "count",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_07.mp3",
+   "audio_dur": 5.64375,
+   "words": [
+    {
+     "text": "گوگل",
+     "start": 0.0,
+     "end": 0.345
+    },
+    {
+     "text": "پر",
+     "start": 0.345,
+     "end": 0.517
+    },
+    {
+     "text": "سات",
+     "start": 0.517,
+     "end": 0.776
+    },
+    {
+     "text": "ہزار",
+     "start": 0.776,
+     "end": 1.12
+    },
+    {
+     "text": "سے",
+     "start": 1.12,
+     "end": 1.293
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.293,
+     "end": 1.723
+    },
+    {
+     "text": "لوگ",
+     "start": 1.723,
+     "end": 1.982
+    },
+    {
+     "text": "رائے",
+     "start": 1.982,
+     "end": 2.327
+    },
+    {
+     "text": "دے",
+     "start": 2.327,
+     "end": 2.499
+    },
+    {
+     "text": "چکے",
+     "start": 2.499,
+     "end": 2.758
+    },
+    {
+     "text": "ہیں…",
+     "start": 2.758,
+     "end": 3.102
+    },
+    {
+     "text": "پانچ",
+     "start": 3.628,
+     "end": 3.879
+    },
+    {
+     "text": "میں",
+     "start": 3.879,
+     "end": 4.068
+    },
+    {
+     "text": "سے…",
+     "start": 4.068,
+     "end": 4.256
+    },
+    {
+     "text": "چار",
+     "start": 4.509,
+     "end": 4.752
+    },
+    {
+     "text": "اعشاریہ",
+     "start": 4.752,
+     "end": 5.32
+    },
+    {
+     "text": "تین۔",
+     "start": 5.32,
+     "end": 5.644
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/D.mp4",
+     "t": 9.41,
+     "src_dur": 67.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.67,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/F.mp4",
+     "t": 35.91,
+     "src_dur": 53.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.98
+     ],
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/D.mp4",
+     "t": 39.98,
+     "src_dur": 67.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     }
+    }
+   ],
+   "dur": 5.894,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     },
+     "type": "video",
+     "t": 9.41,
+     "dur": 1.6699999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     },
+     "type": "video",
+     "t": 35.91,
+     "dur": 1.9646666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     },
+     "type": "video",
+     "t": 39.98,
+     "dur": 1.9646666666666666
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      249,
+      433,
+      780.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      671,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      262,
+      1421,
+      767,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_07.mp4"
+  },
+  {
+   "vo": "شام ڈھلتی ہے… بتیاں جلتی ہیں… اور محل کا رنگ بدل جاتا ہے۔",
+   "on_screen": "شام کا رنگ",
+   "visual": "Castle lit at night",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_08.mp3",
+   "audio_dur": 4.86675,
+   "words": [
+    {
+     "text": "شام",
+     "start": 0.0,
+     "end": 0.297
+    },
+    {
+     "text": "ڈھلتی",
+     "start": 0.297,
+     "end": 0.793
+    },
+    {
+     "text": "ہے…",
+     "start": 0.793,
+     "end": 1.091
+    },
+    {
+     "text": "بتیاں",
+     "start": 1.091,
+     "end": 1.587
+    },
+    {
+     "text": "جلتی",
+     "start": 1.587,
+     "end": 1.983
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.983,
+     "end": 2.38
+    },
+    {
+     "text": "اور",
+     "start": 2.38,
+     "end": 3.082
+    },
+    {
+     "text": "محل",
+     "start": 3.082,
+     "end": 3.379
+    },
+    {
+     "text": "کا",
+     "start": 3.379,
+     "end": 3.578
+    },
+    {
+     "text": "رنگ",
+     "start": 3.578,
+     "end": 3.875
+    },
+    {
+     "text": "بدل",
+     "start": 3.875,
+     "end": 4.173
+    },
+    {
+     "text": "جاتا",
+     "start": 4.173,
+     "end": 4.569
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.569,
+     "end": 4.867
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/D.mp4",
+     "t": 15.68,
+     "src_dur": 67.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/D.mp4",
+     "t": 43.21,
+     "src_dur": 67.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/J.mp4",
+     "t": 13.85,
+     "src_dur": 27.32,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.1,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@mahn00r__m0hsin",
+      "url": "https://www.instagram.com/p/DCZ013tOwhi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/D.mp4",
+     "t": 65.65,
+     "src_dur": 67.8,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     }
+    }
+   ],
+   "dur": 5.117,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     },
+     "type": "video",
+     "t": 15.68,
+     "dur": 1.7
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hamzahk_pro",
+      "url": "https://www.instagram.com/p/DVdTaVaiNGs/"
+     },
+     "type": "video",
+     "t": 43.21,
+     "dur": 2.2
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      291,
+      433,
+      738.375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      671,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      312,
+      1421,
+      717,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_08.mp4"
+  },
+  {
+   "vo": "اس شہر کے باقی محل نوابوں کے تھے… یہ والا… بچوں کا ہے۔",
+   "on_screen": "بچوں کا محل",
+   "visual": "The castle again",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 2.8
+    }
+   ],
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/voice/vo_09.mp3",
+   "audio_dur": 4.705958,
+   "words": [
+    {
+     "text": "اس",
+     "start": 0.0,
+     "end": 0.179
+    },
+    {
+     "text": "شہر",
+     "start": 0.179,
+     "end": 0.448
+    },
+    {
+     "text": "کے",
+     "start": 0.448,
+     "end": 0.627
+    },
+    {
+     "text": "باقی",
+     "start": 0.627,
+     "end": 0.985
+    },
+    {
+     "text": "محل",
+     "start": 0.985,
+     "end": 1.253
+    },
+    {
+     "text": "نوابوں",
+     "start": 1.253,
+     "end": 1.79
+    },
+    {
+     "text": "کے",
+     "start": 1.79,
+     "end": 1.969
+    },
+    {
+     "text": "تھے…",
+     "start": 1.969,
+     "end": 2.327
+    },
+    {
+     "text": "یہ",
+     "start": 2.897,
+     "end": 3.063
+    },
+    {
+     "text": "والا…",
+     "start": 3.063,
+     "end": 3.476
+    },
+    {
+     "text": "بچوں",
+     "start": 3.835,
+     "end": 4.222
+    },
+    {
+     "text": "کا",
+     "start": 4.222,
+     "end": 4.416
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.416,
+     "end": 4.706
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/A.mp4",
+     "t": 67.99,
+     "src_dur": 73.13,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.6,
+     "zoom": null,
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/F.mp4",
+     "t": 13.48,
+     "src_dur": 53.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.98
+     ],
+     "len": 1.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/ss-world-family-park/src/C.mp4",
+     "t": 58.8,
+     "src_dur": 61.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     }
+    }
+   ],
+   "dur": 4.956,
+   "used": [
+    {
+     "credit": {
+      "platform": "tiktok",
+      "creator": "@bahawalpur7866",
+      "url": "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696"
+     },
+     "type": "video",
+     "t": 67.99,
+     "dur": 1.6
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@afaqbwp",
+      "url": "https://www.instagram.com/p/C9TvxB0hwk3/"
+     },
+     "type": "video",
+     "t": 13.48,
+     "dur": 1.6520000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@bahawalpur.city.vlog",
+      "url": "https://www.instagram.com/p/CtossRWKmk2/"
+     },
+     "type": "video",
+     "t": 58.8,
+     "dur": 1.6520000000000001
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      284,
+      433,
+      744.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      632,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      273,
+      1421,
+      756,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-03_ss-world-family-park/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "ss world"
+ ],
+ "caption": "بہاولپور کا وہ محل جو کسی نواب نے نہیں بنوایا 🏰\nSS World Family Park, Model Town — Google par 7,062 reviews, rating 4.3.\n\n#RiyasatBahawalpur #Bahawalpur #SSWorld #SSWorldBahawalpur #ModernBahawalpur #بہاولپور #FamilyPark #ModelTown",
+ "sources": [
+  "Google Business Profile: SS World Family Park, 4.3 from 7,062 reviews, read 2026-12-25 (data/businesses.json)",
+  "https://www.graana.com/blog/ss-world-park-bahawalpur-an-overview",
+  "https://tribune.com.pk/story/1279918/bahawalpur-gets-state-art-amusement-park"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-drop"
+  },
+  {
+   "at": 5.33,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 12.07,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 14.27,
+   "sound": "props-splash"
+  },
+  {
+   "at": 19.2,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 23.43,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 23.63,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 29.03,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 29.63,
+   "sound": "r-speed"
+  },
+  {
+   "at": 34.43,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 34.63,
+   "sound": "r-count"
+  },
+  {
+   "at": 40.33,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 45.47,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 48.27,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 50.43,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 50.73,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
