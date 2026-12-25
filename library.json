@@ -1,0 +1,316 @@
+{
+ "clips": [
+  {
+   "id": "A01",
+   "file": "src/A.mp4",
+   "t": 2.88,
+   "len": 2.14,
+   "src_dur": 13.43,
+   "platform": "instagram",
+   "creator": "@fahad.cinematics",
+   "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+  },
+  {
+   "id": "A03",
+   "file": "src/A.mp4",
+   "t": 7.61,
+   "len": 2.34,
+   "src_dur": 13.43,
+   "platform": "instagram",
+   "creator": "@fahad.cinematics",
+   "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+  },
+  {
+   "id": "B04",
+   "file": "src/B.mp4",
+   "t": 7.85,
+   "len": 2.78,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B21",
+   "file": "src/B.mp4",
+   "t": 113.76,
+   "len": 1.71,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "A04",
+   "file": "src/A.mp4",
+   "t": 10.11,
+   "len": 3.24,
+   "src_dur": 13.43,
+   "platform": "instagram",
+   "creator": "@fahad.cinematics",
+   "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+  },
+  {
+   "id": "B11+3",
+   "file": "src/B.mp4",
+   "t": 52.27,
+   "len": 3.0,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B09+2.5",
+   "file": "src/B.mp4",
+   "t": 39.39,
+   "len": 2.5,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B15",
+   "file": "src/B.mp4",
+   "t": 75.09,
+   "len": 2.24,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B18+3",
+   "file": "src/B.mp4",
+   "t": 90.44,
+   "len": 3.0,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B00",
+   "file": "src/B.mp4",
+   "t": 0.08,
+   "len": 1.11,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B01",
+   "file": "src/B.mp4",
+   "t": 1.35,
+   "len": 2.84,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B01+2.6",
+   "file": "src/B.mp4",
+   "t": 1.35,
+   "len": 2.6,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "B18@3+3",
+   "file": "src/B.mp4",
+   "t": 93.44,
+   "len": 3.0,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "A02",
+   "file": "src/A.mp4",
+   "t": 5.18,
+   "len": 2.27,
+   "src_dur": 13.43,
+   "platform": "instagram",
+   "creator": "@fahad.cinematics",
+   "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+  },
+  {
+   "id": "A00@0.7+1.8",
+   "file": "src/A.mp4",
+   "t": 0.78,
+   "len": 1.8,
+   "src_dur": 13.43,
+   "platform": "instagram",
+   "creator": "@fahad.cinematics",
+   "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+  },
+  {
+   "id": "B11@4+3",
+   "file": "src/B.mp4",
+   "t": 56.27,
+   "len": 3.0,
+   "src_dur": 117.68,
+   "platform": "instagram",
+   "creator": "@discover.pakistantv",
+   "url": "https://www.instagram.com/p/DhFlnUcDuq7/",
+   "band": [
+    0.222,
+    0.778
+   ],
+   "fit": "blur",
+   "zoom": 1.4
+  },
+  {
+   "id": "C10+2.8",
+   "file": "src/C.mp4",
+   "t": 53.58,
+   "len": 2.8,
+   "src_dur": 59.47,
+   "platform": "instagram",
+   "creator": "@hassanfadul1",
+   "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+  },
+  {
+   "id": "C08+1.8",
+   "file": "src/C.mp4",
+   "t": 41.68,
+   "len": 1.8,
+   "src_dur": 59.47,
+   "platform": "instagram",
+   "creator": "@hassanfadul1",
+   "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+  },
+  {
+   "id": "C06+3",
+   "file": "src/C.mp4",
+   "t": 28.61,
+   "len": 3.0,
+   "src_dur": 59.47,
+   "platform": "instagram",
+   "creator": "@hassanfadul1",
+   "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+  },
+  {
+   "id": "C10@2.9+2.8",
+   "file": "src/C.mp4",
+   "t": 56.48,
+   "len": 2.8,
+   "src_dur": 59.47,
+   "platform": "instagram",
+   "creator": "@hassanfadul1",
+   "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "A01",
+   "A03",
+   "B04"
+  ],
+  "2": [
+   "B21",
+   "A04"
+  ],
+  "3": [
+   "B11+3",
+   "B09+2.5"
+  ],
+  "4": [
+   "B15",
+   "B18+3"
+  ],
+  "5": [
+   "B00",
+   "B01",
+   "B04"
+  ],
+  "6": [
+   "B01+2.6",
+   "B18@3+3",
+   "B15"
+  ],
+  "7": [
+   "A02",
+   "A00@0.7+1.8",
+   "B11@4+3"
+  ],
+  "8": [
+   "C10+2.8",
+   "C08+1.8",
+   "C06+3",
+   "C10@2.9+2.8"
+  ],
+  "9": [
+   "B04",
+   "A04",
+   "A03"
+  ]
+ },
+ "general": []
+}
