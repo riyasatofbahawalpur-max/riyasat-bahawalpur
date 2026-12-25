@@ -1,13 +1,104 @@
 {
+ "episode": "Tareekh — Nawab ka teen manzila jahaz",
  "topic": "Indus Queen Noor Mahal",
- "episode": "Indus Queen Noor Mahal",
  "theme": "tareekh",
- "scenes": [],
+ "format": "story_loop",
+ "scenes": [
+  {
+   "vo": "صحرا کے کنارے… ایک نواب کے پاس… اپنا تین منزلہ جہاز تھا۔",
+   "on_screen": "نواب کا جہاز",
+   "visual": "Ship on the lawn, Noor Mahal behind",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "نام تھا… ستلج کوئین۔ یعنی دریائے ستلج کی ملکہ۔",
+   "on_screen": "ستلج کی ملکہ",
+   "visual": "Red carpet to the ship",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "تب ستلج بہاولپور کے پاس سے بہتا تھا… اور شاہی خاندان… اسی جہاز میں سفر کرتا تھا۔",
+   "on_screen": "شاہی سفر",
+   "visual": "Ship's wheel and wooden cabin",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 0.6
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پھر دریا سوکھ گیا… اور پانی کے بغیر… جہاز کس کام کا؟",
+   "on_screen": "دریا سوکھ گیا",
+   "visual": "Ship standing on dry ground",
+   "sfx": "none",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "جہاز کو دریائے سندھ پہنچایا گیا… اور وہاں اسے نیا نام ملا… انڈس کوئین۔",
+   "on_screen": "انڈس کوئین",
+   "visual": "Ship at dusk",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اب اس میں نواب نہیں… عام مسافر بیٹھتے تھے۔ چاچڑاں سے… کوٹ مٹھن تک… دریا کے اُس پار۔",
+   "on_screen": "عام مسافر",
+   "visual": "Round windows and chairs inside",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آج وہ جہاز کوٹ مٹھن کے کنارے کھڑا ہے… زنگ آلود… اور خاموش۔",
+   "on_screen": "زنگ اور خاموشی",
+   "visual": "Ship in the dark",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "تو پھر یہ کون سا جہاز ہے؟ یہ اسی کی نقل ہے… جو نور محل کے لان میں کھڑی کی گئی۔",
+   "on_screen": "یہ نقل ہے",
+   "visual": "Drone shot of the ship in front of Noor Mahal",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 2.6
+    }
+   ],
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "نہ دریا ہے… نہ لہریں… مگر صحرا کے کنارے… نواب کا جہاز آج بھی کھڑا ہے۔",
+   "on_screen": "نہ دریا، نہ لہریں",
+   "visual": "Ship and lit palace",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
  "match_words": [
   "indus queen",
-  "sutlej queen",
-  "انڈس کوئین",
-  "ستلج کوئین"
+  "sutlej queen"
+ ],
+ "caption": "صحرا کے کنارے ایک نواب کا اپنا تین منزلہ جہاز 🚢\nSutlej Queen se Indus Queen tak… asli jahaz Kot Mithan mein, aur uski naqal Noor Mahal ke lawn mein.\n\n#RiyasatBahawalpur #Bahawalpur #NoorMahal #IndusQueen #SutlejQueen #بہاولپور #KotMithan #PakistanHistory",
+ "sources": [
+  "https://www.dawn.com/news/1965122",
+  "https://www.thenews.com.pk/tns/detail/559468-dying-with-indus-queen",
+  "https://www.dawn.com/news/605745"
  ],
  "links": []
 }

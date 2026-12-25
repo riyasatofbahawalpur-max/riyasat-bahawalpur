@@ -1,14 +1,109 @@
 {
+ "episode": "Modern Bahawalpur — SS World Family Park",
  "topic": "SS World Family Park",
- "episode": "SS World Family Park",
  "theme": "modern_business",
- "scenes": [],
- "match_words": [
-  "ss world",
-  "ssworld"
+ "format": "myth_truth",
+ "scenes": [
+  {
+   "vo": "بہاولپور میں ایک محل ایسا بھی ہے… جو کسی نواب نے نہیں بنوایا۔",
+   "on_screen": "نواب کا نہیں",
+   "visual": "The castle",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اونچے مینار… نیلی چھتیں… سامنے لکڑی کا پل… جیسے کوئی کہانی کھل گئی ہو۔",
+   "on_screen": "کہانیوں کا محل",
+   "visual": "Bridge to the castle",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اور ریت کے کنارے بسے اس شہر میں… لکڑی کا ایک بڑا سا جہاز… جس پر قزاقوں کا نشان ہے۔",
+   "on_screen": "قزاقوں کا جہاز",
+   "visual": "Pirate ship",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 2.2
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "یہ ہے ماڈل ٹاؤن کا… ایس ایس ورلڈ۔ ایک فیملی پارک۔",
+   "on_screen": "ایس ایس ورلڈ",
+   "visual": "The gate",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اوپر پٹری پر ریل گھومتی ہے… نیچے پانی میں… کشتیاں ایک دوسرے سے ٹکراتی ہیں۔",
+   "on_screen": "اوپر ریل، نیچے کشتی",
+   "visual": "Monorail and bumper boats",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "کوئی جھولا آسمان کی طرف جاتا ہے… اور کہیں گھوڑے… گول گول چکر کاٹتے ہیں۔",
+   "on_screen": "جھولے ہی جھولے",
+   "visual": "Pendulum ride and carousel",
+   "sfx": [
+    {
+     "sound": "speed",
+     "at": 0.6
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "گوگل پر سات ہزار سے زیادہ لوگ رائے دے چکے ہیں… پانچ میں سے… چار اعشاریہ تین۔",
+   "on_screen": "۵ میں سے ۴٫۳",
+   "visual": "Crowd in the evening",
+   "sfx": "count",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "شام ڈھلتی ہے… بتیاں جلتی ہیں… اور محل کا رنگ بدل جاتا ہے۔",
+   "on_screen": "شام کا رنگ",
+   "visual": "Castle lit at night",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اس شہر کے باقی محل نوابوں کے تھے… یہ والا… بچوں کا ہے۔",
+   "on_screen": "بچوں کا محل",
+   "visual": "The castle again",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 2.8
+    }
+   ],
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
  ],
- "links": [
-  "https://www.tiktok.com/@bahawalpur7866/video/7453726144861457696",
-  "https://www.tiktok.com/@ranaaqib42/video/7361416310003174661"
- ]
+ "match_words": [
+  "ss world"
+ ],
+ "caption": "بہاولپور کا وہ محل جو کسی نواب نے نہیں بنوایا 🏰\nSS World Family Park, Model Town — Google par 7,062 reviews, rating 4.3.\n\n#RiyasatBahawalpur #Bahawalpur #SSWorld #SSWorldBahawalpur #ModernBahawalpur #بہاولپور #FamilyPark #ModelTown",
+ "sources": [
+  "Google Business Profile: SS World Family Park, 4.3 from 7,062 reviews, read 2026-12-25 (data/businesses.json)",
+  "https://www.graana.com/blog/ss-world-park-bahawalpur-an-overview",
+  "https://tribune.com.pk/story/1279918/bahawalpur-gets-state-art-amusement-park"
+ ],
+ "links": []
 }

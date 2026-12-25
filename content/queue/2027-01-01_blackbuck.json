@@ -1,18 +1,106 @@
 {
+ "episode": "Sair — America se wapas aaya hiran",
  "topic": "Lal Suhanra Blackbuck",
- "episode": "Lal Suhanra Blackbuck",
  "theme": "sair",
- "scenes": [],
+ "format": "walls_talk",
+ "scenes": [
+  {
+   "vo": "میں چولستان کا کالا ہرن ہوں… اور میں امریکہ سے واپس آیا ہوں۔",
+   "on_screen": "امریکہ سے واپسی",
+   "visual": "Blackbuck looking at the camera",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "کبھی میرے بزرگ… اسی ریت پر آزاد دوڑتے تھے۔",
+   "on_screen": "ریت کے مسافر",
+   "visual": "Blackbuck running in the open",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "کہا جاتا ہے… بہاولپور کے نواب نے… کچھ ہرن امریکہ کو تحفے میں دیے۔",
+   "on_screen": "نواب کا تحفہ",
+   "visual": "Herd close up",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پھر وقت بدلا… اور ایک دن چولستان میں… ہم میں سے کوئی باقی نہ رہا۔",
+   "on_screen": "کوئی باقی نہ رہا",
+   "visual": "Empty Cholistan grassland",
+   "sfx": "none",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "مگر سمندر پار… ٹیکساس میں… ہمارا خاندان بڑھتا رہا۔",
+   "on_screen": "سات سمندر پار",
+   "visual": "Herd standing",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "انیس سو ستر کے آس پاس… ہم میں سے کچھ کو واپس لایا گیا۔ یہاں… لال سوہانرا۔",
+   "on_screen": "گھر واپسی",
+   "visual": "Lal Suhanra road and enclosure",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 4.6
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پارک کے بورڈ پر لکھا ہے… ہمارے لیے جنگلا… امریکہ اور نیدرلینڈ کے بچوں نے… اپنے جیب خرچ سے بنوایا۔",
+   "on_screen": "بچوں کا جیب خرچ",
+   "visual": "The park's information board, then deer eating",
+   "sfx": [
+    {
+     "sound": "coin",
+     "at": 5.2
+    }
+   ],
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آج یہاں ہمارے ریوڑ ہیں… ایک آواز آتی ہے… اور سب دوڑے چلے آتے ہیں۔",
+   "on_screen": "ایک آواز پر",
+   "visual": "The herd running in at a call",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "جس ریت سے ہم مٹ گئے تھے… اسی پر لوٹ آئے… امریکہ سے… اپنے گھر۔",
+   "on_screen": "اپنے گھر",
+   "visual": "Herd at sunset",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
  "match_words": [
   "blackbuck",
-  "black buck",
-  "کالا ہرن",
   "lal suhanra",
-  "lal sohanra",
   "لال سوہانرا"
  ],
- "links": [
-  "https://www.facebook.com/DiscoverPakistan.TV/videos/blackbuck-at-lal-suhanra-national-park-bahawalpur-amazing-to-watch/1152256095485984/",
-  "https://www.facebook.com/jattbrosvines/videos/lal-suhanra-bigger-than-changa-manga-bahawalpur/1685555191613012/"
- ]
+ "caption": "چولستان کا یہ ہرن امریکہ سے واپس آیا ہے 🦌\nLal Suhanra ke kaale hiran… Cholistan se America, aur phir wapas apne ghar.\n\n#RiyasatBahawalpur #Bahawalpur #LalSuhanra #Blackbuck #Cholistan #بہاولپور #WildlifePakistan #لال_سوہانرا",
+ "sources": [
+  "https://researcherslinks.com/articles/re-introduction-of-blackbuck-in-pakistan-9378",
+  "https://bbrc.in/population-status-distribution-threats-and-conservation-of-the-blackbuck-antilope-cervicapra-in-south-asia-an-updated-review/",
+  "https://www.dawn.com/news/1875028",
+  "Information board inside the park, seen in Discover Pakistan's video"
+ ],
+ "links": []
 }
