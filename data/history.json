@@ -186,5 +186,14 @@
   "episode": "Then & Now — Bahawalpur Railway Station",
   "theme": "then_now",
   "format": "then_now"
+ },
+ {
+  "date": "2026-12-31",
+  "post_date": "2026-12-31",
+  "made": "2026-12-25 00:12 UTC",
+  "topic": "Ajwa Garden Bahawalpur",
+  "episode": "Modern Bahawalpur — Ajwa Garden",
+  "theme": "modern_food",
+  "format": "pov"
  }
 ]
