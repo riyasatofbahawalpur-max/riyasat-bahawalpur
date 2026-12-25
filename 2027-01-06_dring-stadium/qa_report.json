@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 70.753,
+  "mean_volume_db": -18.0,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Dring Stadium pavilion shown correctly with clean maroon/cream branding and proper Urdu typography."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Stadium view matches scene description, text is legible and properly formatted."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "High angle ground view is accurate, text and branding follow brand guidelines."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Aerial cricket crease view matches scene, all overlays clean and correct."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Pitch activity footage matches, Urdu text properly aligned."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Batting action captured correctly, text meets all criteria."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Floodlight tower and stands visible, clean presentation."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Night match screen display matches scene, branding intact."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Final pavilion shot matches, concluding reel cleanly with correct branding."
+  }
+ }
+}

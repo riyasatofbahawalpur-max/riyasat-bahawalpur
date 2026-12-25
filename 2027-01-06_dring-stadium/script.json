@@ -1,0 +1,2064 @@
+{
+ "episode": "Pride — Pehla Test match",
+ "topic": "Dring Stadium",
+ "theme": "pride",
+ "format": "numbers",
+ "scenes": [
+  {
+   "vo": "آج کے پاکستان کی زمین پر پہلا ٹیسٹ میچ… نہ لاہور میں ہوا… نہ کراچی میں۔",
+   "on_screen": "نہ لاہور، نہ کراچی",
+   "visual": "Dring Stadium pavilion",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_01.mp3",
+   "audio_dur": 7.0435,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.195
+    },
+    {
+     "text": "کے",
+     "start": 0.195,
+     "end": 0.389
+    },
+    {
+     "text": "پاکستان",
+     "start": 0.389,
+     "end": 1.07
+    },
+    {
+     "text": "کی",
+     "start": 1.07,
+     "end": 1.265
+    },
+    {
+     "text": "زمین",
+     "start": 1.265,
+     "end": 1.654
+    },
+    {
+     "text": "پر",
+     "start": 1.654,
+     "end": 1.849
+    },
+    {
+     "text": "پہلا",
+     "start": 1.849,
+     "end": 2.699
+    },
+    {
+     "text": "ٹیسٹ",
+     "start": 2.699,
+     "end": 3.088
+    },
+    {
+     "text": "میچ…",
+     "start": 3.088,
+     "end": 3.478
+    },
+    {
+     "text": "نہ",
+     "start": 3.478,
+     "end": 4.253
+    },
+    {
+     "text": "لاہور",
+     "start": 4.253,
+     "end": 4.739
+    },
+    {
+     "text": "میں",
+     "start": 4.739,
+     "end": 5.031
+    },
+    {
+     "text": "ہوا…",
+     "start": 5.031,
+     "end": 5.973
+    },
+    {
+     "text": "نہ",
+     "start": 5.973,
+     "end": 6.168
+    },
+    {
+     "text": "کراچی",
+     "start": 6.168,
+     "end": 6.654
+    },
+    {
+     "text": "میں۔",
+     "start": 6.654,
+     "end": 7.043
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 2.88,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 7.61,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 7.85,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.78,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    }
+   ],
+   "dur": 7.293,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 2.88,
+     "dur": 2.14
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 7.61,
+     "dur": 2.34
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 7.85,
+     "dur": 2.431
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      223,
+      433,
+      805.5,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      631,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      243,
+      1421,
+      786,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_01.mp4"
+  },
+  {
+   "vo": "وہ ہوا… بہاولپور میں۔ اسی میدان پر… ڈرنگ اسٹیڈیم۔",
+   "on_screen": "بہاولپور میں",
+   "visual": "Stadium sign and pavilion",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 0.5
+    }
+   ],
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_02.mp3",
+   "audio_dur": 6.078792,
+   "words": [
+    {
+     "text": "وہ",
+     "start": 0.0,
+     "end": 0.255
+    },
+    {
+     "text": "ہوا…",
+     "start": 0.255,
+     "end": 0.764
+    },
+    {
+     "text": "بہاولپور",
+     "start": 1.263,
+     "end": 1.986
+    },
+    {
+     "text": "میں۔",
+     "start": 1.986,
+     "end": 2.347
+    },
+    {
+     "text": "اسی",
+     "start": 3.185,
+     "end": 3.435
+    },
+    {
+     "text": "میدان",
+     "start": 3.435,
+     "end": 3.852
+    },
+    {
+     "text": "پر…",
+     "start": 3.852,
+     "end": 4.102
+    },
+    {
+     "text": "ڈرنگ",
+     "start": 4.992,
+     "end": 5.354
+    },
+    {
+     "text": "اسٹیڈیم۔",
+     "start": 5.354,
+     "end": 6.079
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 113.76,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 1.71,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 10.11,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.24,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    }
+   ],
+   "dur": 6.329,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 113.76,
+     "dur": 1.71
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 10.11,
+     "dur": 2.1096666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 113.76,
+     "dur": 1.71
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      292,
+      433,
+      737.625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      403,
+      1421,
+      626,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_02.mp4"
+  },
+  {
+   "vo": "پندرہ جنوری… انیس سو پچپن۔ سامنے ٹیم تھی… بھارت کی۔",
+   "on_screen": "15 جنوری 1955",
+   "visual": "Ground from above",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_03.mp3",
+   "audio_dur": 5.783458,
+   "words": [
+    {
+     "text": "پندرہ",
+     "start": 0.0,
+     "end": 0.42
+    },
+    {
+     "text": "جنوری…",
+     "start": 0.42,
+     "end": 0.925
+    },
+    {
+     "text": "انیس",
+     "start": 1.465,
+     "end": 1.842
+    },
+    {
+     "text": "سو",
+     "start": 1.842,
+     "end": 2.031
+    },
+    {
+     "text": "پچپن۔",
+     "start": 2.031,
+     "end": 2.503
+    },
+    {
+     "text": "سامنے",
+     "start": 3.372,
+     "end": 3.793
+    },
+    {
+     "text": "ٹیم",
+     "start": 3.793,
+     "end": 4.045
+    },
+    {
+     "text": "تھی…",
+     "start": 4.045,
+     "end": 4.382
+    },
+    {
+     "text": "بھارت",
+     "start": 4.971,
+     "end": 5.479
+    },
+    {
+     "text": "کی۔",
+     "start": 5.479,
+     "end": 5.783
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 52.27,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 39.39,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.5,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    }
+   ],
+   "dur": 6.033,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 52.27,
+     "dur": 2.011
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 39.39,
+     "dur": 2.011
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 52.27,
+     "dur": 2.011
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      199,
+      433,
+      830.5,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      345,
+      1421,
+      684,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_03.mp4"
+  },
+  {
+   "vo": "ایک نوجوان اوپنر کریز پر آیا… نام تھا… حنیف محمد۔",
+   "on_screen": "حنیف محمد",
+   "visual": "Batsman at the crease",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_04.mp3",
+   "audio_dur": 5.521958,
+   "words": [
+    {
+     "text": "ایک",
+     "start": 0.0,
+     "end": 0.281
+    },
+    {
+     "text": "نوجوان",
+     "start": 0.281,
+     "end": 0.844
+    },
+    {
+     "text": "اوپنر",
+     "start": 0.844,
+     "end": 1.313
+    },
+    {
+     "text": "کریز",
+     "start": 1.313,
+     "end": 1.689
+    },
+    {
+     "text": "پر",
+     "start": 1.689,
+     "end": 1.876
+    },
+    {
+     "text": "آیا…",
+     "start": 1.876,
+     "end": 2.252
+    },
+    {
+     "text": "نام",
+     "start": 3.013,
+     "end": 3.271
+    },
+    {
+     "text": "تھا…",
+     "start": 3.271,
+     "end": 3.614
+    },
+    {
+     "text": "حنیف",
+     "start": 4.328,
+     "end": 4.859
+    },
+    {
+     "text": "محمد۔",
+     "start": 4.859,
+     "end": 5.522
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 75.09,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.24,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 90.44,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    }
+   ],
+   "dur": 5.772,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 75.09,
+     "dur": 1.9240000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 90.44,
+     "dur": 1.924
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 75.09,
+     "dur": 1.924
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      309,
+      433,
+      719.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      244,
+      1421,
+      785,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_04.mp4"
+  },
+  {
+   "vo": "وہ ساڑھے سات گھنٹے سے زیادہ کھڑا رہا… اور ایک سو بیالیس رنز بنا گیا۔",
+   "on_screen": "142 رنز",
+   "visual": "Players on the pitch",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_05.mp3",
+   "audio_dur": 6.114958,
+   "words": [
+    {
+     "text": "وہ",
+     "start": 0.0,
+     "end": 0.197
+    },
+    {
+     "text": "ساڑھے",
+     "start": 0.197,
+     "end": 0.688
+    },
+    {
+     "text": "سات",
+     "start": 0.688,
+     "end": 0.983
+    },
+    {
+     "text": "گھنٹے",
+     "start": 0.983,
+     "end": 1.474
+    },
+    {
+     "text": "سے",
+     "start": 1.474,
+     "end": 1.67
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.67,
+     "end": 2.162
+    },
+    {
+     "text": "کھڑا",
+     "start": 2.162,
+     "end": 2.555
+    },
+    {
+     "text": "رہا…",
+     "start": 2.555,
+     "end": 2.948
+    },
+    {
+     "text": "اور",
+     "start": 3.677,
+     "end": 3.981
+    },
+    {
+     "text": "ایک",
+     "start": 3.981,
+     "end": 4.286
+    },
+    {
+     "text": "سو",
+     "start": 4.286,
+     "end": 4.489
+    },
+    {
+     "text": "بیالیس",
+     "start": 4.489,
+     "end": 5.099
+    },
+    {
+     "text": "رنز",
+     "start": 5.099,
+     "end": 5.404
+    },
+    {
+     "text": "بنا",
+     "start": 5.404,
+     "end": 5.709
+    },
+    {
+     "text": "گیا۔",
+     "start": 5.709,
+     "end": 6.115
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 0.08,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 1.11,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 1.35,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.84,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 7.85,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.78,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    }
+   ],
+   "dur": 6.365,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.11
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 1.35,
+     "dur": 2.35
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 7.85,
+     "dur": 2.35
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      343,
+      433,
+      685.28125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      230,
+      1421,
+      799,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_05.mp4"
+  },
+  {
+   "vo": "یہ حنیف محمد کی… پہلی ٹیسٹ سنچری تھی۔ بعد میں دنیا نے انہیں لٹل ماسٹر کہا۔",
+   "on_screen": "پہلی سنچری",
+   "visual": "Bowling in the middle",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 2.2
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_06.mp3",
+   "audio_dur": 7.532,
+   "words": [
+    {
+     "text": "یہ",
+     "start": 0.0,
+     "end": 0.179
+    },
+    {
+     "text": "حنیف",
+     "start": 0.179,
+     "end": 0.538
+    },
+    {
+     "text": "محمد",
+     "start": 0.538,
+     "end": 0.897
+    },
+    {
+     "text": "کی…",
+     "start": 0.897,
+     "end": 1.167
+    },
+    {
+     "text": "پہلی",
+     "start": 1.167,
+     "end": 2.216
+    },
+    {
+     "text": "ٹیسٹ",
+     "start": 2.216,
+     "end": 2.575
+    },
+    {
+     "text": "سنچری",
+     "start": 2.575,
+     "end": 3.023
+    },
+    {
+     "text": "تھی۔",
+     "start": 3.023,
+     "end": 4.382
+    },
+    {
+     "text": "بعد",
+     "start": 4.382,
+     "end": 4.651
+    },
+    {
+     "text": "میں",
+     "start": 4.651,
+     "end": 4.92
+    },
+    {
+     "text": "دنیا",
+     "start": 4.92,
+     "end": 5.279
+    },
+    {
+     "text": "نے",
+     "start": 5.279,
+     "end": 5.459
+    },
+    {
+     "text": "انہیں",
+     "start": 5.459,
+     "end": 6.455
+    },
+    {
+     "text": "لٹل",
+     "start": 6.455,
+     "end": 6.724
+    },
+    {
+     "text": "ماسٹر",
+     "start": 6.724,
+     "end": 7.173
+    },
+    {
+     "text": "کہا۔",
+     "start": 7.173,
+     "end": 7.532
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 1.35,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.6,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 93.44,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 75.09,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.24,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    }
+   ],
+   "dur": 7.782,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 1.35,
+     "dur": 1.9455
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 93.44,
+     "dur": 1.9455
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 75.09,
+     "dur": 1.9455
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 1.35,
+     "dur": 1.9455
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      296,
+      433,
+      732.984375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      313,
+      1421,
+      716,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_06.mp4"
+  },
+  {
+   "vo": "میچ چار دن چلا… اور برابر رہا۔ پھر اس میدان پر… دوبارہ کبھی ٹیسٹ نہیں ہوا۔",
+   "on_screen": "صرف ایک ٹیسٹ",
+   "visual": "Empty stands and floodlight",
+   "sfx": "none",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_07.mp3",
+   "audio_dur": 7.345958,
+   "words": [
+    {
+     "text": "میچ",
+     "start": 0.0,
+     "end": 0.348
+    },
+    {
+     "text": "چار",
+     "start": 0.348,
+     "end": 0.696
+    },
+    {
+     "text": "دن",
+     "start": 0.696,
+     "end": 0.928
+    },
+    {
+     "text": "چلا…",
+     "start": 0.928,
+     "end": 1.392
+    },
+    {
+     "text": "اور",
+     "start": 2.139,
+     "end": 2.355
+    },
+    {
+     "text": "برابر",
+     "start": 2.355,
+     "end": 2.715
+    },
+    {
+     "text": "رہا۔",
+     "start": 2.715,
+     "end": 3.002
+    },
+    {
+     "text": "پھر",
+     "start": 4.044,
+     "end": 4.271
+    },
+    {
+     "text": "اس",
+     "start": 4.271,
+     "end": 4.423
+    },
+    {
+     "text": "میدان",
+     "start": 4.423,
+     "end": 4.801
+    },
+    {
+     "text": "پر…",
+     "start": 4.801,
+     "end": 5.028
+    },
+    {
+     "text": "دوبارہ",
+     "start": 5.549,
+     "end": 6.039
+    },
+    {
+     "text": "کبھی",
+     "start": 6.039,
+     "end": 6.366
+    },
+    {
+     "text": "ٹیسٹ",
+     "start": 6.366,
+     "end": 6.693
+    },
+    {
+     "text": "نہیں",
+     "start": 6.693,
+     "end": 7.019
+    },
+    {
+     "text": "ہوا۔",
+     "start": 7.019,
+     "end": 7.346
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 5.18,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.27,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 0.78,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 56.27,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 3.0,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    }
+   ],
+   "dur": 7.596,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 5.18,
+     "dur": 1.899
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 0.78,
+     "dur": 1.8
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 56.27,
+     "dur": 1.899
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 5.18,
+     "dur": 1.899
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      188,
+      433,
+      841.0625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      631,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      317,
+      1421,
+      712,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_07.mp4"
+  },
+  {
+   "vo": "میدان کا نام… ریاست کے وزیراعظم… سر جان ڈرنگ کے نام پر ہے۔ روشنیاں یہاں آج بھی جلتی ہیں… اور بچے آج بھی کھیلنے آتے ہیں۔",
+   "on_screen": "روشنیاں آج بھی",
+   "visual": "Night match under lights",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_08.mp3",
+   "audio_dur": 10.688458,
+   "words": [
+    {
+     "text": "میدان",
+     "start": 0.0,
+     "end": 0.435
+    },
+    {
+     "text": "کا",
+     "start": 0.435,
+     "end": 0.609
+    },
+    {
+     "text": "نام…",
+     "start": 0.609,
+     "end": 0.957
+    },
+    {
+     "text": "ریاست",
+     "start": 1.48,
+     "end": 1.915
+    },
+    {
+     "text": "کے",
+     "start": 1.915,
+     "end": 2.088
+    },
+    {
+     "text": "وزیراعظم…",
+     "start": 2.088,
+     "end": 2.869
+    },
+    {
+     "text": "سر",
+     "start": 3.339,
+     "end": 3.517
+    },
+    {
+     "text": "جان",
+     "start": 3.517,
+     "end": 3.783
+    },
+    {
+     "text": "ڈرنگ",
+     "start": 3.783,
+     "end": 4.138
+    },
+    {
+     "text": "کے",
+     "start": 4.138,
+     "end": 4.315
+    },
+    {
+     "text": "نام",
+     "start": 4.315,
+     "end": 4.581
+    },
+    {
+     "text": "پر",
+     "start": 4.581,
+     "end": 4.759
+    },
+    {
+     "text": "ہے۔",
+     "start": 4.759,
+     "end": 5.025
+    },
+    {
+     "text": "روشنیاں",
+     "start": 6.105,
+     "end": 6.674
+    },
+    {
+     "text": "یہاں",
+     "start": 6.674,
+     "end": 6.999
+    },
+    {
+     "text": "آج",
+     "start": 6.999,
+     "end": 7.162
+    },
+    {
+     "text": "بھی",
+     "start": 7.162,
+     "end": 7.405
+    },
+    {
+     "text": "جلتی",
+     "start": 7.405,
+     "end": 7.731
+    },
+    {
+     "text": "ہیں…",
+     "start": 7.731,
+     "end": 8.056
+    },
+    {
+     "text": "اور",
+     "start": 8.752,
+     "end": 8.994
+    },
+    {
+     "text": "بچے",
+     "start": 8.994,
+     "end": 9.236
+    },
+    {
+     "text": "آج",
+     "start": 9.236,
+     "end": 9.398
+    },
+    {
+     "text": "بھی",
+     "start": 9.398,
+     "end": 9.64
+    },
+    {
+     "text": "کھیلنے",
+     "start": 9.64,
+     "end": 10.124
+    },
+    {
+     "text": "آتے",
+     "start": 10.124,
+     "end": 10.366
+    },
+    {
+     "text": "ہیں۔",
+     "start": 10.366,
+     "end": 10.688
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/C.mp4",
+     "t": 53.58,
+     "src_dur": 59.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/C.mp4",
+     "t": 41.68,
+     "src_dur": 59.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/C.mp4",
+     "t": 28.61,
+     "src_dur": 59.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/C.mp4",
+     "t": 56.48,
+     "src_dur": 59.47,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     }
+    }
+   ],
+   "dur": 10.938,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     },
+     "type": "video",
+     "t": 53.58,
+     "dur": 2.1876
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     },
+     "type": "video",
+     "t": 41.68,
+     "dur": 1.8
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     },
+     "type": "video",
+     "t": 28.61,
+     "dur": 2.1876000000000007
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     },
+     "type": "video",
+     "t": 56.48,
+     "dur": 2.1876
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@hassanfadul1",
+      "url": "https://www.instagram.com/p/Db1dPRUNfLT/"
+     },
+     "type": "video",
+     "t": 53.58,
+     "dur": 2.1876000000000007
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      207,
+      433,
+      822.265625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      678,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      335,
+      1421,
+      694,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_08.mp4"
+  },
+  {
+   "vo": "کتابوں میں مگر… ایک سطر ہمیشہ رہے گی۔ پہلا ٹیسٹ… نہ لاہور… نہ کراچی… بہاولپور۔",
+   "on_screen": "پہلا ٹیسٹ، بہاولپور",
+   "visual": "Pavilion at dusk",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/voice/vo_09.mp3",
+   "audio_dur": 9.673958,
+   "words": [
+    {
+     "text": "کتابوں",
+     "start": 0.0,
+     "end": 0.455
+    },
+    {
+     "text": "میں",
+     "start": 0.455,
+     "end": 0.682
+    },
+    {
+     "text": "مگر…",
+     "start": 0.682,
+     "end": 0.986
+    },
+    {
+     "text": "ایک",
+     "start": 1.598,
+     "end": 1.869
+    },
+    {
+     "text": "سطر",
+     "start": 1.869,
+     "end": 2.141
+    },
+    {
+     "text": "ہمیشہ",
+     "start": 2.141,
+     "end": 2.594
+    },
+    {
+     "text": "رہے",
+     "start": 2.594,
+     "end": 2.865
+    },
+    {
+     "text": "گی۔",
+     "start": 2.865,
+     "end": 3.137
+    },
+    {
+     "text": "پہلا",
+     "start": 4.219,
+     "end": 4.543
+    },
+    {
+     "text": "ٹیسٹ…",
+     "start": 4.543,
+     "end": 4.947
+    },
+    {
+     "text": "نہ",
+     "start": 5.61,
+     "end": 5.793
+    },
+    {
+     "text": "لاہور…",
+     "start": 5.793,
+     "end": 6.341
+    },
+    {
+     "text": "نہ",
+     "start": 7.068,
+     "end": 7.257
+    },
+    {
+     "text": "کراچی…",
+     "start": 7.257,
+     "end": 7.825
+    },
+    {
+     "text": "بہاولپور۔",
+     "start": 8.782,
+     "end": 9.674
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/B.mp4",
+     "t": 7.85,
+     "src_dur": 117.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": [
+      0.222,
+      0.778
+     ],
+     "len": 2.78,
+     "zoom": 1.4,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 10.11,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.24,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/dring-stadium/src/A.mp4",
+     "t": 7.61,
+     "src_dur": 13.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     }
+    }
+   ],
+   "dur": 9.924,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 7.85,
+     "dur": 1.9848
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 10.11,
+     "dur": 1.9848
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 7.61,
+     "dur": 1.9848
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@discover.pakistantv",
+      "url": "https://www.instagram.com/p/DhFlnUcDuq7/"
+     },
+     "type": "video",
+     "t": 7.85,
+     "dur": 1.9848
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fahad.cinematics",
+      "url": "https://www.instagram.com/p/DddkKVRhRMb/"
+     },
+     "type": "video",
+     "t": 10.11,
+     "dur": 1.9848
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      171,
+      433,
+      858.484375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      604,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      330,
+      1421,
+      699,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-06_dring-stadium/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "dring"
+ ],
+ "caption": "آج کے پاکستان کا پہلا ٹیسٹ میچ… نہ لاہور، نہ کراچی 🏏\nJanuary 1955, Dring Stadium Bahawalpur… aur Hanif Mohammad ki pehli Test century.\n\n#RiyasatBahawalpur #Bahawalpur #DringStadium #HanifMohammad #PakistanCricket #بہاولپور #CricketHistory",
+ "sources": [
+  "https://www.thenews.com.pk/tns/detail/810774-the-dring-stadium",
+  "https://en.wikipedia.org/wiki/Dring_Stadium,_Bahawalpur"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-wobble"
+  },
+  {
+   "at": 7.3,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 7.8,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 13.63,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 13.88,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 19.67,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 25.47,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 25.72,
+   "sound": "foley-wood-touch"
+  },
+  {
+   "at": 31.83,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 34.03,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 39.63,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 47.23,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 58.2,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 58.4,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 68.13,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 68.43,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
