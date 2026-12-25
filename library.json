@@ -1,0 +1,232 @@
+{
+ "clips": [
+  {
+   "id": "bucket",
+   "file": "src/bucket.mp4",
+   "t": 0,
+   "src_dur": 2.46,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "counter",
+   "file": "src/counter.mp4",
+   "t": 0,
+   "src_dur": 2.5,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "crowd",
+   "file": "src/crowd.mp4",
+   "t": 0,
+   "src_dur": 2.33,
+   "platform": "instagram",
+   "creator": "@jawadsaleem_1",
+   "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+  },
+  {
+   "id": "daalpan",
+   "file": "src/daalpan.mp4",
+   "t": 0,
+   "src_dur": 2.43,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "deg",
+   "file": "src/deg.mp4",
+   "t": 0,
+   "src_dur": 2.5,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "flame",
+   "file": "src/flame.mp4",
+   "t": 0,
+   "src_dur": 2.43,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "hall",
+   "file": "src/hall.mp4",
+   "t": 0,
+   "src_dur": 2.36,
+   "platform": "instagram",
+   "creator": "@jawadsaleem_1",
+   "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+  },
+  {
+   "id": "hall2",
+   "file": "src/hall2.mp4",
+   "t": 0,
+   "src_dur": 2.5,
+   "platform": "instagram",
+   "creator": "@jawadsaleem_1",
+   "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+  },
+  {
+   "id": "karahi1",
+   "file": "src/karahi1.mp4",
+   "t": 0,
+   "src_dur": 2.53,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "night1",
+   "file": "src/night1.mp4",
+   "t": 0,
+   "src_dur": 2.5,
+   "platform": "instagram",
+   "creator": "@jawadsaleem_1",
+   "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+  },
+  {
+   "id": "night2",
+   "file": "src/night2.mp4",
+   "t": 0,
+   "src_dur": 2.4,
+   "platform": "instagram",
+   "creator": "@jawadsaleem_1",
+   "url": "https://www.instagram.com/p/DeejFwDTjFK/"
+  },
+  {
+   "id": "signday",
+   "file": "src/signday.mp4",
+   "t": 0,
+   "src_dur": 2.5,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "tandoor",
+   "file": "src/tandoor.mp4",
+   "t": 0,
+   "src_dur": 2.36,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "tarka",
+   "file": "src/tarka.mp4",
+   "t": 0,
+   "src_dur": 2.43,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "tray",
+   "file": "src/tray.mp4",
+   "t": 0,
+   "src_dur": 2.3,
+   "platform": "instagram",
+   "creator": "@mubeenbashir_",
+   "url": "https://www.instagram.com/p/DL9-vxuIZmX/"
+  },
+  {
+   "id": "daalpour",
+   "file": "src/H.mp4",
+   "t": 5.0,
+   "src_dur": 30.58,
+   "platform": "instagram",
+   "creator": "@khairpurifoodpoint",
+   "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+  },
+  {
+   "id": "daalclose",
+   "file": "src/H.mp4",
+   "t": 8.1,
+   "src_dur": 30.58,
+   "platform": "instagram",
+   "creator": "@khairpurifoodpoint",
+   "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+  },
+  {
+   "id": "daalclose2",
+   "file": "src/H.mp4",
+   "t": 10.3,
+   "src_dur": 30.58,
+   "platform": "instagram",
+   "creator": "@khairpurifoodpoint",
+   "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+  },
+  {
+   "id": "dip",
+   "file": "src/H.mp4",
+   "t": 27.4,
+   "src_dur": 30.58,
+   "platform": "instagram",
+   "creator": "@khairpurifoodpoint",
+   "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+  },
+  {
+   "id": "table",
+   "file": "src/H.mp4",
+   "t": 23.85,
+   "src_dur": 30.58,
+   "platform": "instagram",
+   "creator": "@khairpurifoodpoint",
+   "url": "https://www.instagram.com/p/DfrNELxMkAm/"
+  }
+ ],
+ "scenes": {
+  "1": [
+   "bucket",
+   "deg"
+  ],
+  "2": [
+   "karahi1",
+   "daalclose",
+   "daalpan"
+  ],
+  "3": [
+   "signday",
+   "counter"
+  ],
+  "4": [
+   "tarka",
+   "daalpour",
+   "daalpan"
+  ],
+  "5": [
+   "tandoor",
+   "dip",
+   "tray"
+  ],
+  "6": [
+   "hall2",
+   "hall",
+   "table"
+  ],
+  "7": [
+   "night1",
+   "night2"
+  ],
+  "8": [
+   "flame",
+   "crowd",
+   "night2"
+  ],
+  "9": [
+   "dip",
+   "daalclose2",
+   "bucket"
+  ]
+ },
+ "general": [
+  "daalclose2",
+  "tray"
+ ]
+}
