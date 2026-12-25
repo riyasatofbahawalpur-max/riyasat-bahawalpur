@@ -1,0 +1,2045 @@
+{
+ "episode": "Sair — Jahan paanch darya milte hain",
+ "topic": "Head Panjnad",
+ "theme": "sair",
+ "format": "story_loop",
+ "scenes": [
+  {
+   "vo": "پنجاب کے پانچوں دریا… ایک جگہ آ کر… اپنا نام کھو دیتے ہیں۔",
+   "on_screen": "پانچ دریا، ایک جگہ",
+   "visual": "River from above",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_01.mp3",
+   "audio_dur": 5.305958,
+   "words": [
+    {
+     "text": "پنجاب",
+     "start": 0.0,
+     "end": 0.498
+    },
+    {
+     "text": "کے",
+     "start": 0.498,
+     "end": 0.697
+    },
+    {
+     "text": "پانچوں",
+     "start": 0.697,
+     "end": 1.294
+    },
+    {
+     "text": "دریا…",
+     "start": 1.294,
+     "end": 1.792
+    },
+    {
+     "text": "ایک",
+     "start": 2.404,
+     "end": 2.699
+    },
+    {
+     "text": "جگہ",
+     "start": 2.699,
+     "end": 2.994
+    },
+    {
+     "text": "آ",
+     "start": 2.994,
+     "end": 3.092
+    },
+    {
+     "text": "کر…",
+     "start": 3.092,
+     "end": 3.387
+    },
+    {
+     "text": "اپنا",
+     "start": 3.775,
+     "end": 4.115
+    },
+    {
+     "text": "نام",
+     "start": 4.115,
+     "end": 4.371
+    },
+    {
+     "text": "کھو",
+     "start": 4.371,
+     "end": 4.626
+    },
+    {
+     "text": "دیتے",
+     "start": 4.626,
+     "end": 4.966
+    },
+    {
+     "text": "ہیں۔",
+     "start": 4.966,
+     "end": 5.306
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 40.75,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 102.75,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 0.08,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    }
+   ],
+   "dur": 5.556,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 40.75,
+     "dur": 1.852
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 102.75,
+     "dur": 1.8519999999999999
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.8519999999999999
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      198,
+      433,
+      830.265625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      242,
+      1421,
+      787,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_01.mp4"
+  },
+  {
+   "vo": "جہلم… چناب… راوی… بیاس… اور ستلج۔",
+   "on_screen": "جہلم تا ستلج",
+   "visual": "Wide water",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_02.mp3",
+   "audio_dur": 4.963833,
+   "words": [
+    {
+     "text": "جہلم…",
+     "start": 0.0,
+     "end": 0.701
+    },
+    {
+     "text": "چناب…",
+     "start": 1.075,
+     "end": 1.736
+    },
+    {
+     "text": "راوی…",
+     "start": 2.173,
+     "end": 2.807
+    },
+    {
+     "text": "بیاس…",
+     "start": 3.136,
+     "end": 3.795
+    },
+    {
+     "text": "اور",
+     "start": 4.165,
+     "end": 4.464
+    },
+    {
+     "text": "ستلج۔",
+     "start": 4.464,
+     "end": 4.964
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 18.35,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 21.65,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    }
+   ],
+   "dur": 5.214,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 18.35,
+     "dur": 1.7380000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 21.65,
+     "dur": 1.738
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 18.35,
+     "dur": 1.738
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      289,
+      433,
+      739.5625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      413,
+      1421,
+      616,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_02.mp4"
+  },
+  {
+   "vo": "پہلے جہلم اور راوی… چناب میں ملتے ہیں۔ اور بیاس… ستلج میں۔",
+   "on_screen": "ملاپ",
+   "visual": "Water moving",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_03.mp3",
+   "audio_dur": 5.53775,
+   "words": [
+    {
+     "text": "پہلے",
+     "start": 0.0,
+     "end": 0.45
+    },
+    {
+     "text": "جہلم",
+     "start": 0.45,
+     "end": 0.899
+    },
+    {
+     "text": "اور",
+     "start": 0.899,
+     "end": 1.236
+    },
+    {
+     "text": "راوی…",
+     "start": 1.236,
+     "end": 1.798
+    },
+    {
+     "text": "چناب",
+     "start": 2.233,
+     "end": 2.483
+    },
+    {
+     "text": "میں",
+     "start": 2.483,
+     "end": 2.671
+    },
+    {
+     "text": "ملتے",
+     "start": 2.671,
+     "end": 2.921
+    },
+    {
+     "text": "ہیں۔",
+     "start": 2.921,
+     "end": 3.172
+    },
+    {
+     "text": "اور",
+     "start": 3.855,
+     "end": 4.093
+    },
+    {
+     "text": "بیاس…",
+     "start": 4.093,
+     "end": 4.488
+    },
+    {
+     "text": "ستلج",
+     "start": 4.829,
+     "end": 5.183
+    },
+    {
+     "text": "میں۔",
+     "start": 5.183,
+     "end": 5.538
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 2.08,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 33.38,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 92.28,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    }
+   ],
+   "dur": 5.788,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 2.08,
+     "dur": 1.9293333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 33.38,
+     "dur": 1.9293333333333336
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 92.28,
+     "dur": 1.9293333333333336
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      388,
+      433,
+      641.78125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      560,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      271,
+      1421,
+      758,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_03.mp4"
+  },
+  {
+   "vo": "پھر اُچ شریف کے پاس… چناب اور ستلج بھی گلے مل جاتے ہیں۔ اب اس پانی کا نام ہے… پنجند۔ یعنی پانچ دریا۔",
+   "on_screen": "نام ہے پنجند",
+   "visual": "River bank",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 5.2
+    }
+   ],
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_04.mp3",
+   "audio_dur": 9.100625,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.245
+    },
+    {
+     "text": "اُچ",
+     "start": 0.245,
+     "end": 0.49
+    },
+    {
+     "text": "شریف",
+     "start": 0.49,
+     "end": 0.817
+    },
+    {
+     "text": "کے",
+     "start": 0.817,
+     "end": 0.98
+    },
+    {
+     "text": "پاس…",
+     "start": 0.98,
+     "end": 1.307
+    },
+    {
+     "text": "چناب",
+     "start": 1.307,
+     "end": 2.045
+    },
+    {
+     "text": "اور",
+     "start": 2.045,
+     "end": 2.291
+    },
+    {
+     "text": "ستلج",
+     "start": 2.291,
+     "end": 2.617
+    },
+    {
+     "text": "بھی",
+     "start": 2.617,
+     "end": 2.863
+    },
+    {
+     "text": "گلے",
+     "start": 2.863,
+     "end": 3.108
+    },
+    {
+     "text": "مل",
+     "start": 3.108,
+     "end": 3.271
+    },
+    {
+     "text": "جاتے",
+     "start": 3.271,
+     "end": 3.598
+    },
+    {
+     "text": "ہیں۔",
+     "start": 3.598,
+     "end": 3.925
+    },
+    {
+     "text": "اب",
+     "start": 3.925,
+     "end": 4.088
+    },
+    {
+     "text": "اس",
+     "start": 4.088,
+     "end": 5.04
+    },
+    {
+     "text": "پانی",
+     "start": 5.04,
+     "end": 5.366
+    },
+    {
+     "text": "کا",
+     "start": 5.366,
+     "end": 5.53
+    },
+    {
+     "text": "نام",
+     "start": 5.53,
+     "end": 5.775
+    },
+    {
+     "text": "ہے…",
+     "start": 5.775,
+     "end": 6.02
+    },
+    {
+     "text": "پنجند۔",
+     "start": 6.02,
+     "end": 7.084
+    },
+    {
+     "text": "یعنی",
+     "start": 7.084,
+     "end": 7.986
+    },
+    {
+     "text": "پانچ",
+     "start": 7.986,
+     "end": 8.692
+    },
+    {
+     "text": "دریا۔",
+     "start": 8.692,
+     "end": 9.101
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 40.08,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/H.mp4",
+     "t": 1.55,
+     "src_dur": 23.9,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.64,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@manallmohsinn",
+      "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/H.mp4",
+     "t": 6.15,
+     "src_dur": 23.9,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.64,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@manallmohsinn",
+      "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 111.78,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 61.55,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.57,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    }
+   ],
+   "dur": 9.351,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 40.08,
+     "dur": 2.3377500000000007
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@manallmohsinn",
+      "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+     },
+     "type": "video",
+     "t": 1.55,
+     "dur": 1.64
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@manallmohsinn",
+      "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+     },
+     "type": "video",
+     "t": 6.15,
+     "dur": 1.64
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 111.78,
+     "dur": 2.3377500000000007
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      287,
+      433,
+      742.8125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      723,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      220,
+      1421,
+      809,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_04.mp4"
+  },
+  {
+   "vo": "یہیں دریا پر… ہیڈ پنجند کھڑا ہے۔ انیس سو بتیس میں کھلا تھا۔",
+   "on_screen": "ہیڈ پنجند، 1932",
+   "visual": "Barrage",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_05.mp3",
+   "audio_dur": 4.796542,
+   "words": [
+    {
+     "text": "یہیں",
+     "start": 0.0,
+     "end": 0.347
+    },
+    {
+     "text": "دریا",
+     "start": 0.347,
+     "end": 0.694
+    },
+    {
+     "text": "پر…",
+     "start": 0.694,
+     "end": 0.954
+    },
+    {
+     "text": "ہیڈ",
+     "start": 0.954,
+     "end": 1.214
+    },
+    {
+     "text": "پنجند",
+     "start": 1.214,
+     "end": 1.647
+    },
+    {
+     "text": "کھڑا",
+     "start": 1.647,
+     "end": 1.994
+    },
+    {
+     "text": "ہے۔",
+     "start": 1.994,
+     "end": 2.254
+    },
+    {
+     "text": "انیس",
+     "start": 2.254,
+     "end": 3.323
+    },
+    {
+     "text": "سو",
+     "start": 3.323,
+     "end": 3.496
+    },
+    {
+     "text": "بتیس",
+     "start": 3.496,
+     "end": 3.843
+    },
+    {
+     "text": "میں",
+     "start": 3.843,
+     "end": 4.103
+    },
+    {
+     "text": "کھلا",
+     "start": 4.103,
+     "end": 4.45
+    },
+    {
+     "text": "تھا۔",
+     "start": 4.45,
+     "end": 4.797
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 116.81,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 8.75,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.24,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 131.97,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    }
+   ],
+   "dur": 5.047,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 116.81,
+     "dur": 2.5
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 8.75,
+     "dur": 2.24
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      229,
+      433,
+      800.6875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      560,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      351,
+      1421,
+      678,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_05.mp4"
+  },
+  {
+   "vo": "سینتالیس دروازے… اور ہر دروازے کے پیچھے… پانی کا شور۔",
+   "on_screen": "47 دروازے",
+   "visual": "Gates with water",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 3.0
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_06.mp3",
+   "audio_dur": 4.730917,
+   "words": [
+    {
+     "text": "سینتالیس",
+     "start": 0.0,
+     "end": 0.813
+    },
+    {
+     "text": "دروازے…",
+     "start": 0.813,
+     "end": 1.525
+    },
+    {
+     "text": "اور",
+     "start": 1.903,
+     "end": 2.131
+    },
+    {
+     "text": "ہر",
+     "start": 2.131,
+     "end": 2.283
+    },
+    {
+     "text": "دروازے",
+     "start": 2.283,
+     "end": 2.739
+    },
+    {
+     "text": "کے",
+     "start": 2.739,
+     "end": 2.891
+    },
+    {
+     "text": "پیچھے…",
+     "start": 2.891,
+     "end": 3.347
+    },
+    {
+     "text": "پانی",
+     "start": 3.88,
+     "end": 4.221
+    },
+    {
+     "text": "کا",
+     "start": 4.221,
+     "end": 4.391
+    },
+    {
+     "text": "شور۔",
+     "start": 4.391,
+     "end": 4.731
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 14.98,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 20.48,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/E.mp4",
+     "t": 10.69,
+     "src_dur": 46.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fvp.studio",
+      "url": "https://www.instagram.com/p/C9r88cBtc86/"
+     }
+    }
+   ],
+   "dur": 4.981,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 14.98,
+     "dur": 2.3999999999999995
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 20.48,
+     "dur": 2.3999999999999995
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      266,
+      433,
+      763.578125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      723,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      268,
+      1421,
+      761,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_06.mp4"
+  },
+  {
+   "vo": "یہاں سے نہریں نکلتی ہیں… جو چودہ لاکھ ایکڑ سے زیادہ زمین کو… پانی دیتی ہیں۔",
+   "on_screen": "14 لاکھ ایکڑ",
+   "visual": "Canal",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_07.mp3",
+   "audio_dur": 5.679667,
+   "words": [
+    {
+     "text": "یہاں",
+     "start": 0.0,
+     "end": 0.279
+    },
+    {
+     "text": "سے",
+     "start": 0.279,
+     "end": 0.419
+    },
+    {
+     "text": "نہریں",
+     "start": 0.419,
+     "end": 0.768
+    },
+    {
+     "text": "نکلتی",
+     "start": 0.768,
+     "end": 1.117
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.117,
+     "end": 1.397
+    },
+    {
+     "text": "جو",
+     "start": 1.908,
+     "end": 2.098
+    },
+    {
+     "text": "چودہ",
+     "start": 2.098,
+     "end": 2.476
+    },
+    {
+     "text": "لاکھ",
+     "start": 2.476,
+     "end": 2.855
+    },
+    {
+     "text": "ایکڑ",
+     "start": 2.855,
+     "end": 3.233
+    },
+    {
+     "text": "سے",
+     "start": 3.233,
+     "end": 3.423
+    },
+    {
+     "text": "زیادہ",
+     "start": 3.423,
+     "end": 3.896
+    },
+    {
+     "text": "زمین",
+     "start": 3.896,
+     "end": 4.274
+    },
+    {
+     "text": "کو…",
+     "start": 4.274,
+     "end": 4.558
+    },
+    {
+     "text": "پانی",
+     "start": 4.875,
+     "end": 5.143
+    },
+    {
+     "text": "دیتی",
+     "start": 5.143,
+     "end": 5.411
+    },
+    {
+     "text": "ہیں۔",
+     "start": 5.411,
+     "end": 5.68
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 0.08,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.4,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/E.mp4",
+     "t": 12.69,
+     "src_dur": 46.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fvp.studio",
+      "url": "https://www.instagram.com/p/C9r88cBtc86/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 44.58,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.94,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/E.mp4",
+     "t": 18.7,
+     "src_dur": 46.68,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fvp.studio",
+      "url": "https://www.instagram.com/p/C9r88cBtc86/"
+     }
+    }
+   ],
+   "dur": 5.93,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.9766666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fvp.studio",
+      "url": "https://www.instagram.com/p/C9r88cBtc86/"
+     },
+     "type": "video",
+     "t": 12.69,
+     "dur": 1.9766666666666666
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 44.58,
+     "dur": 1.9200000000000028
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      301,
+      433,
+      728.5625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      560,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      216,
+      1421,
+      813,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_07.mp4"
+  },
+  {
+   "vo": "پنجند خود… صرف اکہتر کلومیٹر چلتا ہے۔ پھر مٹھن کوٹ پر… دریائے سندھ میں اتر جاتا ہے۔",
+   "on_screen": "71 کلومیٹر",
+   "visual": "Sunset on water",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_08.mp3",
+   "audio_dur": 6.880875,
+   "words": [
+    {
+     "text": "پنجند",
+     "start": 0.541,
+     "end": 0.92
+    },
+    {
+     "text": "خود…",
+     "start": 0.92,
+     "end": 1.223
+    },
+    {
+     "text": "صرف",
+     "start": 1.578,
+     "end": 1.81
+    },
+    {
+     "text": "اکہتر",
+     "start": 1.81,
+     "end": 2.198
+    },
+    {
+     "text": "کلومیٹر",
+     "start": 2.198,
+     "end": 2.742
+    },
+    {
+     "text": "چلتا",
+     "start": 2.742,
+     "end": 3.052
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.052,
+     "end": 3.285
+    },
+    {
+     "text": "پھر",
+     "start": 3.967,
+     "end": 4.178
+    },
+    {
+     "text": "مٹھن",
+     "start": 4.178,
+     "end": 4.459
+    },
+    {
+     "text": "کوٹ",
+     "start": 4.459,
+     "end": 4.67
+    },
+    {
+     "text": "پر…",
+     "start": 4.67,
+     "end": 4.881
+    },
+    {
+     "text": "دریائے",
+     "start": 5.26,
+     "end": 5.683
+    },
+    {
+     "text": "سندھ",
+     "start": 5.683,
+     "end": 5.965
+    },
+    {
+     "text": "میں",
+     "start": 5.965,
+     "end": 6.176
+    },
+    {
+     "text": "اتر",
+     "start": 6.176,
+     "end": 6.388
+    },
+    {
+     "text": "جاتا",
+     "start": 6.388,
+     "end": 6.669
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.669,
+     "end": 6.881
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 49.58,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/I.mp4",
+     "t": 0.08,
+     "src_dur": 13.83,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@waqaskhan.02",
+      "url": "https://www.instagram.com/p/DbNpFjFu1Qi/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/H.mp4",
+     "t": 10.35,
+     "src_dur": 23.9,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.97,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@manallmohsinn",
+      "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/C.mp4",
+     "t": 113.78,
+     "src_dur": 139.77,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "blur",
+     "band": null,
+     "len": 2.5,
+     "zoom": 1.5,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@malik_faheem_kalyar_6",
+      "url": "https://www.instagram.com/p/DeZO9gbsZsQ/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 34.38,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    }
+   ],
+   "dur": 7.131,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 49.58,
+     "dur": 2.5
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@waqaskhan.02",
+      "url": "https://www.instagram.com/p/DbNpFjFu1Qi/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.4
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@manallmohsinn",
+      "url": "https://www.instagram.com/p/DXFHOcvD3z9/"
+     },
+     "type": "video",
+     "t": 10.35,
+     "dur": 0.9700000000000001
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      333,
+      433,
+      696.421875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      723,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      386,
+      1421,
+      643,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_08.mp4"
+  },
+  {
+   "vo": "پانچ نام… مگر پانی ایک۔ اور یہاں پہنچ کر… پانچوں دریا… اپنا نام کھو دیتے ہیں۔",
+   "on_screen": "پانی ایک",
+   "visual": "River wide",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/voice/vo_09.mp3",
+   "audio_dur": 7.103542,
+   "words": [
+    {
+     "text": "پانچ",
+     "start": 0.0,
+     "end": 0.335
+    },
+    {
+     "text": "نام…",
+     "start": 0.335,
+     "end": 0.67
+    },
+    {
+     "text": "مگر",
+     "start": 1.343,
+     "end": 1.591
+    },
+    {
+     "text": "پانی",
+     "start": 1.591,
+     "end": 1.923
+    },
+    {
+     "text": "ایک۔",
+     "start": 1.923,
+     "end": 2.254
+    },
+    {
+     "text": "اور",
+     "start": 3.142,
+     "end": 3.338
+    },
+    {
+     "text": "یہاں",
+     "start": 3.338,
+     "end": 3.598
+    },
+    {
+     "text": "پہنچ",
+     "start": 3.598,
+     "end": 3.858
+    },
+    {
+     "text": "کر…",
+     "start": 3.858,
+     "end": 4.053
+    },
+    {
+     "text": "پانچوں",
+     "start": 4.625,
+     "end": 5.003
+    },
+    {
+     "text": "دریا…",
+     "start": 5.003,
+     "end": 5.319
+    },
+    {
+     "text": "اپنا",
+     "start": 5.793,
+     "end": 6.084
+    },
+    {
+     "text": "نام",
+     "start": 6.084,
+     "end": 6.303
+    },
+    {
+     "text": "کھو",
+     "start": 6.303,
+     "end": 6.521
+    },
+    {
+     "text": "دیتے",
+     "start": 6.521,
+     "end": 6.812
+    },
+    {
+     "text": "ہیں۔",
+     "start": 6.812,
+     "end": 7.104
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 24.65,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 61.55,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.57,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/F.mp4",
+     "t": 16.26,
+     "src_dur": 46.6,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/head-panjnad/src/A.mp4",
+     "t": 0.08,
+     "src_dur": 64.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     }
+    }
+   ],
+   "dur": 7.354,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 24.65,
+     "dur": 2.3999999999999995
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@shaizay.y",
+      "url": "https://www.instagram.com/p/Db8ENOstFRe/"
+     },
+     "type": "video",
+     "t": 61.55,
+     "dur": 1.57
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@dabang_pakistani",
+      "url": "https://www.instagram.com/p/DOm6maPDD9R/"
+     },
+     "type": "video",
+     "t": 16.26,
+     "dur": 1.7
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      341,
+      433,
+      687.71875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      624,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      386,
+      1421,
+      643,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-08_head-panjnad/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "panjnad",
+  "punjnad",
+  "پنجند"
+ ],
+ "caption": "پنجاب کے پانچوں دریا یہاں آ کر اپنا نام کھو دیتے ہیں 🌊\nHead Panjnad, Uch Sharif ke paas… 47 darwaze, paanch darya, ek paani.\n\n#RiyasatBahawalpur #Bahawalpur #HeadPanjnad #Panjnad #UchSharif #بہاولپور #پنجند #PunjabRivers",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Panjnad_Headworks",
+  "https://en.wikipedia.org/wiki/Panjnad_River"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 5.57,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 10.8,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 11.0,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 16.6,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 21.8,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 25.97,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 26.22,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 31.03,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 34.03,
+   "sound": "props-splash"
+  },
+  {
+   "at": 36.03,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 36.28,
+   "sound": "foley-wood-touch"
+  },
+  {
+   "at": 41.97,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 42.22,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 49.1,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 49.3,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 56.47,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 56.77,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
