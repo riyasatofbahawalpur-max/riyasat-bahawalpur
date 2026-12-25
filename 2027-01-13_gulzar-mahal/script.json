@@ -1,0 +1,2223 @@
+{
+ "episode": "Tareekh — Gulzar Mahal",
+ "topic": "Gulzar Mahal",
+ "theme": "tareekh",
+ "format": "then_now",
+ "scenes": [
+  {
+   "vo": "جس نے یہ محل بنوایا… اس نے اسے کبھی مکمل نہیں دیکھا۔",
+   "on_screen": "ادھورا خواب",
+   "visual": "Gulzar Mahal front",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_01.mp3",
+   "audio_dur": 4.981667,
+   "words": [
+    {
+     "text": "جس",
+     "start": 0.0,
+     "end": 0.219
+    },
+    {
+     "text": "نے",
+     "start": 0.219,
+     "end": 0.439
+    },
+    {
+     "text": "یہ",
+     "start": 0.439,
+     "end": 0.658
+    },
+    {
+     "text": "محل",
+     "start": 0.658,
+     "end": 0.987
+    },
+    {
+     "text": "بنوایا…",
+     "start": 0.987,
+     "end": 1.755
+    },
+    {
+     "text": "اس",
+     "start": 1.755,
+     "end": 1.974
+    },
+    {
+     "text": "نے",
+     "start": 1.974,
+     "end": 2.45
+    },
+    {
+     "text": "اسے",
+     "start": 2.45,
+     "end": 2.779
+    },
+    {
+     "text": "کبھی",
+     "start": 2.779,
+     "end": 3.446
+    },
+    {
+     "text": "مکمل",
+     "start": 3.446,
+     "end": 3.885
+    },
+    {
+     "text": "نہیں",
+     "start": 3.885,
+     "end": 4.324
+    },
+    {
+     "text": "دیکھا۔",
+     "start": 4.324,
+     "end": 4.982
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/E.mp4",
+     "t": 0.08,
+     "src_dur": 11.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 15.31,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    }
+   ],
+   "dur": 5.232,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.7440000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 15.31,
+     "dur": 1.744
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.7440000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      254,
+      433,
+      775.9375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      704,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      260,
+      1421,
+      769,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_01.mp4"
+  },
+  {
+   "vo": "سن انیس سو چھ… نواب بہاول خان پنجم نے… گلزار محل بنوانا شروع کیا۔ نام رکھا… اپنی بیگم کے نام پر۔",
+   "on_screen": "گلزار محل، 1906",
+   "visual": "Drive to the palace",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_02.mp3",
+   "audio_dur": 10.269292,
+   "words": [
+    {
+     "text": "سن",
+     "start": 0.0,
+     "end": 0.206
+    },
+    {
+     "text": "انیس",
+     "start": 0.206,
+     "end": 0.619
+    },
+    {
+     "text": "سو",
+     "start": 0.619,
+     "end": 0.826
+    },
+    {
+     "text": "چھ…",
+     "start": 0.826,
+     "end": 1.136
+    },
+    {
+     "text": "نواب",
+     "start": 1.136,
+     "end": 2.768
+    },
+    {
+     "text": "بہاول",
+     "start": 2.768,
+     "end": 3.284
+    },
+    {
+     "text": "خان",
+     "start": 3.284,
+     "end": 3.594
+    },
+    {
+     "text": "پنجم",
+     "start": 3.594,
+     "end": 4.007
+    },
+    {
+     "text": "نے…",
+     "start": 4.007,
+     "end": 4.317
+    },
+    {
+     "text": "گلزار",
+     "start": 4.317,
+     "end": 4.833
+    },
+    {
+     "text": "محل",
+     "start": 4.833,
+     "end": 5.142
+    },
+    {
+     "text": "بنوانا",
+     "start": 5.142,
+     "end": 5.762
+    },
+    {
+     "text": "شروع",
+     "start": 5.762,
+     "end": 6.175
+    },
+    {
+     "text": "کیا۔",
+     "start": 6.175,
+     "end": 6.588
+    },
+    {
+     "text": "نام",
+     "start": 6.588,
+     "end": 7.792
+    },
+    {
+     "text": "رکھا…",
+     "start": 7.792,
+     "end": 8.309
+    },
+    {
+     "text": "اپنی",
+     "start": 8.309,
+     "end": 9.03
+    },
+    {
+     "text": "بیگم",
+     "start": 9.03,
+     "end": 9.443
+    },
+    {
+     "text": "کے",
+     "start": 9.443,
+     "end": 9.65
+    },
+    {
+     "text": "نام",
+     "start": 9.65,
+     "end": 9.96
+    },
+    {
+     "text": "پر۔",
+     "start": 9.96,
+     "end": 10.269
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 0.08,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.34,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 1.58,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.91,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/E.mp4",
+     "t": 8.55,
+     "src_dur": 11.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 17.61,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    }
+   ],
+   "dur": 10.519,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.34
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 1.58,
+     "dur": 1.9099999999999997
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     },
+     "type": "video",
+     "t": 8.55,
+     "dur": 2.166333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 17.61,
+     "dur": 2.166333333333333
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 1.34
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      208,
+      433,
+      821.390625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      296,
+      1421,
+      733,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_02.mp4"
+  },
+  {
+   "vo": "اگلے ہی سال… گھر لوٹتے ہوئے… سمندر میں ہی… نواب کی وفات ہو گئی۔ عمر… صرف تئیس سال۔",
+   "on_screen": "عمر 23 سال",
+   "visual": "Palace far off, grey sky",
+   "sfx": "none",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_03.mp3",
+   "audio_dur": 9.510375,
+   "words": [
+    {
+     "text": "اگلے",
+     "start": 0.0,
+     "end": 0.374
+    },
+    {
+     "text": "ہی",
+     "start": 0.374,
+     "end": 0.561
+    },
+    {
+     "text": "سال…",
+     "start": 0.561,
+     "end": 1.861
+    },
+    {
+     "text": "گھر",
+     "start": 1.861,
+     "end": 2.141
+    },
+    {
+     "text": "لوٹتے",
+     "start": 2.141,
+     "end": 2.608
+    },
+    {
+     "text": "ہوئے…",
+     "start": 2.608,
+     "end": 3.076
+    },
+    {
+     "text": "سمندر",
+     "start": 3.076,
+     "end": 3.543
+    },
+    {
+     "text": "میں",
+     "start": 3.543,
+     "end": 3.823
+    },
+    {
+     "text": "ہی…",
+     "start": 3.823,
+     "end": 4.104
+    },
+    {
+     "text": "نواب",
+     "start": 4.104,
+     "end": 5.036
+    },
+    {
+     "text": "کی",
+     "start": 5.036,
+     "end": 5.223
+    },
+    {
+     "text": "وفات",
+     "start": 5.223,
+     "end": 5.597
+    },
+    {
+     "text": "ہو",
+     "start": 5.597,
+     "end": 5.784
+    },
+    {
+     "text": "گئی۔",
+     "start": 5.784,
+     "end": 7.434
+    },
+    {
+     "text": "عمر…",
+     "start": 7.434,
+     "end": 8.482
+    },
+    {
+     "text": "صرف",
+     "start": 8.482,
+     "end": 8.763
+    },
+    {
+     "text": "تئیس",
+     "start": 8.763,
+     "end": 9.137
+    },
+    {
+     "text": "سال۔",
+     "start": 9.137,
+     "end": 9.51
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 39.69,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.18,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 37.92,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 48.93,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 2.28,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.9,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    }
+   ],
+   "dur": 9.76,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 39.69,
+     "dur": 2.18
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 37.92,
+     "dur": 1.61
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 48.93,
+     "dur": 1.8
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 2.28,
+     "dur": 1.8999999999999997
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      288,
+      433,
+      741.609375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      643,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      325,
+      1421,
+      704,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_03.mp4"
+  },
+  {
+   "vo": "مگر محل کا کام نہ رکا۔ انیس سو نو میں… یہ مکمل ہو گیا۔",
+   "on_screen": "مکمل، 1909",
+   "visual": "Side of the palace",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 3.0
+    }
+   ],
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_04.mp3",
+   "audio_dur": 5.351208,
+   "words": [
+    {
+     "text": "مگر",
+     "start": 0.0,
+     "end": 0.273
+    },
+    {
+     "text": "محل",
+     "start": 0.273,
+     "end": 0.546
+    },
+    {
+     "text": "کا",
+     "start": 0.546,
+     "end": 0.728
+    },
+    {
+     "text": "کام",
+     "start": 0.728,
+     "end": 1.001
+    },
+    {
+     "text": "نہ",
+     "start": 1.001,
+     "end": 1.184
+    },
+    {
+     "text": "رکا۔",
+     "start": 1.184,
+     "end": 1.548
+    },
+    {
+     "text": "انیس",
+     "start": 2.537,
+     "end": 2.939
+    },
+    {
+     "text": "سو",
+     "start": 2.939,
+     "end": 3.14
+    },
+    {
+     "text": "نو",
+     "start": 3.14,
+     "end": 3.34
+    },
+    {
+     "text": "میں…",
+     "start": 3.34,
+     "end": 3.742
+    },
+    {
+     "text": "یہ",
+     "start": 4.092,
+     "end": 4.302
+    },
+    {
+     "text": "مکمل",
+     "start": 4.302,
+     "end": 4.722
+    },
+    {
+     "text": "ہو",
+     "start": 4.722,
+     "end": 4.932
+    },
+    {
+     "text": "گیا۔",
+     "start": 4.932,
+     "end": 5.351
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 33.18,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 23.95,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.81,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/D.mp4",
+     "t": 12.45,
+     "src_dur": 46.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.17,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fame.studioz",
+      "url": "https://www.instagram.com/p/Df6odu_KCq1/"
+     }
+    }
+   ],
+   "dur": 5.601,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 33.18,
+     "dur": 1.923
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 23.95,
+     "dur": 1.923
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fame.studioz",
+      "url": "https://www.instagram.com/p/Df6odu_KCq1/"
+     },
+     "type": "video",
+     "t": 12.45,
+     "dur": 1.17
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      283,
+      433,
+      745.046875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      643,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      334,
+      1421,
+      695,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_04.mp4"
+  },
+  {
+   "vo": "چار گنبد… اونچے ستون… اور ٹھنڈے برآمدے۔ یہاں… شاہی خواتین رہتی تھیں۔",
+   "on_screen": "شاہی خواتین کا گھر",
+   "visual": "Veranda and doors",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_05.mp3",
+   "audio_dur": 7.475875,
+   "words": [
+    {
+     "text": "چار",
+     "start": 0.0,
+     "end": 0.292
+    },
+    {
+     "text": "گنبد…",
+     "start": 0.292,
+     "end": 0.779
+    },
+    {
+     "text": "اونچے",
+     "start": 0.779,
+     "end": 2.032
+    },
+    {
+     "text": "ستون…",
+     "start": 2.032,
+     "end": 2.518
+    },
+    {
+     "text": "اور",
+     "start": 2.518,
+     "end": 2.811
+    },
+    {
+     "text": "ٹھنڈے",
+     "start": 2.811,
+     "end": 3.298
+    },
+    {
+     "text": "برآمدے۔",
+     "start": 3.298,
+     "end": 3.979
+    },
+    {
+     "text": "یہاں…",
+     "start": 3.979,
+     "end": 5.283
+    },
+    {
+     "text": "شاہی",
+     "start": 5.283,
+     "end": 6.015
+    },
+    {
+     "text": "خواتین",
+     "start": 6.015,
+     "end": 6.599
+    },
+    {
+     "text": "رہتی",
+     "start": 6.599,
+     "end": 6.989
+    },
+    {
+     "text": "تھیں۔",
+     "start": 6.989,
+     "end": 7.476
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 3.65,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.71,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/D.mp4",
+     "t": 14.45,
+     "src_dur": 46.53,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.37,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fame.studioz",
+      "url": "https://www.instagram.com/p/Df6odu_KCq1/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 9.36,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.77,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 17.3,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    }
+   ],
+   "dur": 7.726,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 3.65,
+     "dur": 2.258
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@fame.studioz",
+      "url": "https://www.instagram.com/p/Df6odu_KCq1/"
+     },
+     "type": "video",
+     "t": 14.45,
+     "dur": 1.37
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 9.36,
+     "dur": 0.77
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 17.3,
+     "dur": 2.0
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      193,
+      433,
+      836.421875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      378,
+      1421,
+      651,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_05.mp4"
+  },
+  {
+   "vo": "ایک حیرت… دیواروں کے اندر چھپی تھی۔ بجلی کی تاریں۔ کہا جاتا ہے… بہاولپور میں ایسی پہلی عمارت… یہی تھی۔",
+   "on_screen": "دیواروں میں بجلی",
+   "visual": "Hall lamp and doors",
+   "sfx": [
+    {
+     "sound": "power",
+     "at": 3.0
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_06.mp3",
+   "audio_dur": 9.703708,
+   "words": [
+    {
+     "text": "ایک",
+     "start": 0.0,
+     "end": 0.263
+    },
+    {
+     "text": "حیرت…",
+     "start": 0.263,
+     "end": 0.7
+    },
+    {
+     "text": "دیواروں",
+     "start": 0.7,
+     "end": 1.612
+    },
+    {
+     "text": "کے",
+     "start": 1.612,
+     "end": 1.787
+    },
+    {
+     "text": "اندر",
+     "start": 1.787,
+     "end": 2.137
+    },
+    {
+     "text": "چھپی",
+     "start": 2.137,
+     "end": 2.487
+    },
+    {
+     "text": "تھی۔",
+     "start": 2.487,
+     "end": 3.62
+    },
+    {
+     "text": "بجلی",
+     "start": 3.62,
+     "end": 3.97
+    },
+    {
+     "text": "کی",
+     "start": 3.97,
+     "end": 4.145
+    },
+    {
+     "text": "تاریں۔",
+     "start": 4.145,
+     "end": 5.756
+    },
+    {
+     "text": "کہا",
+     "start": 5.756,
+     "end": 6.019
+    },
+    {
+     "text": "جاتا",
+     "start": 6.019,
+     "end": 6.369
+    },
+    {
+     "text": "ہے…",
+     "start": 6.369,
+     "end": 6.632
+    },
+    {
+     "text": "بہاولپور",
+     "start": 6.632,
+     "end": 7.332
+    },
+    {
+     "text": "میں",
+     "start": 7.332,
+     "end": 7.595
+    },
+    {
+     "text": "ایسی",
+     "start": 7.595,
+     "end": 7.945
+    },
+    {
+     "text": "پہلی",
+     "start": 7.945,
+     "end": 8.295
+    },
+    {
+     "text": "عمارت…",
+     "start": 8.295,
+     "end": 9.091
+    },
+    {
+     "text": "یہی",
+     "start": 9.091,
+     "end": 9.353
+    },
+    {
+     "text": "تھی۔",
+     "start": 9.353,
+     "end": 9.704
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 10.28,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.81,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 19.18,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.17,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 21.51,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 7.88,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.11,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 11.25,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.07,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    }
+   ],
+   "dur": 9.954,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 10.28,
+     "dur": 0.81
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 19.18,
+     "dur": 2.17
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 21.51,
+     "dur": 1.14
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 7.88,
+     "dur": 2.11
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 11.25,
+     "dur": 1.07
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      207,
+      433,
+      821.0625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      719,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      347,
+      1421,
+      682,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_06.mp4"
+  },
+  {
+   "vo": "تب ڈیزل کا جنریٹر چلتا… اور محل جگمگا اٹھتا۔",
+   "on_screen": "جنریٹر کی روشنی",
+   "visual": "Porch",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_07.mp3",
+   "audio_dur": 3.730458,
+   "words": [
+    {
+     "text": "تب",
+     "start": 0.0,
+     "end": 0.172
+    },
+    {
+     "text": "ڈیزل",
+     "start": 0.172,
+     "end": 0.517
+    },
+    {
+     "text": "کا",
+     "start": 0.517,
+     "end": 0.689
+    },
+    {
+     "text": "جنریٹر",
+     "start": 0.689,
+     "end": 1.205
+    },
+    {
+     "text": "چلتا…",
+     "start": 1.205,
+     "end": 1.636
+    },
+    {
+     "text": "اور",
+     "start": 2.15,
+     "end": 2.429
+    },
+    {
+     "text": "محل",
+     "start": 2.429,
+     "end": 2.708
+    },
+    {
+     "text": "جگمگا",
+     "start": 2.708,
+     "end": 3.173
+    },
+    {
+     "text": "اٹھتا۔",
+     "start": 3.173,
+     "end": 3.73
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/B.mp4",
+     "t": 2.48,
+     "src_dur": 28.7,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.7,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 37.92,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 48.93,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    }
+   ],
+   "dur": 3.98,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@traitsofak",
+      "url": "https://www.instagram.com/p/DXmZt3SDKuN/"
+     },
+     "type": "video",
+     "t": 2.48,
+     "dur": 1.7
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 37.92,
+     "dur": 1.61
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      236,
+      433,
+      793.609375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      719,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      243,
+      1421,
+      786,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_07.mp4"
+  },
+  {
+   "vo": "آج باغ میں پھول کھلتے ہیں… دیواریں پہلے جیسی چمکتی ہیں… اور شام کو… روشنیاں جل اٹھتی ہیں۔",
+   "on_screen": "آج بھی روشن",
+   "visual": "Flowers and lawn",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_08.mp3",
+   "audio_dur": 7.468167,
+   "words": [
+    {
+     "text": "آج",
+     "start": 0.0,
+     "end": 0.169
+    },
+    {
+     "text": "باغ",
+     "start": 0.169,
+     "end": 0.423
+    },
+    {
+     "text": "میں",
+     "start": 0.423,
+     "end": 0.677
+    },
+    {
+     "text": "پھول",
+     "start": 0.677,
+     "end": 1.016
+    },
+    {
+     "text": "کھلتے",
+     "start": 1.016,
+     "end": 1.439
+    },
+    {
+     "text": "ہیں…",
+     "start": 1.439,
+     "end": 1.777
+    },
+    {
+     "text": "دیواریں",
+     "start": 2.385,
+     "end": 2.917
+    },
+    {
+     "text": "پہلے",
+     "start": 2.917,
+     "end": 3.221
+    },
+    {
+     "text": "جیسی",
+     "start": 3.221,
+     "end": 3.524
+    },
+    {
+     "text": "چمکتی",
+     "start": 3.524,
+     "end": 3.904
+    },
+    {
+     "text": "ہیں…",
+     "start": 3.904,
+     "end": 4.208
+    },
+    {
+     "text": "اور",
+     "start": 4.602,
+     "end": 4.949
+    },
+    {
+     "text": "شام",
+     "start": 4.949,
+     "end": 5.296
+    },
+    {
+     "text": "کو…",
+     "start": 5.296,
+     "end": 5.643
+    },
+    {
+     "text": "روشنیاں",
+     "start": 6.102,
+     "end": 6.634
+    },
+    {
+     "text": "جل",
+     "start": 6.634,
+     "end": 6.785
+    },
+    {
+     "text": "اٹھتی",
+     "start": 6.785,
+     "end": 7.165
+    },
+    {
+     "text": "ہیں۔",
+     "start": 7.165,
+     "end": 7.468
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 1.58,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.91,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/E.mp4",
+     "t": 2.98,
+     "src_dur": 11.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 13.15,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.01,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 37.92,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.61,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    }
+   ],
+   "dur": 7.718,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 1.58,
+     "dur": 1.9100000000000001
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     },
+     "type": "video",
+     "t": 2.98,
+     "dur": 1.9295
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 13.15,
+     "dur": 1.9295
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 37.92,
+     "dur": 1.61
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      243,
+      433,
+      785.125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      256,
+      1421,
+      773,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_08.mp4"
+  },
+  {
+   "vo": "ایک صدی گزر گئی… محل آج بھی پورا کھڑا ہے۔ بس… بنوانے والے نے… اسے کبھی پورا نہیں دیکھا۔",
+   "on_screen": "ایک صدی بعد",
+   "visual": "Palace from the lawn",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/voice/vo_09.mp3",
+   "audio_dur": 8.992667,
+   "words": [
+    {
+     "text": "ایک",
+     "start": 0.0,
+     "end": 0.282
+    },
+    {
+     "text": "صدی",
+     "start": 0.282,
+     "end": 0.564
+    },
+    {
+     "text": "گزر",
+     "start": 0.564,
+     "end": 0.847
+    },
+    {
+     "text": "گئی…",
+     "start": 0.847,
+     "end": 1.223
+    },
+    {
+     "text": "محل",
+     "start": 2.028,
+     "end": 2.314
+    },
+    {
+     "text": "آج",
+     "start": 2.314,
+     "end": 2.505
+    },
+    {
+     "text": "بھی",
+     "start": 2.505,
+     "end": 2.792
+    },
+    {
+     "text": "پورا",
+     "start": 2.792,
+     "end": 3.174
+    },
+    {
+     "text": "کھڑا",
+     "start": 3.174,
+     "end": 3.556
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.556,
+     "end": 3.843
+    },
+    {
+     "text": "بس…",
+     "start": 4.721,
+     "end": 5.03
+    },
+    {
+     "text": "بنوانے",
+     "start": 5.64,
+     "end": 6.095
+    },
+    {
+     "text": "والے",
+     "start": 6.095,
+     "end": 6.399
+    },
+    {
+     "text": "نے…",
+     "start": 6.399,
+     "end": 6.627
+    },
+    {
+     "text": "اسے",
+     "start": 7.274,
+     "end": 7.52
+    },
+    {
+     "text": "کبھی",
+     "start": 7.52,
+     "end": 7.847
+    },
+    {
+     "text": "پورا",
+     "start": 7.847,
+     "end": 8.174
+    },
+    {
+     "text": "نہیں",
+     "start": 8.174,
+     "end": 8.502
+    },
+    {
+     "text": "دیکھا۔",
+     "start": 8.502,
+     "end": 8.993
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 17.61,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/C.mp4",
+     "t": 35.38,
+     "src_dur": 52.02,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.3,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/E.mp4",
+     "t": 6.05,
+     "src_dur": 11.93,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/gulzar-mahal/src/G.mp4",
+     "t": 15.31,
+     "src_dur": 44.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.14,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     }
+    }
+   ],
+   "dur": 9.243,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 17.61,
+     "dur": 2.3107499999999996
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@abbaskhaskhaili",
+      "url": "https://www.instagram.com/p/DTN1aGzjGrO/"
+     },
+     "type": "video",
+     "t": 35.38,
+     "dur": 2.3
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@by__yusra_",
+      "url": "https://www.instagram.com/p/DemG4JBIyc2/"
+     },
+     "type": "video",
+     "t": 6.05,
+     "dur": 2.3107499999999996
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@farrukhbharwana",
+      "url": "https://www.instagram.com/p/DWg4wZkDbgl/"
+     },
+     "type": "video",
+     "t": 15.31,
+     "dur": 2.14
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      256,
+      433,
+      773.546875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      630,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      280,
+      1421,
+      749,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-13_gulzar-mahal/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "gulzar mahal"
+ ],
+ "caption": "جس نے یہ محل بنوایا، اس نے اسے کبھی مکمل نہیں دیکھا 🏛️\nGulzar Mahal, Bahawalpur… 1906 mein shuru, 1909 mein mukammal.\n\n#RiyasatBahawalpur #Bahawalpur #GulzarMahal #NawabOfBahawalpur #PakistanHistory #بہاولپور #گلزار_محل #Heritage",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gulzar_Mahal",
+  "https://www.thenews.com.pk/tns/detail/817483-a-tale-of-two-palaces",
+  "https://en.wikipedia.org/wiki/Bahawal_Khan_V"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "boom-hit-soft"
+  },
+  {
+   "at": 5.23,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 5.48,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 15.77,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 25.53,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 28.53,
+   "sound": "cinematic-drum-big"
+  },
+  {
+   "at": 31.17,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 31.37,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 38.9,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 41.9,
+   "sound": "r-power-up"
+  },
+  {
+   "at": 48.87,
+   "sound": "props-page-turn"
+  },
+  {
+   "at": 49.07,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 52.87,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 60.6,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 60.8,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 69.84,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 70.14,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
