@@ -1,1 +1,108 @@
-{"topic": "Sadiq Egerton College", "episode": "SE College", "theme": "property_students", "scenes": [], "match_words": ["egerton", "s.e college", "se college", "s.e. college", "ایجرٹن"], "links": []}
+{
+ "episode": "Taleem — SE College",
+ "topic": "Sadiq Egerton College",
+ "theme": "property_students",
+ "format": "then_now",
+ "scenes": [
+  {
+   "vo": "اس کالج کی پہلی کلاس میں… صرف سات طالب علم تھے۔",
+   "on_screen": "صرف سات",
+   "visual": "Old college building",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سن اٹھارہ سو چھیاسی… بہاولپور کا ایس ای کالج۔ تب آس پاس بس دو کالج اور تھے… دونوں لاہور میں۔",
+   "on_screen": "سال 1886",
+   "visual": "College front",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "ایس ای کا مطلب ہے… صادق ایجرٹن۔ ایک نواب کا نام… اور ایک انگریز گورنر کا۔",
+   "on_screen": "صادق ایجرٹن",
+   "visual": "College name board",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "شروع میں یہاں فیس نہیں تھی۔ الٹا… ریاست طالب علموں کو وظیفہ دیتی تھی۔",
+   "on_screen": "فیس نہیں، وظیفہ",
+   "visual": "Corridors",
+   "sfx": [
+    {
+     "sound": "coin",
+     "at": 3.4
+    }
+   ],
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "عمارتیں بدلتی رہیں… پھر انیس سو اکیاون میں… کالج اس عمارت میں آیا۔",
+   "on_screen": "نیا گھر، 1951",
+   "visual": "Main building",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 4.6
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اسی کالج سے پڑھے… احمد ندیم قاسمی… اردو کے بڑے شاعر اور افسانہ نگار۔",
+   "on_screen": "احمد ندیم قاسمی",
+   "visual": "Lawns and trees",
+   "sfx": [
+    {
+     "sound": "pen",
+     "at": 0.8
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اور ہاکی کے… سمیع اللہ… جنہیں دنیا فلائنگ ہارس کہتی تھی۔",
+   "on_screen": "فلائنگ ہارس",
+   "visual": "Grounds",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آج یہاں کلاسیں بھری ہوئی ہیں… لان میں دوست بیٹھے ہیں… اور لائبریری میں ہزاروں کتابیں ہیں۔",
+   "on_screen": "آج کا کالج",
+   "visual": "Students today",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "مگر کہانی شروع ہوئی تھی… ایک چھوٹی سی کلاس سے… جہاں طالب علم تھے… صرف سات۔",
+   "on_screen": "شروعات سات سے",
+   "visual": "College at dusk",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "se college",
+  "s.e college"
+ ],
+ "caption": "بہاولپور کے اس کالج کی پہلی کلاس میں صرف 7 طالب علم تھے 🎓\nSE College Bahawalpur, 1886 se… fees nahi thi, ulta wazifa milta tha.\n\n#RiyasatBahawalpur #Bahawalpur #SECollege #SadiqEgertonCollege #AhmadNadeemQasmi #بہاولپور #StudentLife",
+ "sources": [
+  "https://www.dawn.com/news/532583/dateline-bahawalpur-sadiq-egerton-college-turns-125",
+  "https://paknetmag.blogspot.com/2009/08/centenary-of-government-s-e-college.html"
+ ],
+ "links": []
+}
