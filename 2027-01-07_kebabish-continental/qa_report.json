@@ -1,0 +1,74 @@
+{
+ "technical": {
+  "duration": 60.925,
+  "mean_volume_db": -17.8,
+  "issues": []
+ },
+ "fixed": [],
+ "problems": [],
+ "visual": {
+  "1": {
+   "n": 1,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows old photographs on the restaurant wall matching scene description. Urdu text is clear and correctly styled."
+  },
+  "2": {
+   "n": 2,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Shows a person walking in the dining hall while the scene context refers to an old photo; however, framing is clean and text matches."
+  },
+  "3": {
+   "n": 3,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Front of restaurant / interior wall with neon sign 'KEBABISH' and railway road theme. All good."
+  },
+  "4": {
+   "n": 4,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Dining hall with green lighting/decor. Clean and readable text."
+  },
+  "5": {
+   "n": 5,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Close up of glazed food dish (sauce/meat). Clean layout and proper branding."
+  },
+  "6": {
+   "n": 6,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Table of continental food (French toast with bananas and syrup). Text is clear."
+  },
+  "7": {
+   "n": 7,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Karahi/keema mixture being served with a spoon. Proper match and clean elements."
+  },
+  "8": {
+   "n": 8,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Rating and drink close-up. Text is readable and properly formatted."
+  },
+  "9": {
+   "n": 9,
+   "footage_match": true,
+   "text_ok": true,
+   "clean": true,
+   "notes": "Host talking in front of the neon wall sign, matching the closing sequence. Clean overall."
+  }
+ }
+}

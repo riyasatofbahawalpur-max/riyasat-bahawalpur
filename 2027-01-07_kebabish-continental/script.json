@@ -1,0 +1,2156 @@
+{
+ "episode": "Naya Bahawalpur — Kebabish Continental",
+ "topic": "Kebabish Continental",
+ "theme": "modern_food",
+ "format": "pov",
+ "scenes": [
+  {
+   "vo": "کھانا نیا ہے… مگر دیوار پر… پانچ سو سال پرانا بہاولپور لٹکا ہے۔",
+   "on_screen": "دیوار پر پرانا شہر",
+   "visual": "Old photograph on the restaurant wall",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_01.mp3",
+   "audio_dur": 6.316792,
+   "words": [
+    {
+     "text": "کھانا",
+     "start": 0.0,
+     "end": 0.484
+    },
+    {
+     "text": "نیا",
+     "start": 0.484,
+     "end": 0.774
+    },
+    {
+     "text": "ہے…",
+     "start": 0.774,
+     "end": 1.065
+    },
+    {
+     "text": "مگر",
+     "start": 1.567,
+     "end": 1.905
+    },
+    {
+     "text": "دیوار",
+     "start": 1.905,
+     "end": 2.469
+    },
+    {
+     "text": "پر…",
+     "start": 2.469,
+     "end": 2.807
+    },
+    {
+     "text": "پانچ",
+     "start": 3.333,
+     "end": 3.745
+    },
+    {
+     "text": "سو",
+     "start": 3.745,
+     "end": 3.951
+    },
+    {
+     "text": "سال",
+     "start": 3.951,
+     "end": 4.259
+    },
+    {
+     "text": "پرانا",
+     "start": 4.259,
+     "end": 4.774
+    },
+    {
+     "text": "بہاولپور",
+     "start": 4.774,
+     "end": 5.597
+    },
+    {
+     "text": "لٹکا",
+     "start": 5.597,
+     "end": 6.008
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.008,
+     "end": 6.317
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 38.05,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.77,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/Z.mp4",
+     "t": 0.0,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 39.98,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 6.567,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 38.05,
+     "dur": 1.77
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.189
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 39.98,
+     "dur": 2.189
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      240,
+      433,
+      788.203125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      355,
+      1421,
+      674,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_01.mp4"
+  },
+  {
+   "vo": "غور سے دیکھیں… یہ اُچ شریف کا مقبرہ ہے۔ پندرہویں صدی کی عمارت۔",
+   "on_screen": "اُچ شریف کا مقبرہ",
+   "visual": "Closer on the photograph",
+   "sfx": [
+    {
+     "sound": "camera",
+     "at": 0.3
+    }
+   ],
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_02.mp3",
+   "audio_dur": 4.69475,
+   "words": [
+    {
+     "text": "غور",
+     "start": 0.0,
+     "end": 0.221
+    },
+    {
+     "text": "سے",
+     "start": 0.221,
+     "end": 0.369
+    },
+    {
+     "text": "دیکھیں…",
+     "start": 0.369,
+     "end": 0.885
+    },
+    {
+     "text": "یہ",
+     "start": 1.243,
+     "end": 1.409
+    },
+    {
+     "text": "اُچ",
+     "start": 1.409,
+     "end": 1.658
+    },
+    {
+     "text": "شریف",
+     "start": 1.658,
+     "end": 1.99
+    },
+    {
+     "text": "کا",
+     "start": 1.99,
+     "end": 2.156
+    },
+    {
+     "text": "مقبرہ",
+     "start": 2.156,
+     "end": 2.571
+    },
+    {
+     "text": "ہے۔",
+     "start": 2.571,
+     "end": 2.819
+    },
+    {
+     "text": "پندرہویں",
+     "start": 3.409,
+     "end": 3.95
+    },
+    {
+     "text": "صدی",
+     "start": 3.95,
+     "end": 4.153
+    },
+    {
+     "text": "کی",
+     "start": 4.153,
+     "end": 4.289
+    },
+    {
+     "text": "عمارت۔",
+     "start": 4.289,
+     "end": 4.695
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/Y.mp4",
+     "t": 0.0,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 26.45,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.5,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/Z.mp4",
+     "t": 0.9,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.0,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 4.945,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.4725
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 26.45,
+     "dur": 2.4725
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      190,
+      433,
+      839.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      308,
+      1421,
+      721,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_02.mp4"
+  },
+  {
+   "vo": "آپ بیٹھے ہیں… ریلوے روڈ پر… کبابش کانٹی نینٹل میں۔",
+   "on_screen": "ریلوے روڈ",
+   "visual": "Front of the restaurant, neon sign",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_03.mp3",
+   "audio_dur": 4.192083,
+   "words": [
+    {
+     "text": "آپ",
+     "start": 0.0,
+     "end": 0.217
+    },
+    {
+     "text": "بیٹھے",
+     "start": 0.217,
+     "end": 0.759
+    },
+    {
+     "text": "ہیں…",
+     "start": 0.759,
+     "end": 1.193
+    },
+    {
+     "text": "ریلوے",
+     "start": 1.435,
+     "end": 1.925
+    },
+    {
+     "text": "روڈ",
+     "start": 1.925,
+     "end": 2.219
+    },
+    {
+     "text": "پر…",
+     "start": 2.219,
+     "end": 2.513
+    },
+    {
+     "text": "کبابش",
+     "start": 2.882,
+     "end": 3.227
+    },
+    {
+     "text": "کانٹی",
+     "start": 3.227,
+     "end": 3.571
+    },
+    {
+     "text": "نینٹل",
+     "start": 3.571,
+     "end": 3.916
+    },
+    {
+     "text": "میں۔",
+     "start": 3.916,
+     "end": 4.192
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 0.08,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 3.07,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 12.88,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 4.442,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 0.08,
+     "dur": 2.221
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 12.88,
+     "dur": 2.221
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      286,
+      433,
+      742.84375,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      337,
+      1421,
+      692,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_03.mp4"
+  },
+  {
+   "vo": "سبز نیون روشنی… ہرے پودے… اور چھت سے لٹکتی بتیاں۔",
+   "on_screen": "سبز روشنی",
+   "visual": "Dining hall",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_04.mp3",
+   "audio_dur": 4.655125,
+   "words": [
+    {
+     "text": "سبز",
+     "start": 0.0,
+     "end": 0.368
+    },
+    {
+     "text": "نیون",
+     "start": 0.368,
+     "end": 0.859
+    },
+    {
+     "text": "روشنی…",
+     "start": 0.859,
+     "end": 1.596
+    },
+    {
+     "text": "ہرے",
+     "start": 1.892,
+     "end": 2.191
+    },
+    {
+     "text": "پودے…",
+     "start": 2.191,
+     "end": 2.689
+    },
+    {
+     "text": "اور",
+     "start": 2.921,
+     "end": 3.194
+    },
+    {
+     "text": "چھت",
+     "start": 3.194,
+     "end": 3.468
+    },
+    {
+     "text": "سے",
+     "start": 3.468,
+     "end": 3.651
+    },
+    {
+     "text": "لٹکتی",
+     "start": 3.651,
+     "end": 4.107
+    },
+    {
+     "text": "بتیاں۔",
+     "start": 4.107,
+     "end": 4.655
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 64.01,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.27,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 49.95,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.81,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 55.65,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.11,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 4.905,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 64.01,
+     "dur": 1.27
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 49.95,
+     "dur": 1.6350000000000002
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 55.65,
+     "dur": 1.6350000000000002
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      313,
+      433,
+      716.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      307,
+      1421,
+      722,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_04.mp4"
+  },
+  {
+   "vo": "ادھر باورچی خانے میں… آگ اوپر تک جاتی ہے۔ سبزیاں ہوا میں… اور چٹنی… سیدھی گرم توے پر۔",
+   "on_screen": "آگ اور ہوا",
+   "visual": "Pan flames and sauce",
+   "sfx": "whoosh-fast-medium",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_05.mp3",
+   "audio_dur": 7.522792,
+   "words": [
+    {
+     "text": "ادھر",
+     "start": 0.0,
+     "end": 0.366
+    },
+    {
+     "text": "باورچی",
+     "start": 0.366,
+     "end": 0.915
+    },
+    {
+     "text": "خانے",
+     "start": 0.915,
+     "end": 1.281
+    },
+    {
+     "text": "میں…",
+     "start": 1.281,
+     "end": 1.647
+    },
+    {
+     "text": "آگ",
+     "start": 1.99,
+     "end": 2.174
+    },
+    {
+     "text": "اوپر",
+     "start": 2.174,
+     "end": 2.541
+    },
+    {
+     "text": "تک",
+     "start": 2.541,
+     "end": 2.725
+    },
+    {
+     "text": "جاتی",
+     "start": 2.725,
+     "end": 3.093
+    },
+    {
+     "text": "ہے۔",
+     "start": 3.093,
+     "end": 3.369
+    },
+    {
+     "text": "سبزیاں",
+     "start": 3.828,
+     "end": 4.327
+    },
+    {
+     "text": "ہوا",
+     "start": 4.327,
+     "end": 4.576
+    },
+    {
+     "text": "میں…",
+     "start": 4.576,
+     "end": 4.908
+    },
+    {
+     "text": "اور",
+     "start": 5.257,
+     "end": 5.504
+    },
+    {
+     "text": "چٹنی…",
+     "start": 5.504,
+     "end": 5.916
+    },
+    {
+     "text": "سیدھی",
+     "start": 6.165,
+     "end": 6.65
+    },
+    {
+     "text": "گرم",
+     "start": 6.65,
+     "end": 6.941
+    },
+    {
+     "text": "توے",
+     "start": 6.941,
+     "end": 7.232
+    },
+    {
+     "text": "پر۔",
+     "start": 7.232,
+     "end": 7.523
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 19.28,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.71,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/G.mp4",
+     "t": 6.68,
+     "src_dur": 12.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.07,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/G.mp4",
+     "t": 10.65,
+     "src_dur": 12.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.31,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 20.15,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.64,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 22.45,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.91,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 17.45,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.81,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 7.773,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 19.28,
+     "dur": 0.71
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+     },
+     "type": "video",
+     "t": 6.68,
+     "dur": 1.07
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+     },
+     "type": "video",
+     "t": 10.65,
+     "dur": 1.279999999999999
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 20.15,
+     "dur": 0.64
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 22.45,
+     "dur": 0.91
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 17.45,
+     "dur": 0.81
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      281,
+      433,
+      748.6875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      237,
+      1421,
+      792,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_05.mp4"
+  },
+  {
+   "vo": "پھر میز پر دو دنیائیں آتی ہیں۔ ایک طرف… اسٹیک، کریپ… اور فرنچ ٹوسٹ۔",
+   "on_screen": "پہلی دنیا",
+   "visual": "Table of continental food",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_06.mp3",
+   "audio_dur": 5.994625,
+   "words": [
+    {
+     "text": "پھر",
+     "start": 0.0,
+     "end": 0.264
+    },
+    {
+     "text": "میز",
+     "start": 0.264,
+     "end": 0.528
+    },
+    {
+     "text": "پر",
+     "start": 0.528,
+     "end": 0.704
+    },
+    {
+     "text": "دو",
+     "start": 0.704,
+     "end": 0.88
+    },
+    {
+     "text": "دنیائیں",
+     "start": 0.88,
+     "end": 1.496
+    },
+    {
+     "text": "آتی",
+     "start": 1.496,
+     "end": 1.76
+    },
+    {
+     "text": "ہیں۔",
+     "start": 1.76,
+     "end": 2.112
+    },
+    {
+     "text": "ایک",
+     "start": 2.719,
+     "end": 2.938
+    },
+    {
+     "text": "طرف…",
+     "start": 2.938,
+     "end": 3.23
+    },
+    {
+     "text": "اسٹیک،",
+     "start": 3.472,
+     "end": 4.075
+    },
+    {
+     "text": "کریپ…",
+     "start": 4.417,
+     "end": 4.821
+    },
+    {
+     "text": "اور",
+     "start": 5.054,
+     "end": 5.289
+    },
+    {
+     "text": "فرنچ",
+     "start": 5.289,
+     "end": 5.603
+    },
+    {
+     "text": "ٹوسٹ۔",
+     "start": 5.603,
+     "end": 5.995
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 60.71,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.51,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 32.08,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.77,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 34.01,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.17,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 17.45,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 0.81,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/A.mp4",
+     "t": 0.08,
+     "src_dur": 50.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DcvhKdYqZSr/"
+     }
+    }
+   ],
+   "dur": 6.245,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 60.71,
+     "dur": 1.51
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 32.08,
+     "dur": 1.77
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 34.01,
+     "dur": 2.081666666666667
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      357,
+      433,
+      671.515625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      299,
+      1421,
+      731,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_06.mp4"
+  },
+  {
+   "vo": "دوسری طرف… کڑاہی، مٹن کا قیمہ… اور سیخ کباب۔ یعنی اپنا دیسی ذائقہ… اسی میز پر۔",
+   "on_screen": "دوسری دنیا",
+   "visual": "Karahi and keema",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_07.mp3",
+   "audio_dur": 6.580667,
+   "words": [
+    {
+     "text": "دوسری",
+     "start": 0.0,
+     "end": 0.426
+    },
+    {
+     "text": "طرف…",
+     "start": 0.426,
+     "end": 0.766
+    },
+    {
+     "text": "کڑاہی،",
+     "start": 0.766,
+     "end": 1.277
+    },
+    {
+     "text": "مٹن",
+     "start": 1.277,
+     "end": 1.802
+    },
+    {
+     "text": "کا",
+     "start": 1.802,
+     "end": 1.972
+    },
+    {
+     "text": "قیمہ…",
+     "start": 1.972,
+     "end": 2.398
+    },
+    {
+     "text": "اور",
+     "start": 2.398,
+     "end": 2.946
+    },
+    {
+     "text": "سیخ",
+     "start": 2.946,
+     "end": 3.201
+    },
+    {
+     "text": "کباب۔",
+     "start": 3.201,
+     "end": 3.906
+    },
+    {
+     "text": "یعنی",
+     "start": 3.906,
+     "end": 4.247
+    },
+    {
+     "text": "اپنا",
+     "start": 4.247,
+     "end": 4.588
+    },
+    {
+     "text": "دیسی",
+     "start": 4.588,
+     "end": 4.928
+    },
+    {
+     "text": "ذائقہ…",
+     "start": 4.928,
+     "end": 5.439
+    },
+    {
+     "text": "اسی",
+     "start": 5.439,
+     "end": 6.07
+    },
+    {
+     "text": "میز",
+     "start": 6.07,
+     "end": 6.325
+    },
+    {
+     "text": "پر۔",
+     "start": 6.325,
+     "end": 6.581
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/C.mp4",
+     "t": 36.25,
+     "src_dur": 114.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.735
+     ],
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/C.mp4",
+     "t": 46.66,
+     "src_dur": 114.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.735
+     ],
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/C.mp4",
+     "t": 15.59,
+     "src_dur": 114.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.735
+     ],
+     "len": 2.3,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/C.mp4",
+     "t": 41.66,
+     "src_dur": 114.43,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": [
+      0.02,
+      0.735
+     ],
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     }
+    }
+   ],
+   "dur": 6.831,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     },
+     "type": "video",
+     "t": 36.25,
+     "dur": 2.277
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     },
+     "type": "video",
+     "t": 46.66,
+     "dur": 2.277
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DOBC17cii74/"
+     },
+     "type": "video",
+     "t": 15.59,
+     "dur": 2.277
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      309,
+      433,
+      720.296875,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      324,
+      1421,
+      705,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_07.mp4"
+  },
+  {
+   "vo": "گوگل پر… ایک ہزار سے زیادہ ریویو… اور اوسط… چار اعشاریہ چار۔ لوگ اسے… گھر والوں کے ساتھ شام کی جگہ کہتے ہیں۔",
+   "on_screen": "4.4 ریٹنگ",
+   "visual": "Family table",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_08.mp3",
+   "audio_dur": 8.797125,
+   "words": [
+    {
+     "text": "گوگل",
+     "start": 0.0,
+     "end": 0.339
+    },
+    {
+     "text": "پر…",
+     "start": 0.339,
+     "end": 0.593
+    },
+    {
+     "text": "ایک",
+     "start": 0.593,
+     "end": 0.848
+    },
+    {
+     "text": "ہزار",
+     "start": 0.848,
+     "end": 1.434
+    },
+    {
+     "text": "سے",
+     "start": 1.434,
+     "end": 1.604
+    },
+    {
+     "text": "زیادہ",
+     "start": 1.604,
+     "end": 2.027
+    },
+    {
+     "text": "ریویو…",
+     "start": 2.027,
+     "end": 2.536
+    },
+    {
+     "text": "اور",
+     "start": 2.536,
+     "end": 3.24
+    },
+    {
+     "text": "اوسط…",
+     "start": 3.24,
+     "end": 3.664
+    },
+    {
+     "text": "چار",
+     "start": 3.664,
+     "end": 4.258
+    },
+    {
+     "text": "اعشاریہ",
+     "start": 4.258,
+     "end": 4.852
+    },
+    {
+     "text": "چار۔",
+     "start": 4.852,
+     "end": 5.661
+    },
+    {
+     "text": "لوگ",
+     "start": 5.661,
+     "end": 5.915
+    },
+    {
+     "text": "اسے…",
+     "start": 5.915,
+     "end": 6.254
+    },
+    {
+     "text": "گھر",
+     "start": 6.254,
+     "end": 6.508
+    },
+    {
+     "text": "والوں",
+     "start": 6.508,
+     "end": 6.932
+    },
+    {
+     "text": "کے",
+     "start": 6.932,
+     "end": 7.102
+    },
+    {
+     "text": "ساتھ",
+     "start": 7.102,
+     "end": 7.441
+    },
+    {
+     "text": "شام",
+     "start": 7.441,
+     "end": 7.695
+    },
+    {
+     "text": "کی",
+     "start": 7.695,
+     "end": 7.865
+    },
+    {
+     "text": "جگہ",
+     "start": 7.865,
+     "end": 8.119
+    },
+    {
+     "text": "کہتے",
+     "start": 8.119,
+     "end": 8.458
+    },
+    {
+     "text": "ہیں۔",
+     "start": 8.458,
+     "end": 8.797
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 51.91,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.57,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 42.68,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.91,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/G.mp4",
+     "t": 9.25,
+     "src_dur": 12.03,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.24,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 45.41,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.94,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 36.35,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 1.54,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 9.047,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 51.91,
+     "dur": 1.57
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 42.68,
+     "dur": 1.91
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DfpFEd_oaiN/"
+     },
+     "type": "video",
+     "t": 9.25,
+     "dur": 1.24
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 45.41,
+     "dur": 1.94
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      304,
+      433,
+      724.015625,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      635,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      392,
+      1421,
+      637,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_08.mp4"
+  },
+  {
+   "vo": "پلیٹ خالی ہو جاتی ہے… مگر نظر پھر وہیں جاتی ہے… دیوار پر… جہاں پرانا بہاولپور لٹکا ہے۔",
+   "on_screen": "نظر پھر وہیں",
+   "visual": "Photographs again",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": [],
+   "audio": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/voice/vo_09.mp3",
+   "audio_dur": 7.164083,
+   "words": [
+    {
+     "text": "پلیٹ",
+     "start": 0.0,
+     "end": 0.371
+    },
+    {
+     "text": "خالی",
+     "start": 0.371,
+     "end": 0.742
+    },
+    {
+     "text": "ہو",
+     "start": 0.742,
+     "end": 0.927
+    },
+    {
+     "text": "جاتی",
+     "start": 0.927,
+     "end": 1.298
+    },
+    {
+     "text": "ہے…",
+     "start": 1.298,
+     "end": 1.576
+    },
+    {
+     "text": "مگر",
+     "start": 2.029,
+     "end": 2.283
+    },
+    {
+     "text": "نظر",
+     "start": 2.283,
+     "end": 2.538
+    },
+    {
+     "text": "پھر",
+     "start": 2.538,
+     "end": 2.792
+    },
+    {
+     "text": "وہیں",
+     "start": 2.792,
+     "end": 3.132
+    },
+    {
+     "text": "جاتی",
+     "start": 3.132,
+     "end": 3.471
+    },
+    {
+     "text": "ہے…",
+     "start": 3.471,
+     "end": 3.726
+    },
+    {
+     "text": "دیوار",
+     "start": 4.16,
+     "end": 4.569
+    },
+    {
+     "text": "پر…",
+     "start": 4.569,
+     "end": 4.814
+    },
+    {
+     "text": "جہاں",
+     "start": 5.251,
+     "end": 5.57
+    },
+    {
+     "text": "پرانا",
+     "start": 5.57,
+     "end": 5.968
+    },
+    {
+     "text": "بہاولپور",
+     "start": 5.968,
+     "end": 6.606
+    },
+    {
+     "text": "لٹکا",
+     "start": 6.606,
+     "end": 6.925
+    },
+    {
+     "text": "ہے۔",
+     "start": 6.925,
+     "end": 7.164
+    }
+   ],
+   "shots": [
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/A.mp4",
+     "t": 10.14,
+     "src_dur": 50.3,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.4,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DcvhKdYqZSr/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/B.mp4",
+     "t": 72.28,
+     "src_dur": 74.87,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.2,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    },
+    {
+     "type": "video",
+     "path": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/clips/kebabish-continental/src/Y.mp4",
+     "t": 0.0,
+     "src_dur": 3.0,
+     "focus_x": 0.5,
+     "rotate": 0,
+     "fit": "fill",
+     "band": null,
+     "len": 2.8,
+     "zoom": null,
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     }
+    }
+   ],
+   "dur": 7.414,
+   "used": [
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@calman_xafar",
+      "url": "https://www.instagram.com/p/DcvhKdYqZSr/"
+     },
+     "type": "video",
+     "t": 10.14,
+     "dur": 2.3999999999999995
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 72.28,
+     "dur": 2.2
+    },
+    {
+     "credit": {
+      "platform": "instagram",
+      "creator": "@thefoodgurubwp",
+      "url": "https://www.instagram.com/p/DYHfBOqILw4/"
+     },
+     "type": "video",
+     "t": 0.0,
+     "dur": 2.471333333333333
+    }
+   ],
+   "boxes": [
+    [
+     "logo",
+     [
+      70,
+      140,
+      450,
+      237
+     ]
+    ],
+    [
+     "headline",
+     [
+      283,
+      433,
+      745.828125,
+      617
+     ]
+    ],
+    [
+     "credit",
+     [
+      673,
+      150,
+      960,
+      196
+     ]
+    ],
+    [
+     "subtitle",
+     [
+      238,
+      1421,
+      791,
+      1549
+     ]
+    ]
+   ],
+   "file": "/home/runner/work/riyasat-bahawalpur/riyasat-bahawalpur/work/2027-01-07_kebabish-continental/render/scene_09.mp4"
+  }
+ ],
+ "match_words": [
+  "kebabish continental",
+  "kababish continental"
+ ],
+ "caption": "کھانا نیا ہے… مگر دیوار پر پرانا بہاولپور لٹکا ہے 🖼️\nKebabish Continental, Railway Road… deewar par Uch Sharif, mez par steak aur karahi dono.\n\n#RiyasatBahawalpur #Bahawalpur #KebabishContinental #BahawalpurFood #بہاولپور #UchSharif #NayaBahawalpur",
+ "sources": [
+  "data/businesses.json (Google reviews checked 2026-12-25)",
+  "https://en.wikipedia.org/wiki/Tomb_of_Bibi_Jawindi"
+ ],
+ "links": [],
+ "pending_downloads": [],
+ "music": "music.wav",
+ "sfx_used": [
+  {
+   "at": 0.08,
+   "sound": "r-impact-drop"
+  },
+  {
+   "at": 6.6,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 6.9,
+   "sound": "mechanical-shutter-heavy"
+  },
+  {
+   "at": 11.57,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 11.77,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 16.03,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 20.97,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 21.17,
+   "sound": "whoosh-fast-medium"
+  },
+  {
+   "at": 28.77,
+   "sound": "r-move-2"
+  },
+  {
+   "at": 35.03,
+   "sound": "whoosh-medium-soft"
+  },
+  {
+   "at": 35.23,
+   "sound": "foley-paper-touch"
+  },
+  {
+   "at": 41.87,
+   "sound": "r-wipe"
+  },
+  {
+   "at": 42.12,
+   "sound": "data-number-land"
+  },
+  {
+   "at": 50.93,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 51.13,
+   "sound": "impact-light-soft"
+  },
+  {
+   "at": 58.37,
+   "sound": "whoosh-slow-soft"
+  },
+  {
+   "at": 58.67,
+   "sound": "boom-hit-soft"
+  }
+ ]
+}
