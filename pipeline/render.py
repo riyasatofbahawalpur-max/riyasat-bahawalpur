@@ -221,10 +221,12 @@ def _shot_filter(idx, shot, d, zoom_in):
             f"eq=contrast=1.05:saturation=1.02:brightness=0.01[v{idx}]")
     if shot.get("fit") == "blur":
         # whole landscape picture in the middle, over a blurred, darkened copy of itself
+        # "zoom" makes that picture bigger and lets its left and right edges go
+        wide = f"{int(C.W * float(shot.get('zoom') or 1) / 2) * 2}"
         return (head + f"split[bg{idx}][fg{idx}];"
                 f"[bg{idx}]scale={C.W}:{C.H}:force_original_aspect_ratio=increase,crop={C.W}:{C.H},"
                 f"boxblur=24:3,eq=brightness=-0.10:saturation=0.9[bgb{idx}];"
-                f"[fg{idx}]scale={C.W}:-2,eq=brightness=0.04:contrast=1.12:saturation=1.15[fgs{idx}];"
+                f"[fg{idx}]scale={wide}:-2,crop={C.W}:ih:'(iw-ow)*{fx:.3f}':0,eq=brightness=0.04:contrast=1.12:saturation=1.15[fgs{idx}];"
                 f"[bgb{idx}][fgs{idx}]overlay=0:'(H-h)/2',setsar=1," + tail)
     return (head +
             f"scale='if(gt(a,{C.W}/{C.H}),-2,{C.W})':'if(gt(a,{C.W}/{C.H}),{C.H},-2)',"

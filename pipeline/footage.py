@@ -488,7 +488,7 @@ def use_library(script):
     def shot(c):
         return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
                 "focus_x": float(c.get("focus_x", 0.5)), "rotate": int(c.get("rotate", 0)),
-                "fit": c.get("fit", "fill"), "band": c.get("band"), "len": c.get("len"),
+                "fit": c.get("fit", "fill"), "band": c.get("band"), "len": c.get("len"), "zoom": c.get("zoom"),
                 "credit": {"platform": c["platform"], "creator": c["creator"], "url": c["url"]}}
     general = list(lib.get("general", []))
     gi = 0
