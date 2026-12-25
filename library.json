@@ -1,0 +1,365 @@
+{
+ "clips": [
+  {
+   "id": "B00",
+   "file": "src/B.mp4",
+   "t": 0.08,
+   "len": 1.96,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B25@4+3",
+   "file": "src/B.mp4",
+   "t": 106.19,
+   "len": 3.0,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B01",
+   "file": "src/B.mp4",
+   "t": 2.2,
+   "len": 2.21,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B03+2.6",
+   "file": "src/B.mp4",
+   "t": 8.79,
+   "len": 2.6,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B16+2.5",
+   "file": "src/B.mp4",
+   "t": 55.49,
+   "len": 2.5,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B02+2.5",
+   "file": "src/B.mp4",
+   "t": 4.58,
+   "len": 2.5,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B23+2.5",
+   "file": "src/B.mp4",
+   "t": 87.11,
+   "len": 2.5,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B26+2.5",
+   "file": "src/B.mp4",
+   "t": 110.57,
+   "len": 2.5,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A30+2.2",
+   "file": "src/A.mp4",
+   "t": 109.78,
+   "len": 2.2,
+   "src_dur": 720.0,
+   "platform": "facebook",
+   "creator": "@Sadiq Public School, Bahawalpur [Official]",
+   "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A37+2",
+   "file": "src/A.mp4",
+   "t": 133.45,
+   "len": 2.0,
+   "src_dur": 720.0,
+   "platform": "facebook",
+   "creator": "@Sadiq Public School, Bahawalpur [Official]",
+   "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B22@4+2.6",
+   "file": "src/B.mp4",
+   "t": 83.78,
+   "len": 2.6,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B14",
+   "file": "src/B.mp4",
+   "t": 52.28,
+   "len": 1.96,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B11+2.4",
+   "file": "src/B.mp4",
+   "t": 43.78,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B12",
+   "file": "src/B.mp4",
+   "t": 46.99,
+   "len": 1.96,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B18+2.4",
+   "file": "src/B.mp4",
+   "t": 64.03,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A05@3.3+1.6",
+   "file": "src/A.mp4",
+   "t": 29.82,
+   "len": 1.6,
+   "src_dur": 720.0,
+   "platform": "facebook",
+   "creator": "@Sadiq Public School, Bahawalpur [Official]",
+   "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B11@0.5+2.4",
+   "file": "src/B.mp4",
+   "t": 44.28,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B24@6+2.5",
+   "file": "src/B.mp4",
+   "t": 98.57,
+   "len": 2.5,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A19",
+   "file": "src/A.mp4",
+   "t": 93.35,
+   "len": 2.11,
+   "src_dur": 720.0,
+   "platform": "facebook",
+   "creator": "@Sadiq Public School, Bahawalpur [Official]",
+   "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B09+2.4",
+   "file": "src/B.mp4",
+   "t": 34.28,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B10+2.5",
+   "file": "src/B.mp4",
+   "t": 38.49,
+   "len": 2.5,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A41@2.8+1.9",
+   "file": "src/A.mp4",
+   "t": 156.65,
+   "len": 1.9,
+   "src_dur": 720.0,
+   "platform": "facebook",
+   "creator": "@Sadiq Public School, Bahawalpur [Official]",
+   "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B20+2.4",
+   "file": "src/B.mp4",
+   "t": 72.4,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B16@1.6+2.4",
+   "file": "src/B.mp4",
+   "t": 57.09,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "B03@2+2.4",
+   "file": "src/B.mp4",
+   "t": 10.79,
+   "len": 2.4,
+   "src_dur": 263.93,
+   "platform": "facebook",
+   "creator": "@Sadiqian Confessions",
+   "url": "https://www.facebook.com/Sadiqianconfessions/videos/the-sadiq-public-school-is-a-college-preparatory-boarding-school-located-in-baha/765102630945621/",
+   "fit": "blur",
+   "zoom": 1.5
+  },
+  {
+   "id": "A09",
+   "file": "src/A.mp4",
+   "t": 47.68,
+   "len": 2.47,
+   "src_dur": 720.0,
+   "platform": "facebook",
+   "creator": "@Sadiq Public School, Bahawalpur [Official]",
+   "url": "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/",
+   "fit": "blur",
+   "zoom": 1.5
+  }
+ ],
+ "scenes": {
+  "1": [
+   "B00",
+   "B25@4+3"
+  ],
+  "2": [
+   "B01",
+   "B03+2.6",
+   "B16+2.5"
+  ],
+  "3": [
+   "B02+2.5",
+   "B23+2.5",
+   "B26+2.5"
+  ],
+  "4": [
+   "A30+2.2",
+   "A37+2",
+   "B22@4+2.6",
+   "B14"
+  ],
+  "5": [
+   "B11+2.4",
+   "B12",
+   "B18+2.4"
+  ],
+  "6": [
+   "A05@3.3+1.6",
+   "B11@0.5+2.4",
+   "B24@6+2.5"
+  ],
+  "7": [
+   "A19",
+   "B12",
+   "B09+2.4"
+  ],
+  "8": [
+   "B10+2.5",
+   "A41@2.8+1.9",
+   "B20+2.4"
+  ],
+  "9": [
+   "B16@1.6+2.4",
+   "B03@2+2.4",
+   "A09",
+   "B00"
+  ]
+ },
+ "general": []
+}
