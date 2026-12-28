@@ -3,7 +3,6 @@ Never for shrines or graves (the chooser sees to that)."""
 from .common import *
 
 WANT, SPEED = 1.2, 1.0
-BEAT = 0.6                                          # the drum in music.py runs at 100 beats a minute
 MANGO, BRICK, CREAM, NIGHT = (255, 176, 0), (206, 66, 40), (250, 240, 220), (18, 22, 48)
 FLATS = (MANGO, BLUE, BRICK, CREAM, NIGHT)
 ON = {MANGO: (NIGHT, BLUE), BLUE: (CREAM, MANGO), BRICK: (CREAM, MANGO), CREAM: (NIGHT, BRICK), NIGHT: (CREAM, MANGO)}
@@ -74,7 +73,7 @@ def scene(sc, ctx):
             takes[i] = Take(shots[i], W, H)
             if i - 1 in takes:
                 takes.pop(i - 1).close()
-        beat = ((t0 + t) % BEAT) / BEAT
+        beat = ((t0 + t) % ctx["beat"]) / ctx["beat"]                          # the background sound's own beat (sounds.py)
         pic = zoom(takes[i].pic(f - shots[i]["a"]), 1.02 + .07 * (1 - ease(beat * 1.6)))
         g = next((x for x in groups if x[0] <= t < x[1]), groups[-1] if groups else None)
         a, b, ws, mode, key = g if g else (0, dur, [], "stack", 0)

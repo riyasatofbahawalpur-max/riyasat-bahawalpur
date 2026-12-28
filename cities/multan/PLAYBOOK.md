@@ -5,7 +5,7 @@ day**: `pipeline/` is shared, so after any change there run `python tests/test_c
 creators. All times are Pakistan time.
 
 ## What belongs to Multan
-- `cities/multan/city.json`: every setting (names, colours, voices, themes, blocked places, permission message, style).
+- `cities/multan/city.json`: every setting (names, colours, voices, sounds, themes, blocked places, permission message, style).
 - `cities/multan/content/queue/`: scripts waiting. `content/done/`: used ones. `data/history.json`: what was made.
 - `pipeline/render_styles.py` and `pipeline/styles/`: the four editing styles and the rule that picks one. They must stay clearly
   different from Bahawalpur's (`render.py`). The older "tile" look was turned down and is gone.
@@ -36,6 +36,17 @@ Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal
 - `scrapbook` circles the first mark of a clip, if it has one. A headline with a number becomes a stamp.
 - A new style needs a short sample that Zee has approved first.
 - To see a draft in another style, set `TEST_STYLE=scrapbook` together with `DRAFT=1`.
+
+## Voices and sounds: they take turns
+Zee picked these on Dec 28 2026. `VOICES`, `BEDS` and `EFFECTS` in `city.json` say which fit a theme; the one not used for longest wins,
+never the one from the reel just before or after (`styles/sounds.py`). `calm` is for shrines and graves: no drums, hammers or bangles.
+- **Narrators:** Nawaz, Elaaf, Zaviyar, Reva, on Voice Studio. Recorded by hand in Zee's Chrome, one recording for the whole reel.
+  `CITY=multan python -m pipeline.styles.sounds blue-pottery 2027-01-05` prints who is next and the words to paste (keep the blank lines).
+  Save the recording next to the clips as `voice_full.mp3`, the lines (one per scene) as `voice.txt` and the name as `voice_name.txt`.
+  Without a recording of exactly these words a reel stops; no made voice stands in. Changing one word means recording again.
+- **Background:** Rubab shaam, Bansuri subah, Dholak gali, Santoor tiles, Harmonium purana shehr. `"bed"` in a script asks for one.
+- **Effects:** his ten, plus twelve made the same way (`sounds/make_more.py`). A scene's `"sfx"` takes over that scene:
+  `"none"`, a name, or `[{"sound": "clay_crack", "on": "تڑخ"}]` to land on a word the narrator says. `clay_crack` plays only when asked for.
 
 ## Prepare several reels in one run, to save Claude usage and searches
 1. **Pick topics** from the list in the project's `topics-and-scripts.md`, then research each. Facts only from sources.

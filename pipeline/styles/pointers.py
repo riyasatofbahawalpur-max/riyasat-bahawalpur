@@ -93,15 +93,26 @@ def scene(sc, ctx):
         for m in marks:                                                        # said ones on their word, the rest in turn
             m["at"] = max(t, m["at"]) if m["at"] is not None else t
             t = m["at"] + .8
+        sc["mark_at"] = [m["at"] + .1 for m in marks]                          # sounds.py puts a light tap there
         rest = [s for s in sc["shots"] if s is not lead]
-        long = min(dur, max(2.4, marks[-1]["at"] + 1.5))
+        go, off = marks[0]["at"] - .3, 0.0                                     # the picture plays on and stops just before the first label
+        fz = float(lead.get("freeze", lead.get("t", 0) + .3))
+        shots = []
+        if go > min(fz, 1.2) + .7 and len(rest) > 1:                           # a late first label: another clip comes before it
+            off = round((go - min(fz, .9)) * FPS) / FPS
+            shots = plan({**sc, "dur": off, "shots": rest[:1]}, WANT, SPEED)
+            shots[-1]["b"] = int(round(off * FPS))
+            rest = rest[1:]
+        long = min(dur, max(off + 2.4, marks[-1]["at"] + 1.5))
         if not rest or dur - long < 1.2:
             long = dur
-        fz = float(lead.get("freeze", lead.get("t", 0) + .3))
-        shots = [{**lead, "t": max(0.0, fz - .3), "a": 0, "b": int(round(long * FPS)), "dur": long, "hold": True, "speed": 1.0, "stop": min(fz, .3)}]
+        run = min(fz, max(.05, go - off))                                      # seconds of the clip that play before it stops
+        shots.append({**lead, "t": max(0.0, fz - run), "a": int(round(off * FPS)), "b": int(round(long * FPS)), "dur": long - off, "hold": True,
+                      "speed": 1.0, "stop": run, "dark": max(go, off)})
         if long < dur:
             more = plan({**sc, "dur": dur - long, "shots": rest}, WANT, SPEED)
-            shots += [{**s, "a": s["a"] + shots[0]["b"], "b": s["b"] + shots[0]["b"]} for s in more]
+            at = shots[-1]["b"]
+            shots += [{**s, "a": s["a"] + at, "b": s["b"] + at} for s in more]
             shots[-1]["b"] = int(round(dur * FPS))
     else:
         marks, shots = [], plan(sc, WANT, SPEED)
@@ -128,7 +139,7 @@ def scene(sc, ctx):
         x = src.copy()
         if "stop" in s:
             out = s["b"] / FPS
-            k = ease((t - s["stop"]) / .2) * (1 if i == len(shots) - 1 else 1 - ease((t - out + .2) / .2))
+            k = ease((t - s["dark"]) / .2) * (1 if i == len(shots) - 1 else 1 - ease((t - out + .2) / .2))
             on = [m for m in marks if t >= m["at"]]
             x = spot(x, [(m["x"] * W, m["y"] * H, m.get("r", .12) * W) for m in on if not m.get("zoom")], k)
             slots = []

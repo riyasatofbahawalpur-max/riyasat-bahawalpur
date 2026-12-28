@@ -79,6 +79,10 @@ STYLE = "render"                          # the module that edits the reel
 THEME_VOICES = {}                         # theme -> voice; empty = the daily rotation in GEMINI_VOICES
 SFX_CUTS = {}                             # theme (or "default") -> sounds on scene changes; empty = the kit in sfx.py
 MIN_CLIP_SEC = 0                          # saved clips shorter than this are not used
+VOICES = {}                               # theme -> recorded narrators that fit, they take turns (styles/sounds.py)
+BEDS = {}                                 # theme -> background sounds that fit, they take turns
+EFFECTS = {}                              # theme -> sound effects that fit, they take turns
+ONLY_RECORDED = False                     # True: the narrator is recorded by hand and saved next to the clips, no made voice stands in
 STYLES = {}                               # theme -> editing styles that fit, best first (render_styles.py)
 ONLY_APPROVED = False                     # True: only make queued scripts with approved footage, never invent a reel
 CREDITS_LOG = True                        # write creators to data/credits.csv (public)

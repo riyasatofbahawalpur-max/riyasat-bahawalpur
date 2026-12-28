@@ -350,7 +350,7 @@ def end_card(workdir):
     return out
 
 
-def assemble(script, workdir, out_path, make_end=None, make_music=None):
+def assemble(script, workdir, out_path, make_end=None, make_music=None, make_events=None):
     parts = [Path(s["file"]) for s in script["scenes"]] + [(make_end or end_card)(workdir)]
     lst = workdir / "concat.txt"
     lst.write_text("".join(f"file '{p}'\n" for p in parts))
@@ -372,7 +372,7 @@ def assemble(script, workdir, out_path, make_end=None, make_music=None):
     fx = workdir / "sfx.wav"
     fx_gain = 1.0
     if sfx.SOUNDS:
-        script["sfx_used"] = sfx.track(sfx.reel_events(script, durs), total, fx, sfx.loudness(joined))
+        script["sfx_used"] = sfx.track((make_events or sfx.reel_events)(script, durs), total, fx, sfx.loudness(joined))
     else:                       # sound kit missing: old generated whoosh on each cut
         one = audio.make_whoosh(workdir / "whoosh.wav")
         audio.repeat_at(one, [max(0, c - 0.22) for c in cuts], total, fx)

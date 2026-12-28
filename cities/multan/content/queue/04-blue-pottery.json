@@ -30,55 +30,109 @@
    "instagram_hashtags": [
     "multanibluepottery",
     "bluepotterymultan"
+   ],
+   "sfx": [
+    {
+     "sound": "kiln_breath",
+     "at": 0.45,
+     "gain": 3
+    }
    ]
   },
   {
    "n": 2,
    "vo": "یہ ہے ملتان کی کاشی گری… وہ ہنر جو اس شہر کی پہچان ہے۔",
    "on_screen": "کاشی گری",
-   "visual": "Shelves full of blue pottery"
+   "visual": "Shelves full of blue pottery",
+   "sfx": [
+    {
+     "sound": "tile_tap",
+     "at": 0.25,
+     "gain": 3
+    }
+   ]
   },
   {
    "n": 3,
    "vo": "یہ سادہ برتن مٹی کے ہیں… وہ مٹی جو تھرپارکر، سوات اور کوئٹہ سے یہاں آتی ہے۔",
    "on_screen": "تین جگہ کی مٹی",
-   "visual": "Plain pots waiting on shelves"
+   "visual": "Plain pots waiting on shelves",
+   "sfx": "clay_matka"
   },
   {
    "n": 4,
    "vo": "مٹی چھانی جاتی ہے… گوندھی جاتی ہے… پھر اس ورکشاپ میں برتن کی شکل لیتی ہے۔",
    "on_screen": "مٹی سے برتن",
-   "visual": "Workshop full of plain pots"
+   "visual": "Workshop full of plain pots",
+   "sfx": [
+    {
+     "sound": "water_pour",
+     "on": "گوندھی"
+    },
+    {
+     "sound": "potter_wheel",
+     "on": "ورکشاپ"
+    }
+   ]
   },
   {
    "n": 5,
    "vo": "پہلی آگ کے بعد برتن بالکل سادہ نکلتا ہے… اور تب کاریگر کا برش چلتا ہے۔",
    "on_screen": "پہلی آگ",
-   "visual": "Plain fired pots, painter picks up brush"
+   "visual": "Plain fired pots, painter picks up brush",
+   "sfx": [
+    {
+     "sound": "brush_sweep",
+     "on": "برش"
+    }
+   ]
   },
   {
    "n": 6,
    "vo": "پھول… بیلیں… اور بال جیسی باریک لکیریں… سب ہاتھ سے۔",
    "on_screen": "سب ہاتھ سے",
-   "visual": "Brush painting blue flowers"
+   "visual": "Brush painting blue flowers",
+   "sfx": "none"
   },
   {
    "n": 7,
    "vo": "پھر برتن پر شیشے جیسی تہہ چڑھتی ہے… اور وہ دوبارہ بھٹی میں جاتا ہے… تقریباً بارہ سو ڈگری پر۔",
    "on_screen": "۱۲۰۰ ڈگری",
-   "visual": "Glazing, then the kiln"
+   "visual": "Glazing, then the kiln",
+   "sfx": [
+    {
+     "sound": "santoor_rise",
+     "at": 0.6
+    },
+    {
+     "sound": "kiln_breath",
+     "on": "دوبارہ"
+    }
+   ]
   },
   {
    "n": 8,
    "vo": "آنچ آہستہ آہستہ بڑھائی جاتی ہے… جلدی کی… تو برتن تڑخ جاتا ہے۔",
    "on_screen": "جلدی منع ہے",
-   "visual": "Kiln fire, waiting"
+   "visual": "Kiln fire, waiting",
+   "sfx": [
+    {
+     "sound": "clay_crack",
+     "on": "تڑخ"
+    }
+   ]
   },
   {
    "n": 9,
    "vo": "اور جب بھٹی کھلتی ہے… تو سامنے ہوتا ہے وہی نیلا رنگ… جو آگ سے نکلتا ہے۔",
    "on_screen": "ملتان کا نیلا",
-   "visual": "Pots taken out, shining blue"
+   "visual": "Pots taken out, shining blue",
+   "sfx": [
+    {
+     "sound": "flute_flick",
+     "on": "وہی"
+    }
+   ]
   }
  ],
  "caption": "یہ نیلا رنگ آگ سے نکلتا ہے… ایک بار نہیں، دو بار 🔥\nMultan ki kashigari: mitti se neele phoolon tak.\n\n#MultanNagri #Multan #BluePottery #MultaniBluePottery #Kashigari #ملتان #کاشی_گری #Pakistan",

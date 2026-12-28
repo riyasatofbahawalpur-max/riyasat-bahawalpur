@@ -378,6 +378,13 @@ def narrate(scenes, workdir, voice_name=None, saved=None):
     old = saved and (saved / "voice_full.mp3").exists() and (saved / "voice.txt").exists() and saved / "voice_full.mp3"
     if old and (saved / "voice.txt").read_text(encoding="utf-8").strip() != spoken(scenes).strip():
         old = None
+    if C.ONLY_RECORDED and not os.getenv("SILENT_VOICE"):
+        if not old:
+            raise RuntimeError("no recording for these words: save voice_full.mp3 and voice.txt next to the clips")
+        engine = narrate_whole(scenes, workdir, reel_voice, old)      # if it can't be cut into scenes, the reel stops here
+        print(f"[voice] engine: {engine}", flush=True)
+        (workdir / "voice.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1))
+        return scenes
     if old or C.VOICE_ENGINE == "gemini" and C.GEMINI_KEY and not os.getenv("SILENT_VOICE"):
         try:
             engine = narrate_whole(scenes, workdir, reel_voice, old)

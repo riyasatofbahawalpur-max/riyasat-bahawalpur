@@ -76,6 +76,63 @@ def styles():
         print(f"  {f.name}: {st.pick(json.loads(f.read_text()), [], '2027-01-10', config.STYLES)}")
 
 
+def sounds():
+    """Zee's voices, background sounds and effects take turns, fit the topic, and stay calm at shrines."""
+    import datetime, random, wave
+    import numpy as np
+    from pipeline import config, sfx, voice
+    from pipeline.styles import sounds as so, is_sacred, pick
+    say = lambda theme, **k: {"topic": "x", "theme": theme, "scenes": [{"n": i, "vo": "ایک", "on_screen": "", "visual": ""} for i in range(1, 10)], **k}
+    themes = set(config.THEMES.values()) | {"calm"}
+    assert set(config.VOICES) == set(config.BEDS) == themes and set(config.EFFECTS) == themes | {"ends", "ends_calm"}
+    names = lambda t: {n for v in t.values() for n in v}
+    assert names(config.VOICES) == {"Nawaz", "Elaaf", "Zaviyar", "Reva"} and names(config.BEDS) == set(so.LOOP)
+    picked = {k for k, v in sfx.CITY.items() if v["picked_by"] == "Zee"}
+    assert len(picked) == 10 and picked <= names(config.EFFECTS) and names(config.EFFECTS) <= set(sfx.CITY)
+    assert set(sfx.CITY) - names(config.EFFECTS) == {"clay_crack"}                  # only when a script asks for it by name
+    loud = {"dholak_roll", "naqqara_hit", "glass_bangles", "copper_hammer", "ghungroo", "tonga_hooves"}
+    assert not loud & set(config.EFFECTS["calm"] + config.EFFECTS["ends_calm"]) and "dholak_gali" not in config.BEDS["calm"]
+    assert all((so.DIR / "effects" / f"{n}.mp3").exists() for n in sfx.CITY) and all((so.DIR / "beds" / f"{n}.mp3").exists() for n in so.LOOP)
+    r, h, durs = random.Random(3), [], [5.0] * 9
+    for d in range(120):
+        day = str(datetime.date(2027, 1, 1) + datetime.timedelta(d))
+        s = say(config.THEMES[(datetime.date(2027, 1, 1) + datetime.timedelta(d)).weekday()], sacred=r.random() < .2)
+        style, calm = pick(s, h, day, config.STYLES)[0], is_sacred(s)
+        s["voice"], s["bed"] = so.narrator(s, h, day, calm), so.bed(s, h, day, calm, style)
+        ev = so.events(s, durs, ["swish-soft"], h, day, calm)
+        assert all(sfx.resolve(n) for _, n, _ in ev) and not (calm and loud & {n for _, n, _ in ev})
+        assert style != "big_words" or s["bed"] in so.ON_BEAT
+        h.append({"post_date": day, "style": style, **{k: s[k] for k in ("voice", "bed", "effects")}, "calm": calm})
+    for k in ("voice", "bed"):
+        assert all(a[k] != b[k] for a, b in zip(h, h[1:])), f"the same {k} twice in a row"
+        print(k, {n: sum(x[k] == n for x in h) for n in sorted({x[k] for x in h})})
+    print("effects", {n: sum(n in x["effects"] for x in h) for n in sorted(sfx.CITY)})
+    # every background sound runs a whole reel without a hole or a jump, and all are equally loud
+    level = []
+    for n in so.LOOP:
+        p = so.play(n, Path(tempfile.mkdtemp()) / "b.wav", 62)
+        with wave.open(str(p)) as w:
+            x = np.frombuffer(w.readframes(w.getnframes()), "<i2").reshape(-1, 2).mean(1) / 32768
+        assert abs(len(x) / 48000 - 62) < .01
+        rms = np.sqrt((x[:60 * 48000].reshape(-1, 48000) ** 2).mean(1))
+        assert rms[1:].min() > .15 * np.median(rms), (n, rms.min(), np.median(rms))
+        a, b, _ = so.LOOP[n]
+        j = np.abs(np.diff(x))
+        for at in (b, 2 * b - a):
+            i = int(at * 48000)
+            if i < len(j) - 4000:
+                assert j[i - 200:i + 3200].max() <= j.max() * .999 or j[i - 200:i + 3200].max() < 3 * np.quantile(j, .9999), (n, at)
+        level.append(round(20 * np.log10(np.sqrt((x ** 2).mean())), 1))
+    assert max(level) - min(level) < 3, level
+    print("beds", dict(zip(so.LOOP, level)))
+    # without a recording the reel stops, no made voice stands in
+    try:
+        voice.narrate(say("hunar")["scenes"], Path(tempfile.mkdtemp()), saved=None)
+        raise AssertionError("a reel was made without a recording")
+    except RuntimeError as e:
+        assert "recording" in str(e)
+
+
 def short_clips():
     from pipeline import render, qa
     d = Path(tempfile.mkdtemp())
@@ -99,5 +156,5 @@ if __name__ == "__main__":
         globals()[sys.argv[1]]()
         print("ok", sys.argv[1])
     else:
-        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("short_clips", "")):
+        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", "")):
             subprocess.run([sys.executable, __file__, name], check=True, env={**os.environ, "CITY": city})

@@ -20,6 +20,9 @@ STAND_IN = {"r-button-1": "pop-small-in", "r-button-2": "pop-medium-in", "r-butt
             "r-power-up": "riser-1s-soft", "r-enter": "click-button-medium", "r-type": "keyboard-typing-steady-medium",
             "r-click-beatbox": "pop-medium-in"}
 _failed = set()
+# A city can bring sounds of its own (cities/<city>/sounds/effects.json and effects/*.mp3). Bahawalpur has none.
+OWN = config.CITY_DIR / "sounds" if config.CITY != "bahawalpur" else None
+CITY = json.loads((OWN / "effects.json").read_text()) if OWN and (OWN / "effects.json").exists() else {}
 
 
 def pack_file(name):
@@ -46,7 +49,7 @@ def pack_file(name):
 
 
 def info_of(sid):
-    return PACK.get(sid) or SOUNDS[sid]
+    return CITY.get(sid) or PACK.get(sid) or SOUNDS[sid]
 
 # scene changes: quiet and organic for places/history, a bit quicker for news
 CUTS = {
@@ -79,6 +82,8 @@ DIGITS = re.compile(r"[0-9۰-۹٠-٩]")
 
 
 def resolve(name):
+    if name in CITY:
+        return name
     name = ALIASES.get(name, name)
     if name in PACK:
         if pack_file(name):
@@ -88,7 +93,7 @@ def resolve(name):
 
 
 def _load(name):
-    src = pack_file(name) if name in PACK else DIR / f"{name}.wav"
+    src = OWN / "effects" / f"{name}.mp3" if name in CITY else pack_file(name) if name in PACK else DIR / f"{name}.wav"
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-f", "f32le", "-ac", "2",
                           "-ar", str(SR), "-"], capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy()

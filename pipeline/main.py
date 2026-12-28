@@ -78,6 +78,9 @@ def run(theme=None, test=False):
     voice.narrate(script["scenes"], work / "voice", C.GEMINI_VOICE or C.THEME_VOICES.get(script.get("theme")),
                   saved=footage.library_dir(script.get("topic", "")) if C.ONLY_APPROVED else None)
 
+    who = footage.library_dir(script.get("topic", "")) / "voice_name.txt"
+    if C.ONLY_RECORDED and who.exists():
+        script["voice"] = who.read_text(encoding="utf-8").strip()
     if test:
         tf = json.loads((C.ROOT / "test_footage.json").read_text())
         for i, sc in enumerate(script["scenes"]):
@@ -153,7 +156,7 @@ def run(theme=None, test=False):
         plan.save_history({"date": today, "post_date": today,
                            "made": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "topic": script.get("topic"), "episode": script.get("episode"),
                            "theme": script.get("theme"), "format": script.get("format"),
-                           **({"style": script["style"]} if script.get("style") else {})})
+                           **{k: script[k] for k in ("style", "voice", "bed", "effects") if script.get(k)}})
         if script.get("_queue_file"):
             q = Path(script["_queue_file"])
             shutil.move(str(q), str(C.DONE / q.name))

@@ -3,17 +3,21 @@ Same job as render.py, which stays Bahawalpur's own look."""
 import importlib, json, os, subprocess
 import numpy as np
 from . import config, render as base, styles
-from .styles import common, music
+from .styles import common, sounds
 
 C = config
 W, H, FPS = C.W, C.H, C.FPS
 _now = {}
 
 
+def _history():
+    f = C.DATA / "history.json"
+    return json.loads(f.read_text()) if f.exists() else []
+
+
 def choose(script, day=None):
     """TEST_STYLE lets a private draft try another style; a real reel always follows the rule."""
-    f = C.DATA / "history.json"
-    style, why = styles.pick(script, json.loads(f.read_text()) if f.exists() else [], day or script.get("post_date") or "9999", C.STYLES)
+    style, why = styles.pick(script, _history(), day or script.get("post_date") or "9999", C.STYLES)
     want = os.getenv("TEST_STYLE", "").strip()
     if want and os.getenv("DRAFT") == "1" and (want in styles.CALM or want in styles.ALL and not styles.is_sacred(script)):
         style, why = want, "asked for in this test"
@@ -25,6 +29,9 @@ def prepare(script):
     style, why = choose(script)
     script["style"], script["style_why"] = style, why
     print(f"[style] {style}: {why}", flush=True)
+    sacred, day = styles.is_sacred(script), script.get("post_date") or "9999"
+    script["bed"] = sounds.bed(script, _history(), day, sacred, style)
+    print(f"[sound] background: {script['bed']}", flush=True)
     mod = importlib.import_module(f".styles.{style}", __package__)
     start, t = {}, 0.0
     for sc in script["scenes"]:
@@ -32,7 +39,7 @@ def prepare(script):
         t += round((sc["audio_dur"] + .25) * FPS) / FPS
     common.LAST.clear()
     _now.update(style=style, mod=mod, start=start, first=script["scenes"][0]["n"], total=len(script["scenes"]),
-                order=[s["n"] for s in script["scenes"]], sacred=styles.is_sacred(script), mem={}, last={})
+                order=[s["n"] for s in script["scenes"]], sacred=sacred, beat=sounds.beat(script["bed"]), day=day, mem={}, last={})
     if style == "pointers" and sum(bool(s.get("marks")) for sc in script["scenes"] for s in sc["shots"]) < 3:
         print("[style] fewer than three clips have circles and labels (\"marks\" in library.json): this style needs them", flush=True)
 
@@ -64,7 +71,7 @@ def open_scene(scene, issues):
     before = _now["order"].index(n) - 1                                   # a scene made again starts from what was there the first time
     mem = dict(_now["last"].get(_now["order"][before], {})) if before >= 0 else {}
     ctx = {"first": n == _now["first"], "k": _now["order"].index(n), "total": _now["total"], "start": _now["start"][n], "boxes": boxes,
-           "issues": issues, "sacred": _now["sacred"], "mem": mem}
+           "issues": issues, "sacred": _now["sacred"], "beat": _now["beat"], "mem": mem}
     shots, frames, close = _now["mod"].scene(scene, ctx)
     scene["used"], scene["boxes"] = common.used(shots), boxes
     _now["last"][n] = mem
@@ -95,6 +102,6 @@ def end_card(workdir):
 
 def assemble(script, workdir, out_path):
     sacred = _now["sacred"]
-    C.SFX_CUTS = {"default": ["whoosh-slow-soft", "foley-fabric-slide"] if sacred else _now["mod"].SFX}       # nothing playful at a shrine
-    bed = "cinema" if sacred else _now["style"]
-    return base.assemble(script, workdir, out_path, make_end=end_card, make_music=lambda p, sec, seed=7: music.make(bed, p, sec, seed))
+    moves = ["whoosh-slow-soft", "foley-fabric-slide"] if sacred else _now["mod"].SFX       # nothing playful at a shrine
+    return base.assemble(script, workdir, out_path, make_end=end_card, make_music=lambda p, sec, seed=7: sounds.play(script["bed"], p, sec),
+                         make_events=lambda s, durs: sounds.events(s, durs, moves, _history(), _now["day"], sacred))
