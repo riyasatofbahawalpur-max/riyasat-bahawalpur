@@ -110,13 +110,16 @@ def words(script, audio):
     """Nobody hears a hand-made recording before the reel is made: have it written down, without showing the script, and compare."""
     import difflib
     try:
-        got = gemini.ask_json('Listen to this Urdu narration. Write down exactly what is said, word for word, in Urdu script. Do not correct or '
+        got = gemini.ask_json('Listen to this Urdu narration. Write down exactly what is said, word for word, in Urdu letters (the Arabic alphabet, never Devanagari). Do not correct or '
                               'complete anything. Reply in JSON: {"text": "...", "flaws": ["anything wrong in the reading, such as a word cut '
                               'off, repeated, garbled or read in another language, with its second"]}',
                               images=[(open(audio, "rb").read(), "audio/mpeg")], temperature=0.0)
     except Exception as e:
         print("[qa] the words were not checked:", e)
         return {"checked": False}
+    if len(re.findall(r"[\u0600-\u06ff]", got.get("text", ""))) < 40:           # it answered in other letters: read this one yourself
+        print("[qa] the recording was written down in other letters, so read it against the script:", got.get("text", ""))
+        return {"checked": False, "flaws": got.get("flaws") or [], "heard": got.get("text", "")}
     norm = lambda t: re.sub(r"[^\w\s]", " ", re.sub(r"[\u064b-\u0652\u0670]", "", t).replace("ي", "ی").replace("ك", "ک").replace("ئ", "ی")).split()
     a, b = norm(" ".join(s["vo"] for s in script["scenes"])), norm(got.get("text", ""))
     m = difflib.SequenceMatcher(None, a, b, autojunk=False)
