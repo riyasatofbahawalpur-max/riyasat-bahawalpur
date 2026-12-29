@@ -1,0 +1,17 @@
+name: Private edit runner
+# Public repository: inputs and results travel locked, and nothing about them is printed or uploaded as an artifact.
+on:
+  push:
+    branches: [lv-edit]
+    paths: [go.txt]
+permissions:
+  contents: write
+concurrency: lv-edit
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Work
+        run: bash runner.sh
