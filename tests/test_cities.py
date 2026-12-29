@@ -151,10 +151,25 @@ def short_clips():
     assert qa.shots({"used": [{"dur": 3, "room": 1.2}], "dur": 3})
 
 
+def scene_cuts():
+    """A scene that ends on a short pause (0.3 s) after longer pauses inside it is still cut at its own end."""
+    from pipeline import voice
+    scenes = [{"vo": "a" * 30 + "… " + "b" * 25 + "۔"}, {"vo": "c" * 28 + "… " + "d" * 9 + "… " + "e" * 9 + "۔"},
+              {"vo": "f" * 32 + "… " + "g" * 18 + "۔"}]
+    t, gaps = 0.0, []
+    for size, quiet in ((30, .55), (25, .5), (28, .5), (9, .6), (9, .3), (32, .6), (18, 0)):
+        t += size * 0.07
+        if quiet:
+            gaps.append((t, t + quiet))
+            t += quiet
+    assert voice._cuts_by_clause(scenes, lambda noise: gaps, t) == [gaps[1], gaps[4]]
+    assert voice._cuts_by_clause(scenes, lambda noise: gaps[:3], t) is None
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1:
         globals()[sys.argv[1]]()
         print("ok", sys.argv[1])
     else:
-        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", "")):
+        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", ""), ("scene_cuts", "multan")):
             subprocess.run([sys.executable, __file__, name], check=True, env={**os.environ, "CITY": city})

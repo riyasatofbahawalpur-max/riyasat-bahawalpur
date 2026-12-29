@@ -293,6 +293,45 @@ def _silences(path, noise="-38dB", d=0.35):
     return [(a, b) for a, b in zip(st, en)]
 
 
+def _cuts_by_clause(scenes, listen, dur):
+    """The pauses that end each scene, found by laying every clause of the words (… ، ۔) on the pauses in order.
+    A scene can end on a shorter pause than the ones inside it, so the longest pauses alone are not enough.
+    listen(noise) gives the pauses heard at that level. None when the reading has fewer pauses than clauses."""
+    import math, re
+    clauses, ends = [], []
+    for sc in scenes:
+        clauses += [len(c.strip()) for c in re.split(r"[…،۔؟!]+", sc["vo"]) if c.strip()]
+        ends.append(len(clauses) - 1)
+    n, INF, found = len(clauses), float("inf"), None
+    for noise in ("-38dB", "-34dB", "-30dB", "-27dB"):
+        gaps = listen(noise)
+        m = len(gaps)
+        if m < n - 1:
+            continue
+        quiet = sum(y - x for x, y in gaps)
+        rate = (dur - quiet) / sum(clauses)
+        starts, stops = [0.0] + [y for _, y in gaps], [x for x, _ in gaps] + [dur]
+        fit = lambda c, a, b: math.log(max(0.05, stops[b] - starts[a]) / (c * rate + 0.1)) ** 2
+        cost = [[INF] * (m + 1) for _ in range(n)]
+        back = [[-1] * (m + 1) for _ in range(n)]
+        for j in range(m + 1):
+            cost[0][j] = fit(clauses[0], 0, j)
+        for i in range(1, n):
+            for j in range(i, m + 1):
+                for k in range(i - 1, j):
+                    c = cost[i - 1][k] + fit(clauses[i], k + 1, j) - 0.3 * (gaps[k][1] - gaps[k][0])
+                    if c < cost[i][j]:
+                        cost[i][j], back[i][j] = c, k
+        if cost[n - 1][m] < INF and (found is None or cost[n - 1][m] < found[0]):
+            path, j = [m], m
+            for i in range(n - 1, 0, -1):
+                j = back[i][j]
+                path.append(j)
+            path.reverse()
+            found = (cost[n - 1][m], [gaps[path[e]] for e in ends[:-1]])
+    return found and found[1]
+
+
 def narrate_whole(scenes, workdir, voice_name, saved=None):
     """One Gemini request for the whole reel (free-tier speech has a small daily request limit),
     then cut it into scenes at the longest pauses. Returns True if it worked."""
@@ -313,6 +352,7 @@ def narrate_whole(scenes, workdir, voice_name, saved=None):
         nth = lambda gs: sorted((y - x for x, y in gs), reverse=True)[n - 2] if len(gs) >= n - 1 else 0
         gaps = max([gaps] + [inside(_silences(full, noise=f"{db}dB", d=0.25)) for db in (-34, -30, -27)], key=nth)
     chars = [max(1, len(sc["vo"])) for sc in scenes]
+    by_clause = C.CITY != "bahawalpur" and _cuts_by_clause(scenes, lambda noise: inside(_silences(full, noise=noise, d=0.15)), dur)
     import math
     # pick the n-1 pauses that are long (paragraph breaks) AND give each scene a length that fits its text
     m = len(gaps)
@@ -338,7 +378,7 @@ def narrate_whole(scenes, workdir, voice_name, saved=None):
     idx = [last]
     for i in range(n - 2, 0, -1):
         idx.append(back[i][idx[-1]])
-    cuts = [gaps[j] for j in sorted(idx)]
+    cuts = by_clause or [gaps[j] for j in sorted(idx)]
     if len(cuts) != n - 1:
         raise RuntimeError("could not find scene pauses")
     print("[voice] pauses used: " + ", ".join(f"{(x + y) / 2:.1f}s({y - x:.2f})" for x, y in cuts), flush=True)
