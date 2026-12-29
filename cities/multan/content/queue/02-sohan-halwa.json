@@ -27,59 +27,120 @@
    "instagram_hashtags": [
     "multanisohanhalwa",
     "sohanhalwa"
+   ],
+   "sfx": [
+    {
+     "sound": "ghee_sizzle",
+     "at": 0.25,
+     "gain": 3
+    }
    ]
   },
   {
    "n": 2,
-   "vo": "اندر اُگائی ہوئی گندم کا آٹا ہے… دودھ ہے… اور چینی۔",
+   "vo": "اندر کونپل نکلی گندم کا آٹا ہے… دودھ ہے… اور چینی۔",
    "on_screen": "گندم، دودھ، چینی",
-   "visual": "Mixture in the pan"
+   "visual": "Mixture in the pan",
+   "sfx": [
+    {
+     "sound": "water_pour",
+     "on": "دودھ"
+    }
+   ]
   },
   {
    "n": 3,
    "vo": "کاریگر کے ہاتھ میں بانس کا لمبا ڈنڈا ہے… جسے کھرپی کہتے ہیں۔",
    "on_screen": "کھرپی",
-   "visual": "Worker stirring with a long stick"
+   "visual": "Worker stirring with a long stick",
+   "sfx": [
+    {
+     "sound": "ladle_tap",
+     "at": 0.25
+    }
+   ]
   },
   {
    "n": 4,
    "vo": "وہ اسے ہلاتا رہتا ہے… ہلاتا رہتا ہے… پورے سات سے آٹھ گھنٹے۔",
    "on_screen": "۷ سے ۸ گھنٹے",
-   "visual": "Close view of stirring, arms and pan"
+   "visual": "Close view of stirring, arms and pan",
+   "sfx": [
+    {
+     "sound": "dholak_roll",
+     "on": "پورے"
+    }
+   ]
   },
   {
    "n": 5,
    "vo": "رنگ گہرا سنہرا ہوتا ہے… پھر اس میں گھی اترتا ہے… اور خوشبو پوری گلی میں پھیل جاتی ہے۔",
    "on_screen": "گھی کی خوشبو",
-   "visual": "Ghee poured in, golden halwa bubbling"
+   "visual": "Ghee poured in, golden halwa bubbling",
+   "sfx": [
+    {
+     "sound": "ghee_sizzle",
+     "on": "گھی",
+     "gain": 2
+    }
+   ]
   },
   {
    "n": 6,
    "vo": "پھر میوے پڑتے ہیں… اور گرم حلوہ تھالوں میں ڈال دیا جاتا ہے۔",
    "on_screen": "میوے ہی میوے",
-   "visual": "Halwa poured in round trays, nuts on top"
+   "visual": "Halwa poured in round trays, nuts on top",
+   "sfx": [
+    {
+     "sound": "glass_bangles",
+     "on": "میوے"
+    },
+    {
+     "sound": "ladle_tap",
+     "on": "تھالوں"
+    }
+   ]
   },
   {
    "n": 7,
    "vo": "مگر ابھی نہیں… اسے جمنے میں تین سے چار گھنٹے اور لگیں گے۔",
    "on_screen": "ابھی اور انتظار",
-   "visual": "Trays stacked up, halwa in shop trays"
+   "visual": "Trays stacked up, halwa in shop trays",
+   "sfx": [
+    {
+     "sound": "tower_bell",
+     "on": "تین"
+    }
+   ]
   },
   {
    "n": 8,
    "vo": "کہتے ہیں اس کا نام سوہن نامی ایک حلوائی پر پڑا… کہانی ہے، پکا ثبوت نہیں۔",
    "on_screen": "سوہن کون تھا؟",
-   "visual": "Shop counter, tins and boxes"
+   "visual": "Shop counter, tins and boxes",
+   "sfx": [
+    {
+     "sound": "flute_flick",
+     "on": "سوہن"
+    }
+   ]
   },
   {
    "n": 9,
    "vo": "پھر ڈبہ کھلتا ہے… اور پہلے ہی ٹکڑے پر سمجھ آ جاتی ہے… کہ یہ کڑاہی صبح سے کیوں چل رہی تھی۔",
    "on_screen": "پہلا ٹکڑا",
-   "visual": "Open box of halwa in a hand"
+   "visual": "Open box of halwa in a hand",
+   "sfx": [
+    {
+     "sound": "clay_matka",
+     "on": "ٹکڑے"
+    }
+   ]
   }
  ],
  "caption": "یہ کڑاہی صبح سے چل رہی ہے… اور اب بھی وقت نہیں ہوا 🍯\nMultan ka sohan halwa: 7 se 8 ghante, ek kaarigar, ek karahi.\n\n#MultanNagri #Multan #SohanHalwa #MultaniSohanHalwa #MultanFood #ملتان #سوہن_حلوہ #Pakistan",
  "sources": [
-  "https://artsandculture.google.com/story/3gVx-TrV_Za6Kg"
+  "https://artsandculture.google.com/story/3gVx-TrV_Za6Kg",
+  "https://www.dawn.com/news/1156561/exploring-the-legends-of-sohan-halwah"
  ]
 }
