@@ -45,11 +45,13 @@ def prepare(script):
 
 
 def _writer(path, audio_path, seconds):
+    grainy = _now["style"] == "cinema"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     cmd += ["-i", str(audio_path)] if audio_path else ["-f", "lavfi", "-t", f"{seconds:.3f}", "-i", "anullsrc=r=48000:cl=stereo"]
     cmd += ["-filter_complex", f"[1:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=duration={seconds:.3f}[a]",
-            "-map", "0:v", "-map", "[a]", "-t", f"{seconds:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
-            "-crf", "20", "-maxrate", "16M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(path)]
+            "-map", "0:v", "-map", "[a]", "-t", f"{seconds:.3f}", "-r", str(FPS), "-c:v", "libx264",
+            "-preset", "fast" if grainy else "veryfast", "-crf", "22" if grainy else "20",       # film grain would make a 100 MB file
+            "-maxrate", "8M" if grainy else "16M", "-bufsize", "12M" if grainy else "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(path)]
     return subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
 
 

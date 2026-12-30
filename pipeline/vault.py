@@ -99,8 +99,7 @@ def _pack(folder, members, dst, key):
     t = Path(tempfile.mkdtemp()) / "x.tar"
     sh("tar", "-C", folder, "-cf", t, *members)
     if t.stat().st_size > MAX_MB * 1e6:
-        print(f"[vault] {dst.name} is {t.stat().st_size / 1e6:.0f} MB, too big to save; skipped")
-        return
+        raise SystemExit(f"[vault] {dst.name} is {t.stat().st_size / 1e6:.0f} MB, too big to save")
     dst.parent.mkdir(parents=True, exist_ok=True)
     _enc(t, dst, key)
     t.unlink()

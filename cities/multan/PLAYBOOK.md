@@ -30,7 +30,9 @@ Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal
   into `script.json` and `history.json`.
 - Shrines and graves only get `cinema` or `pointers`, with calm sound. The code reads the script for words like مزار; also set `"sacred": true`
   whenever a shrine or grave is shown. Don't plan more than two such reels in a row, or the two calm styles run out.
-- `cinema`: give each scene `"en"`, its line in at most 7 English words, and the first scene `"title_en"`. Best with steady clips of 3 seconds or more.
+- Drafts are not written into `history.json`, so check by hand which voice and style the last drafts used: blue pottery Nawaz (pointers), sohan halwa
+  Elaaf (big_words), Shah Rukn-e-Alam Reva (cinema). Zaviyar is next where he fits. Write years in words, so the voice reads them right.
+- `cinema`: the film colour darkens a picture, so leave out clips that are already dark. Give each scene `"en"`, its line in at most 7 English words, and the first scene `"title_en"`. Best with steady clips of 3 seconds or more.
 - `pointers`: at least three scenes need a clip with `"freeze"` and `"marks"` (circles and labels; the top of `styles/pointers.py` shows how).
   Look at the frozen picture, name only what is really there, and keep circles above 62% of the height, because captions sit below.
 - `scrapbook` circles the first mark of a clip, if it has one. A headline with a number becomes a stamp.
@@ -40,7 +42,7 @@ Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal
 ## Voices and sounds: they take turns
 Zee picked these on Dec 28 2026. `VOICES`, `BEDS` and `EFFECTS` in `city.json` say which fit a theme; the one not used for longest wins,
 never the one from the reel just before or after (`styles/sounds.py`). `calm` is for shrines and graves: no drums, hammers or bangles.
-- **Narrators:** Nawaz, Elaaf, Zaviyar, Reva, on Voice Studio. Recorded by hand in Zee's Chrome, one recording for the whole reel.
+- **Narrators:** Nawaz, Elaaf, Zaviyar, Reva (the one named "Reva - Warm Urdu Narration", at speed 1.15 because she reads slowly), on Voice Studio. Recorded by hand in Zee's Chrome, one recording for the whole reel.
   `CITY=multan python -m pipeline.styles.sounds blue-pottery 2027-01-05` prints who is next and the words to paste (keep the blank lines).
   Save the recording next to the clips as `voice_full.mp3`, the lines (one per scene) as `voice.txt` and the name as `voice_name.txt`.
   Without a recording of exactly these words a reel stops; no made voice stands in. Changing one word means recording again.
