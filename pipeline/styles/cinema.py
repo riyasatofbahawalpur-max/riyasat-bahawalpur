@@ -106,7 +106,7 @@ def scene(sc, ctx):
                     y = 1385
                 write(fr, u, "gulzar", 74, MID, y - (22 if en else 0), (252, 248, 238), k, fit=ROOM)
                 if en:
-                    write(fr, en, "serif", 36, MID, y + 68, (232, 214, 176), k, fit=ROOM)
+                    write(fr, en, "serif", 36, MID, y + 80, (232, 214, 176), k, fit=ROOM)
                 break
         write(fr, credit_text(s["credit"]), "inter", 27, MID, 1553, DIM)
         return fr

@@ -378,7 +378,10 @@ def narrate_whole(scenes, workdir, voice_name, saved=None):
     idx = [last]
     for i in range(n - 2, 0, -1):
         idx.append(back[i][idx[-1]])
-    cuts = by_clause or [gaps[j] for j in sorted(idx)]
+    cuts = [gaps[j] for j in sorted(idx)]
+    length = lambda gs: sum(y - x for x, y in gs)
+    if by_clause and length(cuts) < 1.5 * length(by_clause):      # clearly longer pauses elsewhere mean the clauses were laid wrong
+        cuts = by_clause
     if len(cuts) != n - 1:
         raise RuntimeError("could not find scene pauses")
     print("[voice] pauses used: " + ", ".join(f"{(x + y) / 2:.1f}s({y - x:.2f})" for x, y in cuts), flush=True)
