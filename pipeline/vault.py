@@ -95,11 +95,16 @@ def my_key(d, pem):
     return k
 
 
-def _pack(folder, members, dst, key):
+def _pack(folder, members, dst, key, spare=False):
+    """spare: a search result that may be left out when it is too big; a reel or a clip set may not."""
     t = Path(tempfile.mkdtemp()) / "x.tar"
     sh("tar", "-C", folder, "-cf", t, *members)
     if t.stat().st_size > MAX_MB * 1e6:
-        raise SystemExit(f"[vault] {dst.name} is {t.stat().st_size / 1e6:.0f} MB, too big to save")
+        said = f"[vault] {dst.name} is {t.stat().st_size / 1e6:.0f} MB, too big to save"
+        if not spare:
+            raise SystemExit(said)
+        print(said + "; skipped")
+        return
     dst.parent.mkdir(parents=True, exist_ok=True)
     _enc(t, dst, key)
     t.unlink()
@@ -135,7 +140,7 @@ def cmd_save(keep=8):
         if rest:
             _pack(o, rest, d / "out" / f"{o.name}.enc", key)
         for v in sorted((o / "src").glob("*")) if (o / "src").exists() else []:
-            _pack(o, [f"src/{v.name}"], d / "out" / f"{o.name}--{v.stem}.enc", key)
+            _pack(o, [f"src/{v.name}"], d / "out" / f"{o.name}--{v.stem}.enc", key, spare=True)
         done.append(o.name)
     if not done:
         print("[vault] nothing to save")
