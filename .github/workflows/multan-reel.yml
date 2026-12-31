@@ -64,11 +64,12 @@ jobs:
             IN_PICK=$(jq -r '.pick // ""' cities/multan/run.json)
             IN_DATE=$(jq -r '.for_date // ""' cities/multan/run.json)
           fi
-          case "$IN_MODE" in reel|scout) ;; *) IN_MODE=draft ;; esac
+          case "$IN_MODE" in reel|scout|map) ;; *) IN_MODE=draft ;; esac
+          echo "SPOT=$(jq -r '.spot // ""' cities/multan/run.json | tr -cd 'a-z0-9 .-')" >> "$GITHUB_ENV"
           { echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd 'A-Za-z0-9_,-')"; echo "FOR_DATE=$(printf %s "$IN_DATE" | tr -cd '0-9-')"; } >> "$GITHUB_ENV"
 
       - name: Unpack the approved clips
-        if: env.MODE != 'scout'
+        if: env.MODE != 'scout' && env.MODE != 'map'
         env:
           VAULT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VAULT_SECRET: ${{ secrets.MULTAN_KEY || secrets.GEMINI_API_KEY }}
@@ -81,6 +82,7 @@ jobs:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           if [ "$MODE" = "scout" ]; then python -u -m pipeline.main --scout
+          elif [ "$MODE" = "map" ]; then python -u -m pipeline.mapshot $SPOT       # "name lat lon"
           elif [ "$MODE" = "reel" ]; then python -u -m pipeline.main
           else                                    # tests: several places can be named, separated by commas
             for one in $(echo "${PICK:- }" | tr ',' ' '); do PICK="$one" DRAFT=1 python -u -m pipeline.main; done
