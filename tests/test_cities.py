@@ -22,7 +22,7 @@ def multan():
     assert not footage._only_topic("Ghanta Ghar Faisalabad", "Ghanta Ghar")
     assert not footage._only_topic("Noor Mahal Bahawalpur", "Ghanta Ghar")
     assert main.render.__name__.endswith("render_styles") and not (ROOT / "pipeline" / "render_tiles.py").exists()
-    assert set(config.STYLES) == set(config.THEMES.values())
+    assert set(config.STYLES) == set(config.THEMES.values()) and config.BRAND_LOOK == "corner"            # Zee's pick, Jan 1 2027
     for f in sorted(config.QUEUE.glob("*.json")):
         s = json.loads(f.read_text())
         assert "ahawalpur" not in f.read_text() and "بہاولپور" not in f.read_text(), f.name

@@ -32,13 +32,13 @@ Zee, Jan 1 2027: the four before these had "more thing in screen then visuals". 
   It writes the choice into `script.json` and `history.json`.
 - Shrines and graves never get `fast_moves`, and get calm sound. The code reads the script for words like مزار; also set `"sacred": true` whenever one is shown.
 - **Brand layer** (`pipeline/styles/film.py`): gate badge, short title from `"on_screen"` at the start of each scene, caption with the spoken word on blue,
-  creator's name, blue end card. `BRAND_LOOK` in `city.json` is `corner` (now) or `band`; Zee has samples of both and has not picked yet.
+  creator's name, blue end card. `BRAND_LOOK` in `city.json` stays `corner`: Zee picked it on Jan 1 2027 over the blue `band`, which is not used.
 - **Keep words off what matters.** `"frame": [[cx, cy, scale], [cx, cy, scale]]` on a clip sets the camera at its start and end. The caption sits at 70 to 78% of the
   height and the opening title at 58 to 69%, so move clock faces, faces and a creator's own name on the clip out of there. `"focus_y"` does it roughly.
 - `match_cuts`: `"shape": {"kind": "clock", "at": [x, y], "w": width}`, measured on the cut clip as fractions. Same kind in a row lands on the same spot. `"melt": true` fades
   day into night at the same view. The sizes may differ at most two times.
 - `map_start`: run the workflow in mode `map` with `"spot": "name lat lon"`, then put the pictures in the clip folder under the names above.
-- To see a draft in another style or look, set `TEST_STYLE=match_cuts` or `TEST_LOOK=band` together with `DRAFT=1`.
+- To see a draft in another style, set `TEST_STYLE=match_cuts` together with `DRAFT=1`.
 - A new style needs a short sample that Zee has approved first.
 - The four drafts made so far used the dropped styles: blue pottery Nawaz (pointers), sohan halwa Elaaf (big_words), Shah Rukn-e-Alam Reva (cinema), Ghanta Ghar
   Zaviyar (scrapbook). Their code stays, only so that they can be made again as they were. All four voices have had a turn, so start again with the longest ago.
