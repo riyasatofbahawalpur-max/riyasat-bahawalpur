@@ -1,5 +1,5 @@
 """Quality checks: technical (ffmpeg) + layout/fonts (from the renderer) + visual review (Gemini looks at frames)."""
-import json, re, subprocess, io
+import json, os, re, subprocess, io
 from pathlib import Path
 from PIL import Image
 from . import config, gemini
@@ -109,11 +109,13 @@ def visual(script):
 def words(script, audio):
     """Nobody hears a hand-made recording before the reel is made: have it written down, without showing the script, and compare."""
     import difflib
+    ask = lambda f: gemini.ask_json(
+        'Listen to this Urdu narration. Write down exactly what is said, word for word, in Urdu letters (the Arabic alphabet, never Devanagari), '
+        'with every number and year in words as it is spoken, never in digits. Do not correct or complete anything. Reply in JSON: '
+        '{"text": "...", "flaws": ["anything wrong in the reading, such as a word cut off, repeated, garbled or read in another language, with its second"]}',
+        images=[(open(f, "rb").read(), "audio/mpeg")], temperature=0.0)
     try:
-        got = gemini.ask_json('Listen to this Urdu narration. Write down exactly what is said, word for word, in Urdu letters (the Arabic alphabet, never Devanagari). Do not correct or '
-                              'complete anything. Reply in JSON: {"text": "...", "flaws": ["anything wrong in the reading, such as a word cut '
-                              'off, repeated, garbled or read in another language, with its second"]}',
-                              images=[(open(audio, "rb").read(), "audio/mpeg")], temperature=0.0)
+        got = ask(audio)
     except Exception as e:
         print("[qa] the words were not checked:", e)
         return {"checked": False}
@@ -122,9 +124,17 @@ def words(script, audio):
         return {"checked": False, "flaws": got.get("flaws") or [], "heard": got.get("text", "")}
     norm = lambda t: re.sub(r"[^\w\s]", " ", re.sub(r"[\u064b-\u0652\u0670]", "", t).replace("ي", "ی").replace("ك", "ک").replace("ئ", "ی")).split()
     a, b = norm(" ".join(s["vo"] for s in script["scenes"])), norm(got.get("text", ""))
+    of = [s for s in script["scenes"] for _ in norm(s["vo"])]                     # which scene each word belongs to
     m = difflib.SequenceMatcher(None, a, b, autojunk=False)
     diff = [f"{' '.join(a[i:j]) or '-'} -> {' '.join(b[k:n]) or '-'}" for op, i, j, k, n in m.get_opcodes() if op != "equal"]
-    return {"checked": True, "same": round(m.ratio(), 3), "different": diff, "flaws": got.get("flaws") or [], "heard": got.get("text", "")}
+    again = {}
+    for sc in {id(s): s for op, i, j, k, n in m.get_opcodes() if op != "equal" for s in of[i:max(j, i + 1)]}.values():
+        if len(again) < 5 and sc.get("audio") and os.path.exists(sc["audio"]):    # listen once more, to that scene alone
+            try:
+                again[str(sc["n"])] = ask(sc["audio"]).get("text", "")
+            except Exception:
+                break
+    return {"checked": True, "same": round(m.ratio(), 3), "different": diff, "flaws": got.get("flaws") or [], "heard": got.get("text", ""), "again": again}
 
 
 def contact_sheet(script, path):
