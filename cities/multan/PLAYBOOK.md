@@ -16,7 +16,16 @@ creators. All times are Pakistan time.
 Mon khabar (what is new in the city; if nothing safe and real, any other theme) · Tue zaiqa (food) · Wed tareekh (history) ·
 Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal_aaj (then and now).
 
-## Editing styles: the topic picks
+## Editing styles: the old four are out, new ones wait for Zee's choice
+**Jan 1 2027, Zee dropped `cinema`, `scrapbook`, `big_words` and `pointers`** ("there are more thing in screen then visuals which is actually not good").
+Don't render a new reel in them, and don't switch Multan on, until he has picked from the new samples and the picked styles are built.
+- The rule now: the real clip fills the whole screen. On top only one small Urdu line low on the screen and the small creator name, which follows
+  the picture. No cards, bars, stamps, counters, labels, frames or big titles. Keep words off faces, clock faces and a creator's own name on the clip.
+- New samples (project files, `style-samples/new-full-screen/`): Clean film, Fast moves, Match cuts, Map start (`pipeline/mapshot.py` makes its satellite pictures).
+- Shrines and graves still get no fast cuts. A new style needs a short sample that Zee has approved first.
+- The code still holds the old four (`pipeline/styles/`), so `STYLES` in `city.json` picks from them until the new ones replace them.
+
+### The old four, kept only to explain the finished reels
 | Style | Best for | Look |
 |---|---|---|
 | `cinema` | old city, havelis, shrines, quiet places | slow film shots in a dark frame, one big title, small captions |
