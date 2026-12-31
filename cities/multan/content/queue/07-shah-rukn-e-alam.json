@@ -15,10 +15,7 @@
   "https://www.instagram.com/reel/DUigEHBDK-2/",
   "https://www.facebook.com/DiscoverPakistan.TV/videos/aerial-view-of-shrine-of-hazrat-shah-rukn-e-alam-multan-4k-hd/619487399232579/"
  ],
- "styles": [
-  "cinema",
-  "pointers"
- ],
+ "styles": ["clean_film", "match_cuts"],
  "sacred": true,
  "scenes": [
   {

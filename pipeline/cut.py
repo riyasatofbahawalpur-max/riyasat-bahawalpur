@@ -5,7 +5,8 @@ cuts.json: {"topic": "...", "sources": {"A": {"file": "path.mp4", "creator": "@n
             "clips": [{"id": "A01", "src": "A", "from": 3.2, "to": 6.4, "box": [x0, y0, x1, y1], "speed": 1.0, "what": "..."}],
             "scenes": {"1": ["A01", ...]}, "general": ["A01"], "excluded": "..."}
 box = the part of the picture to keep, as fractions; it is filled to 9:16 around its middle. "fit": "square" suits landscape videos. speed 0.8 = a little slower.
-"marks" and "freeze" (circles and labels for the pointers style, see styles/pointers.py) are copied to library.json as they are."""
+"shape" and "melt" (styles/match_cuts.py), "frame" and "focus_y" (styles/film.py) and the older "marks" and "freeze" are copied to library.json as they are.
+Their numbers are fractions of the clip after it is cut, not of the creator's whole video."""
 import json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -40,7 +41,7 @@ def cut(c, src, out):
                     "-an", "-vf", vf, "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(p)], check=True)
     return {"id": c["id"], "file": p.name, "t": 0.1, "src_dur": round(size(p)[2], 2), "focus_x": 0.5, "platform": src["platform"],
             "creator": src["creator"], "url": src["url"], "orig": [round(c["from"], 2), round(c["to"], 2)],
-            "fit": "blur" if c.get("fit") == "square" else "fill", "what": c.get("what", ""), **{k: c[k] for k in ("marks", "freeze") if c.get(k)}}
+            "fit": "blur" if c.get("fit") == "square" else "fill", "what": c.get("what", ""), **{k: c[k] for k in ("marks", "freeze", "shape", "melt", "frame", "focus_y") if c.get(k) is not None}}
 
 
 def main(spec, out):

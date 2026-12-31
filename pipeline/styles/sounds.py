@@ -15,7 +15,7 @@ DIR = config.CITY_DIR / "sounds"
 # seconds of the file that repeat without a seam, the length of one beat, and how much of the file's own ending fade is undone
 LOOP = {"rubab_shaam": (4.8, 24.0, .6), "bansuri_subah": (10.5, 26.6, .875), "dholak_gali": (16 * 60 / 208, 80 * 60 / 208, 60 / 104),
         "santoor_tiles": (4.0, 20.0, .5), "harmonium_purana_shehr": (0.0, 27.2, .85)}
-ON_BEAT = ("dholak_gali", "rubab_shaam", "santoor_tiles")          # big_words cuts on the beat, so it needs one of these
+ON_BEAT = ("dholak_gali", "rubab_shaam", "santoor_tiles")          # fast_moves cuts on the beat, so it needs one of these
 
 
 def turn(names, history, day, key, off=()):
@@ -40,7 +40,7 @@ def bed(script, history, day, sacred, style):
     names = _fits(config.BEDS, script, sacred)
     if script.get("bed") in LOOP and not sacred:
         return script["bed"]
-    if style == "big_words":
+    if style in ("big_words", "fast_moves"):
         names = [n for n in names if n in ON_BEAT] or ON_BEAT
     return turn(names, history, day, "bed")
 

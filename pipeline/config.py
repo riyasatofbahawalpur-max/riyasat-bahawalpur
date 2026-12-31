@@ -83,6 +83,7 @@ VOICES = {}                               # theme -> recorded narrators that fit
 BEDS = {}                                 # theme -> background sounds that fit, they take turns
 EFFECTS = {}                              # theme -> sound effects that fit, they take turns
 ONLY_RECORDED = False                     # True: the narrator is recorded by hand and saved next to the clips, no made voice stands in
+BRAND_LOOK = "corner"                     # how the page shows itself on the picture: corner or band (styles/film.py)
 STYLES = {}                               # theme -> editing styles that fit, best first (render_styles.py)
 ONLY_APPROVED = False                     # True: only make queued scripts with approved footage, never invent a reel
 CREDITS_LOG = True                        # write creators to data/credits.csv (public)

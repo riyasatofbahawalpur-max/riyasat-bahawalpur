@@ -16,37 +16,33 @@ creators. All times are Pakistan time.
 Mon khabar (what is new in the city; if nothing safe and real, any other theme) · Tue zaiqa (food) · Wed tareekh (history) ·
 Thu hunar (crafts) · Fri sair (places) · Sat androon (the old city) · Sun kal_aaj (then and now).
 
-## Editing styles: the old four are out, new ones wait for Zee's choice
-**Jan 1 2027, Zee dropped `cinema`, `scrapbook`, `big_words` and `pointers`** ("there are more thing in screen then visuals which is actually not good").
-Don't render a new reel in them, and don't switch Multan on, until he has picked from the new samples and the picked styles are built.
-- The rule now: the real clip fills the whole screen. On top only one small Urdu line low on the screen and the small creator name, which follows
-  the picture. No cards, bars, stamps, counters, labels, frames or big titles. Keep words off faces, clock faces and a creator's own name on the clip.
-- New samples (project files, `style-samples/new-full-screen/`): Clean film, Fast moves, Match cuts, Map start (`pipeline/mapshot.py` makes its satellite pictures).
-- Shrines and graves still get no fast cuts. A new style needs a short sample that Zee has approved first.
-- The code still holds the old four (`pipeline/styles/`), so `STYLES` in `city.json` picks from them until the new ones replace them.
+## Editing styles: the topic picks
+Zee, Jan 1 2027: the four before these had "more thing in screen then visuals". The new four are "good", but the first samples had lost
+"everything that could show that this is our brand". So the clip stays the biggest thing on screen, and the brand layer is on every reel.
 
-### The old four, kept only to explain the finished reels
-| Style | Best for | Look |
+| Style | Best for | What the clips need |
 |---|---|---|
-| `cinema` | old city, havelis, shrines, quiet places | slow film shots in a dark frame, one big title, small captions |
-| `scrapbook` | then and now, history, memories | taped photos, torn paper, pen drawings, stop motion |
-| `big_words` | food, bazaars, city pride | fast cuts on the beat, giant words with video inside |
-| `pointers` | crafts, buildings, how something is made | the picture stops, circles and labels show what is what |
+| `clean_film` | everything; the main style | steady clips of 2 seconds or more |
+| `fast_moves` | food, bazaars, city news; never shrines | three or more clips a scene |
+| `match_cuts` | then and now, buildings | `"shape"` on clips that follow each other, at least two pairs |
+| `map_start` | places | satellite pictures `map_z07.jpg` to `map_z14.jpg` beside the clips |
 
-- Put `"styles"` in the script when the topic fits something other than its weekday theme, best first, e.g. `["big_words", "pointers"]`.
-  Without it, `STYLES` in `city.json` decides by theme.
-- The code picks the one not used for longest and never the same one as the reel posted before or after it. It writes the choice
-  into `script.json` and `history.json`.
-- Shrines and graves only get `cinema` or `pointers`, with calm sound. The code reads the script for words like مزار; also set `"sacred": true`
-  whenever a shrine or grave is shown. Don't plan more than two such reels in a row, or the two calm styles run out.
-- Drafts are not written into `history.json`, so check by hand which voice and style the last drafts used: blue pottery Nawaz (pointers), sohan halwa
-  Elaaf (big_words), Shah Rukn-e-Alam Reva (cinema), Ghanta Ghar Zaviyar (scrapbook). All four have had a turn, so start again with the longest ago. Write years in words, so the voice reads them right.
-- `cinema`: the film colour darkens a picture, so leave out clips that are already dark. Give each scene `"en"`, its line in at most 7 English words, and the first scene `"title_en"`. Best with steady clips of 3 seconds or more.
-- `pointers`: at least three scenes need a clip with `"freeze"` and `"marks"` (circles and labels; the top of `styles/pointers.py` shows how).
-  Look at the frozen picture, name only what is really there, and keep circles above 62% of the height, because captions sit below.
-- `scrapbook` circles the first mark of a clip, if it has one. A headline with a number becomes a stamp.
+- Put `"styles"` in the script when the topic fits something other than its weekday theme, best first. Without it, `STYLES` in `city.json` decides by theme.
+- The code picks the one not used for longest, never the same one as the reel posted before or after it, and leaves out a style the clips can't carry.
+  It writes the choice into `script.json` and `history.json`.
+- Shrines and graves never get `fast_moves`, and get calm sound. The code reads the script for words like مزار; also set `"sacred": true` whenever one is shown.
+- **Brand layer** (`pipeline/styles/film.py`): gate badge, short title from `"on_screen"` at the start of each scene, caption with the spoken word on blue,
+  creator's name, blue end card. `BRAND_LOOK` in `city.json` is `corner` (now) or `band`; Zee has samples of both and has not picked yet.
+- **Keep words off what matters.** `"frame": [[cx, cy, scale], [cx, cy, scale]]` on a clip sets the camera at its start and end. The caption sits at 70 to 78% of the
+  height and the opening title at 58 to 69%, so move clock faces, faces and a creator's own name on the clip out of there. `"focus_y"` does it roughly.
+- `match_cuts`: `"shape": {"kind": "clock", "at": [x, y], "w": width}`, measured on the cut clip as fractions. Same kind in a row lands on the same spot. `"melt": true` fades
+  day into night at the same view. The sizes may differ at most two times.
+- `map_start`: run the workflow in mode `map` with `"spot": "name lat lon"`, then put the pictures in the clip folder under the names above.
+- To see a draft in another style or look, set `TEST_STYLE=match_cuts` or `TEST_LOOK=band` together with `DRAFT=1`.
 - A new style needs a short sample that Zee has approved first.
-- To see a draft in another style, set `TEST_STYLE=scrapbook` together with `DRAFT=1`.
+- The four drafts made so far used the dropped styles: blue pottery Nawaz (pointers), sohan halwa Elaaf (big_words), Shah Rukn-e-Alam Reva (cinema), Ghanta Ghar
+  Zaviyar (scrapbook). Their code stays, only so that they can be made again as they were. All four voices have had a turn, so start again with the longest ago.
+  Write years in words, so the voice reads them right.
 
 ## Voices and sounds: they take turns
 Zee picked these on Dec 28 2026. `VOICES`, `BEDS` and `EFFECTS` in `city.json` say which fit a theme; the one not used for longest wins,

@@ -1,9 +1,9 @@
-"""Multan Nagri's editor: picks one of the four approved styles for the topic (styles/__init__.py) and renders the reel in it.
+"""Multan Nagri's editor: picks one of the four approved full-screen styles for the topic (styles/__init__.py) and renders the reel in it.
 Same job as render.py, which stays Bahawalpur's own look."""
 import importlib, json, os, subprocess
 import numpy as np
 from . import config, render as base, styles
-from .styles import common, sounds
+from .styles import common, map_start, match_cuts, sounds
 
 C = config
 W, H, FPS = C.W, C.H, C.FPS
@@ -15,11 +15,25 @@ def _history():
     return json.loads(f.read_text()) if f.exists() else []
 
 
+def cannot(script):
+    """Styles these clips can't carry: a match cut needs clips with the same shape, a map start needs map pictures."""
+    out = []
+    if match_cuts.pairs(script) < 2:
+        out.append("match_cuts")
+    if len(map_start.pictures(script)) < 6:
+        out.append("map_start")
+    return out
+
+
 def choose(script, day=None):
     """TEST_STYLE lets a private draft try another style; a real reel always follows the rule."""
-    style, why = styles.pick(script, _history(), day or script.get("post_date") or "9999", C.STYLES)
+    cant = cannot(script)
+    if cant:
+        print(f"[style] the clips can't carry {' or '.join(cant)}", flush=True)
+    style, why = styles.pick(script, _history(), day or script.get("post_date") or "9999", C.STYLES, cant)
     want = os.getenv("TEST_STYLE", "").strip()
-    if want and os.getenv("DRAFT") == "1" and (want in styles.CALM or want in styles.ALL and not styles.is_sacred(script)):
+    known = [s for s in styles.ALL + styles.OLD if s not in cant and (s in styles.CALM + ("cinema", "pointers") or not styles.is_sacred(script))]
+    if want in known and os.getenv("DRAFT") == "1":
         style, why = want, "asked for in this test"
     return style, why
 
@@ -33,6 +47,8 @@ def prepare(script):
     script["bed"] = sounds.bed(script, _history(), day, sacred, style)
     print(f"[sound] background: {script['bed']}", flush=True)
     mod = importlib.import_module(f".styles.{style}", __package__)
+    if hasattr(mod, "setup"):
+        mod.setup(script)
     start, t = {}, 0.0
     for sc in script["scenes"]:
         start[sc["n"]] = t

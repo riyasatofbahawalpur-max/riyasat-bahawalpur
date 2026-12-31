@@ -37,20 +37,25 @@ def styles():
     say = lambda theme, vo="", **k: {"topic": "x", "theme": theme, "scenes": [{"vo": vo, "on_screen": "", "visual": ""}], **k}
     pick = lambda s, h=(), day="2027-01-10": st.pick(s, list(h), day, config.STYLES)[0]
     used = lambda *a: [{"post_date": d, "style": s} for d, s in a]
-    assert [pick(say(t)) for t in ("androon", "kal_aaj", "zaiqa", "hunar")] == ["cinema", "scrapbook", "big_words", "pointers"]
+    assert [pick(say(t)) for t in ("androon", "kal_aaj", "zaiqa", "sair")] == ["clean_film", "match_cuts", "fast_moves", "map_start"]
+    # clips that can't carry a style: the next one that fits
+    no = ("match_cuts", "map_start")
+    assert st.pick(say("kal_aaj"), [], "2027-01-10", config.STYLES, no)[0] == "clean_film"
+    assert st.pick(say("sair", sacred=True), used(("2027-01-09", "clean_film")), "2027-01-10", config.STYLES, no)[0] == "clean_film"
+    assert not set(st.OLD) & (set(st.ALL) | {s for v in config.STYLES.values() for s in v})
     # two styles fit: the one not used for longest, and never used counts as longest
-    both = say("tareekh", styles=["scrapbook", "cinema"])
-    assert pick(both) == "scrapbook"
-    assert pick(both, used(("2027-01-02", "scrapbook"), ("2027-01-09", "pointers"))) == "cinema"
-    assert pick(both, used(("2027-01-02", "scrapbook"), ("2027-01-04", "cinema"), ("2027-01-09", "pointers"))) == "scrapbook"
+    both = say("tareekh", styles=["match_cuts", "clean_film"])
+    assert pick(both) == "match_cuts"
+    assert pick(both, used(("2027-01-02", "match_cuts"), ("2027-01-09", "map_start"))) == "clean_film"
+    assert pick(both, used(("2027-01-02", "match_cuts"), ("2027-01-04", "clean_film"), ("2027-01-09", "map_start"))) == "match_cuts"
     # never twice in a row, also not next to a reel that is already made for the day after
-    assert pick(say("zaiqa"), used(("2027-01-09", "big_words"))) != "big_words"
-    assert pick(say("zaiqa"), used(("2027-01-11", "big_words"), ("2027-01-05", "cinema"))) != "big_words"
-    assert pick(say("zaiqa"), used(("2027-01-10", "big_words"), ("2027-01-09", "cinema"))) == "big_words"      # the same day made again
+    assert pick(say("zaiqa"), used(("2027-01-09", "fast_moves"))) != "fast_moves"
+    assert pick(say("zaiqa"), used(("2027-01-11", "fast_moves"), ("2027-01-05", "clean_film"))) != "fast_moves"
+    assert pick(say("zaiqa"), used(("2027-01-10", "fast_moves"), ("2027-01-09", "clean_film"))) == "fast_moves"      # the same day made again
     # shrines and graves, however the script puts it, and even when the script asks for something else
     for s in (say("zaiqa", "یہ مزار سات سو سال پرانا ہے"), say("zaiqa", topic="Shah Rukn-e-Alam"), say("zaiqa", sacred=True),
-              say("zaiqa", styles=["big_words"], episode="The tomb of Shah Shams"), say("kal_aaj", "پرانی قبریں")):
-        for h in ((), used(("2027-01-09", "cinema")), used(("2027-01-09", "pointers"), ("2027-01-11", "cinema"))):
+              say("zaiqa", styles=["fast_moves"], episode="The tomb of Shah Shams"), say("kal_aaj", "پرانی قبریں")):
+        for h in ((), used(("2027-01-09", "clean_film")), used(("2027-01-09", "map_start"), ("2027-01-11", "clean_film"))):
             assert pick(s, h) in st.CALM and (not h or pick(s, h) != h[0]["style"]), (s, h)
     assert not st.is_sacred(say("zaiqa", "قبروں کا نہیں، حلوے کا ذکر".replace("قبروں کا نہیں، ", ""), topic="Sohan Halwa"))
     try:
@@ -101,7 +106,7 @@ def sounds():
         s["voice"], s["bed"] = so.narrator(s, h, day, calm), so.bed(s, h, day, calm, style)
         ev = so.events(s, durs, ["swish-soft"], h, day, calm)
         assert all(sfx.resolve(n) for _, n, _ in ev) and not (calm and loud & {n for _, n, _ in ev})
-        assert style != "big_words" or s["bed"] in so.ON_BEAT
+        assert style != "fast_moves" or s["bed"] in so.ON_BEAT
         h.append({"post_date": day, "style": style, **{k: s[k] for k in ("voice", "bed", "effects")}, "calm": calm})
     for k in ("voice", "bed"):
         assert all(a[k] != b[k] for a, b in zip(h, h[1:])), f"the same {k} twice in a row"
