@@ -63,12 +63,12 @@ never the one from the reel just before or after (`styles/sounds.py`). `calm` is
    on the 14th), so leave it for places with no known links. If a site refuses a link, leave it: never work around a refusal.
 3. **Write each script** as `content/queue/NN-name.json` (copy the shape of the ones there): 7 to 9 scenes, 110 to 135 Urdu words,
    a hook in the first line, no greeting, question, "follow" or "comment", last line leads back to the first. `careful` says what
-   to watch. Every scene needs `on_screen` (2 to 5 Urdu words) and `visual`.
+   to watch. Every scene needs `on_screen` (2 to 5 Urdu words, no colon: the big font has none) and `visual`.
 4. **Search:** `gh api -X POST repos/riyasatofbahawalpur-max/riyasat-bahawalpur/actions/workflows/multan-reel.yml/dispatches -f ref=main -f 'inputs[mode]=scout' -f 'inputs[pick]=ghanta-ghar,sohan-halwa'`
 5. **Look at every frame:** `CITY=multan python -m pipeline.vault get scout_<topic-slug> DIR --key vault_key.pem`, then open the
    `sheet_*.jpg` files. Keep only shots that clearly show this place in Multan. No other city, no face filling the frame, no big
    text or logo over the subject, no AI-made pictures.
-6. **Cut each approved shot into its own file of 2 to 5 seconds** (short takes can play a little slower), inside one continuous take of the original, and write
+6. **Cut each approved shot into its own file of 2 to 5 seconds** (short takes can play a little slower; `fast_moves` changes shots every 1.2 seconds, so takes of 0.5 to 2 seconds are fine there, but give each scene one clip per 1.2 seconds or a clip comes back twice), inside one continuous take of the original, and write
    `library.json` next to them: `clips` (`id`, `file`, `t`, `src_dur`, `focus_x`, `platform`, `creator`, `url`, `orig` = where in the
    creator's video it starts), `scenes` (scene number -> 2 or 3 ids that match the line) and `general`. Use at least 3 creators
    where possible.

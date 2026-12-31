@@ -25,7 +25,7 @@
  "CREAM": "#F7F5EF",
  "INK": "#14202B",
  "END_CARD_SEC": 2.2,
- "MIN_CLIP_SEC": 1.4,
+ "MIN_CLIP_SEC": 0.5,
  "ONLY_APPROVED": true,
  "CREDITS_LOG": false
 }
