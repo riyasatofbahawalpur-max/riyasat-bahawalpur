@@ -47,7 +47,7 @@ def _ask(width, **more):
     pages, go = {}, {}
     for _ in range(12):
         for wait in (5, 15, 30, 60, 0):
-            j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=width, **more, **go).json()
+            j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", **({"iiurlwidth": width} if width else {}), **more, **go).json()
             if "error" not in j or not wait:
                 break
             print(f"[pictures] Commons says: {j['error'].get('code')}, trying again", flush=True)
@@ -112,7 +112,9 @@ def fetch(script, folder):
     old = json.loads((folder / "library.json").read_text(encoding="utf-8")) if (folder / "library.json").exists() else {"clips": [], "scenes": {}}
     clips = {c["id"]: c for c in old["clips"]}
     for key, p in want.items():
-        g = (_ask(3000, titles="File:" + p["file"]) or [None])[0]
+        names = p["file"] if isinstance(p["file"], list) else [p["file"]]                # the first one that is there
+        found = {g["file"]: g for g in _ask(None if p.get("original") else 3840, titles="|".join("File:" + n for n in names))}
+        g = next((found[n] for n in names if n in found), None)
         if not g:
             raise SystemExit(f"[pictures] not found on Commons: {p['file']}")
         if not FREE.match(g["license"]):
@@ -121,7 +123,7 @@ def fetch(script, folder):
         im.save(folder / f"{key}.jpg", quality=94)
         clips[key] = {"id": key, "file": f"{key}.jpg", "type": "image", "t": 0, "src_dur": 9999, "platform": "wikimedia",
                       "creator": p.get("credit") or g["creator"][:60], "url": g["page"], "license": g["license"],
-                      **{k: p[k] for k in ("focus", "focus_half", "move", "zoom", "what") if p.get(k) is not None}}
+                      **{k: p[k] for k in ("focus", "focus_half", "move", "zoom", "zoom_half", "what") if p.get(k) is not None}}
         print(f"[pictures] {key}: {g['file']} by {g['creator']} ({g['license']}) {im.width}x{im.height}", flush=True)
         time.sleep(.5)
     scenes = {**old.get("scenes", {}), **{str(s["n"]): s["shots"] for s in script["scenes"] if s.get("shots")}}

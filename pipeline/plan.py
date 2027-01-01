@@ -146,6 +146,10 @@ def share_day(theme):
 def queued_for(post_date):
     """Queue files: 'YYYY-MM-DD_name.json' is only for that posting date; undated files are used first-come."""
     files = sorted(config.QUEUE.glob("*.json")) if config.QUEUE.exists() else []
+    if config.LOOK:                                       # "hold": why this script has to wait, e.g. until Zee has read it
+        files = [f for f in files if not json.loads(f.read_text(encoding="utf-8")).get("hold")]
+        if os.getenv("DRAFT") == "1":                     # short private samples can only be made as a draft
+            files += sorted((config.QUEUE.parent / "samples").glob("*.json"))
     dated = [f for f in files if f.name.startswith(post_date + "_")]
     undated = [f for f in files if not re.match(r"\d{4}-\d{2}-\d{2}_", f.name)]
     pick = os.getenv("PICK", "").strip()                  # run one queued script by (part of) its file name

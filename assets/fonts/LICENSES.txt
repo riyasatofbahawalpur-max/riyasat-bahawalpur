@@ -4,3 +4,4 @@ Alexandria: Copyright 2022 The Alexandria Project Authors (https://github.com/Gu
 Caveat: Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
 Cinzel: Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
 All under the SIL Open Font License 1.1, https://openfontlicense.org
+Markazi Text: Copyright 2017 The Markazi Text Project Authors (https://github.com/BornaIz/markazitext), SIL Open Font License 1.1

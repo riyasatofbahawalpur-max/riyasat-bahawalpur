@@ -1,10 +1,9 @@
 """Finished reels and contact sheets go into a private draft release: only people who can write to this repository see it, and the
 branches stay small. Nothing is ever replaced or removed: every file carries the number of the run that made it.
 
-  python -m pipeline.pages.private save              everything in output/ to the page's draft release
-  python -m pipeline.pages.private voice FOLDER NAME the newest saved reading of a script, so a new edit needs no new voice request
+  python -m pipeline.pages.private save      everything in output/ to the page's draft release
 """
-import os, shutil, sys, tempfile, zipfile
+import json, os, shutil, sys, tempfile, zipfile
 from pathlib import Path
 import requests
 from .. import config
@@ -65,26 +64,28 @@ def save():
         put(z, f"{o.name}_r{run}_files.zip")
 
 
-def voice(folder, name):
-    """name: how the reel's files start. The reading is used only if its words are still the script's (voice.narrate checks that)."""
+def voice(folder, name, who):
+    """The newest saved reading of a script, by the narrator who: then a new edit needs no new voice request.
+    name: the script's short name. Whether its words are still the script's is checked later, by voice.narrate()."""
     rel = release()
-    got = sorted((a for a in assets(rel) if a["name"].startswith(name + "_r") and a["name"].endswith("_files.zip")),
+    got = sorted((a for a in assets(rel) if f"_{name}_r" in a["name"] and a["name"].endswith("_files.zip")),
                  key=lambda a: a["created_at"], reverse=True) if rel else []
-    for a in got:
+    for a in got[:6]:
         r = requests.get(a["url"], headers={**HEAD, "Accept": "application/octet-stream"}, timeout=300)
         r.raise_for_status()
         z = Path(tempfile.mkdtemp()) / "x.zip"
         z.write_bytes(r.content)
         with zipfile.ZipFile(z) as f:
-            if {"voice_full.mp3", "voice.txt"} <= set(f.namelist()):
-                folder.mkdir(parents=True, exist_ok=True)
-                for n in ("voice_full.mp3", "voice.txt"):
-                    with f.open(n) as src, open(folder / n, "wb") as dst:
-                        shutil.copyfileobj(src, dst)
-                print(f"[private] found the reading in {a['name']}", flush=True)
-                return True
+            if not {"voice_full.mp3", "voice.txt", "script.json"} <= set(f.namelist()) or json.loads(f.read("script.json")).get("voice") != who:
+                continue
+            folder.mkdir(parents=True, exist_ok=True)
+            for n in ("voice_full.mp3", "voice.txt"):
+                with f.open(n) as src, open(folder / n, "wb") as dst:
+                    shutil.copyfileobj(src, dst)
+            print(f"[private] found the reading in {a['name']}", flush=True)
+            return True
     return False
 
 
 if __name__ == "__main__":
-    {"save": save}[sys.argv[1]]() if sys.argv[1] == "save" else voice(Path(sys.argv[2]), sys.argv[3])
+    save()

@@ -1,0 +1,89 @@
+{
+ "episode": "A tower for a deer",
+ "title": "ہرن کا مینار",
+ "topic": "A tower for a deer",
+ "theme": "sab_se_bari",
+ "format": "story_loop",
+ "styles": [
+  "asli_manzar"
+ ],
+ "for_date": "2027-01-29",
+ "voice": "Sadaltager",
+ "bed": "low_strings_stone",
+ "careful": "Sources write Mansraj, Mans Raj and Hans Raj, and 30 m or 130 feet, so \"about 30 metres\". Only the Tribune says hunting stopped, so \"kaha jata hai\". No AI picture of the king. It is an antelope, but every Pakistani says hiran.",
+ "links": [
+  "https://www.dailymotion.com/video/x8f72c7"
+ ],
+ "free_pictures": [
+  "Free photos on Wikimedia Commons: to be picked when it is built (I did not search this one)"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ایک بادشاہ نے یہ مینار… اپنے ہرن کے لیے بنوایا۔",
+   "on_screen": "ہرن کا مینار",
+   "visual": "The tower over the water, full screen",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 2,
+   "vo": "بادشاہ جہانگیر تھا… اور ہرن کا نام… منس راج۔",
+   "on_screen": "منس راج",
+   "visual": "Tower mirrored in the tank, slow"
+  },
+  {
+   "n": 3,
+   "vo": "وہ اُس کا سب سے چہیتا ہرن تھا… شکار نہیں… ساتھی۔",
+   "on_screen": "شکار نہیں، ساتھی",
+   "visual": "Museum painting of Jahangir's antelope, whole and credited",
+   "sfx": "page_turn"
+  },
+  {
+   "n": 4,
+   "vo": "وہ مرا… تو شیخوپورہ کے اس جنگل میں… اُس کی یاد میں مینار کھڑا ہوا۔ تقریباً چار سو بیس سال پہلے۔",
+   "on_screen": "۴۲۰ سال پہلے",
+   "visual": "Trees, then the tower rising above them",
+   "sfx": "stone_slide"
+  },
+  {
+   "n": 5,
+   "vo": "تقریباً تیس میٹر اونچا… اور اندر… گول گھومتی سیڑھیاں۔",
+   "on_screen": "۳۰ میٹر",
+   "visual": "3D for 4 seconds: the wall turns clear and the stairs show",
+   "sfx": "stone_slide"
+  },
+  {
+   "n": 6,
+   "vo": "اور کہا جاتا ہے… اُس کے بعد یہاں شکار بند کر دیا گیا۔",
+   "on_screen": "شکار بند",
+   "visual": "Birds over the water"
+  },
+  {
+   "n": 7,
+   "vo": "سامنے تالاب بنا… جس کے کناروں پر اینٹوں کی ڈھلوان ہے… تاکہ جانور اتر کر پانی پی سکیں۔",
+   "on_screen": "جانوروں کا راستہ",
+   "visual": "The brick slope going down into the water",
+   "sfx": "water_break"
+  },
+  {
+   "n": 8,
+   "vo": "تالاب کے بیچ بارہ دری ہے… اور اُس تک… پانی کے اوپر سے ایک راستہ جاتا ہے۔",
+   "on_screen": "پانی پر راستہ",
+   "visual": "Walking along the causeway"
+  },
+  {
+   "n": 9,
+   "vo": "بادشاہ مینار فتح کے لیے بناتے تھے… اپنے نام کے لیے بناتے تھے۔ یہ والا… ایک ہرن کے لیے بنا۔",
+   "on_screen": "شیخوپورہ، پنجاب",
+   "visual": "The first view again at sunset",
+   "sfx": "deep_hit"
+  }
+ ],
+ "caption": "بادشاہ نے یہ مینار کسی انسان کے لیے نہیں… اپنے ہرن کے لیے بنوایا 🦌\nHiran Minar, Sheikhupura: Jahangir ke chaheete hiran Mansraj ki yaad.\n\n#PooraPakistan #Pakistan #HiranMinar #Sheikhupura #Mughal #ہرن_مینار #شیخوپورہ",
+ "sources": [
+  "https://tribune.com.pk/story/1375472/wonders-mughal-era-memory-royal-deer?amp=1",
+  "https://www.dawn.com/news/1687420",
+  "https://en.wikipedia.org/wiki/Hiran_Minar"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

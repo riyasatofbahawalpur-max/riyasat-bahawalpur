@@ -1,0 +1,88 @@
+{
+ "episode": "The Urdu that came from a Chinese machine",
+ "title": "کمپیوٹر کی اُردو",
+ "topic": "The Urdu that came from a Chinese machine",
+ "theme": "banta_yahan",
+ "format": "story_loop",
+ "styles": [
+  "lafz_tasveer"
+ ],
+ "for_date": "2027-01-13",
+ "voice": "Kore",
+ "bed": "slow_drum_paper",
+ "careful": "Sources say 18,000 and 20,000 shapes, so \"about\". On-screen words in THIS reel use a Nastaliq font, the only reel that does. An old newspaper page is shown small and unreadable, or we write our own, because the paper owns its page.",
+ "links": [],
+ "free_pictures": [
+  "Our own pictures: letters, paper, map"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "کمپیوٹر کی اُردو… ایک چینی مشین دیکھ کر بنی۔",
+   "on_screen": "چینی مشین، اُردو خط",
+   "visual": "Extreme close up: a reed pen draws one wet black letter",
+   "sfx": "pen_scratch"
+  },
+  {
+   "n": 2,
+   "vo": "اُس سے پہلے اُردو کے اخبار… ہاتھ سے لکھے جاتے تھے۔ روز… پورا صفحہ۔",
+   "on_screen": "ہاتھ کا اخبار",
+   "visual": "Old handwritten Urdu newspaper page, camera travels along one line",
+   "sfx": "page_turn"
+  },
+  {
+   "n": 3,
+   "vo": "لکھنے والے کاتب کہلاتے تھے۔ قلم… سیاہی… اور گھنٹوں کا صبر۔",
+   "on_screen": "کاتب کا قلم",
+   "visual": "Hand, ink, paper, close"
+  },
+  {
+   "n": 4,
+   "vo": "انیس سو اناسی میں… کراچی کے احمد مرزا جمیل سنگاپور کی ایک نمائش میں گئے۔",
+   "on_screen": "سنگاپور ۱۹۷۹",
+   "visual": "Paper map, one pin lands on Singapore",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 5,
+   "vo": "وہاں ایک مشین چینی لکھ رہی تھی… سیکڑوں نشانوں والا خط۔ انہوں نے سوچا… چینی ہو سکتی ہے… تو اُردو بھی ہو سکتی ہے۔",
+   "on_screen": "اُردو بھی",
+   "visual": "Chinese characters print in rows, then one Urdu word lands among them",
+   "sfx": "type_key"
+  },
+  {
+   "n": 6,
+   "vo": "پھر انہوں نے جڑے ہوئے حروف کی… تقریباً بیس ہزار شکلیں… اپنے ہاتھ سے لکھیں۔",
+   "on_screen": "۲۰ ہزار شکلیں",
+   "visual": "Hundreds of letter shapes fill the page one by one, the camera pulls back",
+   "sfx": "stone_slide"
+  },
+  {
+   "n": 7,
+   "vo": "وہ شکلیں کمپیوٹر میں ڈالی گئیں… اور یہ خط بنا… نوری نستعلیق۔",
+   "on_screen": "نوری نستعلیق",
+   "visual": "The ink name turns into the printed name, same shape, same spot",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 8,
+   "vo": "نوری… اُن کے والد نور احمد کے نام پر۔ وہ خود بھی کاتب تھے۔",
+   "on_screen": "والد کے نام پر",
+   "visual": "Old photo frame with only the name written in it, no invented face"
+  },
+  {
+   "n": 9,
+   "vo": "آج یہ خط کتابوں میں ہے… اخباروں میں ہے۔ ایک چینی مشین… ایک پاکستانی ہاتھ… اور کمپیوٹر اُردو لکھنے لگا۔",
+   "on_screen": "ایک ہاتھ، ایک خط",
+   "visual": "Stack of Urdu books and papers, then the wet letter from the first second",
+   "sfx": "pen_scratch"
+  }
+ ],
+ "caption": "جو اُردو آپ پڑھ رہے ہیں… وہ کسی کے ہاتھ سے نکلی تھی ✒️\nNoori Nastaliq: bees hazaar shaklein, ek haath, aur ek Chinese machine.\n\n#PooraPakistan #Pakistan #Urdu #NooriNastaliq #اردو #نوری_نستعلیق #Karachi",
+ "sources": [
+  "https://restofworld.org/2021/bringing-urdu-into-the-digital-age/",
+  "https://www.dawn.com/news/1893968",
+  "https://en.wikipedia.org/wiki/Noori_Nastaliq"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

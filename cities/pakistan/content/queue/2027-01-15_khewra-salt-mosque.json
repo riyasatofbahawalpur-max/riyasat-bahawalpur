@@ -1,0 +1,90 @@
+{
+ "episode": "A mosque of salt inside a mountain",
+ "title": "نمک کی اینٹیں",
+ "topic": "A mosque of salt inside a mountain",
+ "theme": "sab_se_bari",
+ "format": "three_secrets",
+ "styles": [
+  "asli_manzar"
+ ],
+ "for_date": "2027-01-15",
+ "voice": "Sadaltager",
+ "bed": "low_strings_stone",
+ "careful": "The mosque is shown as a building only, with quiet sound. Alexander's horses are a legend, so \"kehte hain\". Dawn has 18 floors in one report and Wikipedia 19, so check the mine's own board. One TikTok comment claimed a fire there in December: no news found, look again on the day.",
+ "links": [
+  "https://www.tiktok.com/@multanians_tt/video/7584063425492421906",
+  "https://www.tiktok.com/@manofoodvlogs/video/7668729075284086024",
+  "https://www.tiktok.com/@saeedahmad.jhelum/video/7691232882802593046"
+ ],
+ "free_pictures": [
+  "\"Salt Mosque (Khewra Salt Mines)\" and about twenty \"Inside Khewra Salt Mines\" photos on Wikimedia Commons, many 4,000 pixels wide (CC BY-SA; the licence of the mosque photo is still to be read)"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "اس پہاڑ کے اندر… نمک کی اینٹوں کی مسجد ہے۔",
+   "on_screen": "نمک کی مسجد",
+   "visual": "The salt brick mosque with light behind it, full screen",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 2,
+   "vo": "باہر سے عام سا پہاڑ… ضلع جہلم کا کھیوڑہ۔ اندر بجلی کی ریل جاتی ہے۔",
+   "on_screen": "کھیوڑہ، جہلم",
+   "visual": "The hill, then the small train going into the dark",
+   "sfx": "train_rail"
+  },
+  {
+   "n": 3,
+   "vo": "سرنگیں کل ملا کر تقریباً چالیس کلومیٹر ہیں… جتنا لاہور سے شیخوپورہ۔",
+   "on_screen": "۴۰ کلومیٹر سرنگ",
+   "visual": "Inside the tunnel, moving forward"
+  },
+  {
+   "n": 4,
+   "vo": "انیس منزلیں ہیں… اور اُن میں سے گیارہ… زمین کے نیچے۔",
+   "on_screen": "۱۹ منزلیں",
+   "visual": "3D for 4 seconds: the hill opens like a cut cake, floors light one by one",
+   "sfx": "stone_slide"
+  },
+  {
+   "n": 5,
+   "vo": "پہلا راز… باہر لُو ہو یا کہرا… اندر کا موسم تقریباً ایک جیسا رہتا ہے۔ اٹھارہ سے بیس ڈگری۔",
+   "on_screen": "پہلا راز، ایک موسم",
+   "visual": "Visitors walking, wet salt walls"
+  },
+  {
+   "n": 6,
+   "vo": "دوسرا راز… کان کن صرف آدھا نمک نکالتے ہیں… آدھا وہیں چھوڑ دیتے ہیں… تاکہ پہاڑ کھڑا رہے۔",
+   "on_screen": "دوسرا راز، آدھا نمک",
+   "visual": "Thick salt pillars holding the roof",
+   "sfx": "stone_slide"
+  },
+  {
+   "n": 7,
+   "vo": "کہتے ہیں یہ نمک انسان نے نہیں… سکندر کے گھوڑوں نے ڈھونڈا… پتھر چاٹ کر۔",
+   "on_screen": "سکندر کے گھوڑے",
+   "visual": "Pink rock close up, light moving across it"
+  },
+  {
+   "n": 8,
+   "vo": "تیسرا راز… وہی مسجد۔ گلابی، سرخ اور سفید اینٹیں… روشنی پیچھے ہو… تو دیوار چمک اٹھتی ہے۔",
+   "on_screen": "تیسرا راز، چمکتی دیوار",
+   "visual": "Salt bricks glowing, slow",
+   "sfx": "glass_ring"
+  },
+  {
+   "n": 9,
+   "vo": "کتاب میں نمک ایک لفظ تھا… یہاں پورا پہاڑ ہے۔ اور پہاڑ کے اندر… ایک مسجد۔",
+   "on_screen": "پورا پہاڑ نمک",
+   "visual": "Out through the tunnel mouth, back to the mosque",
+   "sfx": "pin_drop"
+  }
+ ],
+ "caption": "ایک پہاڑ… جس کے اندر مسجد کی اینٹیں بھی نمک کی ہیں 🧂\nKhewra, zila Jhelum: 19 manzilein, 40 kilometre surang aur namak ki masjid.\n\n#PooraPakistan #Pakistan #Khewra #KhewraSaltMine #Jhelum #کھیوڑہ #جہلم",
+ "sources": [
+  "https://www.dawn.com/news/1507289/khewra-mines-a-salt-wonder-for-tourists",
+  "https://en.wikipedia.org/wiki/Khewra_Salt_Mine"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

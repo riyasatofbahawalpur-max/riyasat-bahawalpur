@@ -1,0 +1,88 @@
+{
+ "episode": "The dolphin that hears its way",
+ "title": "اندھی ڈولفن",
+ "topic": "The dolphin that hears its way",
+ "theme": "sab_se_bari",
+ "format": "walls_talk",
+ "styles": [
+  "andar_ka_raaz"
+ ],
+ "for_date": "2027-01-22",
+ "voice": "Kore",
+ "bed": "low_strings_river",
+ "careful": "She is not a fish. She may tell light from dark, so \"cannot see\" is the everyday way to say it. The 3D scene carries علامتی منظر. A few live in India's Beas river, so \"almost all\". No talk of water sharing.",
+ "links": [
+  "https://www.facebook.com/WWFPak/videos/the-story-of-the-indus-river-dolphin-bhulan/10158575961000515/"
+ ],
+ "free_pictures": [
+  "Free photos of her on Wikimedia Commons are small (768 to 1,241 pixels), so only for a short insert"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "میں دریائے سندھ کی ڈولفن ہوں… اور میں دیکھ نہیں سکتی۔",
+   "on_screen": "میں دیکھ نہیں سکتی",
+   "visual": "Brown river, a long beak breaks the surface",
+   "sfx": "water_break"
+  },
+  {
+   "n": 2,
+   "vo": "سمندر سے میرا کوئی واسطہ نہیں… میرا گھر یہی مٹیالا دریا ہے۔",
+   "on_screen": "میرا گھر، یہ دریا",
+   "visual": "Boat on the Indus at Sukkur"
+  },
+  {
+   "n": 3,
+   "vo": "اس پانی میں مٹی اتنی ہے… کہ آنکھ کسی کام کی نہیں۔",
+   "on_screen": "مٹیالا پانی",
+   "visual": "Camera sinks under muddy water, screen goes brown",
+   "sfx": "water_break"
+  },
+  {
+   "n": 4,
+   "vo": "تو میں آواز سے راستہ ڈھونڈتی ہوں۔ ٹک… ٹک… ٹک… آواز ٹکرا کر لوٹتی ہے… اور مجھے پتا چل جاتا ہے مچھلی کہاں ہے۔",
+   "on_screen": "آواز سے دیکھنا",
+   "visual": "3D for 6 seconds: rings of sound leave her, touch a fish and come back",
+   "sfx": "sonar_click"
+  },
+  {
+   "n": 5,
+   "vo": "پانی کم ہو… تو میں پہلو کے بل تیرتی ہوں… تاکہ تھوڑے پانی سے بھی گزر جاؤں۔",
+   "on_screen": "پہلو کے بل",
+   "visual": "3D: she turns on her side over the river bed"
+  },
+  {
+   "n": 6,
+   "vo": "دو ہزار ایک میں ہماری گنتی ہوئی… صرف چھ سو سترہ۔",
+   "on_screen": "صرف ۶۱۷",
+   "visual": "Wide empty river at dusk",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 7,
+   "vo": "پھر جو نہروں میں پھنس جاتی تھیں… لوگ انہیں گاڑیوں میں ڈال کر واپس دریا تک لائے۔",
+   "on_screen": "واپس دریا میں",
+   "visual": "Rescue team carrying her to the water"
+  },
+  {
+   "n": 8,
+   "vo": "اور اب ہم تقریباً دو ہزار ہیں… اور تقریباً سب… پاکستان میں۔",
+   "on_screen": "اب ۲ ہزار",
+   "visual": "Two or three backs rising together",
+   "sfx": "water_break"
+  },
+  {
+   "n": 9,
+   "vo": "میں دیکھ نہیں سکتی… مگر دریائے سندھ کو… مجھ سے بہتر کوئی نہیں جانتا۔",
+   "on_screen": "سندھ کی ڈولفن",
+   "visual": "The beak from the first second, then still water",
+   "sfx": "sonar_click"
+  }
+ ],
+ "caption": "جو دریا کو آنکھ سے نہیں… آواز سے جانتی ہے 🐬\nIndus dolphin: 2001 mein 617, ab taqreeban 2000.\n\n#PooraPakistan #Pakistan #IndusDolphin #Sukkur #Sindh #سکھر #دریائے_سندھ",
+ "sources": [
+  "https://news.mongabay.com/2026/09/pakistan-expands-protected-habitat-for-indus-river-dolphin-as-recovery-offers-hope/",
+  "https://www.riverdolphins.org/river-dolphins-worldwide/indus-river-dolphin/"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

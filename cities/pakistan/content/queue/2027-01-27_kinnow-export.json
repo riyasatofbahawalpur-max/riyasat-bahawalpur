@@ -1,0 +1,90 @@
+{
+ "episode": "The kinnow that wears wax",
+ "title": "کینو کا کوٹ",
+ "topic": "The kinnow that wears wax",
+ "theme": "banta_yahan",
+ "format": "pov",
+ "styles": [
+  "bante_dekho"
+ ],
+ "for_date": "2027-01-27",
+ "voice": "Kore",
+ "bed": "slow_drum_workshop",
+ "careful": "The 200 factories are from 2020, and Dawn says over 100 did not open last winter, so the line is in the past tense. Growers are having hard years: no boasting about money. Do not say local fruit is waxed.",
+ "links": [
+  "https://www.dailymotion.com/video/x7ykpbp",
+  "https://www.dailymotion.com/video/x7z28wv",
+  "https://www.dailymotion.com/video/x7z439i"
+ ],
+ "free_pictures": [],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "یہ کینو سفر سے پہلے نہاتا ہے… اور موم پہنتا ہے۔",
+   "on_screen": "نہاتا ہوا کینو",
+   "visual": "Hundreds of kinnow under the water spray, full screen",
+   "sfx": "water_break"
+  },
+  {
+   "n": 2,
+   "vo": "صبح اسے سرگودھا کے باغ سے توڑا گیا… ٹھنڈا… اور خوشبو والا۔",
+   "on_screen": "سرگودھا کا باغ",
+   "visual": "Hand cuts one fruit from the tree",
+   "sfx": "leaf_snip"
+  },
+  {
+   "n": 3,
+   "vo": "پہلے غسل… پانی… برش… اور مٹی غائب۔",
+   "on_screen": "پہلے غسل",
+   "visual": "Brushes turning, fruit rolling",
+   "sfx": "machine_beat"
+  },
+  {
+   "n": 4,
+   "vo": "پھر موم کی باریک سی تہہ… یہی اس کا کوٹ ہے۔ اس سے پھل… ساٹھ دن تک ٹھیک رہ سکتا ہے۔",
+   "on_screen": "موم کا کوٹ",
+   "visual": "Fruit starts to shine, very close",
+   "sfx": "glass_ring"
+  },
+  {
+   "n": 5,
+   "vo": "پھر قد ناپا جاتا ہے… چھوٹا اِدھر… بڑا اُدھر۔",
+   "on_screen": "چھوٹا، بڑا",
+   "visual": "Grading lanes from above",
+   "sfx": "machine_beat"
+  },
+  {
+   "n": 6,
+   "vo": "صرف سرگودھا میں… ایسے دو سو سے زیادہ کارخانے گنے گئے تھے۔",
+   "on_screen": "۲۰۰ سے زیادہ کارخانے",
+   "visual": "Wide view of the hall"
+  },
+  {
+   "n": 7,
+   "vo": "پھر ڈبہ… پھر کنٹینر… پھر سمندر۔ روس… انڈونیشیا… سری لنکا… خلیج۔",
+   "on_screen": "پھر سمندر",
+   "visual": "Boxes close on the beat, then a 3 second map line from Karachi",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 8,
+   "vo": "یہاں اس کا موسم ہے… دھوپ… چھت… اور اوپر ہلکا سا نمک۔",
+   "on_screen": "دھوپ اور کینو",
+   "visual": "Someone peeling one in the winter sun"
+  },
+  {
+   "n": 9,
+   "vo": "ایک ہی درخت کے دو کینو… ایک نے چھت پر دھوپ سینکی… اور دوسرا… موم کا کوٹ پہن کر سمندر پار گیا۔",
+   "on_screen": "ایک درخت، دو سفر",
+   "visual": "One fruit in the hand, one in the box, then the spray again",
+   "sfx": "deep_hit"
+  }
+ ],
+ "caption": "ایک ہی درخت کے دو کینو… ایک چھت پر، ایک سمندر پار 🍊\nSargodha ka kinnow: pehle ghusl, phir mom ka coat, phir jahaz.\n\n#PooraPakistan #Pakistan #Sargodha #Kinnow #MadeInPakistan #سرگودھا #کینو",
+ "sources": [
+  "https://www.dawn.com/news/1596833",
+  "https://www.dawn.com/news/1683315",
+  "https://propakistani.pk/2026/11/29/pakistan-targets-200000-tonnes-kinnow-exports-100-million/"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

@@ -1,0 +1,171 @@
+{
+ "episode": "Sample: a mosque of salt inside a mountain",
+ "title": "نمک کی اینٹیں",
+ "topic": "Sample Asli manzar",
+ "theme": "sab_se_bari",
+ "format": "three_secrets",
+ "sacred": true,
+ "styles": [
+  "asli_manzar"
+ ],
+ "voice": "Kore",
+ "bed": "low_strings_stone",
+ "sample": "A short private sample of the edit, cut from the January 15 script. Not for posting.",
+ "pictures": {
+  "mosque": {
+   "file": "SaltMosque.JPG",
+   "focus": [
+    0.74,
+    0.5
+   ],
+   "move": "in",
+   "what": "The salt brick mosque, lit from behind"
+  },
+  "hill": {
+   "file": "Khewra Salt Mine 02.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "move": "right",
+   "what": "The dry hills outside the mine"
+  },
+  "train": {
+   "file": "Khewra Mine.jpg",
+   "focus": [
+    0.63,
+    0.5
+   ],
+   "move": "in",
+   "what": "The electric train inside the mine"
+  },
+  "tunnel": {
+   "file": "Khewra Salt Mine - Crystal Deposits on the mine walls.jpg",
+   "focus": [
+    0.58,
+    0.5
+   ],
+   "move": "forward",
+   "what": "A long lit tunnel with a walkway"
+  },
+  "salt": {
+   "file": "Khewra Salt Mine (15481489231).jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "move": "left",
+   "credit": "Guilhem Vellut",
+   "what": "Pink and white salt, close"
+  },
+  "hall": {
+   "file": "Inside Khewra Salt Mines7.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "move": "forward",
+   "what": "A wide hall held up by salt"
+  },
+  "bricks": {
+   "file": "Inside Khewra Salt Mines1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "move": "in",
+   "what": "An arch of glowing salt bricks"
+  },
+  "mountain": {
+   "file": "Khewra Salt Mines landscape IMG 3127.jpg",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "move": "right",
+   "what": "The red mountains above the mine"
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "اس پہاڑ کے اندر… نمک کی اینٹوں کی مسجد ہے۔",
+   "on_screen": "نمک کی مسجد",
+   "visual": "The salt brick mosque with light behind it",
+   "shots": [
+    "mosque"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "باہر سے عام سا پہاڑ… ضلع جہلم کا کھیوڑہ۔ اندر بجلی کی ریل جاتی ہے۔",
+   "on_screen": "کھیوڑہ، جہلم",
+   "visual": "The hill, then the small train going into the dark",
+   "shots": [
+    "hill",
+    "train"
+   ],
+   "sfx": [
+    {
+     "sound": "train_rail",
+     "on": "ریل"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "vo": "سرنگیں کل ملا کر تقریباً چالیس کلومیٹر ہیں… جتنا لاہور سے شیخوپورہ۔",
+   "on_screen": "۴۰ کلومیٹر سرنگ",
+   "visual": "Inside the tunnel, moving forward",
+   "shots": [
+    "tunnel"
+   ]
+  },
+  {
+   "n": 4,
+   "vo": "کان کن صرف آدھا نمک نکالتے ہیں… آدھا وہیں چھوڑ دیتے ہیں… تاکہ پہاڑ کھڑا رہے۔",
+   "on_screen": "",
+   "visual": "Thick salt walls and pillars holding the roof",
+   "shots": [
+    "salt",
+    "hall"
+   ]
+  },
+  {
+   "n": 5,
+   "vo": "گلابی، سرخ اور سفید اینٹیں… روشنی پیچھے ہو… تو دیوار چمک اٹھتی ہے۔",
+   "on_screen": "چمکتی دیوار",
+   "visual": "Salt bricks glowing",
+   "shots": [
+    "bricks"
+   ],
+   "sfx": [
+    {
+     "sound": "glass_ring",
+     "on": "چمک"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "vo": "کتاب میں نمک ایک لفظ تھا… یہاں پورا پہاڑ ہے۔ اور پہاڑ کے اندر… ایک مسجد۔",
+   "on_screen": "پورا پہاڑ نمک",
+   "visual": "Back to the mosque",
+   "shots": [
+    "mountain",
+    "mosque"
+   ],
+   "sfx": [
+    {
+     "sound": "deep_hit",
+     "on": "مسجد"
+    }
+   ]
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "https://www.dawn.com/news/1507289/khewra-mines-a-salt-wonder-for-tourists",
+  "https://en.wikipedia.org/wiki/Khewra_Salt_Mine"
+ ]
+}

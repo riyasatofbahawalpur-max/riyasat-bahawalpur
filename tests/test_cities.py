@@ -138,6 +138,62 @@ def sounds():
         assert "recording" in str(e)
 
 
+def pages():
+    """The shared base: a page is only settings, its edits take turns, mosques stay calm, and held scripts are never made."""
+    from pipeline import config, plan, voice, qa, main, sfx
+    from pipeline.pages import brand, edits, reel, sounds
+    from PIL import Image
+    text = plan.SCRIPT_RULES + voice.STYLE + qa.VISUAL_PROMPT + config.PERMISSION
+    assert "ahawalpur" not in text and "ultan" not in text and config.PAGE_NAME in text
+    assert main.render is reel and config.ONLY_APPROVED and config.VOICE_ENGINE == "gemini"
+    for n in ("corner_badge.png", "end_card.png", config.LOOK["symbol"]):
+        assert (config.BRAND / n).exists(), n
+    assert Image.open(config.BRAND / "end_card.png").size == (config.W, config.H)
+    assert config.LOOK["title"] in brand.TITLES and common_letters(brand)
+    names = {n for v in config.BEDS.values() for n in v}
+    assert names <= set(sounds.BEDS) and "calm" in config.BEDS and all((sounds.DIR / "beds" / f"{n}.ogg").exists() for n in names)
+    sign = config.LOOK["sound_sign"]
+    assert {sign["title"], sign["answer"], *sign["end"]} <= set(sfx.CITY) and all((sounds.DIR / "effects" / f"{n}.mp3").exists() for n in sfx.CITY)
+    day = lambda d: f"2027-02-{d:02d}"
+    say = lambda **k: {"topic": "x", "theme": "none", "styles": ["asli_manzar", "aamne_saamne"], "scenes": [], **k}
+    h = []
+    for d in range(1, 21):                                                 # two edits that fit: they take turns
+        h.append({"post_date": day(d), "style": reel.choose(say(), h, day(d))[0]})
+    assert all(a["style"] != b["style"] for a, b in zip(h, h[1:]))
+    assert reel.choose(say(topic="A mosque of salt"), h, day(22))[0] in config.SACRED_STYLES
+    assert reel.choose(say(topic="Tomb of a saint", styles=["aamne_saamne"]), [], day(22))[0] in config.SACRED_STYLES
+    try:
+        reel.choose(say(styles=["not_there"]), [], day(22))
+        raise AssertionError("an edit that isn't built was accepted")
+    except SystemExit:
+        pass
+    h = []
+    for d in range(1, 9):                                                  # the page's voices take turns
+        script = say(post_date=day(d))
+        os.environ.pop("GEMINI_VOICE", None)
+        reel._history = lambda: h
+        h.append({"post_date": day(d), "voice": reel.cast(script, day(d))})
+    assert len({x["voice"] for x in h}) == len(config.VOICES["all"]) and all(a["voice"] != b["voice"] for a, b in zip(h, h[1:]))
+    os.environ.pop("DRAFT", None)
+    for f in sorted(config.QUEUE.glob("*.json")) + sorted((config.QUEUE.parent / "samples").glob("*.json")):
+        s = json.loads(f.read_text(encoding="utf-8"))
+        words = "".join(x["vo"] + (x.get("on_screen") or "") for x in s["scenes"])
+        assert not re.search("[يك]", words) and not re.search(r"follow|comment|فالو|کمنٹ", s["caption"] + words, re.I), f.name
+        assert s.get("sample") or (config.HASHTAGS.split()[0] in s["caption"] and s["sources"] and 7 <= len(s["scenes"]) <= 9), f.name
+        for x in s["scenes"]:
+            own = x.get("sfx") or []
+            assert all(sfx.resolve(o) for o in ([own] if isinstance(own, str) else [o["sound"] for o in own]) if o != "none"), (f.name, x["n"])
+            assert set(x.get("shots") or []) <= set(s.get("pictures") or {}), (f.name, x["n"])
+        if s.get("hold"):
+            assert f not in plan.queued_for(f.name[:10]), f.name
+    assert not any("samples" in str(f) for f in plan.queued_for("2027-01-11"))
+
+
+def common_letters(brand):
+    """The page's font can draw every Urdu letter and number we use."""
+    return all(brand.common.clean(w, "page") == w for w in "آ ا ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ ۓ ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹".split())
+
+
 def short_clips():
     from pipeline import render, qa
     d = Path(tempfile.mkdtemp())
@@ -176,5 +232,5 @@ if __name__ == "__main__":
         globals()[sys.argv[1]]()
         print("ok", sys.argv[1])
     else:
-        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", ""), ("scene_cuts", "multan")):
+        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", ""), ("scene_cuts", "multan"), ("pages", "pakistan")):
             subprocess.run([sys.executable, __file__, name], check=True, env={**os.environ, "CITY": city})

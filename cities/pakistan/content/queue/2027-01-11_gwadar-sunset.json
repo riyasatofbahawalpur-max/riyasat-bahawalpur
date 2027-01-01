@@ -1,0 +1,88 @@
+{
+ "episode": "Dark in Lahore, sunny in Gwadar",
+ "title": "لاہور رات، گوادر دھوپ",
+ "topic": "Dark in Lahore, sunny in Gwadar",
+ "theme": "naqsha",
+ "format": "pov",
+ "styles": [
+  "aamne_saamne"
+ ],
+ "for_date": "2027-01-11",
+ "voice": "Sadaltager",
+ "bed": "low_strings_dusk",
+ "careful": "True for the evening it is posted in January only if it is posted after 5:45 PM. Keep \"about\" on every time. Maghrib is not named, so nobody reads it as a prayer time.",
+ "links": [],
+ "free_pictures": [
+  "Gwadar: \"Evening in Gwadar City\" (CC BY-SA 4.0) and \"Sunset from Gwadar Beach\" (licence still to be read) on Wikimedia Commons",
+  "Lahore: \"Sunset in Lahore Pakistan\" and others on Wikimedia Commons (CC BY-SA 4.0). A night street clip is still needed: Zee or a friend can film one on a phone"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "لاہور میں رات ہو گئی… گوادر میں ابھی دھوپ ہے۔",
+   "on_screen": "رات بھی، دھوپ بھی",
+   "visual": "Screen in two: Lahore in the dark above, the Gwadar sea in sunlight below",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 2,
+   "vo": "گھڑی دونوں شہروں میں ایک ہی وقت بتا رہی ہے… شام کے چھ۔",
+   "on_screen": "شام کے چھ",
+   "visual": "Same two pictures, one small clock sits on the line between them",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 3,
+   "vo": "لاہور میں آسمان کالا ہے… بتیاں جل رہی ہیں۔",
+   "on_screen": "لاہور کی رات",
+   "visual": "Lahore fills the screen: street lights, traffic, night sky"
+  },
+  {
+   "n": 4,
+   "vo": "اور عین اسی لمحے… گوادر کے سمندر پر سنہری دھوپ ہے۔",
+   "on_screen": "گوادر کی دھوپ",
+   "visual": "Gwadar fills the screen: sun over the water",
+   "sfx": "sea_wave"
+  },
+  {
+   "n": 5,
+   "vo": "وجہ گھڑی نہیں… زمین ہے۔ زمین مشرق کی طرف گھومتی ہے… اس لیے اندھیرا پہلے مشرق میں اترتا ہے۔",
+   "on_screen": "زمین گھومتی ہے",
+   "visual": "3D globe turns for 4 seconds, the shadow reaches Lahore first",
+   "sfx": "map_unfold"
+  },
+  {
+   "n": 6,
+   "vo": "لاہور ملک کے مشرقی کنارے پر ہے… اور گوادر مغربی کنارے کے پاس۔ سورج وہاں دیر سے پہنچتا ہے۔",
+   "on_screen": "مشرق سے مغرب",
+   "visual": "The shadow line slides across the official map, two pins",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 7,
+   "vo": "جنوری میں لاہور کا سورج سوا پانچ کے قریب ڈوبتا ہے… گوادر کا سوا چھ کے قریب۔ پورا ایک گھنٹہ۔",
+   "on_screen": "سوا پانچ، سوا چھ",
+   "visual": "Two real sunsets side by side, the time small under each"
+  },
+  {
+   "n": 8,
+   "vo": "گرمیوں میں یہ فرق… آدھے گھنٹے کے قریب رہ جاتا ہے۔",
+   "on_screen": "گرمیوں میں کم",
+   "visual": "Same two skies in summer light"
+  },
+  {
+   "n": 9,
+   "vo": "ملک ایک… گھڑی ایک… مگر شام ہر شہر کی اپنی۔ لاہور میں رات… گوادر میں ابھی دھوپ۔",
+   "on_screen": "ایک ملک، دو شامیں",
+   "visual": "Back to the split screen of the first second",
+   "sfx": "deep_hit"
+  }
+ ],
+ "caption": "شام کے چھ بجے… ایک ہی ملک میں رات بھی، دھوپ بھی 🌅\nLahore mein raat, Gwadar mein dhoop. Ghari dono ki ek.\n\n#PooraPakistan #Pakistan #Gwadar #Lahore #گوادر #لاہور #Sunset",
+ "sources": [
+  "My own calculation from the two cities' coordinates: Jan 11, 2027, sunset Lahore 5:17 PM, Gwadar 6:18 PM. June 21: 7:10 and 7:43 PM",
+  "Check both against a prayer timetable on the day"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips",
+ "hold": "Only after Zee has seen the sample of this edit, and the day is set."
+}

@@ -1,0 +1,22 @@
+{
+ "low_strings_dusk": {
+  "round": 40.0,
+  "what": "Low strings at evening, a slow drum far behind."
+ },
+ "low_strings_stone": {
+  "round": 40.0,
+  "what": "Low strings in a stone hall, no drum: for mines, mosques and old walls."
+ },
+ "low_strings_river": {
+  "round": 40.0,
+  "what": "Low strings with a quiet plucked line, like slow water."
+ },
+ "slow_drum_workshop": {
+  "round": 40.0,
+  "what": "A slow, steady drum with low strings holding one note: for hands and machines at work."
+ },
+ "slow_drum_paper": {
+  "round": 40.0,
+  "what": "A soft brushed drum and a few plucked notes: for letters, paper and old pictures."
+ }
+}

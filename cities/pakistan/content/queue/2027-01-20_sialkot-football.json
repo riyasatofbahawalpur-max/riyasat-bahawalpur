@@ -1,0 +1,93 @@
+{
+ "episode": "The team never went, the ball did",
+ "title": "ہماری گیند پہنچ گئی",
+ "topic": "The team never went, the ball did",
+ "theme": "banta_yahan",
+ "format": "numbers",
+ "styles": [
+  "bante_dekho"
+ ],
+ "for_date": "2027-01-20",
+ "voice": "Sadaltager",
+ "bed": "slow_drum_workshop",
+ "careful": "70% is an estimate (another source says 60 to 70% of hand-stitched ones), so \"about\". No child in frame. No FIFA or Adidas logo as our own graphic. \"Ball\" means the official ball of 2014, 2018, 2022 and 2026.",
+ "links": [
+  "https://www.tiktok.com/@choudharykashif0/video/7513896873065843986",
+  "https://www.tiktok.com/@saffbrosports/video/7527789190382226696",
+  "https://www.tiktok.com/@em_amir00/video/7707199871194795284",
+  "https://www.tiktok.com/@galaxy6118/video/7652005038880984340",
+  "https://www.facebook.com/UrduPointVideos/videos/factory-me-football-kese-bante-hain-kon-sa-material-use-hota-hai-football-factor/2981164178807135/"
+ ],
+ "free_pictures": [],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "پاکستان فٹبال ورلڈ کپ نہیں پہنچا… اس کی گیند پہنچ گئی۔",
+   "on_screen": "گیند ہماری",
+   "visual": "A white ball drops into a hand in the factory, close",
+   "sfx": "ball_hit"
+  },
+  {
+   "n": 2,
+   "vo": "دو ہزار چھبیس کا ورلڈ کپ… امریکا، کینیڈا، میکسیکو۔ اور گیند… سیالکوٹ کی۔",
+   "on_screen": "سیالکوٹ کی گیند",
+   "visual": "Finished balls rolling down the line",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 3,
+   "vo": "یہ لگاتار چوتھا ورلڈ کپ تھا… جس کی سرکاری گیند اسی شہر کی ایک فیکٹری نے بنائی۔",
+   "on_screen": "لگاتار چار",
+   "visual": "Four balls land in a row, one cut each",
+   "sfx": "ball_hit"
+  },
+  {
+   "n": 4,
+   "vo": "کہانی انیس سو اکیانوے میں شروع ہوئی… ایک کمرہ… اور بیس لوگ۔",
+   "on_screen": "ایک کمرہ، ۲۰ لوگ",
+   "visual": "Small workshop, hands only"
+  },
+  {
+   "n": 5,
+   "vo": "اب وہی فیکٹری سال میں… تقریباً دو کروڑ گیندیں بناتی ہے۔",
+   "on_screen": "۲ کروڑ گیندیں",
+   "visual": "Wide: hundreds of balls",
+   "sfx": "machine_beat"
+  },
+  {
+   "n": 6,
+   "vo": "ہاتھ سے سینے والا ایک کاریگر… دن بھر میں صرف پانچ گیندیں سیتا ہے۔ سوئی… دھاگا… اور انگلیاں۔",
+   "on_screen": "دن میں ۵ گیندیں",
+   "visual": "Hands stitching, very close, real sound",
+   "sfx": "thread_pull"
+  },
+  {
+   "n": 7,
+   "vo": "نئی گیند سلتی نہیں… چار ٹکڑے گرمی سے جوڑے جاتے ہیں… اور اندر ایک سینسر رکھا جاتا ہے۔",
+   "on_screen": "۴ ٹکڑے، ایک سینسر",
+   "visual": "Hot press opens; 3D for 3 seconds: four pieces close around the sensor",
+   "sfx": "machine_beat"
+  },
+  {
+   "n": 8,
+   "vo": "پھر امتحان… مشین اسے دیوار پر سیکڑوں بار مارتی ہے۔",
+   "on_screen": "سیکڑوں ٹکریں",
+   "visual": "Testing machine",
+   "sfx": "ball_hit"
+  },
+  {
+   "n": 9,
+   "vo": "دنیا کی تقریباً ستر فیصد فٹبالیں… اسی ایک شہر سے جاتی ہیں۔ ہماری ٹیم ابھی وہاں نہیں پہنچی… ہماری گیند پہنچ گئی۔",
+   "on_screen": "۷۰ فیصد دنیا",
+   "visual": "Boxes closing, then the ball from the first second",
+   "sfx": "deep_hit"
+  }
+ ],
+ "caption": "ٹیم ابھی نہیں پہنچی… سرکاری گیند لگاتار چار بار پہنچی ⚽\nSialkot: ek kamra, bees log, aur ab World Cup ki official ball.\n\n#PooraPakistan #Pakistan #Sialkot #Football #MadeInPakistan #سیالکوٹ #فٹبال",
+ "sources": [
+  "https://www.arabnews.pk/node/2651499/pakistan",
+  "https://gulfnews.com/sport/football/world-cup/from-a-single-room-to-the-world-cup-the-pakistani-entrepreneur-behind-every-single-fifa-ball-1.500576058",
+  "https://lce.lums.edu.pk/stitching-the-worlds-game-inside-sialkots-football-industry/"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

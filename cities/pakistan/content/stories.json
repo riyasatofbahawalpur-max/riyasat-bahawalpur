@@ -1,0 +1,1200 @@
+{
+ "_about": "Poora Pakistan story bank, made from topics.md on Jan 1 2027. Same shape as content/stories.json for Bahawalpur. Set \"used\" to the post date when a script is queued. Check every fact again at its source first.",
+ "stories": [
+  {
+   "id": 1,
+   "topic": "One word, chai",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "لفظ ایک ہے، چائے۔ مگر ہر علاقے میں کپ کے اندر کچھ اور ہوتا ہے۔",
+   "story": "goat's milk in Tharparkar, salt in the northern mountains, a lot of sugar in northwest Sindh, black on Deosai (Dawn). Pink Kashmiri tea cooks three to four hours (Arab News). Qahwa is the northwest's cup (Google Arts) and doodh patti is Karachi's (Geo). Families from Balochistan carried the Quetta tea stall across the country (Global Voices).",
+   "careful": "Kashmiri chai is told as food only.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1322812",
+    "https://www.arabnews.pk/node/2631550",
+    "https://artsandculture.google.com/story/FgXBSe_unr3qLg",
+    "https://www.geo.tv/latest/573020-chai-why-brewing-bonds-in-a-nation",
+    "https://globalvoices.org/2024/06/09/quetta-tea-yes-please/"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@beautyofbalochistan7861/video/7708045557956136212"
+   ]
+  },
+  {
+   "id": 2,
+   "topic": "One country, 53 degrees and minus 24",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک ہی ملک، تریپن ڈگری بھی، اور منفی چوبیس بھی۔",
+   "story": "Turbat 53.7°C on May 28, 2017. Skardu minus 24°C on January 7, 1995 (Wikipedia).",
+   "careful": "one source gives 53.8 for Turbat, so say \"about 53\". Good in January and again in June.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_extreme_weather_records_in_Pakistan"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@explorek2/video/7725319380610977045"
+   ]
+  },
+  {
+   "id": 3,
+   "topic": "Cities you know by another name",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "آپ اس شہر کو جانتے ہیں۔ مگر آپ کے دادا اسے کسی اور نام سے جانتے تھے۔",
+   "story": "Lyallpur became Faisalabad in 1977 and Campbellpur became Attock in 1978. Montgomery went back to its older name, Sahiwal, in the 1960s. Fort Sandeman became Zhob in 1976 (Wikipedia).",
+   "careful": "that page calls some of its own sources weak, so check each name once more. Leave Nawabshah and Abbottabad out, they are political.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_renamed_places_in_Pakistan"
+   ],
+   "footage": []
+  },
+  {
+   "id": 4,
+   "topic": "One line in eight languages",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک جملہ، آٹھ زبانیں، ایک ملک۔",
+   "story": "68 languages belong to this land, and Urdu is the first language of 9.25% (Wikipedia).",
+   "careful": "a native speaker checks each line. No jokes on accents.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Languages_of_Pakistan"
+   ],
+   "footage": []
+  },
+  {
+   "id": 5,
+   "topic": "A language with three speakers",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ زبان بولنے والے، ایک رکشے میں پورے آ جائیں۔",
+   "story": "Badeshi, in the Swat hills, had three known speakers in 2018 (Wikipedia).",
+   "careful": "say \"in 2018\". They may have died since, so keep the tone gentle.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Languages_of_Pakistan"
+   ],
+   "footage": []
+  },
+  {
+   "id": 6,
+   "topic": "Three breads, three fires",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک روٹی پتھر پر پکتی ہے، ایک تندور میں، اور ایک کڑاہی میں۔",
+   "story": "kaak is dough wrapped round a hot stone and turned by the fire for three to four hours, a shepherds' bread from Balochistan (Google Arts). Naan comes from the tandoor and doli roti is Multan's own, see that page's reel.",
+   "careful": "check how doli roti is cooked against the Multan script.",
+   "when": "",
+   "sources": [
+    "https://artsandculture.google.com/story/PwUxSiLvVzX_wg"
+   ],
+   "footage": []
+  },
+  {
+   "id": 7,
+   "topic": "Five mosques, five roofs",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "پانچ مسجدیں، پانچ چھتیں، اور کوئی ایک دوسرے جیسی نہیں۔",
+   "story": "Faisal Mosque has no dome, it is drawn like a tent (Wikipedia). Thatta has 93 domes (Dawn). Bhong took fifty years, 1932 to 1982, and won an Aga Khan Award (Wikipedia). Badshahi and Wazir Khan are in the Lahore list.",
+   "careful": "buildings only, slow cuts, no comic sounds. A good Ramazan reel (about February 8 to March 9).",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Faisal_Mosque",
+    "https://dawn.com/news/1192268",
+    "https://en.wikipedia.org/wiki/Bhong_Mosque"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@nbcreatorsryk/video/7641196320912461087",
+    "https://www.tiktok.com/@shehryarpulse/video/7666805466369969428"
+   ]
+  },
+  {
+   "id": 8,
+   "topic": "The clocks that were stolen",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "اس گھنٹہ گھر سے کچھ اور نہیں، خود گھڑیاں چوری ہو گئیں۔ چاروں۔",
+   "story": "Sukkur's tower, 1937, 90 feet, lost its four clocks in 1994 (Wikipedia). Multan's stood silent from 1985 to 2011 (Multan script). Karachi's Merewether Tower opened in 1892 and is 102 feet tall. Dawn counts seven such towers in the country (Dawn).",
+   "careful": "Gujranwala and others have towers too, so don't say \"only seven\". Check whether Sukkur's clocks were put back.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Clock_Tower,_Sukkur",
+    "https://www.dawn.com/news/1021787"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@discoversukkur/video/7664177477761109269",
+    "https://www.tiktok.com/@meharhon1/video/7633484544561270036"
+   ]
+  },
+  {
+   "id": 9,
+   "topic": "Pakistan has more than one colour",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "پاکستان کا رنگ صرف سبز نہیں۔",
+   "story": "pink salt at Khewra, Multan's blue, the red and indigo of ajrak, white snow, orange kinnow. Each has its own fact in this list.",
+   "careful": "the flag stays respected: the line is about places, not the flag.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 10,
+   "topic": "Sunday morning, five cities",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "اتوار کی صبح، پانچ شہر، پانچ ناشتے۔",
+   "story": "paya in Lahore, nihari in Karachi, doli roti in Multan, Kartarpura in Pindi, paratha chai in Quetta. Facts are in each city's list.",
+   "careful": "never say which is best. The comments will do it.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 11,
+   "topic": "Three boats",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک کشتی گھر ہے، ایک بغیر نقشے کے بنتی ہے، اور ایک پہاڑ کے بیچ چلتی ہے۔",
+   "story": "44 houseboats on Manchar Lake were restored and about 370 people live on them (Tribune, 2025). At Ibrahim Hyderi a small boat takes up to three months, all by eye (AFP). The third is Attabad Lake.",
+   "careful": "people live on those boats, so ask before showing faces.",
+   "when": "",
+   "sources": [
+    "https://tribune.com.pk/story/2551021/44-houseboats-restored-at-last-floating-village",
+    "https://www.malaymail.com/news/life/2026/09/02/boat-builders-keep-pakistans-fishing-heritage-afloat/233504"
+   ],
+   "footage": []
+  },
+  {
+   "id": 12,
+   "topic": "It snows in Sindh",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ برف مری کی نہیں۔ سندھ کی ہے۔",
+   "story": "Gorakh Hill stands at 1,734 m, about 423 km from Karachi. In January 2026 it was reported at minus 2°C with snow (Aaj, ProPakistani).",
+   "careful": "reports disagree on whether it was the first snow in 13 years, so leave that out. Date old snow on screen.",
+   "when": "",
+   "sources": [
+    "https://english.aaj.tv/news/amp/330451533",
+    "https://propakistani.pk/2026/01/27/sindhs-famous-tourist-spot-gets-snowfall-temperature-drops-below-freezing-point/amp/"
+   ],
+   "footage": []
+  },
+  {
+   "id": 13,
+   "topic": "Holidays at the wrong time",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "جب پورا پاکستان اسکول جاتا ہے، کوئٹہ کے بچے چھٹی پر ہوتے ہیں۔",
+   "story": "cold districts close in winter, not summer. See Quetta topic 2.",
+   "careful": "Quetta page first, then this one in a compare format with a Punjab summer.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 14,
+   "topic": "Water that climbs, water that hides",
+   "part": "A",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک شہر نے پانی زمین کے نیچے چلایا، دوسرے نے چھت پر چڑھایا۔",
+   "story": "karez tunnels bring water by slope alone (Quetta 32). Lahore's Pani Wala Talab holds it above the old city on 512 columns (Lahore 15).",
+   "careful": "",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 15,
+   "topic": "The football the world plays with",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": "2027-01-20_sialkot-football",
+   "hook": "ورلڈ کپ میں پاکستان نہیں تھا۔ مگر ہر گول میں پاکستان تھا۔",
+   "story": "Sialkot makes about 70% of the world's footballs. Forward Sports made the 2026 ball, Trionda, its fourth World Cup in a row (Arab News). It began in 1991 in one room with 20 people (Gulf News).",
+   "careful": "Gulf News says every 2026 match was played with a Sialkot ball. It is one source, so the script says \"the ball\" and not \"every goal\". 70% is an estimate, so say \"about\". No child in frame.",
+   "when": "",
+   "sources": [
+    "https://www.arabnews.pk/node/2651499/pakistan",
+    "https://gulfnews.com/sport/football/world-cup/from-a-single-room-to-the-world-cup-the-pakistani-entrepreneur-behind-every-single-fifa-ball-1.500576058"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@galaxy6118/video/7652005038880984340",
+    "https://www.tiktok.com/@choudharykashif0/video/7513896873065843986",
+    "https://www.tiktok.com/@em_amir00/video/7707199871194795284",
+    "https://www.tiktok.com/@saffbrosports/video/7527789190382226696",
+    "https://www.facebook.com/UrduPointVideos/videos/factory-me-football-kese-bante-hain-kon-sa-material-use-hota-hai-football-factor/2981164178807135/"
+   ]
+  },
+  {
+   "id": 16,
+   "topic": "The sergeant who couldn't wait eight months",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک گورے سارجنٹ کی فٹبال خراب ہوئی، اور ایک شہر کی قسمت بدل گئی۔",
+   "story": "in 1889 a British sergeant took his dried-out ball to a Sialkot saddle maker, who made a new one. A ball from England took eight months (Aurora, Dawn).",
+   "careful": "say \"kaha jata hai\". Weeks after topic 15.",
+   "when": "",
+   "sources": [
+    "https://aurora.dawn.com/news/1144629"
+   ],
+   "footage": []
+  },
+  {
+   "id": 17,
+   "topic": "The sword makers who began making surgical tools",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": "2027-02-03_sialkot-surgical",
+   "hook": "جو ہاتھ تلواریں بناتے تھے، آج وہ جان بچانے والے اوزار بناتے ہیں۔",
+   "story": "a mission hospital in Sialkot had its tools repaired by local sword smiths at the end of the 19th century. Exports were $409M in 2019 (Dawn).",
+   "careful": "tools only, no blood.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1584618"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x8khrvn",
+    "https://www.dailymotion.com/video/x7x749o",
+    "https://www.dailymotion.com/video/x3gfjp6"
+   ]
+  },
+  {
+   "id": 18,
+   "topic": "The airport a city built for itself",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "اس شہر نے ایئرپورٹ کا انتظار نہیں کیا۔ خود بنا لیا۔",
+   "story": "365 business people put in at least about Rs 1M each. Work began in January 2003 and flights started in late 2007 (Profit).",
+   "careful": "no government comparisons.",
+   "when": "",
+   "sources": [
+    "https://profit.pakistantoday.com.pk/2020/03/09/sialkot-prepares-for-take-off/"
+   ],
+   "footage": []
+  },
+  {
+   "id": 19,
+   "topic": "Blades from Wazirabad",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "کہتے ہیں ہالی وڈ کی کچھ تلواریں گوجرانوالہ کے پاس بنتی ہیں۔",
+   "story": "about 400 workshops and 10,000 to 15,000 workers. Makers say their swords were used in Lord of the Rings and Game of Thrones (INP, 2022).",
+   "careful": "\"makers say\". Kitchen knives and props, never weapons for fighting. Platforms may limit it.",
+   "when": "",
+   "sources": [
+    "https://inp.net.pk/article-detail/inp-wealthpk/wazirabad-grabs-world-attention-for-its-high-end-swords-daggers"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x8qcpvo"
+   ]
+  },
+  {
+   "id": 20,
+   "topic": "A bangle passes through a dozen hands",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ چوڑی ایک ہے، مگر اسے بنانے والے ہاتھ بارہ سے زیادہ ہیں۔",
+   "story": "more than a dozen people work on one Hyderabad bangle, and no fan runs by the furnace because it disturbs the flame (Dawn/AFP).",
+   "careful": "the work is hard and pay is low, so respect, no boasting. Before Eid (about March 10).",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1826570"
+   ],
+   "footage": []
+  },
+  {
+   "id": 21,
+   "topic": "Ajrak: twenty-one steps to one cloth",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ کپڑا ایک بار نہیں رنگا جاتا۔ اکیس مرحلے ہیں۔",
+   "story": "21 stages, two weeks in oil, indigo dips, and washing at the river (Dawn).",
+   "careful": "Indian ajrakh clips are everywhere, so use only Sindh. Sindhi Culture Day in December is its best week.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/882907"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x7yhpmu"
+   ]
+  },
+  {
+   "id": 22,
+   "topic": "Peshawari chappal: seven people, one pair",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک جوڑی چپل، سات کاریگر۔",
+   "story": "seven stages by seven people, about 10,000 pairs a day in Peshawar (Tribune, 2019).",
+   "careful": "many of these videos are about a politician's chappal. Skip those. Before Eid.",
+   "when": "",
+   "sources": [
+    "https://tribune.com.pk/story/1976480/offbeat-ever-growing-charm-peshawari-chappals?amp=1"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x7x56re",
+    "https://www.dailymotion.com/video/x8lhixh"
+   ]
+  },
+  {
+   "id": 23,
+   "topic": "The town that weaves",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "اس قصبے کی ہر گلی میں ایک ہی آواز ہے۔ کھڈی کی۔",
+   "story": "in Islampur, Swat, about 70% of people weave, and a shawl takes two to three hours on the loom (The National, 2024).",
+   "careful": "\"every lane\" is a picture of the 70%, so keep the number in the next line. The north page may want it. Winter topic.",
+   "when": "",
+   "sources": [
+    "https://www.thenationalnews.com/weekend/2024/02/02/pakistan-town-fighting-to-keep-hand-weaving-industry-alive/"
+   ],
+   "footage": []
+  },
+  {
+   "id": 24,
+   "topic": "Truck art: a bride on ten wheels",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "اس ٹرک کو سجانے پر جتنا لگا، اتنے میں ایک گاڑی آ جائے۔",
+   "story": "a full refit costs about Rs 20 to 50 lakh. Each area has its own style: carved wood in Peshawar, camel bone in Balochistan, mirrors and stickers in Pindi (Arab News, 2025).",
+   "careful": "the Karachi and Islamabad pages have truck topics. This one compares the styles.",
+   "when": "",
+   "sources": [
+    "https://www.arabnews.pk/node/2599108"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@kiramatshahtrucka/video/7721006973457583374",
+    "https://www.tiktok.com/@livesunseen/video/7721043410353720594",
+    "https://www.tiktok.com/@whereismadina_/video/7654709622590213396"
+   ]
+  },
+  {
+   "id": 25,
+   "topic": "The letters you are reading",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": "2027-01-13_noori-nastaliq",
+   "hook": "یہ جو آپ پڑھ رہے ہیں، یہ حروف ایک بندے نے بیٹھ کر بنائے تھے۔",
+   "story": "Ahmed Mirza Jamil drew about 20,000 joined letter shapes around 1980 and named the font Noori after his father. Until then Urdu papers were written by hand (Rest of World, Wikipedia).",
+   "careful": "a reel on this in Zee's Reel Brain sheet has 481K views. Take the idea, not its lines. Our screen text must be in a Nastaliq font for the hook to work.",
+   "when": "",
+   "sources": [
+    "https://restofworld.org/2021/bringing-urdu-into-the-digital-age/?utm-source=sharing",
+    "https://en.wikipedia.org/wiki/Noori_Nastaliq"
+   ],
+   "footage": []
+  },
+  {
+   "id": 26,
+   "topic": "Kinnow, from tree to ship",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": "2027-01-27_kinnow-export",
+   "hook": "یہ کینو آج درخت پر ہے، اور چند دن بعد سمندر پر۔",
+   "story": "Sargodha has about 220,000 acres of citrus and 200+ polishing units, and exports passed $200M (Dawn, 2020).",
+   "careful": "export numbers are from 2020 and have moved.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1596833"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x7ykpbp",
+    "https://www.dailymotion.com/video/x7z28wv",
+    "https://www.dailymotion.com/video/x7z439i"
+   ]
+  },
+  {
+   "id": 27,
+   "topic": "The town that sells gardens",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "آپ کے گھر کا پودا شاید اسی سڑک سے آیا ہے۔",
+   "story": "Pattoki's nurseries cover about 1,000 hectares with 350 kinds of plants, and about 100,000 people live from them (Arab News).",
+   "careful": "\"Asia's largest\" is the traders' own claim.",
+   "when": "",
+   "sources": [
+    "https://www.arabnews.pk/node/2507961/pakistan"
+   ],
+   "footage": []
+  },
+  {
+   "id": 28,
+   "topic": "Dates at 48 degrees",
+   "part": "B",
+   "themes": [
+    "banta_yahan"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "باہر اڑتالیس ڈگری ہے، اور یہاں کھجور ابل رہی ہے۔",
+   "story": "in Khairpur fresh dates are boiled for about 20 minutes and dried in the sun into chuhare (Dawn).",
+   "careful": "",
+   "when": "",
+   "sources": [
+    "https://dawn.com/news/1287959/in-pictures-how-a-khairpur-date-is-born-and-sold"
+   ],
+   "footage": []
+  },
+  {
+   "id": 29,
+   "topic": "The train that sees all of Pakistan",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک ٹکٹ، بتیس گھنٹے، اور سمندر سے پشاور تک پورا پاکستان۔",
+   "story": "the Khyber Mail runs Karachi to Peshawar, 1,732 km, about 32 hours, 41 stops, since February 12, 1920 (Wikipedia).",
+   "careful": "check today's timetable. February 12 is its birthday. Zee sees every train reel first, and none goes up in a week of bad news.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khyber_Mail_(passenger_train)"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@therailroaderpk/video/7634097135859895573",
+    "https://www.tiktok.com/@asm.clips0/video/7722959229820210471",
+    "https://www.facebook.com/PakistanTrainz/videos/506243734965299/"
+   ]
+  },
+  {
+   "id": 30,
+   "topic": "The road that was cut into the mountains",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ سڑک بنی نہیں، پہاڑ سے کاٹی گئی ہے۔",
+   "story": "the Karakoram Highway tops out at 4,714 m at Khunjerab. Work ran from 1962 to 1979 and it opened to the public in 1986. About 810 Pakistani and 200 Chinese workers died (Wikipedia).",
+   "careful": "its length in Pakistan is given as 806 and 887 km, so leave it out. The north page has first call. There were slides and closures in late December, so check the news before posting.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karakoram_Highway"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@ur__zobi/video/7648537490063691016",
+    "https://www.tiktok.com/@skarduvalley/video/7724228436520111380"
+   ]
+  },
+  {
+   "id": 31,
+   "topic": "653 kilometres with the sea beside you",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک طرف پہاڑ، ایک طرف سمندر، اور بیچ میں چھ سو کلومیٹر۔",
+   "story": "the Makran Coastal Highway, Karachi to Gwadar, 653 km, finished December 14, 2004 (Wikipedia).",
+   "careful": "the Quetta page keeps the Princess of Hope. This is the road. YouTube shorts on this coast got 73 to 3,300 views, so the field is open but unproven.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Makran_Coastal_Highway"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@tehsinrazi/video/7195135673127423258",
+    "https://www.tiktok.com/@syed.ismailshah/video/7652669131581295885"
+   ]
+  },
+  {
+   "id": 32,
+   "topic": "A bridge with no pillar in the river",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ پل ایک سو سینتیس سال سے کھڑا ہے، اور دریا میں ایک بھی ستون نہیں۔",
+   "story": "Lansdowne Bridge between Sukkur and Rohri opened March 25, 1889. The river bed there is silt, so engineers used a design with no pillar in the channel. Before it, railway carriages crossed on boats (IRFCA). The 1962 Ayub bridge stands beside it (Wikipedia).",
+   "careful": "137 years holds until March 25, 2027, then it is 138. UrduPoint's title says the builders' hands were cut off. That is a legend with no proof, so leave it out. \"World's longest\" isn't confirmed either. March 25 is the day to post.",
+   "when": "",
+   "sources": [
+    "https://irfca.org/articles/lansdowne-bridge.html",
+    "https://en.wikipedia.org/wiki/Lansdowne_Bridge_(Pakistan)"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@skylinediaries6/video/7547874287630306581",
+    "https://www.tiktok.com/@flywithraziq6/video/7663413341620063508",
+    "https://www.dailymotion.com/video/x7xtbe8"
+   ]
+  },
+  {
+   "id": 33,
+   "topic": "The dam you can see from far away",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ پہاڑ نہیں۔ انسان نے بنایا ہے۔",
+   "story": "Tarbela, 1968 to 1976, 143 m high and 2,743 m long, called the largest earth-filled dam. 135 villages and about 96,000 people had to move (Wikipedia).",
+   "careful": "give the villages one respectful line. No water politics.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tarbela_Dam"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x6lbjw6"
+   ]
+  },
+  {
+   "id": 34,
+   "topic": "The desert that turns green",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ وہی صحرا ہے۔ صرف بارش ہوئی ہے۔",
+   "story": "Thar turns green between June and September when the rain is good (Dawn, 2017).",
+   "careful": "if the rains fail there is hardship, so hold it.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1349554"
+   ],
+   "footage": []
+  },
+  {
+   "id": 35,
+   "topic": "Five of the world's fourteen",
+   "part": "C",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "دنیا میں آٹھ ہزار میٹر کے صرف چودہ پہاڑ ہیں۔ پانچ یہاں ہیں۔",
+   "story": "five of the 14 peaks above 8,000 m, and 108 above 7,000 m (Wikipedia).",
+   "careful": "a list reel, ending on the one people forget. The north page gets the single mountains.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_in_Pakistan"
+   ],
+   "footage": []
+  },
+  {
+   "id": 36,
+   "topic": "The dolphin that sees with sound",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": "2027-01-22_indus-dolphin",
+   "hook": "پاکستان کی ایک ڈولفن سمندر میں نہیں رہتی، اور دیکھ بھی نہیں سکتی۔",
+   "story": "the Indus dolphin is nearly blind and finds its way by sound. 617 were counted in 2001 and about 1,987 in the 2025 study (Mongabay, September 2026).",
+   "careful": "\"nearly blind\". Never call it a fish, though most captions do. An Urdu clip by Gul Durrani on it has 323.6K. Two AI ones have 15 and 231.",
+   "when": "",
+   "sources": [
+    "https://news.mongabay.com/2026/09/pakistan-expands-protected-habitat-for-indus-river-dolphin-as-recovery-offers-hope/"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@vlogswithahmed7",
+    "https://www.facebook.com/WWFPak/videos/the-story-of-the-indus-river-dolphin-bhulan/10158575961000515/"
+   ]
+  },
+  {
+   "id": 37,
+   "topic": "The page of your school book that is real",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": "2027-01-15_khewra-salt-mosque",
+   "hook": "کتاب میں سب نے پڑھا۔ اندر سے بہت کم لوگوں نے دیکھا۔",
+   "story": "Khewra: about 40 km of tunnels, 19 storeys with 11 below ground, 18 to 20°C all year, and a small mosque of salt bricks. The story says Alexander's horses found it by licking the stones (Wikipedia).",
+   "careful": "the 5.4M clip's caption makes the same school point. Write our own line and pick another angle inside. A TikTok this week claims a fire at the mine and I found no news of it, so check before posting.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khewra_Salt_Mine"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@multanians_tt/video/7584063425492421906",
+    "https://www.tiktok.com/@manofoodvlogs/video/7668729075284086024",
+    "https://www.tiktok.com/@saeedahmad.jhelum/video/7691232882802593046",
+    "https://www.facebook.com/DiscoverPakistan.TV/videos/the-beautiful-and-colorful-crystal-palace-in-khewra-salt-mine-worlds-second-larg/921418552142716/"
+   ]
+  },
+  {
+   "id": 38,
+   "topic": "The mosque where a whisper travels",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ترانوے گنبد، ایک بھی مینار نہیں، اور آواز بغیر اسپیکر کے آخر تک جاتی ہے۔",
+   "story": "Shah Jahan Mosque, Thatta: 93 domes, 33 arches, no minaret, and a voice carries from end to end (Dawn).",
+   "careful": "the building only.",
+   "when": "",
+   "sources": [
+    "https://dawn.com/news/1192268"
+   ],
+   "footage": [
+    "https://www.facebook.com/itsshahjahanmosque/",
+    "https://www.dailymotion.com/video/xc1xidi"
+   ]
+  },
+  {
+   "id": 39,
+   "topic": "A city of the dead, bigger than some towns",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ شہر نہیں ہے۔ یہاں کوئی نہیں رہتا۔",
+   "story": "Makli, about 10 sq km, at least half a million tombs, 14th to 18th centuries, UNESCO since 1981 (Wikipedia).",
+   "careful": "quiet and respectful, carved stone only. \"One of the largest\", not \"the largest\".",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Makli_Necropolis"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x9q8s62"
+   ]
+  },
+  {
+   "id": 40,
+   "topic": "A bathroom in every house, 4,000 years ago",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "چار ہزار سال پہلے، یہاں تقریباً ہر گھر میں غسل خانہ تھا۔",
+   "story": "Mohenjo-daro's best years were about 2500 to 1900 BC. Nearly every house had a bathing place and a drain, and no palace or king has been found (National Geographic).",
+   "careful": "no AI rebuilds. Urdu AI shorts on it mostly got 20 to 2,800 views, and a real visit got 122K. No \"nuclear\" or \"alien\" talk.",
+   "when": "",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/mohenjo-daro"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@vlogumentary100/video/7362903335072206085"
+   ]
+  },
+  {
+   "id": 41,
+   "topic": "The wall that no one can explain",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "چھبیس کلومیٹر لمبی دیوار، اور آج تک پکا پتا نہیں کس نے بنائی۔",
+   "story": "Ranikot in Sindh, about 26 km around, builder not known (Dawn).",
+   "careful": "some say 32 km. \"World's largest fort\" is a common claim that isn't settled, so say \"kaha jata hai\".",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1136611"
+   ],
+   "footage": [
+    "https://www.facebook.com/guddupakistani/videos/great-wall-of-sindh/373650890264418/"
+   ]
+  },
+  {
+   "id": 42,
+   "topic": "Eight years, twelve gates",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "آٹھ سال، بارہ دروازے، اور ایک قلعہ جس میں آج بھی لوگ رہتے ہیں۔",
+   "story": "Rohtas: eight years, 12 gates, about 4 km around (Jhelum district).",
+   "careful": "people do live inside (Dawn), and officials want fewer new houses there. Say it warmly and stay out of that dispute.",
+   "when": "",
+   "sources": [
+    "https://jhelum.punjab.gov.pk/node/52"
+   ],
+   "footage": []
+  },
+  {
+   "id": 43,
+   "topic": "A tower for a deer",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": "2027-01-29_hiran-minar",
+   "hook": "بادشاہ نے یہ مینار کسی انسان کے لیے نہیں، اپنے ہرن کے لیے بنوایا۔",
+   "story": "Hiran Minar, Sheikhupura, 1606, about 30 m, for Jahangir's pet antelope Mansraj (Wikipedia).",
+   "careful": "",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hiran_Minar"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x8f72c7"
+   ]
+  },
+  {
+   "id": 44,
+   "topic": "The palace that waited for a wedding",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ محل خوشی کے لیے بنا تھا۔ شادی کے اگلے دن سب بدل گیا۔",
+   "story": "Umar Hayat Mahal, Chiniot, carved wood, 1923 to 1930. The owner's son died the day after his wedding in 1937, and his mother soon after (Dawn).",
+   "careful": "a real family's loss. No ghosts and no curse. End on the woodcarvers.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1221723"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/x7xf3a1",
+    "https://www.dailymotion.com/video/x2xju9k"
+   ]
+  },
+  {
+   "id": 45,
+   "topic": "A house that made its own winter",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "پشاور کی گرمی، اور اس گھر کا تہہ خانہ ٹھنڈا۔ بغیر بجلی کے۔",
+   "story": "Sethi House, built by a merchant family that traded as far as Bukhara, with naturally cool basements, a museum since 2010 (APP).",
+   "careful": "",
+   "when": "",
+   "sources": [
+    "https://www.app.com.pk/?p=1263578"
+   ],
+   "footage": []
+  },
+  {
+   "id": 46,
+   "topic": "A monastery on a hill",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "تخت بھائی کا یہ پہاڑ، تقریباً دو ہزار سال پہلے ایک بستی تھا۔",
+   "story": "Takht-i-Bahi, 1st to about 7th century, on a 500 foot hill, UNESCO (Dawn).",
+   "careful": "architecture only, and Zee sees the script first.",
+   "when": "",
+   "sources": [
+    "https://dawn.com/news/1185519"
+   ],
+   "footage": []
+  },
+  {
+   "id": 47,
+   "topic": "The forest planted for steam engines",
+   "part": "D",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ جنگل قدرت نے نہیں، ریل گاڑی نے اُگایا۔",
+   "story": "Changa Manga, planted from 1866 for train fuel, named after two brothers who were bandits, with its own small train (Wikipedia).",
+   "careful": "\"once called the largest\", not \"the largest\". Check whether the train runs.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changa_Manga"
+   ],
+   "footage": [
+    "https://www.dailymotion.com/video/xaihdna"
+   ]
+  },
+  {
+   "id": 48,
+   "topic": "The boy who trained on a cricket ground",
+   "part": "E",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک نیزہ، سات سال۔ پھر ایک تھرو، اور پورا ملک جاگ گیا۔",
+   "story": "Arshad Nadeem, from a village near Mian Channu, used one javelin for seven years. In Paris in 2024 he threw 92.97 m, an Olympic record, for Pakistan's first gold in 40 years (Dawn).",
+   "careful": "no prize money, no officials.",
+   "when": "",
+   "sources": [
+    "https://dawn.com/news/1851120"
+   ],
+   "footage": []
+  },
+  {
+   "id": 49,
+   "topic": "The village that ruled squash",
+   "part": "E",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک گاؤں، ایک کھیل، سات ورلڈ چیمپئن۔",
+   "story": "all seven of Pakistan's world squash champions have roots in Nawan Kalli near Peshawar (Dawn).",
+   "careful": "",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1584376/squash-courting-success"
+   ],
+   "footage": []
+  },
+  {
+   "id": 50,
+   "topic": "The town where everyone knows Arfa",
+   "part": "E",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "نو سال کی عمر میں وہ بل گیٹس کے سامنے بیٹھی تھی۔",
+   "story": "see Faisalabad topic 41 for the checked facts and care notes.",
+   "careful": "January 14 is the date. Faisalabad's page takes it. This page only shares that reel in 2027.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 51,
+   "topic": "Slipper or flat?",
+   "part": "E",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "چپلی کباب میں چپل کہاں سے آئی؟",
+   "story": "one side says the name comes from a word for flat, the other from the slipper shape, and neither is proved (Aaj).",
+   "careful": "leave it open. That is the fun.",
+   "when": "",
+   "sources": [
+    "https://english.aaj.tv/news/30303804"
+   ],
+   "footage": []
+  },
+  {
+   "id": 52,
+   "topic": "The man they found through a video",
+   "part": "E",
+   "themes": [
+    "sab_se_bari"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ایک ویڈیو، چار سال کی تلاش، اور پسنی کا ایک استاد دس ملکوں میں۔",
+   "story": "Ustad Noor Bakhsh, benju player (Dawn), from Quetta topic 47.",
+   "careful": "his team's yes for the music. One page takes it, Quetta first.",
+   "when": "",
+   "sources": [
+    "https://www.dawn.com/news/1773248"
+   ],
+   "footage": []
+  },
+  {
+   "id": 53,
+   "topic": "The capital is closer to another country",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": "2027-01-18_capital-closer-tashkent",
+   "hook": "اسلام آباد سے کراچی دور ہے۔ ایک دوسرے ملک کا دارالحکومت قریب۔",
+   "story": "in a straight line Islamabad is about 1,140 km from Karachi, 910 km from Tashkent and 660 km from Dushanbe. I worked these out from the cities' coordinates, so say \"hawai faasla\" (as the bird flies).",
+   "careful": "no borders argued over, no talk of routes or wars in between.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 54,
+   "topic": "When it is dark in Lahore, Gwadar still has the sun",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": "2027-01-11_gwadar-sunset",
+   "hook": "لاہور میں مغرب ہو چکی۔ گوادر میں ابھی سورج باقی ہے۔ پورا ایک گھنٹہ۔",
+   "story": "the whole country keeps one clock, but in mid January the sun sets at about 5:20 PM in Lahore and 6:20 PM in Gwadar. In June the gap shrinks to about 35 minutes. My own calculation, so check it against a prayer timetable on the day.",
+   "careful": "",
+   "when": "January, when the gap is widest. A strong early reel. In Ramazan it returns as \"who breaks the fast last\".",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 55,
+   "topic": "The town that joined eleven years late",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": "2027-01-25_gwadar-1958",
+   "hook": "چودہ اگست 1947 کو گوادر پاکستان میں نہیں تھا۔",
+   "story": "it belonged to the Sultan of Muscat and Oman from 1783 and came to Pakistan on September 8, 1958 (Wikipedia). Pakistan bought it (Dawn).",
+   "careful": "sources give different prices, so leave the amount out. Arab News also gives September 8, but one letter in Dawn gives December 8, so say \"September 1958\". Nothing on today's port or protests. The reel runs in January and can be shared again on September 8.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gwadar",
+    "https://dawn.com/news/1452133"
+   ],
+   "footage": [
+    "https://www.tiktok.com/@explore_balochistan_n_gb/video/7628366084793519380"
+   ]
+  },
+  {
+   "id": 56,
+   "topic": "The sea that is bigger than Punjab",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "پاکستان کا ایک حصہ پنجاب سے بھی بڑا ہے۔ مگر وہاں کوئی نہیں رہتا۔",
+   "story": "the country's sea zone is about 290,000 sq km (Wikipedia) and Punjab is 205,344 sq km (Wikipedia).",
+   "careful": "a Short on exactly this got 245K in five days. The fact is free to use, their script and look are not. Wait two months. Call it \"samandari hadood\", not land.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Exclusive_economic_zone_of_Pakistan",
+    "https://en.wikipedia.org/wiki/Punjab,_Pakistan"
+   ],
+   "footage": []
+  },
+  {
+   "id": 57,
+   "topic": "The tomb that was not supposed to look like this",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "قائد کے مزار کا مقابلہ کسی اور نقشے نے جیتا تھا۔",
+   "story": "a 1957 world competition was won by a British architect's modern design. Fatima Jinnah said no and chose Yahya Merchant, who drew the white marble cube with a dome, 43 m high (Wikipedia).",
+   "careful": "a page did this with 57 designs and got 311K. Ours is about one choice by one sister. No generals, no politics. Karachi's page has the building (33). December 25 or September 11.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mazar-e-Quaid"
+   ],
+   "footage": []
+  },
+  {
+   "id": 58,
+   "topic": "The monument that is a flag from the sky",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "نیچے سے یہ پھول ہے۔ اوپر سے یہ جھنڈا ہے۔",
+   "story": "seen from the air, Pakistan Monument looks like a star inside a crescent. The architect put the workers' own handprints along the walls (Wikipedia).",
+   "careful": "Islamabad has it too (16). There the petals, here the workers' hands. March 23.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pakistan_Monument"
+   ],
+   "footage": []
+  },
+  {
+   "id": 59,
+   "topic": "The anthem had a tune before it had words",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "ہمارا قومی ترانہ پہلے بنا، اس کے الفاظ بعد میں آئے۔",
+   "story": "Ahmad G. Chagla made the tune in 1949. Hafeez Jalandhari's words were chosen from 723 entries, and it was first broadcast on August 13, 1954 (Wikipedia).",
+   "careful": "don't play the anthem under a voice, and don't cut it. August 13.",
+   "when": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Qaumi_Taranah"
+   ],
+   "footage": []
+  },
+  {
+   "id": 60,
+   "topic": "From the beach to K2 in one line",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "یہ لکیر سمندر سے شروع ہوتی ہے، اور آٹھ ہزار چھ سو گیارہ میٹر پر ختم۔",
+   "story": "K2 is 8,611 m (north topic 38).",
+   "careful": "use real elevation data for the line, not a guess.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 61,
+   "topic": "Lahore against Karachi, five fair rounds",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "لاہور یا کراچی؟ آج فیصلہ نہیں ہوگا، صرف مقابلہ ہوگا۔",
+   "story": "each round is one checked number from the two pages' lists (trams, trains, breakfast hour, oldest bakery, sunset).",
+   "careful": "friendly, no insults, and the loser gets the last joke. Then Multan against Bahawalpur, Pindi against Islamabad, Quetta against Peshawar. The format has 1.6M and 3.4M examples in the playbook. Pakistani cities only.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  },
+  {
+   "id": 62,
+   "topic": "From snow to sea, and what it costs",
+   "part": "F",
+   "themes": [
+    "naqsha"
+   ],
+   "used": null,
+   "script": null,
+   "hook": "خنجراب کی برف سے کراچی کے سمندر تک۔ خرچہ؟",
+   "story": "still needed: road distance, days, fuel and tolls, priced in the week it is posted.",
+   "careful": "the model is a car-to-Makkah reel in Zee's Reel Brain with 4.8M. One road reel a month. May or later, when the pass is open.",
+   "when": "",
+   "sources": [],
+   "footage": []
+  }
+ ],
+ "do_not_use": [
+  "Attock Fort (military)",
+  "Wagah",
+  "\"Himalayan salt is a lie\"",
+  "Builders of Lansdowne Bridge lost their hands (legend, no proof)",
+  "Nawabshah and Abbottabad in the renamed-cities reel (political)",
+  "Mohenjo-daro aliens or nuclear blast"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "pin_drop": {"sync": 0.008, "dur": 0.6, "level_db": -3.4, "under_voice_db": -3, "what": "The pin's tap: every title, and the end card."},
+ "deep_hit": {"sync": 0.012, "dur": 2.4, "level_db": -12.6, "under_voice_db": -1, "what": "One deep soft hit, on the answer."},
+ "low_note": {"sync": 0.05, "dur": 1.5, "level_db": -11.9, "under_voice_db": -3, "what": "One low string note under the end card."},
+ "sea_wave": {"sync": 0.7, "dur": 2.8, "level_db": -7.9, "under_voice_db": -7, "what": "One wave comes in and runs back."},
+ "map_unfold": {"sync": 0.25, "dur": 1.3, "level_db": -6.5, "under_voice_db": -4, "what": "A big paper map opened with two folds."},
+ "train_rail": {"sync": 0.2, "dur": 1.9, "level_db": -8.9, "under_voice_db": -5, "what": "Two pairs of wheels over a gap in the rails."},
+ "stone_slide": {"sync": 0.35, "dur": 1.8, "level_db": -12.1, "under_voice_db": -4, "what": "A heavy stone pushed aside."},
+ "glass_ring": {"sync": 0.011, "dur": 2.2, "level_db": -11.9, "under_voice_db": -6, "what": "A clear glass touched once."},
+ "ball_hit": {"sync": 0.01, "dur": 0.7, "level_db": -9.9, "under_voice_db": -4, "what": "A leather ball kicked."},
+ "hammer_hit": {"sync": 0.01, "dur": 1.6, "level_db": -10.5, "under_voice_db": -4, "what": "Steel on an anvil, deep."},
+ "leaf_snip": {"sync": 0.02, "dur": 0.9, "level_db": -2.0, "under_voice_db": -4, "what": "Cutters through a green stem, and the leaves move."},
+ "machine_beat": {"sync": 0.021, "dur": 1.2, "level_db": -3.5, "under_voice_db": -4, "what": "A stitching machine, four beats."},
+ "page_turn": {"sync": 0.3, "dur": 0.9, "level_db": -7.1, "under_voice_db": -4, "what": "An old page turned."},
+ "pen_scratch": {"sync": 0.052, "dur": 1.3, "level_db": -7.7, "under_voice_db": -4, "what": "A reed pen on paper, three strokes."},
+ "sonar_click": {"sync": 0.02, "dur": 1.1, "level_db": -5.4, "under_voice_db": -4, "what": "A dolphin's clicks, quicker and quicker."},
+ "tea_pour": {"sync": 0.3, "dur": 1.7, "level_db": -7.5, "under_voice_db": -4, "what": "Tea poured from high up."},
+ "thread_pull": {"sync": 0.4, "dur": 0.9, "level_db": -7.6, "under_voice_db": -4, "what": "A strong thread pulled tight through leather."},
+ "type_key": {"sync": 0.01, "dur": 0.6, "level_db": -2.6, "under_voice_db": -4, "what": "One key of an old machine, and the paper moves."},
+ "water_break": {"sync": 0.041, "dur": 1.5, "level_db": -11.1, "under_voice_db": -4, "what": "Something comes up through still water."}
+}

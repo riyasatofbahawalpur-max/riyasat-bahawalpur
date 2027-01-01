@@ -1,0 +1,217 @@
+{
+ "episode": "Sample: dark in Lahore, sunny in Gwadar",
+ "title": "لاہور رات، گوادر دھوپ",
+ "topic": "Sample Aamne saamne",
+ "theme": "naqsha",
+ "format": "pov",
+ "styles": [
+  "aamne_saamne"
+ ],
+ "voice": "Sadaltager",
+ "bed": "low_strings_dusk",
+ "sample": "A short private sample of the edit, cut from the January 11 script. Not for posting.",
+ "pictures": {
+  "lahore_night": {
+   "file": "Tolinton Market & Heritage Museum Lahore 02.jpg",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "focus_half": [
+    0.6,
+    0.5
+   ],
+   "what": "Lahore's Mall Road at night, light trails"
+  },
+  "gwadar_sun": {
+   "file": "Before the Sunset at West bay gwadar.jpg",
+   "focus": [
+    0.27,
+    0.72
+   ],
+   "focus_half": [
+    0.3,
+    0.78
+   ],
+   "what": "The sun low over the sea at Gwadar",
+   "zoom": 1.3,
+   "zoom_half": 1.6
+  },
+  "lahore_dusk": {
+   "file": "Sunset in Lahore Pakistan.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "what": "Sunset in Lahore"
+  },
+  "gwadar_dusk": {
+   "file": "Sunset at West bay gwadar.jpg",
+   "focus": [
+    0.3,
+    0.72
+   ],
+   "focus_half": [
+    0.32,
+    0.78
+   ],
+   "what": "The sun touching the sea at Gwadar",
+   "zoom": 1.3,
+   "zoom_half": 1.6
+  },
+  "earth": {
+   "file": [
+    "Whole world - land and oceans 12000.jpg",
+    "Nasa land ocean ice 8192.jpg",
+    "Land ocean ice 2048.jpg",
+    "Land shallow topo 2048.jpg"
+   ],
+   "credit": "NASA",
+   "what": "The Earth from space, without borders",
+   "original": true
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "لاہور میں رات ہو گئی… گوادر میں ابھی دھوپ ہے۔",
+   "on_screen": "رات بھی، دھوپ بھی",
+   "visual": "Lahore at night above, the Gwadar sea in sunlight below",
+   "shots": [
+    "lahore_night",
+    "gwadar_sun"
+   ],
+   "share": [
+    [
+     "لاہور",
+     0.6
+    ],
+    [
+     "گوادر",
+     0.37
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "لاہور میں آسمان کالا ہے… بتیاں جل رہی ہیں۔",
+   "on_screen": "",
+   "visual": "Lahore fills the screen: street lights and night sky",
+   "shots": [
+    "lahore_night",
+    "gwadar_sun"
+   ],
+   "share": 1
+  },
+  {
+   "n": 3,
+   "vo": "اور عین اسی لمحے… گوادر کے سمندر پر سنہری دھوپ ہے۔",
+   "on_screen": "گوادر کی دھوپ",
+   "visual": "Gwadar fills the screen: sun over the water",
+   "shots": [
+    "lahore_night",
+    "gwadar_sun"
+   ],
+   "share": [
+    [
+     "لمحے",
+     0
+    ]
+   ],
+   "sfx": [
+    {
+     "sound": "sea_wave",
+     "on": "سمندر"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "vo": "وجہ گھڑی نہیں… زمین ہے۔ زمین مشرق کی طرف گھومتی ہے… اس لیے اندھیرا پہلے مشرق میں اترتا ہے۔",
+   "on_screen": "",
+   "note": "علامتی منظر",
+   "visual": "The Earth turns, the evening shadow reaches Lahore first",
+   "shots": [
+    "earth"
+   ],
+   "graphic": {
+    "kind": "earth",
+    "from": [
+     14,
+     30
+    ],
+    "to": [
+     18,
+     0
+    ],
+    "day": [
+     1,
+     11
+    ],
+    "zoom": 2.3,
+    "lon": 67,
+    "pins": [
+     {
+      "at": [
+       31.55,
+       74.34
+      ],
+      "name": "لاہور",
+      "on": "اندھیرا",
+      "side": "right"
+     },
+     {
+      "at": [
+       25.13,
+       62.33
+      ],
+      "name": "گوادر",
+      "on": "اترتا",
+      "side": "left"
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "vo": "جنوری میں لاہور کا سورج سوا پانچ کے قریب ڈوبتا ہے… گوادر کا سوا چھ کے قریب۔ پورا ایک گھنٹہ۔",
+   "on_screen": "سوا پانچ، سوا چھ",
+   "visual": "Two real sunsets, Lahore above and Gwadar below",
+   "shots": [
+    "lahore_dusk",
+    "gwadar_dusk"
+   ],
+   "share": [
+    [
+     "لاہور",
+     0.58
+    ],
+    [
+     "گوادر",
+     0.4
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "vo": "ملک ایک… گھڑی ایک… مگر شام ہر شہر کی اپنی۔",
+   "on_screen": "ایک ملک، دو شامیں",
+   "visual": "Back to the first picture: Lahore at night above, Gwadar in sunlight below",
+   "shots": [
+    "lahore_night",
+    "gwadar_sun"
+   ],
+   "share": 0.5,
+   "sfx": [
+    {
+     "sound": "deep_hit",
+     "on": "شام"
+    }
+   ]
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "Sunset on January 11, 2027, worked out from the cities' coordinates: Lahore 5:17 PM, Gwadar 6:18 PM"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "episode": "Karachi is farther than Tashkent",
+ "title": "کراچی دور، تاشقند قریب",
+ "topic": "Karachi is farther than Tashkent",
+ "theme": "naqsha",
+ "format": "myth_truth",
+ "styles": [
+  "upar_se_neeche"
+ ],
+ "for_date": "2027-01-18",
+ "voice": "Kore",
+ "bed": "low_strings_dusk",
+ "careful": "Say \"seedhi lakeer\", never road distance. Only the official Survey of Pakistan outline. Name no other neighbour and say nothing about borders, routes or wars.",
+ "links": [],
+ "free_pictures": [
+  "Islamabad: \"Aerial View of Islamabad from Pir Sohawa Top\" on Wikimedia Commons (CC BY-SA 4.0)",
+  "Karachi beach and Tashkent: pick a free photo when it is built"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "اسلام آباد سے کراچی دور ہے… تاشقند قریب۔",
+   "on_screen": "کراچی دور، تاشقند قریب",
+   "visual": "The map from above, two lines shoot out of Islamabad",
+   "sfx": "map_unfold"
+  },
+  {
+   "n": 2,
+   "vo": "تاشقند ہمارا شہر نہیں… یہ ازبکستان کا دارالحکومت ہے۔",
+   "on_screen": "ازبکستان کا تاشقند",
+   "visual": "Real view of Tashkent, 3 seconds"
+  },
+  {
+   "n": 3,
+   "vo": "سیدھی لکیر کھینچیں… تو اسلام آباد سے تاشقند تقریباً نو سو دس کلومیٹر ہے۔",
+   "on_screen": "۹۱۰ کلومیٹر",
+   "visual": "The line to Tashkent stops growing",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 4,
+   "vo": "اور اسلام آباد سے کراچی… تقریباً گیارہ سو چالیس۔ یعنی اپنا شہر… دو سو کلومیٹر سے بھی زیادہ دور۔",
+   "on_screen": "۱۱۴۰ کلومیٹر",
+   "visual": "The line to Karachi keeps growing past it",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 5,
+   "vo": "دوشنبہ اس سے بھی قریب ہے… تاجکستان کا دارالحکومت۔ صرف چھ سو ساٹھ کلومیٹر۔",
+   "on_screen": "دوشنبہ ۶۶۰ کلومیٹر",
+   "visual": "Third line, the shortest",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 6,
+   "vo": "وجہ پاکستان کی شکل ہے۔ یہ ملک چوڑا کم… لمبا زیادہ ہے… سمندر سے برف تک۔",
+   "on_screen": "سمندر سے برف تک",
+   "visual": "Real footage: wave on sand, then snow on a ridge",
+   "sfx": "sea_wave"
+  },
+  {
+   "n": 7,
+   "vo": "اسلام آباد اس لمبائی کے اوپر والے حصے میں ہے… اور کراچی بالکل نیچے… جہاں زمین ختم ہوتی ہے۔",
+   "on_screen": "اوپر اور نیچے",
+   "visual": "One unbroken move from Islamabad's green hills down to Karachi's shore"
+  },
+  {
+   "n": 8,
+   "vo": "جس شام اسلام آباد میں ہیٹر جلتے ہیں… کراچی میں لوگ ساحل پر ٹہلتے ہیں۔",
+   "on_screen": "ایک شام، دو موسم",
+   "visual": "Cold evening in Islamabad, people on the Karachi beach"
+  },
+  {
+   "n": 9,
+   "vo": "اسلام آباد اور کراچی… ملک ایک… مگر بیچ میں پنجاب بھی، سندھ بھی۔ اور تاشقند… اس سے قریب ہے۔",
+   "on_screen": "نقشہ دیکھیں",
+   "visual": "Two pins, the first picture again",
+   "sfx": "pin_drop"
+  }
+ ],
+ "caption": "اپنا کراچی دور… اور دوسرے ملک کا دارالحکومت قریب 🗺️\nIslamabad se seedhi lakeer: Karachi 1140 km, Tashkent 910 km, Dushanbe 660 km.\n\n#PooraPakistan #Pakistan #Islamabad #Karachi #Tashkent #اسلام_آباد #کراچی",
+ "sources": [
+  "My own calculation from city coordinates, straight line: Karachi 1,143 km, Tashkent 911, Dushanbe 664"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

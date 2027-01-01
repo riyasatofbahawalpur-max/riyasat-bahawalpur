@@ -1,0 +1,90 @@
+{
+ "episode": "From swords to operating rooms",
+ "title": "تلوار سے نشتر تک",
+ "topic": "From swords to operating rooms",
+ "theme": "banta_yahan",
+ "format": "then_now",
+ "styles": [
+  "bante_dekho"
+ ],
+ "for_date": "2027-02-03",
+ "voice": "Kore",
+ "bed": "slow_drum_workshop",
+ "careful": "No blood and no operation on screen. The company count is from 2014 and 2016 reports, so \"ek ginti ke mutabiq\". No child at work in any frame.",
+ "links": [
+  "https://www.dailymotion.com/video/x8khrvn",
+  "https://www.dailymotion.com/video/x7x749o",
+  "https://www.dailymotion.com/video/x3gfjp6"
+ ],
+ "free_pictures": [],
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "یہ شہر تلواریں بناتا تھا… اب آپریشن کے اوزار۔",
+   "on_screen": "تلوار سے نشتر",
+   "visual": "Red hot steel under a hammer, one hit",
+   "sfx": "hammer_hit"
+  },
+  {
+   "n": 2,
+   "vo": "سیالکوٹ کے لوہار… مغل بادشاہوں کے لیے تلواریں اور خنجر بناتے تھے۔",
+   "on_screen": "سیالکوٹ کے لوہار",
+   "visual": "Blade in a museum case, slow"
+  },
+  {
+   "n": 3,
+   "vo": "پھر انیسویں صدی کے آخر میں… شہر کے مشن ہسپتال کے اوزار مرمت مانگنے لگے۔",
+   "on_screen": "مشن ہسپتال",
+   "visual": "Old tools on cloth",
+   "sfx": "page_turn"
+  },
+  {
+   "n": 4,
+   "vo": "وہ اوزار… انہی لوہاروں کے پاس لائے گئے۔",
+   "on_screen": "لوہار کے پاس",
+   "visual": "Hands turning a small steel tool"
+  },
+  {
+   "n": 5,
+   "vo": "انہوں نے پہلے مرمت کی… پھر ہسپتال نے کہا… نئے بنا دو۔ انہوں نے وہ بھی بنا دیے۔",
+   "on_screen": "نئے بنا دو",
+   "visual": "Hammer, file, polish, each on the beat",
+   "sfx": "hammer_hit"
+  },
+  {
+   "n": 6,
+   "vo": "ہتھوڑا وہی رہا… آگ وہی رہی… بس تلوار کی جگہ… قینچی، چمٹی اور نشتر آ گئے۔",
+   "on_screen": "وہی آگ",
+   "visual": "Match cut: the curve of a sword becomes the curve of scissors",
+   "sfx": "deep_hit"
+  },
+  {
+   "n": 7,
+   "vo": "ایک گنتی کے مطابق یہاں تقریباً تین ہزار چھوٹی بڑی کمپنیاں ہیں… اور دس ہزار سے زیادہ قسم کے اوزار۔",
+   "on_screen": "۱۰ ہزار اوزار",
+   "visual": "Rows of shining tools from above",
+   "sfx": "machine_beat"
+  },
+  {
+   "n": 8,
+   "vo": "یہ امریکا، جرمنی اور جاپان تک جاتے ہیں… اور اکثر ڈبے پر… نام کسی اور کا ہوتا ہے۔",
+   "on_screen": "نام کسی اور کا",
+   "visual": "Plain boxes, a 2 second map line",
+   "sfx": "pin_drop"
+  },
+  {
+   "n": 9,
+   "vo": "کبھی اس شہر کی دھار سے لوگ ڈرتے تھے… آج اسی دھار پر… بھروسہ کرتے ہیں۔",
+   "on_screen": "سیالکوٹ کی دھار",
+   "visual": "Clean scissors open and close once, the hot steel again",
+   "sfx": "hammer_hit"
+  }
+ ],
+ "caption": "ہتھوڑا وہی… آگ وہی… بس کام بدل گیا 🔨\nSialkot: kabhi talwarein, ab operation ke auzaar.\n\n#PooraPakistan #Pakistan #Sialkot #MadeInPakistan #SurgicalInstruments #سیالکوٹ",
+ "sources": [
+  "https://www.dawn.com/news/1584618",
+  "https://www.dawn.com/news/1086103",
+  "https://www.dawn.com/news/1279191"
+ ],
+ "status": "draft, waiting for Zuryab and for the clips"
+}

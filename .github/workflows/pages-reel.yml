@@ -49,6 +49,7 @@ jobs:
             IN_PAGE=$(jq -r '.page // ""' cities/run.json)
             IN_MODE=$(jq -r '.mode // "draft"' cities/run.json)
             IN_PICK=$(jq -r '.pick // ""' cities/run.json)
+            if [ "$(jq -r '.voice // ""' cities/run.json)" = "off" ]; then echo "SILENT_VOICE=1" >> "$GITHUB_ENV"; fi     # look at the pictures without using up a voice request
           fi
           IN_PAGE=$(printf %s "$IN_PAGE" | tr -cd 'a-z')
           case "$IN_PAGE" in ""|multan|bahawalpur) echo "Not a page of this workflow"; exit 1 ;; esac

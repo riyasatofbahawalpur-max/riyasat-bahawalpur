@@ -68,14 +68,18 @@ def run(theme=None, test=False):
     if os.getenv("SCHEDULED") == "1" and already_made(today):
         print(f"[main] the reel for {today} was already made ahead of time — nothing to do")
         return None
+    if C.LOOK:                                    # a page on the shared base: its free photos and an earlier reading come first
+        render.before(today)
     script = plan.get_script(theme, today)
+    if C.LOOK:
+        script["voice"] = render.cast(script, today)
     name = f"{today}_{slug(script.get('topic') or script.get('episode'))}"
     work = C.WORK / name
     outdir = C.OUT / name
     outdir.mkdir(parents=True, exist_ok=True)
     print(f"[main] episode: {script.get('episode')} -> {outdir}")
 
-    voice.narrate(script["scenes"], work / "voice", C.GEMINI_VOICE or C.THEME_VOICES.get(script.get("theme")),
+    voice.narrate(script["scenes"], work / "voice", C.GEMINI_VOICE or (script["voice"] if C.LOOK else C.THEME_VOICES.get(script.get("theme"))),
                   saved=footage.library_dir(script.get("topic", "")) if C.ONLY_APPROVED else None)
 
     who = footage.library_dir(script.get("topic", "")) / "voice_name.txt"
