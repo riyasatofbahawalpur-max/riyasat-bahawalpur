@@ -1,0 +1,186 @@
+{
+ "episode": "Sample: the pen of the takhti",
+ "title": "تختی والا قلم",
+ "topic": "Sample Bante dekho",
+ "theme": "banta_yahan",
+ "format": "story_loop",
+ "styles": [
+  "bante_dekho"
+ ],
+ "voice": "Sadaltager",
+ "bed": "slow_drum_workshop",
+ "sample": "A short private sample of the edit, from the list of topics (a pen cut by hand; the football script of January 20 waits for creators' clips). Not for posting.",
+ "pictures": {
+  "nib": {
+   "file": "Carving a Bamboo Calligraphy Pen Nib.jpg",
+   "close": [
+    [
+     0.58,
+     0.42,
+     1.15
+    ],
+    [
+     0.38,
+     0.6,
+     1.7
+    ],
+    [
+     0.68,
+     0.3,
+     1.8
+    ]
+   ],
+   "what": "A hand carves the nib"
+  },
+  "knife": {
+   "file": "Carving a Bamboo Calligraphy Pen.jpg",
+   "close": [
+    [
+     0.58,
+     0.5,
+     1.15
+    ],
+    [
+     0.3,
+     0.35,
+     1.5
+    ],
+    [
+     0.66,
+     0.42,
+     1.8
+    ]
+   ],
+   "what": "A knife opens the bamboo"
+  },
+  "reed": {
+   "file": "Carving a Reed Calligraphy Pen.jpg",
+   "close": [
+    [
+     0.42,
+     0.5,
+     1.1
+    ],
+    [
+     0.8,
+     0.55,
+     1.5
+    ],
+    [
+     0.5,
+     0.35,
+     1.8
+    ]
+   ],
+   "what": "A reed on the cutting block"
+  },
+  "many": {
+   "file": "Different Kinds of Wooden Calligraphy Pens.jpg",
+   "close": [
+    [
+     0.72,
+     0.6,
+     1.1
+    ],
+    [
+     0.3,
+     0.5,
+     1.4
+    ],
+    [
+     0.86,
+     0.6,
+     1.7
+    ]
+   ],
+   "what": "Many pens standing together"
+  },
+  "row": {
+   "file": "Different Traditional Wooden Calligraphy Pens.jpg",
+   "close": [
+    [
+     0.45,
+     0.45,
+     1.1
+    ],
+    [
+     0.3,
+     0.35,
+     1.6
+    ],
+    [
+     0.2,
+     0.78,
+     1.7
+    ],
+    [
+     0.55,
+     0.7,
+     1.6
+    ]
+   ],
+   "what": "Six pens and their shavings"
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "یہ وہ قلم ہے… جس سے تختی لکھی جاتی تھی۔",
+   "on_screen": "تختی والا قلم",
+   "shots": [
+    "nib",
+    "many"
+   ],
+   "work": "pen_scratch"
+  },
+  {
+   "n": 2,
+   "vo": "سوکھا سرکنڈا… یا بانس۔",
+   "on_screen": "",
+   "shots": [
+    "row",
+    "many"
+   ],
+   "work": "thread_pull"
+  },
+  {
+   "n": 3,
+   "vo": "چاقو سے چھیلو… پیٹ کھوکھلا کرو… اور نوک نکالو۔",
+   "on_screen": "",
+   "shots": [
+    "knife",
+    "reed",
+    "nib"
+   ],
+   "work": "pen_scratch"
+  },
+  {
+   "n": 4,
+   "vo": "پھر ترچھا کٹ… اسے قط کہتے ہیں۔ اسی سے حرف کہیں موٹا… کہیں باریک بنتا ہے۔",
+   "on_screen": "ترچھا کٹ: قط",
+   "shots": [
+    "reed",
+    "row",
+    "nib",
+    "knife"
+   ],
+   "work": "leaf_snip"
+  },
+  {
+   "n": 5,
+   "vo": "نہ بیٹری… نہ مشین۔ بس ایک چاقو… اور لکھنے والا ہاتھ۔",
+   "on_screen": "",
+   "shots": [
+    "many",
+    "knife",
+    "row"
+   ],
+   "work": "pen_scratch"
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "https://thepenpk.com/?p=41108",
+  "https://en.wikipedia.org/wiki/Qalam"
+ ]
+}

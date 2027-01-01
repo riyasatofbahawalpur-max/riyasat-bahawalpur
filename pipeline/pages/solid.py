@@ -11,17 +11,22 @@ from ..styles.common import FPS, H, W, ease, smooth
 from .. import config
 from . import brand
 
-STONE, BRICK, STEP, GLOW = (np.float32(c) for c in ((222, 200, 166), (201, 158, 118), (236, 222, 196), (255, 214, 140)))
-TALL, TURNS, STEPS = 30.0, 5.0, 108                            # Hiran Minar's own numbers: about 30 m, 108 steps, 14 rows of holes
+STONE, BRICK, STEP, GLOW = (np.float32(c) for c in ((224, 203, 168), (205, 176, 138), (236, 222, 196), (255, 214, 140)))
+TALL, TURNS, STEPS, FOOT = 30.0, 5.0, 108, 5.95                            # Hiran Minar's own numbers: about 30 m, 108 steps, 14 rows of holes
 HOLES, FLOOR = (14, 15), 28.9                                  # the floor on top, with a low wall round it
 AROUND, ROWS = 96, 75
 SLICE = math.radians(150)                                      # how much of the wall comes out
 SUN = np.array([-.55, .62, -.56]) / np.linalg.norm([-.55, .62, -.56])
 
 
-def wide(y, inner=False):
-    """The tower's radius at a height: it leans in on the way up."""
-    return (5.1 - 1.5 * (y / TALL) ** .9) - (1.15 if inner else 0)
+def wide(y, inner=False, a=0.0):
+    """The tower's radius at a height: it leans in on the way up, and stands on an eight-sided foot."""
+    r = 4.75 - 1.45 * (y / TALL) ** .9
+    if inner:
+        return r - 1.15
+    if y < FOOT:
+        r = 4.95 / np.cos((np.asarray(a) + math.pi / 8) % (math.pi / 4) - math.pi / 8) * .985
+    return r
 
 
 def ring(a, r, y):
@@ -54,10 +59,10 @@ def tower():
         y0, y1 = row * TALL / ROWS, (row + 1) * TALL / ROWS
         a = (np.arange(AROUND) - AROUND / 2) * da
         m = a + da / 2
-        band = row % 15 == 14 or row < 3
+        band = row in (14, 33, 52, 72) or row < 2            # its rings, and the edge of the foot
         tint = (STONE if band else BRICK) * (1 + r.normal(0, .045, (AROUND, 1)) + (.03 if row % 2 else -.03))
         for inner in (False, True):
-            q = np.stack([ring(a, wide(y0, inner), y0), ring(a + da, wide(y0, inner), y0), ring(a + da, wide(y1, inner), y1), ring(a, wide(y1, inner), y1)], 1)
+            q = np.stack([ring(a, wide(y0, inner, a), y0), ring(a + da, wide(y0, inner, a + da), y0), ring(a + da, wide(y0 + .01, inner, a + da), y1), ring(a, wide(y0 + .01, inner, a), y1)], 1)
             n = np.stack([np.sin(m), 0 * m, -np.cos(m)], -1) * (-1 if inner else 1)
             s = np.abs(m) < half
             for part, tag in ((s, 1), (~s, 0)):
@@ -65,17 +70,35 @@ def tower():
         for side in (-1, 1):                                    # the cut faces of the wall, on both parts
             e = side * half
             for way, tag in ((-side, 3), (side, 1)):            # each looks at the other one
-                f.add([[ring(e, wide(y0), y0), ring(e, wide(y0, True), y0), ring(e, wide(y1, True), y1), ring(e, wide(y1), y1)]],
+                f.add([[ring(e, wide(y0, a=e), y0), ring(e, wide(y0, True), y0), ring(e, wide(y1, True), y1), ring(e, wide(y0 + .01, a=e), y1)]],
                       STONE * (1 + r.normal(0, .05)), np.array([math.cos(e), 0, math.sin(e)]) * way, tag)
-    for row in range(HOLES[0]):                                 # rows of small square holes in the wall, one row shifted from the next
-        y = 2.4 + row * (TALL - 4.6) / (HOLES[0] - 1)
+    def patch(x, w, y, h, colour, deep=.1):                     # something flat on the wall: a hole, a window, a carved field
+        g = np.linspace(-w, w, 5)
+        for g0, g1 in zip(g, g[1:]):
+            q = [ring(x + t, wide(v, a=x + t) + deep, v) for t, v in ((g0, y), (g1, y), (g1, y + h), (g0, y + h))]
+            f.add([q], colour, [math.sin(x), 0, -math.cos(x)], 1 if abs((x + math.pi) % (2 * math.pi) - math.pi) < half else 0, -1)
+    a = (np.arange(AROUND) - AROUND / 2) * da                   # the ledge on top of the foot
+    low, top = FOOT - .2, 15 * TALL / ROWS
+    q = np.stack([ring(a, wide(top), top), ring(a, wide(low, a=a), top), ring(a + da, wide(low, a=a + da), top), ring(a + da, wide(top), top)], 1)
+    s = np.abs(a + da / 2) < half
+    for part, tag in ((s, 1), (~s, 0)):
+        f.add(q[part], STONE * 1.04, [0, 1, 0], tag)
+    near = lambda x, w: abs(abs((x + math.pi) % (2 * math.pi) - math.pi) - half) < w * 1.3      # the cut goes through here
+    for row in range(HOLES[0]):                                 # rows of small square holes, one row shifted from the next
+        y = FOOT + 1.1 + row * (TALL - FOOT - 3) / (HOLES[0] - 1)
         for i in range(HOLES[1]):
-            x, r1, w = (i + .5 * (row % 2)) * 2 * math.pi / HOLES[1], wide(y + .25) + .14, .06
-            x = (x + math.pi) % (2 * math.pi) - math.pi
-            if abs(abs(x) - half) < w * 1.4:
-                continue
-            f.add([[ring(x - w, r1, y), ring(x + w, r1, y), ring(x + w, r1, y + .5), ring(x - w, r1, y + .5)]], BRICK * .3,
-                  [math.sin(x), 0, -math.cos(x)], 1 if abs(x) < half else 0)
+            x = (i + .5 * (row % 2)) * 2 * math.pi / HOLES[1]
+            if not near(x, .035):
+                patch(x, .033, y, .28, BRICK * .34)
+    for x, y in ((.2, 8.2), (-.15, 13.6), (.35, 18.6), (-.05, 25.6), (2.4, 11), (-2.3, 16), (2.2, 21)):       # windows for the stairs
+        patch(x, .085, y, 1.15, BRICK * .2, .13)
+        patch(x, .05, y + 1.15, .3, BRICK * .2, .13)
+    for k in range(8):                                          # the carved foot: two rows of fields on each side, and the door
+        for dx, y, h in ((-.24, .9, 2.5), (.24, .9, 2.5), (0, .9, 2.5), (-.24, 4.0, 1.1), (.24, 4.0, 1.1), (0, 4.0, 1.1)):
+            x = k * math.pi / 4 + dx
+            if not near(x, .1):
+                door = k == 0 and dx == 0 and y < 1
+                patch(x, .095, y, h, BRICK * (.2 if door else .8), .1)
     step = TURNS * 2 * math.pi / STEPS
     for i in range(STEPS):
         y1 = (i + 1) * FLOOR / STEPS
@@ -139,7 +162,7 @@ class Scene:
         mid = v.mean(1)
         keep &= ((eye - mid) * n).sum(1) > 0                   # only faces that look at us
         v, n, c, tag, at, mid = v[keep], n[keep], self.c[keep], self.tag[keep], self.at[keep], mid[keep]
-        light = .5 + .62 * np.clip(n @ SUN, 0, 1) + .1 * n[:, 1]
+        light = .52 + .6 * np.clip(n @ SUN, 0, 1) + .1 * n[:, 1]
         inside = (tag == 3) | (tag == 2) | (((n[:, [0, 2]] * (mid[:, [0, 2]])).sum(1) < 0) & (tag == 0))
         col = c * light[:, None]
         if out > 0:
@@ -157,7 +180,7 @@ class Scene:
         px, py = W / 2 + foc * p[..., 0] / z, 800 - foc * y / z
         g = np.array([0, 0, 0]) - eye
         gy, gz = g[1] * math.cos(tip) + g[2] * math.sin(tip) - near * (-7.5 + 15.5 * smooth(lit * .55 + .45 * min(1, max(0, lit)))) * .98, self.FAR
-        order = np.argsort(-z.mean(1) - .02 * (tag == 2))
+        order = np.argsort(-z.mean(1) + .9 * (at < 0))
         fr = _ground(s, 800 - foc * gy / gz, foc * 13.5 / gz)
         pts = np.round(np.stack([px, py], -1) * s).astype(np.int32)[order]
         col = np.clip(col[order], 0, 255)
@@ -182,10 +205,10 @@ def _ground(s, y0, r):
         _bg["room"] = np.float32(brand.COLOUR) * (.5 + .35 * np.exp(-((y - .4) / .28) ** 2)).astype(np.float32) * np.ones((1, W, 1), np.float32)
     im = _bg["room"]
     if y0 < H + 300:
-        lay, sh = np.zeros((H // 2, W // 2), np.float32), np.zeros((H // 2, W // 2), np.float32)
-        at = lambda dx, k: ((int((W / 2 + dx) * 4), int(y0 * 4)), (int(r * k * 4), int(r * k * .14 * 4)))
-        cv2.ellipse(lay, *at(0, 1), 0, 0, 360, 1, -1, cv2.LINE_AA, 3)
-        cv2.ellipse(sh, *at(r * .2, .62), 0, 0, 360, .55, -1, cv2.LINE_AA, 3)
-        lay, sh = (cv2.resize(a, (W, H))[..., None] for a in (lay, cv2.GaussianBlur(sh, (0, 0), 9 * r / 430)))
+        lay, sh = np.zeros((H, W), np.uint8), np.zeros((H // 2, W // 2), np.float32)
+        at = lambda dx, k, q: ((int((W / 2 + dx) * 8 * q), int(y0 * 8 * q)), (int(r * k * 8 * q), int(r * k * .14 * 8 * q)))
+        cv2.ellipse(lay, *at(0, 1, 1), 0, 0, 360, 255, -1, cv2.LINE_AA, 3)
+        cv2.ellipse(sh, *at(r * .2, .62, .5), 0, 0, 360, .55, -1, cv2.LINE_AA, 3)
+        lay, sh = lay[..., None].astype(np.float32) / 255, cv2.resize(cv2.GaussianBlur(sh, (0, 0), 9 * r / 430), (W, H))[..., None]
         im = (im * (1 - lay) + np.float32(brand.SOFT) * .62 * lay) * (1 - sh)
     return cv2.resize(np.clip(im, 0, 255).astype(np.uint8), (W * s, H * s), interpolation=cv2.INTER_LINEAR)

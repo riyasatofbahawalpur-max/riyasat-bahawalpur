@@ -1,0 +1,194 @@
+{
+ "episode": "Sample: five of the fourteen",
+ "title": "چودہ میں سے پانچ",
+ "topic": "Sample Ginti",
+ "theme": "sab_se_bari",
+ "format": "story_loop",
+ "styles": [
+  "ginti"
+ ],
+ "voice": "Sadaltager",
+ "bed": "low_strings_river",
+ "sample": "A short private sample of the edit, from the list of topics, number 35. Not for posting.",
+ "pictures": {
+  "range": {
+   "file": "Aerial view of Baltoro range.jpg",
+   "frame": [
+    [
+     0.3,
+     0.5,
+     1.05
+    ],
+    [
+     0.62,
+     0.48,
+     1.05
+    ]
+   ],
+   "what": "The Baltoro glacier and the great peaks from the air"
+  },
+  "sun": {
+   "file": "Gondogoro La.jpg",
+   "focus": [
+    0.72,
+    0.5
+   ],
+   "move": "in",
+   "what": "Sunrise over the snow at Gondogoro La"
+  },
+  "g2": {
+   "file": "Gasherbrum ISS022-E-98260.jpg",
+   "credit": "NASA",
+   "frame": [
+    [
+     0.34,
+     0.46,
+     1.1
+    ],
+    [
+     0.2,
+     0.49,
+     1.6
+    ]
+   ],
+   "what": "The Gasherbrums from the space station, closing in on Gasherbrum II"
+  },
+  "bp": {
+   "file": "Broad Peak.JPG",
+   "frame": [
+    [
+     0.36,
+     0.5,
+     1.15
+    ],
+    [
+     0.62,
+     0.48,
+     1.15
+    ]
+   ],
+   "what": "Broad Peak's long top"
+  },
+  "g1": {
+   "file": "Gasherbrum I.jpg",
+   "focus": [
+    0.27,
+    0.45
+   ],
+   "zoom": 1.05,
+   "move": "in",
+   "what": "Gasherbrum I"
+  },
+  "np": {
+   "file": "Fairy meadows-1.jpg",
+   "frame": [
+    [
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.47,
+     1.08
+    ]
+   ],
+   "what": "Nanga Parbat mirrored in the lake at Fairy Meadows"
+  },
+  "k2": {
+   "file": "The Mighty K2 PAkistan (cropped).jpg",
+   "frame": [
+    [
+     0.47,
+     0.5,
+     1.0
+    ],
+    [
+     0.46,
+     0.4,
+     1.25
+    ]
+   ],
+   "what": "K2 with a cloud round its top, late light"
+  },
+  "k2top": {
+   "file": "Last Light on the King.jpg",
+   "focus": [
+    0.52,
+    0.5
+   ],
+   "move": "out",
+   "what": "The top of K2 above the clouds, last light"
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "دنیا میں آٹھ ہزار میٹر سے اونچی… صرف چودہ چوٹیاں ہیں۔ پانچ… پاکستان میں ہیں۔",
+   "on_screen": "۱۴ میں سے ۵",
+   "shots": [
+    "range",
+    "sun"
+   ],
+   "cuts": [
+    "پانچ"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "گاشربرم ٹو… خلا سے۔ دنیا میں تیرہویں نمبر پر۔",
+   "on_screen": "گاشربرم ٹو",
+   "count": "۵",
+   "shots": [
+    "g2"
+   ]
+  },
+  {
+   "n": 3,
+   "vo": "براڈ پیک… بارہویں۔ چوٹی ڈیڑھ کلومیٹر لمبی ہے… اسی لیے یہ نام۔",
+   "on_screen": "براڈ پیک",
+   "count": "۴",
+   "shots": [
+    "bp"
+   ]
+  },
+  {
+   "n": 4,
+   "vo": "گاشربرم ون… گیارہویں۔ دوسرا نام… چھپی ہوئی چوٹی۔",
+   "on_screen": "گاشربرم ون",
+   "count": "۳",
+   "shots": [
+    "g1"
+   ]
+  },
+  {
+   "n": 5,
+   "vo": "نانگا پربت… نویں۔ ایک طرف کی دیوار… ساڑھے چار ہزار میٹر اونچی۔",
+   "on_screen": "نانگا پربت",
+   "count": "۲",
+   "shots": [
+    "np"
+   ]
+  },
+  {
+   "n": 6,
+   "vo": "اور کے ٹو… آٹھ ہزار چھ سو گیارہ میٹر۔ دنیا میں دوسرے نمبر پر۔",
+   "on_screen": "کے ٹو",
+   "count": "۱",
+   "shots": [
+    "k2",
+    "k2top"
+   ],
+   "cuts": [
+    "دنیا"
+   ]
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_mountains_in_Pakistan",
+  "https://en.wikipedia.org/wiki/Broad_Peak",
+  "https://en.wikipedia.org/wiki/Hidden_Peak",
+  "https://www.wikiwand.com/en/articles/Rupal_Face"
+ ]
+}

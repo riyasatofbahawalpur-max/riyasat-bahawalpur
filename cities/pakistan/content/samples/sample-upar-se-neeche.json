@@ -1,0 +1,277 @@
+{
+ "episode": "Sample: Tashkent is nearer",
+ "title": "کراچی دور، تاشقند قریب",
+ "topic": "Sample Upar se neeche",
+ "theme": "naqsha",
+ "format": "story_loop",
+ "styles": [
+  "upar_se_neeche"
+ ],
+ "voice": "Sadaltager",
+ "bed": "low_strings_dusk",
+ "sample": "A short private sample of the edit, cut from the January 18 script. Not for posting.",
+ "pictures": {
+  "earth": {
+   "file": "Blue Marble 2002.png",
+   "credit": "NASA",
+   "what": "The Earth from space, no borders"
+  },
+  "isb": {
+   "map": [
+    33.7295,
+    73.0372
+   ],
+   "zooms": [
+    4,
+    13
+   ]
+  },
+  "mosque": {
+   "file": "Islamabad - Faisal Mosque.jpg",
+   "frame": [
+    [
+     0.49,
+     0.52,
+     1.55
+    ],
+    [
+     0.49,
+     0.5,
+     1.12
+    ]
+   ],
+   "what": "Islamabad and the Faisal Mosque from the Margalla Hills"
+  },
+  "city": {
+   "file": "Islamabad top view from margala hills.jpg",
+   "frame": [
+    [
+     0.34,
+     0.5,
+     1.1
+    ],
+    [
+     0.62,
+     0.5,
+     1.1
+    ]
+   ],
+   "what": "Islamabad from the hills"
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "اسلام آباد سے کراچی دور ہے… تاشقند قریب۔",
+   "on_screen": "کراچی دور، تاشقند قریب",
+   "shots": [
+    "earth"
+   ],
+   "graphic": {
+    "kind": "sky",
+    "path": [
+     [
+      0,
+      30,
+      62,
+      0.1
+     ],
+     [
+      3.6,
+      33.6,
+      69.8,
+      2.25
+     ]
+    ],
+    "pins": [
+     {
+      "at": [
+       33.7295,
+       73.0372
+      ],
+      "name": "اسلام آباد",
+      "on": "اسلام"
+     },
+     {
+      "at": [
+       24.86,
+       67.0
+      ],
+      "name": "کراچی",
+      "on": "کراچی",
+      "side": "left"
+     },
+     {
+      "at": [
+       41.3,
+       69.24
+      ],
+      "name": "تاشقند",
+      "on": "تاشقند",
+      "side": "left"
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "vo": "سیدھی لکیر کھینچیں… تاشقند تقریباً نو سو دس کلومیٹر۔ اور کراچی… تقریباً گیارہ سو چالیس۔",
+   "on_screen": "",
+   "shots": [
+    "earth"
+   ],
+   "graphic": {
+    "kind": "sky",
+    "path": [
+     [
+      0,
+      33.6,
+      69.8,
+      2.25
+     ],
+     [
+      8,
+      33.6,
+      69.9,
+      2.4
+     ]
+    ],
+    "pins": [
+     {
+      "at": [
+       33.7295,
+       73.0372
+      ],
+      "name": "اسلام آباد",
+      "on": -9
+     },
+     {
+      "at": [
+       24.86,
+       67.0
+      ],
+      "name": "کراچی",
+      "on": -9,
+      "side": "left"
+     },
+     {
+      "at": [
+       41.3,
+       69.24
+      ],
+      "name": "تاشقند",
+      "on": -9,
+      "side": "left"
+     }
+    ],
+    "lines": [
+     {
+      "from": [
+       33.7295,
+       73.0372
+      ],
+      "to": [
+       41.3,
+       69.24
+      ],
+      "on": "تاشقند",
+      "for": 1.2,
+      "label": "۹۱۰ کلومیٹر"
+     },
+     {
+      "from": [
+       33.7295,
+       73.0372
+      ],
+      "to": [
+       24.86,
+       67.0
+      ],
+      "on": "کراچی",
+      "for": 1.4,
+      "label": "۱۱۴۰ کلومیٹر"
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "vo": "تاشقند ازبکستان کا دارالحکومت ہے۔ اور ہمارا دارالحکومت… یہاں ہے۔",
+   "on_screen": "",
+   "shots": [
+    "earth"
+   ],
+   "graphic": {
+    "kind": "sky",
+    "path": [
+     [
+      0,
+      33.6,
+      69.9,
+      2.4
+     ],
+     [
+      1.8,
+      33.6,
+      69.9,
+      2.45
+     ],
+     [
+      "یہاں",
+      33.7295,
+      73.0372,
+      8.9
+     ]
+    ],
+    "pins": [
+     {
+      "at": [
+       33.7295,
+       73.0372
+      ],
+      "name": "اسلام آباد",
+      "on": -9
+     },
+     {
+      "at": [
+       24.86,
+       67.0
+      ],
+      "name": "کراچی",
+      "on": -9,
+      "side": "left"
+     },
+     {
+      "at": [
+       41.3,
+       69.24
+      ],
+      "name": "تاشقند",
+      "on": -9,
+      "side": "left"
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "vo": "پہاڑوں کے ساتھ… سمندر سے بہت دور۔",
+   "on_screen": "اسلام آباد",
+   "shots": [
+    "mosque"
+   ]
+  },
+  {
+   "n": 5,
+   "vo": "کراچی اپنا ہے… مگر تاشقند دو سو کلومیٹر سے بھی زیادہ قریب ہے۔",
+   "on_screen": "",
+   "shots": [
+    "city"
+   ]
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "Our own calculation from city coordinates, straight line: Karachi 1,143 km, Tashkent 911 km"
+ ]
+}

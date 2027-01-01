@@ -1,0 +1,169 @@
+{
+ "episode": "Sample: the Urdu of the computer",
+ "title": "کمپیوٹر کی اُردو",
+ "topic": "Sample Lafz tasveer",
+ "theme": "banta_yahan",
+ "format": "story_loop",
+ "styles": [
+  "lafz_tasveer"
+ ],
+ "voice": "Kore",
+ "bed": "slow_drum_paper",
+ "sample": "A short private sample of the edit, cut from the January 13 script. Not for posting.",
+ "pictures": {
+  "ghazal": {
+   "file": "Ghazal by Khaqani written by Dara Shikoh (Museum of Islamic Art, Ident. No. I 4594, fol. 36 verso).jpg",
+   "frame": [
+    [
+     0.5,
+     0.5,
+     1.35
+    ],
+    [
+     0.5,
+     0.47,
+     1.75
+    ]
+   ],
+   "what": "An old poem written by hand in nastaliq"
+  },
+  "page": {
+   "file": "Diagonal page of nastaliq with floral margins (Museum of Islamic Art, Ident. No. I 4594, fol. 15 verso).jpg",
+   "frame": [
+    [
+     0.5,
+     0.55,
+     1.9
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "what": "A written page with flowers round it"
+  },
+  "pens": {
+   "file": "Different Traditional Wooden Calligraphy Pens.jpg",
+   "frame": [
+    [
+     0.3,
+     0.4,
+     1.15
+    ],
+    [
+     0.48,
+     0.42,
+     1.15
+    ]
+   ],
+   "what": "Six pens and their shavings"
+  },
+  "hand": {
+   "file": "Carving a Bamboo Calligraphy Pen Nib.jpg",
+   "focus": [
+    0.58,
+    0.42
+   ],
+   "zoom": 1.1,
+   "move": "in",
+   "what": "A hand carves the nib"
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "کمپیوٹر کی اُردو… ایک چینی مشین دیکھ کر بنی۔",
+   "on_screen": "",
+   "shots": [
+    "ghazal"
+   ],
+   "ink": {
+    "word": "اُردو",
+    "on": 0.1,
+    "for": 1.7,
+    "open": "مشین"
+   }
+  },
+  {
+   "n": 2,
+   "vo": "اُس سے پہلے اُردو کے اخبار… ہاتھ سے لکھے جاتے تھے۔ روز… پورا صفحہ۔",
+   "on_screen": "ہاتھ کا اخبار",
+   "shots": [
+    "pens",
+    "page"
+   ],
+   "cuts": [
+    "روز"
+   ]
+  },
+  {
+   "n": 3,
+   "vo": "پھر کراچی کے احمد مرزا جمیل نے… جڑے ہوئے حروف کی تقریباً بیس ہزار شکلیں… ہاتھ سے لکھیں۔",
+   "on_screen": "۲۰ ہزار شکلیں",
+   "shots": [
+    "pens"
+   ],
+   "shapes": [
+    "نستعلیق",
+    "کی",
+    "لیے",
+    "پہ",
+    "تھا",
+    "سمجھ",
+    "بھی",
+    "نہیں",
+    "گئے",
+    "ہم",
+    "محبت",
+    "چلے",
+    "لکھ",
+    "پھر",
+    "شہر",
+    "یہ",
+    "قلم",
+    "خط",
+    "نظر",
+    "دل",
+    "جب",
+    "کچھ",
+    "صبح",
+    "ملک",
+    "سفر",
+    "علم"
+   ]
+  },
+  {
+   "n": 4,
+   "vo": "وہ کمپیوٹر میں ڈالی گئیں… اور یہ خط بنا… نوری نستعلیق۔",
+   "on_screen": "",
+   "shots": [
+    "page"
+   ],
+   "ink": {
+    "word": "نوری نستعلیق",
+    "on": 0.3,
+    "for": 2.6,
+    "open": "none"
+   }
+  },
+  {
+   "n": 5,
+   "vo": "ایک چینی مشین… ایک پاکستانی ہاتھ… اور کمپیوٹر اُردو لکھنے لگا۔",
+   "on_screen": "ایک ہاتھ، ایک خط",
+   "shots": [
+    "hand",
+    "ghazal"
+   ],
+   "cuts": [
+    "اور"
+   ]
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "https://restofworld.org/2021/bringing-urdu-into-the-digital-age/",
+  "https://www.dawn.com/news/1893968",
+  "https://en.wikipedia.org/wiki/Noori_Nastaliq"
+ ]
+}

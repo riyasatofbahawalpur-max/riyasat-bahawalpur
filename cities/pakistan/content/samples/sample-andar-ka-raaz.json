@@ -1,0 +1,142 @@
+{
+ "episode": "Sample: inside the deer's tower",
+ "title": "ہرن کا مینار",
+ "topic": "Sample Andar ka raaz",
+ "theme": "sab_se_bari",
+ "format": "story_loop",
+ "styles": [
+  "andar_ka_raaz"
+ ],
+ "voice": "Kore",
+ "bed": "low_strings_stone",
+ "sample": "A short private sample of the edit, cut from the January 29 script. Not for posting.",
+ "pictures": {
+  "tower": {
+   "file": "Hiran Minar plinth and minaret.jpg",
+   "frame": [
+    [
+     0.5,
+     0.52,
+     1.0
+    ],
+    [
+     0.5,
+     0.42,
+     1.12
+    ]
+   ],
+   "what": "The tower from below, golden light"
+  },
+  "far": {
+   "file": "PkSheikhupuraHiranMinar08.jpg",
+   "frame": [
+    [
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     0.66,
+     0.4,
+     1.3
+    ]
+   ],
+   "what": "The tower at the end of the causeway"
+  },
+  "tank": {
+   "file": "Hiran Minar 9.jpg",
+   "frame": [
+    [
+     0.5,
+     0.62,
+     1.05
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ],
+   "what": "The tank and its sloping sides"
+  },
+  "arch": {
+   "file": "Hiran minar 3.JPG",
+   "move": "forward",
+   "what": "The pavilion through an arch"
+  },
+  "dusk": {
+   "file": "Dusk at Hiran Minar.jpg",
+   "frame": [
+    [
+     0.78,
+     0.55,
+     1.2
+    ],
+    [
+     0.46,
+     0.53,
+     1.45
+    ]
+   ],
+   "what": "Evening over the water, the tower small at the back"
+  }
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "vo": "ایک بادشاہ نے یہ مینار… اپنے ہرن کے لیے بنوایا۔",
+   "on_screen": "ہرن کا مینار",
+   "shots": [
+    "tower"
+   ]
+  },
+  {
+   "n": 2,
+   "vo": "بادشاہ جہانگیر تھا… اور ہرن کا نام… منس راج۔",
+   "on_screen": "منس راج",
+   "shots": [
+    "far"
+   ]
+  },
+  {
+   "n": 3,
+   "vo": "مینار تقریباً تیس میٹر اونچا ہے… اور اس کے اندر… گول گھومتی… ایک سو آٹھ سیڑھیاں۔",
+   "on_screen": "تقریباً ۳۰ میٹر",
+   "shots": [
+    "tower"
+   ],
+   "note": "علامتی منظر",
+   "graphic": {
+    "kind": "tower",
+    "open": "اندر",
+    "climb": "گھومتی"
+   }
+  },
+  {
+   "n": 4,
+   "vo": "سامنے تالاب بنا… جس کے کنارے ڈھلوان ہیں… تاکہ جانور اتر کر پانی پی سکیں۔",
+   "on_screen": "جانوروں کا راستہ",
+   "shots": [
+    "tank",
+    "arch"
+   ],
+   "cuts": [
+    "تاکہ"
+   ]
+  },
+  {
+   "n": 5,
+   "vo": "بادشاہ مینار فتح کے لیے بناتے تھے… یہ والا… ایک ہرن کے لیے بنا۔",
+   "on_screen": "",
+   "shots": [
+    "dusk"
+   ]
+  }
+ ],
+ "caption": "Sample, not for posting.",
+ "sources": [
+  "https://tribune.com.pk/story/1375472/wonders-mughal-era-memory-royal-deer?amp=1",
+  "https://www.dawn.com/news/1687420",
+  "https://en.wikipedia.org/wiki/Hiran_Minar"
+ ]
+}
