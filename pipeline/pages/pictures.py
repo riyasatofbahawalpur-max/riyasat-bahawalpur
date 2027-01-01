@@ -70,7 +70,8 @@ def search(words, limit=18):
     bad = {g["license"] for g in got if not FREE.match(g["license"])}
     if bad:
         print(f"[pictures] {words}: left out because of their licence: {sorted(bad)}", flush=True)
-    return [g for g in got if g["mime"] in ("image/jpeg", "image/png") and FREE.match(g["license"]) and min(g["w"] or 0, g["h"] or 0) >= 1000]
+    return [g for g in got if (g["mime"] in ("image/jpeg", "image/png") and min(g["w"] or 0, g["h"] or 0) >= 1000 or g["mime"].startswith("video") and (g["h"] or 0) >= 480)
+            and FREE.match(g["license"])]
 
 
 def scout(words, out):
@@ -87,7 +88,7 @@ def scout(words, out):
         sheet = Image.new("RGB", (4 * tw, max(1, -(-len(found) // 4)) * (th + 54)), (20, 20, 20))
         d = ImageDraw.Draw(sheet)
         for i, g in enumerate(found):
-            x, y, name = i % 4 * tw, i // 4 * (th + 54), f"{chr(65 + k)}{i + 1:02d}"
+            x, y, name = i % 4 * tw, i // 4 * (th + 54), f"{chr(65 + k % 26)}{i + 1:02d}"
             index[name] = g
             try:
                 im = Image.open(io.BytesIO(_get(g["url"]).content)).convert("RGB")
@@ -96,7 +97,7 @@ def scout(words, out):
                 continue
             im.thumbnail((tw - 8, th))
             sheet.paste(im, (x + 4, y + 50))
-            d.text((x + 6, y + 2), f"{name}  {g['w']}x{g['h']}  {g['license']}", font=font, fill=(255, 225, 90))
+            d.text((x + 6, y + 2), f"{name}  {g['w']}x{g['h']}  {g['license']}{'  VIDEO' if g['mime'].startswith('video') else ''}", font=font, fill=(255, 225, 90))
             d.text((x + 6, y + 25), g["file"][:40], font=font, fill=(230, 230, 230))
             time.sleep(.3)
         sheet.save(out / f"sheet_{chr(65 + k)}.jpg", quality=82)
