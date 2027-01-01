@@ -86,6 +86,7 @@
    "n": 1,
    "vo": "ایک بادشاہ نے یہ مینار… اپنے ہرن کے لیے بنوایا۔",
    "on_screen": "ہرن کا مینار",
+   "visual": "The tower from below, golden light",
    "shots": [
     "tower"
    ]
@@ -94,6 +95,7 @@
    "n": 2,
    "vo": "بادشاہ جہانگیر تھا… اور ہرن کا نام… منس راج۔",
    "on_screen": "منس راج",
+   "visual": "The tower at the end of the causeway",
    "shots": [
     "far"
    ]
@@ -102,6 +104,7 @@
    "n": 3,
    "vo": "مینار تقریباً تیس میٹر اونچا ہے… اور اس کے اندر… گول گھومتی… ایک سو آٹھ سیڑھیاں۔",
    "on_screen": "تقریباً ۳۰ میٹر",
+   "visual": "A 3D brick tower; a slice of its wall slides away and the winding stairs inside light up step by step",
    "shots": [
     "tower"
    ],
@@ -116,6 +119,7 @@
    "n": 4,
    "vo": "سامنے تالاب بنا… جس کے کنارے ڈھلوان ہیں… تاکہ جانور اتر کر پانی پی سکیں۔",
    "on_screen": "جانوروں کا راستہ",
+   "visual": "The tank and its sloping sides; then The pavilion through an arch",
    "shots": [
     "tank",
     "arch"
@@ -128,6 +132,7 @@
    "n": 5,
    "vo": "بادشاہ مینار فتح کے لیے بناتے تھے… یہ والا… ایک ہرن کے لیے بنا۔",
    "on_screen": "",
+   "visual": "Evening over the water, the tower small at the back",
    "shots": [
     "dusk"
    ]

@@ -182,6 +182,7 @@ def pages():
         assert s.get("sample") or (config.HASHTAGS.split()[0] in s["caption"] and s["sources"] and 7 <= len(s["scenes"]) <= 9), f.name
         for x in s["scenes"]:
             own = x.get("sfx") or []
+            assert x.get("visual"), (f.name, x["n"], "says what the picture shows, for the check by eye")
             assert all(sfx.resolve(o) for o in ([own] if isinstance(own, str) else [o["sound"] for o in own]) if o != "none"), (f.name, x["n"])
             assert set(x.get("shots") or []) <= set(s.get("pictures") or {}), (f.name, x["n"])
         if s.get("hold"):

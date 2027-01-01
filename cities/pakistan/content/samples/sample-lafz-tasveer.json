@@ -75,6 +75,7 @@
    "n": 1,
    "vo": "کمپیوٹر کی اُردو… ایک چینی مشین دیکھ کر بنی۔",
    "on_screen": "",
+   "visual": "A reed pen writes the word اُردو in ink on white paper; its letters open into: An old poem written by hand in nastaliq",
    "shots": [
     "ghazal"
    ],
@@ -89,6 +90,7 @@
    "n": 2,
    "vo": "اُس سے پہلے اُردو کے اخبار… ہاتھ سے لکھے جاتے تھے۔ روز… پورا صفحہ۔",
    "on_screen": "ہاتھ کا اخبار",
+   "visual": "Six pens and their shavings; then A written page with flowers round it",
    "shots": [
     "pens",
     "page"
@@ -101,6 +103,7 @@
    "n": 3,
    "vo": "پھر کراچی کے احمد مرزا جمیل نے… جڑے ہوئے حروف کی تقریباً بیس ہزار شکلیں… ہاتھ سے لکھیں۔",
    "on_screen": "۲۰ ہزار شکلیں",
+   "visual": "Many Urdu letter shapes fill a white sheet while the camera pulls back",
    "shots": [
     "pens"
    ],
@@ -137,6 +140,7 @@
    "n": 4,
    "vo": "وہ کمپیوٹر میں ڈالی گئیں… اور یہ خط بنا… نوری نستعلیق۔",
    "on_screen": "",
+   "visual": "A reed pen writes the word نوری نستعلیق in ink on white paper",
    "shots": [
     "page"
    ],
@@ -151,6 +155,7 @@
    "n": 5,
    "vo": "ایک چینی مشین… ایک پاکستانی ہاتھ… اور کمپیوٹر اُردو لکھنے لگا۔",
    "on_screen": "ایک ہاتھ، ایک خط",
+   "visual": "A hand carves the nib; then An old poem written by hand in nastaliq",
    "shots": [
     "hand",
     "ghazal"

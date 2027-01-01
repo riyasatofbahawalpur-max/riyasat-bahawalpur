@@ -68,6 +68,7 @@
    "n": 1,
    "vo": "اسلام آباد سے کراچی دور ہے… تاشقند قریب۔",
    "on_screen": "کراچی دور، تاشقند قریب",
+   "visual": "The Earth from above, no borders, pins with city names, straight lines between them, moving closer",
    "shots": [
     "earth"
    ],
@@ -121,6 +122,7 @@
    "n": 2,
    "vo": "سیدھی لکیر کھینچیں… تاشقند تقریباً نو سو دس کلومیٹر۔ اور کراچی… تقریباً گیارہ سو چالیس۔",
    "on_screen": "",
+   "visual": "The Earth from above, no borders, pins with city names, straight lines between them, moving closer",
    "shots": [
     "earth"
    ],
@@ -202,6 +204,7 @@
    "n": 3,
    "vo": "تاشقند ازبکستان کا دارالحکومت ہے۔ اور ہمارا دارالحکومت… یہاں ہے۔",
    "on_screen": "",
+   "visual": "The Earth from above, no borders, pins with city names, straight lines between them, moving closer",
    "shots": [
     "earth"
    ],
@@ -261,6 +264,7 @@
    "n": 4,
    "vo": "پہاڑوں کے ساتھ… سمندر سے بہت دور۔",
    "on_screen": "اسلام آباد",
+   "visual": "Islamabad and the Faisal Mosque from the Margalla Hills",
    "shots": [
     "mosque"
    ]
@@ -269,6 +273,7 @@
    "n": 5,
    "vo": "کراچی اپنا ہے… مگر تاشقند دو سو کلومیٹر سے بھی زیادہ قریب ہے۔",
    "on_screen": "",
+   "visual": "Islamabad from the hills",
    "shots": [
     "city"
    ]

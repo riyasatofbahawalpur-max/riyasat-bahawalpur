@@ -126,6 +126,7 @@
    "n": 1,
    "vo": "دنیا میں آٹھ ہزار میٹر سے اونچی… صرف چودہ چوٹیاں ہیں۔ پانچ… پاکستان میں ہیں۔",
    "on_screen": "۱۴ میں سے ۵",
+   "visual": "The Baltoro glacier and the great peaks from the air; then Sunrise over the snow at Gondogoro La",
    "shots": [
     "range",
     "sun"
@@ -139,6 +140,7 @@
    "vo": "گاشربرم ٹو… خلا سے۔ دنیا میں تیرہویں نمبر پر۔",
    "on_screen": "گاشربرم ٹو",
    "count": "۵",
+   "visual": "The Gasherbrums from the space station, closing in on Gasherbrum II",
    "shots": [
     "g2"
    ]
@@ -148,6 +150,7 @@
    "vo": "براڈ پیک… بارہویں۔ چوٹی ڈیڑھ کلومیٹر لمبی ہے… اسی لیے یہ نام۔",
    "on_screen": "براڈ پیک",
    "count": "۴",
+   "visual": "Broad Peak's long top",
    "shots": [
     "bp"
    ]
@@ -157,6 +160,7 @@
    "vo": "گاشربرم ون… گیارہویں۔ دوسرا نام… چھپی ہوئی چوٹی۔",
    "on_screen": "گاشربرم ون",
    "count": "۳",
+   "visual": "Gasherbrum I",
    "shots": [
     "g1"
    ]
@@ -166,6 +170,7 @@
    "vo": "نانگا پربت… نویں۔ ایک طرف کی دیوار… ساڑھے چار ہزار میٹر اونچی۔",
    "on_screen": "نانگا پربت",
    "count": "۲",
+   "visual": "Nanga Parbat mirrored in the lake at Fairy Meadows",
    "shots": [
     "np"
    ]
@@ -175,6 +180,7 @@
    "vo": "اور کے ٹو… آٹھ ہزار چھ سو گیارہ میٹر۔ دنیا میں دوسرے نمبر پر۔",
    "on_screen": "کے ٹو",
    "count": "۱",
+   "visual": "K2 with a cloud round its top, late light; then The top of K2 above the clouds, last light",
    "shots": [
     "k2",
     "k2top"

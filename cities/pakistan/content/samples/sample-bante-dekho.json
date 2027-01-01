@@ -127,6 +127,7 @@
    "n": 1,
    "vo": "یہ وہ قلم ہے… جس سے تختی لکھی جاتی تھی۔",
    "on_screen": "تختی والا قلم",
+   "visual": "A hand carves the nib; then Many pens standing together",
    "shots": [
     "nib",
     "many"
@@ -137,6 +138,7 @@
    "n": 2,
    "vo": "سوکھا سرکنڈا… یا بانس۔",
    "on_screen": "",
+   "visual": "Six pens and their shavings; then Many pens standing together",
    "shots": [
     "row",
     "many"
@@ -147,6 +149,7 @@
    "n": 3,
    "vo": "چاقو سے چھیلو… پیٹ کھوکھلا کرو… اور نوک نکالو۔",
    "on_screen": "",
+   "visual": "A knife opens the bamboo; then A reed on the cutting block; then A hand carves the nib",
    "shots": [
     "knife",
     "reed",
@@ -158,6 +161,7 @@
    "n": 4,
    "vo": "پھر ترچھا کٹ… اسے قط کہتے ہیں۔ اسی سے حرف کہیں موٹا… کہیں باریک بنتا ہے۔",
    "on_screen": "ترچھا کٹ: قط",
+   "visual": "A reed on the cutting block; then Six pens and their shavings; then A hand carves the nib; then A knife opens the bamboo",
    "shots": [
     "reed",
     "row",
@@ -170,6 +174,7 @@
    "n": 5,
    "vo": "نہ بیٹری… نہ مشین۔ بس ایک چاقو… اور لکھنے والا ہاتھ۔",
    "on_screen": "",
+   "visual": "Many pens standing together; then A knife opens the bamboo; then Six pens and their shavings",
    "shots": [
     "many",
     "knife",
