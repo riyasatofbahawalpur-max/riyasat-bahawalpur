@@ -76,7 +76,9 @@ jobs:
           if [ "$MODE" = "pictures" ]; then python -u -m pipeline.pages.pictures "$PICK"
           elif [ "$MODE" = "reel" ]; then python -u -m pipeline.main
           else
-            for one in $(echo "$PICK" | tr ',' ' '); do PICK="$one" DRAFT=1 python -u -m pipeline.main; done
+            bad=0                                 # one that fails doesn't stop the others
+            for one in $(echo "$PICK" | tr ',' ' '); do PICK="$one" DRAFT=1 python -u -m pipeline.main || bad=1; done
+            exit $bad
           fi
 
       - name: Save the result in the private draft release

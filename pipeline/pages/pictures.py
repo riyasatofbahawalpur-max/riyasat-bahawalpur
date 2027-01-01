@@ -47,7 +47,7 @@ def _ask(width, **more):
     pages, go = {}, {}
     for _ in range(12):
         for wait in (5, 15, 30, 60, 0):
-            j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", **({"iiurlwidth": width} if width else {}), **more, **go).json()
+            j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=width, **more, **go).json()
             if "error" not in j or not wait:
                 break
             print(f"[pictures] Commons says: {j['error'].get('code')}, trying again", flush=True)
@@ -113,7 +113,7 @@ def fetch(script, folder):
     clips = {c["id"]: c for c in old["clips"]}
     for key, p in want.items():
         names = p["file"] if isinstance(p["file"], list) else [p["file"]]                # the first one that is there
-        found = {g["file"]: g for g in _ask(None if p.get("original") else 3840, titles="|".join("File:" + n for n in names))}
+        found = {g["file"]: g for g in _ask(3840, titles="|".join("File:" + n for n in names))}
         g = next((found[n] for n in names if n in found), None)
         if not g:
             raise SystemExit(f"[pictures] not found on Commons: {p['file']}")
