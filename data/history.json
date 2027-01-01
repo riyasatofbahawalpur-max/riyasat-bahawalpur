@@ -186,5 +186,131 @@
   "episode": "Then & Now — Bahawalpur Railway Station",
   "theme": "then_now",
   "format": "then_now"
+ },
+ {
+  "date": "2026-12-31",
+  "post_date": "2026-12-31",
+  "made": "2026-12-25 00:12 UTC",
+  "topic": "Ajwa Garden Bahawalpur",
+  "episode": "Modern Bahawalpur — Ajwa Garden",
+  "theme": "modern_food",
+  "format": "pov"
+ },
+ {
+  "date": "2026-12-29",
+  "post_date": "2026-12-29",
+  "made": "2026-12-25 00:31 UTC",
+  "topic": "Khairpuri Food Point",
+  "episode": "Khana — Khairpuri ki daal",
+  "theme": "khana",
+  "format": "myth_truth"
+ },
+ {
+  "date": "2026-12-30",
+  "post_date": "2026-12-30",
+  "made": "2026-12-25 18:57 UTC",
+  "topic": "Indus Queen Noor Mahal",
+  "episode": "Tareekh — Nawab ka teen manzila jahaz",
+  "theme": "tareekh",
+  "format": "story_loop"
+ },
+ {
+  "date": "2027-01-01",
+  "post_date": "2027-01-01",
+  "made": "2026-12-25 19:14 UTC",
+  "topic": "Lal Suhanra Blackbuck",
+  "episode": "Sair — America se wapas aaya hiran",
+  "theme": "sair",
+  "format": "walls_talk"
+ },
+ {
+  "date": "2027-01-02",
+  "post_date": "2027-01-02",
+  "made": "2026-12-25 19:18 UTC",
+  "topic": "Sadiq Egerton College",
+  "episode": "Taleem — SE College",
+  "theme": "property_students",
+  "format": "then_now"
+ },
+ {
+  "date": "2027-01-03",
+  "post_date": "2027-01-03",
+  "made": "2026-12-25 19:30 UTC",
+  "topic": "SS World Family Park",
+  "episode": "Modern Bahawalpur — SS World Family Park",
+  "theme": "modern_business",
+  "format": "myth_truth"
+ },
+ {
+  "date": "2027-01-05",
+  "post_date": "2027-01-05",
+  "made": "2026-12-25 19:36 UTC",
+  "topic": "Bahawalpur Sohan Halwa",
+  "episode": "Khana — Bahawalpur ka sohan halwa",
+  "theme": "khana",
+  "format": "three_secrets"
+ },
+ {
+  "date": "2027-01-06",
+  "post_date": "2027-01-06",
+  "made": "2026-12-25 19:48 UTC",
+  "topic": "Dring Stadium",
+  "episode": "Pride — Pehla Test match",
+  "theme": "pride",
+  "format": "numbers"
+ },
+ {
+  "date": "2027-01-07",
+  "post_date": "2027-01-07",
+  "made": "2026-12-25 20:00 UTC",
+  "topic": "Kebabish Continental",
+  "episode": "Naya Bahawalpur — Kebabish Continental",
+  "theme": "modern_food",
+  "format": "pov"
+ },
+ {
+  "date": "2027-01-08",
+  "post_date": "2027-01-08",
+  "made": "2026-12-25 20:06 UTC",
+  "topic": "Head Panjnad",
+  "episode": "Sair — Jahan paanch darya milte hain",
+  "theme": "sair",
+  "format": "story_loop"
+ },
+ {
+  "date": "2027-01-09",
+  "post_date": "2027-01-09",
+  "made": "2026-12-25 20:18 UTC",
+  "topic": "Sadiq Public School",
+  "episode": "Taleem — Sadiq Public School",
+  "theme": "property_students",
+  "format": "pov"
+ },
+ {
+  "date": "2027-01-10",
+  "post_date": "2027-01-10",
+  "made": "2026-12-25 20:24 UTC",
+  "topic": "Imtiaz Mega Bahawalpur",
+  "episode": "Naya Bahawalpur — Imtiaz Mega",
+  "theme": "modern_business",
+  "format": "then_now"
+ },
+ {
+  "date": "2027-01-12",
+  "post_date": "2027-01-12",
+  "made": "2026-12-25 20:35 UTC",
+  "topic": "Bahawalpur Lassi",
+  "episode": "Khana — Pani mein tairta makhan",
+  "theme": "khana",
+  "format": "walls_talk"
+ },
+ {
+  "date": "2027-01-13",
+  "post_date": "2027-01-13",
+  "made": "2026-12-25 20:43 UTC",
+  "topic": "Gulzar Mahal",
+  "episode": "Tareekh — Gulzar Mahal",
+  "theme": "tareekh",
+  "format": "then_now"
  }
 ]

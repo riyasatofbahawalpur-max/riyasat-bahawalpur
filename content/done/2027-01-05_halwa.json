@@ -1,0 +1,101 @@
+{
+ "episode": "Khana — Bahawalpur ka sohan halwa",
+ "topic": "Bahawalpur Sohan Halwa",
+ "theme": "khana",
+ "format": "three_secrets",
+ "scenes": [
+  {
+   "vo": "سوہن حلوہ… صرف ملتان کا نہیں۔ بہاولپور کا اپنا ہے۔",
+   "on_screen": "صرف ملتان کا نہیں",
+   "visual": "Halwa close up",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اور اس کے تین راز ہیں۔",
+   "on_screen": "تین راز",
+   "visual": "Big iron pan",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پہلا راز… صبر۔ دودھ… چینی… اور گندم کا نشاستہ۔ بس یہ تین چیزیں… گھنٹوں پکتی ہیں۔",
+   "on_screen": "پہلا راز: صبر",
+   "visual": "Pan being stirred",
+   "sfx": [
+    {
+     "sound": "clock",
+     "at": 4.2
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "چمچ رکا… تو حلوہ گیا۔ اسی لیے کڑاہی کے پاس… ہر وقت کوئی نہ کوئی کھڑا رہتا ہے۔",
+   "on_screen": "چمچ نہ رکے",
+   "visual": "Cooks around the pan",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "دوسرا راز… دیسی گھی۔ یہ آخر میں ڈلتا ہے… اور اس کے ساتھ… کاجو، بادام اور اخروٹ۔",
+   "on_screen": "دوسرا راز: دیسی گھی",
+   "visual": "Nuts going on the halwa",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 1.0
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "تیسرا راز… ایک نہیں، کئی حلوے۔ کوئی خشک اور کرکرا… کوئی نرم… ایسا کہ منہ میں گھل جائے۔",
+   "on_screen": "تیسرا راز: کئی حلوے",
+   "visual": "Slabs and crumbly halwa",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سردیاں آتی ہیں… تو شہر کی دکانیں حلوے سے بھر جاتی ہیں۔ یہاں تو… حلوے کا میلہ بھی لگتا ہے۔",
+   "on_screen": "حلوے کا میلہ",
+   "visual": "Halwa fest lights and dancers",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "شہر کی پرانی گلیوں میں… کچھ خاندان نسلوں سے… آج بھی یہی حلوہ بنا رہے ہیں۔",
+   "on_screen": "نسلوں کا ہنر",
+   "visual": "Old sweet shop at night",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "مہمان لوٹتا ہے… تو ہاتھ میں ایک ڈبہ ہوتا ہے… بہاولپور کا… اپنا سوہن حلوہ۔",
+   "on_screen": "اپنا سوہن حلوہ",
+   "visual": "Gift bag, plate of halwa",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "sohan halwa",
+  "halwa"
+ ],
+ "caption": "سوہن حلوہ صرف ملتان کا نہیں… بہاولپور کا اپنا ہے 🍯\nTeen raaz: sabr, desi ghee, aur har mizaaj ka alag halwa.\n\n#RiyasatBahawalpur #Bahawalpur #SohanHalwa #BahawalpurFood #بہاولپور #سوہن_حلوہ #WinterFood",
+ "sources": [
+  "https://tribune.com.pk/story/2274935"
+ ],
+ "links": []
+}

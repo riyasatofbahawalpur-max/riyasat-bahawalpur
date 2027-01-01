@@ -23,8 +23,6 @@ Zee does not want old footage or old research kept. **Every reel gets new resear
 before. Nothing downloaded goes on `main` or on the `reels` branch: git keeps every file ever committed there. Clips live on a
 throwaway branch `clips-<topic-slug>` and are deleted as soon as the reel is approved (step 8). Only the finished reel, its
 caption and credits, `data/credits.csv` and `data/history.json` stay. Never build a footage library.
-The 12 folders still in `assets/library/` are from before this rule and are only there until the free Apify credit is back on
-14 Jan 2027. Don't add to them, and use one only when no fresh clips can be found; say so to Zee when you do.
 
 ## Surprise first (Zee's rule, 25 Dec 2026)
 The reel that did best (17,000 views on Facebook, 1,500 on Instagram, Zee's figures) most likely was Sadiq Garh Palace, which opened with
@@ -59,8 +57,9 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
      searches (English, Urdu and Roman Urdu names, `site:instagram.com/reel`, `site:tiktok.com`) and put them in the script's
      `"links"`. GitHub fetches most of them without a login. With 6 or more that work, Apify isn't used at all.
   2. *Apify, only as a backup search:* with fewer than 6, the scout makes one search of 25 results by itself (about 6 cents).
-     Never raise the limits in `pipeline/footage.py`, and don't repeat a scout without better links. The free $5 is shared with
-     the Google review check and comes back on the 14th of each month (it ran out in December 2026: nothing until 14 Jan 2027).
+     Never raise the limits in `pipeline/footage.py`, and don't repeat a scout without better links. Three keys are tried in order (secrets
+     `APIFY_TOKEN`, `APIFY_TOKEN2`, `APIFY_TOKEN3`): the next is used only when one is refused or out of credit. The run log
+     names the key by number. The Google review check uses the same keys and credit. Key 1 is empty until 14 Jan 2027.
   YouTube refuses GitHub's downloads. If a site refuses a link or a page, leave it: never work around it.
   If there still aren't enough good clips, choose another topic for the theme, and tell Zee.
 - Gemini speech free limit is ~10 requests/day on `gemini-3.1-flash-tts-preview`; a reel uses 1 request.
@@ -77,6 +76,10 @@ want to know more. It is one reel, so treat it as a strong hint, not proof.
    words with Urdu digits, `visual`, `search_queries`, `instagram_hashtags` (place-specific tags first),
    `caption` (Urdu hook line, Roman Urdu line, hashtags incl. #RiyasatBahawalpur #Bahawalpur, no CTA),
    `sfx` on 2–4 scenes (see "Sound effects"), `topic` (the place name — it also names the clips branch), `links` (addresses of public videos of this place, see "Footage sources"; aim for 8 or more), `theme`, `format`, `episode`.
+   **Many reels in one go:** `for_date` in scout mode takes several dates, comma separated (one run, about 3 min a place). GitHub keeps
+   one run plus one waiting; a third dispatch cancels the waiting one. A `library.json` clip can also carry `len` (seconds until the
+   creator's next cut, so the reel never shows the next shot), `band` + `fit: "blur"` for wide videos, and `zoom` (1.4 to 1.5) to make
+   those pictures bigger. Short clips are slowed up to 1.5 times, never frozen. The `reels` branch keeps the 40 newest reels.
 3. Push the script, dispatch **`mode=scout`, `for_date=P`**, wait (~5–15 min), then get the clips:
    `git clone -q --depth 1 -b clips-<topic-slug> https://github.com/riyasatofbahawalpur-max/riyasat-bahawalpur /tmp/clips`
    and open `sheet_*.jpg` and `index.json`. `<topic-slug>` = topic in lower case, everything except letters and digits as `-`.

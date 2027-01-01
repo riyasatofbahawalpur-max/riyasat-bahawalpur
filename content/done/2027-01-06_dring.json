@@ -1,0 +1,102 @@
+{
+ "episode": "Pride — Pehla Test match",
+ "topic": "Dring Stadium",
+ "theme": "pride",
+ "format": "numbers",
+ "scenes": [
+  {
+   "vo": "آج کے پاکستان کی زمین پر پہلا ٹیسٹ میچ… نہ لاہور میں ہوا… نہ کراچی میں۔",
+   "on_screen": "نہ لاہور، نہ کراچی",
+   "visual": "Dring Stadium pavilion",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "وہ ہوا… بہاولپور میں۔ اسی میدان پر… ڈرنگ اسٹیڈیم۔",
+   "on_screen": "بہاولپور میں",
+   "visual": "Stadium sign and pavilion",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 0.5
+    }
+   ],
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پندرہ جنوری… انیس سو پچپن۔ سامنے ٹیم تھی… بھارت کی۔",
+   "on_screen": "15 جنوری 1955",
+   "visual": "Ground from above",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "ایک نوجوان اوپنر کریز پر آیا… نام تھا… حنیف محمد۔",
+   "on_screen": "حنیف محمد",
+   "visual": "Batsman at the crease",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "وہ ساڑھے سات گھنٹے سے زیادہ کھڑا رہا… اور ایک سو بیالیس رنز بنا گیا۔",
+   "on_screen": "142 رنز",
+   "visual": "Players on the pitch",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "یہ حنیف محمد کی… پہلی ٹیسٹ سنچری تھی۔ بعد میں دنیا نے انہیں لٹل ماسٹر کہا۔",
+   "on_screen": "پہلی سنچری",
+   "visual": "Bowling in the middle",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 2.2
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "میچ چار دن چلا… اور برابر رہا۔ پھر اس میدان پر… دوبارہ کبھی ٹیسٹ نہیں ہوا۔",
+   "on_screen": "صرف ایک ٹیسٹ",
+   "visual": "Empty stands and floodlight",
+   "sfx": "none",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "میدان کا نام… ریاست کے وزیراعظم… سر جان ڈرنگ کے نام پر ہے۔ روشنیاں یہاں آج بھی جلتی ہیں… اور بچے آج بھی کھیلنے آتے ہیں۔",
+   "on_screen": "روشنیاں آج بھی",
+   "visual": "Night match under lights",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "کتابوں میں مگر… ایک سطر ہمیشہ رہے گی۔ پہلا ٹیسٹ… نہ لاہور… نہ کراچی… بہاولپور۔",
+   "on_screen": "پہلا ٹیسٹ، بہاولپور",
+   "visual": "Pavilion at dusk",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "dring"
+ ],
+ "caption": "آج کے پاکستان کا پہلا ٹیسٹ میچ… نہ لاہور، نہ کراچی 🏏\nJanuary 1955, Dring Stadium Bahawalpur… aur Hanif Mohammad ki pehli Test century.\n\n#RiyasatBahawalpur #Bahawalpur #DringStadium #HanifMohammad #PakistanCricket #بہاولپور #CricketHistory",
+ "sources": [
+  "https://www.thenews.com.pk/tns/detail/810774-the-dring-stadium",
+  "https://en.wikipedia.org/wiki/Dring_Stadium,_Bahawalpur"
+ ],
+ "links": []
+}

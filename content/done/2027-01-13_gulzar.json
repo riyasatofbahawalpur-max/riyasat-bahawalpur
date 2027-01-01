@@ -1,0 +1,103 @@
+{
+ "episode": "Tareekh — Gulzar Mahal",
+ "topic": "Gulzar Mahal",
+ "theme": "tareekh",
+ "format": "then_now",
+ "scenes": [
+  {
+   "vo": "جس نے یہ محل بنوایا… اس نے اسے کبھی مکمل نہیں دیکھا۔",
+   "on_screen": "ادھورا خواب",
+   "visual": "Gulzar Mahal front",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سن انیس سو چھ… نواب بہاول خان پنجم نے… گلزار محل بنوانا شروع کیا۔ نام رکھا… اپنی بیگم کے نام پر۔",
+   "on_screen": "گلزار محل، 1906",
+   "visual": "Drive to the palace",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اگلے ہی سال… گھر لوٹتے ہوئے… سمندر میں ہی… نواب کی وفات ہو گئی۔ عمر… صرف تئیس سال۔",
+   "on_screen": "عمر 23 سال",
+   "visual": "Palace far off, grey sky",
+   "sfx": "none",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "مگر محل کا کام نہ رکا۔ انیس سو نو میں… یہ مکمل ہو گیا۔",
+   "on_screen": "مکمل، 1909",
+   "visual": "Side of the palace",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 3.0
+    }
+   ],
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "چار گنبد… اونچے ستون… اور ٹھنڈے برآمدے۔ یہاں… شاہی خواتین رہتی تھیں۔",
+   "on_screen": "شاہی خواتین کا گھر",
+   "visual": "Veranda and doors",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "ایک حیرت… دیواروں کے اندر چھپی تھی۔ بجلی کی تاریں۔ کہا جاتا ہے… بہاولپور میں ایسی پہلی عمارت… یہی تھی۔",
+   "on_screen": "دیواروں میں بجلی",
+   "visual": "Hall lamp and doors",
+   "sfx": [
+    {
+     "sound": "power",
+     "at": 3.0
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "تب ڈیزل کا جنریٹر چلتا… اور محل جگمگا اٹھتا۔",
+   "on_screen": "جنریٹر کی روشنی",
+   "visual": "Porch",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آج باغ میں پھول کھلتے ہیں… دیواریں پہلے جیسی چمکتی ہیں… اور شام کو… روشنیاں جل اٹھتی ہیں۔",
+   "on_screen": "آج بھی روشن",
+   "visual": "Flowers and lawn",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "ایک صدی گزر گئی… محل آج بھی پورا کھڑا ہے۔ بس… بنوانے والے نے… اسے کبھی پورا نہیں دیکھا۔",
+   "on_screen": "ایک صدی بعد",
+   "visual": "Palace from the lawn",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "gulzar mahal"
+ ],
+ "caption": "جس نے یہ محل بنوایا، اس نے اسے کبھی مکمل نہیں دیکھا 🏛️\nGulzar Mahal, Bahawalpur… 1906 mein shuru, 1909 mein mukammal.\n\n#RiyasatBahawalpur #Bahawalpur #GulzarMahal #NawabOfBahawalpur #PakistanHistory #بہاولپور #گلزار_محل #Heritage",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gulzar_Mahal",
+  "https://www.thenews.com.pk/tns/detail/817483-a-tale-of-two-palaces",
+  "https://en.wikipedia.org/wiki/Bahawal_Khan_V"
+ ],
+ "links": []
+}

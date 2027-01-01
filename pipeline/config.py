@@ -44,7 +44,7 @@ GEMINI_VISION_MODEL = os.getenv("GEMINI_VISION_MODEL") or "gemini-3.5-flash-lite
 GEMINI_FALLBACKS = ["gemini-3.5-flash-lite", "gemini-3.5-flash"]
 
 # Optional services
-APIFY_TOKEN = os.getenv("APIFY_TOKEN", "")
+APIFY_TOKENS = [t for t in (os.getenv(n, "").strip() for n in ("APIFY_TOKEN", "APIFY_TOKEN_2", "APIFY_TOKEN_3")) if t]   # tried in this order
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT = os.getenv("TELEGRAM_CHAT_ID", "")
 GMAIL_USER = os.getenv("GMAIL_USER", "")

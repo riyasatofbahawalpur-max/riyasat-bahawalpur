@@ -1,0 +1,106 @@
+{
+ "episode": "Khana — Pani mein tairta makhan",
+ "topic": "Bahawalpur Lassi",
+ "theme": "khana",
+ "format": "walls_talk",
+ "scenes": [
+  {
+   "vo": "بہاولپور میں مکھن… پانی میں تیرتا ملتا ہے۔",
+   "on_screen": "تیرتا مکھن",
+   "visual": "Butter pats floating in water",
+   "sfx": [
+    {
+     "sound": "drip",
+     "at": 0.6
+    }
+   ],
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "مجھ سے پوچھیں… میں مٹی کی چاٹی ہوں۔ یہ مکھن… میرے ہی اندر بنتا ہے۔",
+   "on_screen": "میں ہوں چاٹی",
+   "visual": "Clay pot of lassi",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پہلے دہی آتا ہے… پھر مدھانی گھومتی ہے… اور مکھن خود اوپر آ جاتا ہے۔",
+   "on_screen": "مدھانی کا کمال",
+   "visual": "Lassi poured, stall",
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اس کے پیڑے بنتے ہیں… اور ٹھنڈے پانی میں چھوڑ دیے جاتے ہیں… تاکہ پگھل نہ جائیں۔",
+   "on_screen": "ٹھنڈا پانی",
+   "visual": "Butter lifted from water",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اور نیچے جو بچتا ہے… وہ ہے لسی۔ مٹی اسے ٹھنڈا رکھتی ہے… بغیر کسی فریج کے۔",
+   "on_screen": "بغیر فریج کے",
+   "visual": "Lassi in steel mugs",
+   "sfx": [
+    {
+     "sound": "water",
+     "at": 1.8
+    }
+   ],
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "پلیٹ میں مکھن… اوپر شکر… اور ساتھ… گرم گرم پراٹھا۔",
+   "on_screen": "مکھن اور شکر",
+   "visual": "Sugar on butter, paratha",
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "شہر کے پرانے بازار میں… صبح ایسے ہی ہوتی ہے۔ ساتھ دال… چاول… اور لیموں۔",
+   "on_screen": "پرانا بازار",
+   "visual": "Old bazaar breakfast",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "گاؤں میں تو… لسی مہمان کو سب سے پہلے دی جاتی ہے۔ وہاں یہ بکتی نہیں… بانٹی جاتی ہے۔",
+   "on_screen": "بکتی نہیں، بنٹتی ہے",
+   "visual": "Lassi handed over",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 5.0
+    }
+   ],
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "زمانہ بدل گیا… فریج آ گئے… مگر میں وہی چاٹی ہوں… اور مکھن آج بھی… پانی میں تیر رہا ہے۔",
+   "on_screen": "وہی چاٹی",
+   "visual": "Clay pot and butter",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "lassi"
+ ],
+ "caption": "بہاولپور میں مکھن پانی میں تیرتا ملتا ہے 🧈\nChaati ki lassi, taza makhan, upar shakkar… Bahawalpur ka purana nashta.\n\n#RiyasatBahawalpur #Bahawalpur #ChaatiKiLassi #DesiMakhan #BahawalpurFood #بہاولپور #لسی #DesiNashta",
+ "sources": [
+  "https://www.app.com.pk/?p=1232147"
+ ],
+ "links": []
+}

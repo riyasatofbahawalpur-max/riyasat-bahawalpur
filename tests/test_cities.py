@@ -147,7 +147,7 @@ def short_clips():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"testsrc=s=108x192:r=30:d={sec}", str(p)], check=True)
         return {"type": "video", "path": str(p), "t": 0.5, "src_dur": 99, "credit": {"creator": "@" + name}}
     for secs, dur in (((1.3, 1.5), 6.0), ((0.9, 4.0), 5.2), ((1.3,), 4.4), ((2.0, 9.0, 1.2), 7.1), ((9.0, 9.0), 5.0)):
-        shots = render.plan_shots({"dur": dur, "shots": [clip(f"c{int(s * 10)}{i}", s) for i, s in enumerate(secs)]})
+        shots = render.plan_shots({"dur": dur, "shots": [clip(f"c{int(s * 10)}{i}", s) for i, s in enumerate(secs)]}, render.SHOT_LEN)
         used = [{"dur": s["dur"], "room": render.playable(s)} for s in shots]
         assert not qa.shots({"used": used, "dur": dur}), (secs, dur, used)
         for s in shots:

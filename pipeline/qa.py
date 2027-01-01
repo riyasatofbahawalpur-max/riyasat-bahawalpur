@@ -65,8 +65,9 @@ def shots(scene):
     if not used:
         return []
     issues = []
-    if abs(sum(u["dur"] for u in used) - scene["dur"]) > 0.05:
-        issues.append(f"shots cover {sum(u['dur'] for u in used):.2f}s of a {scene['dur']:.2f}s scene")
+    shown = sum(u.get("shown", u["dur"]) for u in used)                 # a slowed shot is on screen longer than the clip it uses
+    if abs(shown - scene["dur"]) > 0.05:
+        issues.append(f"shots cover {shown:.2f}s of a {scene['dur']:.2f}s scene")
     for i, u in enumerate(used, 1):
         if u["dur"] > u.get("room", 9999) + 0.01:
             issues.append(f"shot {i} needs {u['dur']:.2f}s but its clip has {u['room']:.2f}s, so a credit would show late")

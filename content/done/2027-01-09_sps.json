@@ -1,0 +1,101 @@
+{
+ "episode": "Taleem — Sadiq Public School",
+ "topic": "Sadiq Public School",
+ "theme": "property_students",
+ "format": "pov",
+ "scenes": [
+  {
+   "vo": "بہاولپور میں ایک اسکول ہے… تین ہزار چھ سو کنال کا۔",
+   "on_screen": "3600 کنال",
+   "visual": "School building",
+   "n": 1,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "آپ گیٹ سے اندر آتے ہیں… اور عمارت ابھی… بہت دور ہے۔ یہ ہے… صادق پبلک اسکول۔",
+   "on_screen": "صادق پبلک اسکول",
+   "visual": "Gate and long road",
+   "n": 2,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "چار سو اکیاون ایکڑ۔ کہا جاتا ہے… رقبے میں… پاکستان کا سب سے بڑا اسکول۔",
+   "on_screen": "451 ایکڑ",
+   "visual": "Campus from above",
+   "sfx": [
+    {
+     "sound": "drum",
+     "at": 0.4
+    }
+   ],
+   "n": 3,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "انیس سو تریپن میں نواب صادق محمد خان پنجم نے بنیاد رکھی۔ شروع میں… سینتیس بچے تھے… اور سات استاد۔",
+   "on_screen": "37 بچے، 7 استاد",
+   "visual": "Clock tower or main block",
+   "n": 4,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "سامنے میدان ہے… اور میدان کے بعد… پھر ایک میدان۔",
+   "on_screen": "میدان کے بعد میدان",
+   "visual": "Grounds",
+   "n": 5,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "انہی میدانوں میں کبھی… ایک لڑکا دوڑتا تھا… نام تھا… وقار یونس۔",
+   "on_screen": "وقار یونس",
+   "visual": "Cricket ground",
+   "sfx": [
+    {
+     "sound": "speed",
+     "at": 1.2
+    }
+   ],
+   "n": 6,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "اور رمیز راجا بھی یہیں پڑھے۔ یعنی ایک ہی اسکول سے… پاکستان کے دو کپتان۔",
+   "on_screen": "دو کپتان",
+   "visual": "Ground and students",
+   "n": 7,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "دور دور سے بچے آتے ہیں… اور یہیں ہاسٹل میں رہتے ہیں۔",
+   "on_screen": "دور دور سے بچے",
+   "visual": "Hostel",
+   "n": 8,
+   "search_queries": [],
+   "instagram_hashtags": []
+  },
+  {
+   "vo": "شام ہوتی ہے… آپ گیٹ کی طرف چلتے ہیں… اور راستہ ختم نہیں ہوتا۔ آخر… اسکول ہے ہی… تین ہزار چھ سو کنال کا۔",
+   "on_screen": "راستہ ختم نہیں ہوتا",
+   "visual": "Road at dusk",
+   "n": 9,
+   "search_queries": [],
+   "instagram_hashtags": []
+  }
+ ],
+ "match_words": [
+  "sadiq public school"
+ ],
+ "caption": "بہاولپور کا وہ اسکول جو 3600 کنال پر پھیلا ہے 🏫\nSadiq Public School… 451 acre, aur yahin se nikle Pakistan ke do cricket captain.\n\n#RiyasatBahawalpur #Bahawalpur #SadiqPublicSchool #WaqarYounis #RameezRaja #بہاولپور #SPS",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sadiq_Public_School",
+  "https://www.facebook.com/spsbwp/videos/sadiq-public-school-official-video/2734101283539745/"
+ ],
+ "links": []
+}

@@ -6,7 +6,7 @@ A scene is never left empty.
 import json, subprocess, string, io, re
 import requests
 from PIL import Image, ImageDraw, ImageFont
-from . import clips, config, gemini, research
+from . import apify, clips, config, gemini, research
 
 SAMPLE_EVERY = 2          # seconds between sampled frames
 MAX_FRAMES_PER_VIDEO = 24
@@ -59,15 +59,16 @@ def _apify_ig(word):
     """One small keyword search. Apify charges per result, so IG_RESULTS is what keeps the free monthly credit alive."""
     url = "https://api.apify.com/v2/acts/apify~instagram-hashtag-scraper/run-sync-get-dataset-items"
     try:
-        r = requests.post(url, params={"timeout": 240, "maxTotalChargeUsd": IG_MAX_USD}, timeout=300,
-                          headers={"Authorization": f"Bearer {config.APIFY_TOKEN}"},
-                          json={"hashtags": [word], "keywordSearch": True, "resultsType": "reels", "resultsLimit": IG_RESULTS})
+        r, head = apify.post(url, {"timeout": 240, "maxTotalChargeUsd": IG_MAX_USD},
+                             {"hashtags": [word], "keywordSearch": True, "resultsType": "reels", "resultsLimit": IG_RESULTS}, 300)
+        if head is None:
+            return []
         items = r.json()
     except Exception as e:
         print("[footage] apify instagram failed:", e)
         return []
     if not isinstance(items, list):
-        print(f"[footage] Apify gave nothing ({r.status_code}): {str(items)[:160]}", flush=True)     # e.g. credit used up
+        print(f"[footage] Apify gave nothing ({r.status_code}): {str(items)[:160]}", flush=True)
         return []
     print(f"[footage] Apify search for '{word}': {len(items)} results, about ${len(items) * 0.0026:.2f} of the free credit", flush=True)
     return items
@@ -106,7 +107,7 @@ def _only_topic(text, topic):
 
 def instagram_candidates(topic):
     """Backup when the free links are too few: Instagram reels by keyword (Apify finds them, the download is free)."""
-    if not (config.APIFY_TOKEN and topic):
+    if not (config.APIFY_TOKENS and topic):
         return []
     items = _apify_ig(topic if config.CITY_NAME.lower() in topic.lower() else f"{topic} {config.CITY_NAME}")
     out, seen = [], set()
@@ -498,7 +499,7 @@ def use_library(script):
     def shot(c):
         return {"type": "video", "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
                 "focus_x": float(c.get("focus_x", 0.5)), "rotate": int(c.get("rotate", 0)),
-                "fit": c.get("fit", "fill"), "band": c.get("band"), "orig": c.get("orig"),
+                "fit": c.get("fit", "fill"), "band": c.get("band"), "len": c.get("len"), "zoom": c.get("zoom"), "orig": c.get("orig"),
                 **{k: c[k] for k in ("marks", "freeze", "shape", "melt", "frame", "focus_y") if c.get(k) is not None},      # for the editing styles
                 "credit": {"platform": c["platform"], "creator": c["creator"], "url": c["url"]}}
     general = list(lib.get("general", []))
@@ -547,6 +548,6 @@ def scout(script, workdir, outdir):
                         "-maxrate", f"{rate}k", "-bufsize", f"{rate}k",
                         str(dst)], timeout=600)
     (outdir / "index.json").write_text(json.dumps({"topic": script.get("topic"), "frames": index,
-        "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"]} for v in vids}},
+        "videos": {v["letter"]: {"creator": v["creator"], "url": v["url"], "platform": v["platform"], "title": v.get("title", "")} for v in vids}},
         ensure_ascii=False, indent=1))
     print(f"[scout] {len(vids)} videos, {len(frames)} frames -> {outdir}", flush=True)

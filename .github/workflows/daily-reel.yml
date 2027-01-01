@@ -1,8 +1,10 @@
 name: Riyasat Bahawalpur daily reel
 
 on:
-  schedule:
-    - cron: "17 10 * * *"   # every day 3:17 PM Pakistan time
+  # PAUSED 2026-12-26: Zee stopped all reel making until they start it again.
+  # To restart, remove the "# " from the next two lines. While paused, old clips-* branches are not deleted either.
+  # schedule:
+  #   - cron: "17 10 * * *"   # every day 3:17 PM Pakistan time
   workflow_dispatch:
     inputs:
       theme:
@@ -36,6 +38,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # the newest files, also for a run that waited in line (else its log entry is lost)
 
       - uses: actions/setup-python@v5
         with:
@@ -64,6 +68,8 @@ jobs:
           GEMINI_VOICE: ${{ vars.GEMINI_VOICE }}
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          APIFY_TOKEN_2: ${{ secrets.APIFY_TOKEN2 }}
+          APIFY_TOKEN_3: ${{ secrets.APIFY_TOKEN3 }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
@@ -116,8 +122,8 @@ jobs:
           if git fetch -q --depth 1 origin reels; then git reset -q --hard origin/reels; fi
           if [ -z "$(ls -A "$GITHUB_WORKSPACE"/output 2>/dev/null)" ]; then echo "nothing new to publish"; exit 0; fi
           cp -r "$GITHUB_WORKSPACE"/output/* .
-          # keep only the 10 newest reels so the branch stays small
-          ls -1d 20*/ 2>/dev/null | sort | head -n -14 | xargs -r rm -rf
+          # keep the 40 newest reels: Zee posts late, so an older one may still be unposted
+          ls -1d 20*/ 2>/dev/null | sort | head -n -40 | xargs -r rm -rf
           ls -1d 20*/ | sort | tail -1 > LATEST.txt
           git add -A
           git -c user.name=riyasat-bot -c user.email=riyasat-bot@users.noreply.github.com commit -qm "Reel #${{ github.run_number }}" || true
