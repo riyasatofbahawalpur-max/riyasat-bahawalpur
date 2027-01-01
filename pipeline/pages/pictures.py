@@ -46,7 +46,7 @@ def _ask(width, **more):
     """Ask Commons, and go on asking until every photo in the answer has come with its details."""
     pages, go = {}, {}
     for _ in range(12):
-        for wait in (5, 15, 30, 0):
+        for wait in (5, 15, 30, 60, 0):
             j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=width, **more, **go).json()
             if "error" not in j or not wait:
                 break
@@ -78,7 +78,11 @@ def scout(words, out):
     font, index = ImageFont.truetype(str(config.FONT_LATIN), 20), {}
     for k, w in enumerate(words):
         tw, th, sheet = 420, 320, None
-        found = search(w)
+        try:
+            found = search(w)
+        except RuntimeError as e:
+            print(f"[pictures] {w}: no answer, try this one again later ({str(e)[:80]})", flush=True)
+            continue
         sheet = Image.new("RGB", (4 * tw, max(1, -(-len(found) // 4)) * (th + 54)), (20, 20, 20))
         d = ImageDraw.Draw(sheet)
         for i, g in enumerate(found):
@@ -96,7 +100,7 @@ def scout(words, out):
             time.sleep(.3)
         sheet.save(out / f"sheet_{chr(65 + k)}.jpg", quality=82)
         print(f"[pictures] {w}: {len(found)} free photos", flush=True)
-    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+        (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def fetch(script, folder):
