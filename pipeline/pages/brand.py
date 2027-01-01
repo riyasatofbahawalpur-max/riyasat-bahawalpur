@@ -236,8 +236,19 @@ LEAN = {"سوا", "ساڑھے", "پونے", "تقریباً", "اور", "مگر"
 
 def even_lines(sc, most=6):
     """The narrator's clauses as caption lines; a long clause is shared out evenly, so no line is left with one word."""
-    out = []
+    out, got = [], []
     for _, _, g in common.lines(sc, 99, .8):
+        part = [[]]                                          # a new sentence gets its own line; a clause too, when the line is long
+        for w in g:
+            part[-1].append(w)
+            end = w["text"].rstrip('"')[-1:]
+            if len(part[-1]) > 1 and (end == "۔" or end == "…" and len(g) > most):
+                part.append([])
+        part = [x for x in part if x]
+        if len(part) > 1 and len(part[-1]) == 1:
+            part[-2] += part.pop()
+        got += part
+    for g in got:
         step = math.ceil(len(g) / math.ceil(len(g) / most))
         part = [g[i:i + step] for i in range(0, len(g), step)]
         for a, b in zip(part, part[1:]):

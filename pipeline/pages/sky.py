@@ -87,7 +87,8 @@ def look(ground, lat, lon, h, cy=CY):
         u, v = (_up(c) for c in g.find(la, lo))
         gh, gw = g.im.shape[:2]
         edge = np.minimum(np.minimum(u, gw - 1 - u), np.minimum(v, gh - 1 - v))
-        m = np.clip(edge / (60 + 40 * (fine - g.z > .5)), 0, 1) * a
+        m = np.clip(edge / (min(gw, gh) * .3), 0, 1)             # a wide soft edge: the steps differ a little in colour
+        m = m * m * (3 - 2 * m) * a
         if m.max() <= 0:
             continue
         part = cv2.remap(g.im, u, v, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
@@ -166,11 +167,8 @@ class Sky:
                 cv2.polylines(fr, [part], False, brand.WHITE, 8, cv2.LINE_AA, 3)
                 fr = cv2.addWeighted(fr, k, was, 1 - k, 0) if k < 1 else fr
                 if own.get("label"):                             # how far, beside the middle of the line
-                    m, (x, y) = brand.text(own["label"], 60), pts[len(pts) // 2]
-                    x = x - 44 - m.shape[1] if own.get("side") == "left" else x + 44
-                    a = k * smooth((t - at - long * .6) / .3)
-                    brand.shadow(fr, m, x, y - m.shape[0] / 2, a)
-                    brand.over(fr, m, brand.SOFT, x, y - m.shape[0] / 2, a)
+                    x, y = pts[len(pts) // 2]
+                    plate(fr, own["label"], 52, x, y, own.get("side", "right"), k * smooth((t - at - long * .6) / .3), brand.SOFT, brand.COLOUR)
         for p, at in self.pins:
             if t >= at:
                 x, y = spot(p["at"], lat, lon, h)
@@ -191,7 +189,15 @@ def place(fr, p, x, y, t):
     k = min(1.0, t / brand.LAND)
     brand.pin(fr, x, y - 240 * (1 - k * k), p.get("size", 92), a=min(1, k * 3))
     if k >= 1 and p.get("name"):
-        w, a = brand.text(p["name"], 66), smooth((t - brand.LAND) / .2)
-        wx = x + 50 if p.get("side", "right") == "right" else x - 50 - w.shape[1]
-        brand.shadow(fr, w, wx, y - 52 - w.shape[0] / 2, a)
-        brand.over(fr, w, brand.WHITE, wx, y - 52 - w.shape[0] / 2, a)
+        plate(fr, p["name"], 54, x, y - 52, p.get("side", "right"), smooth((t - brand.LAND) / .2), brand.COLOUR, brand.TEXT)
+
+
+def plate(fr, s, size, x, y, side, a, back, ink):
+    """Words on a small plate beside a point, so they can be read on snow and sand too."""
+    if a <= 0:
+        return
+    m = brand.text(s, size)
+    w, h = m.shape[1] + 36, max(round(size * 1.25), m.shape[0] + 16)
+    x = x + 42 if side == "right" else x - 42 - w
+    brand.over(fr, brand.slab(w, h, 14), back, x, y - h / 2, a)
+    brand.over(fr, m, ink, x + 18, y - m.shape[0] / 2, a)
