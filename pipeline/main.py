@@ -108,7 +108,7 @@ def run(theme=None, test=False):
         v = vis.get(sc["n"])
         if v and (v.get("footage_match") is False or v.get("clean") is False):
             usable = [s for s in sc["shots"] if s.get("type") in ("video", "image")]
-            if len(usable) > 1:
+            if len(usable) > 1 and "cuts" not in sc:          # with "cuts" each picture belongs to a word, so it stays and only the note is kept
                 sc["shots"] = usable[1:]
                 render.render_scene(sc, work / "render", issues)
                 fixed.append(f"scene {sc['n']}: footage swapped ({v.get('notes', '')})")
