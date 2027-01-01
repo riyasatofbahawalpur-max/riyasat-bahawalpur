@@ -1,0 +1,93 @@
+{
+ "CITY_NAME": "Pakistan",
+ "PAGE_NAME": "Poora Pakistan",
+ "HANDLE": "@poorapakistan.pk",
+ "HASHTAGS": "#PooraPakistan #Pakistan",
+ "FLAVOUR": "plain national Urdu, no regional words except the name of a thing",
+ "STORYTELLER": "like a confident Pakistani teacher who already knows the answer and enjoys giving it: clear, warm, medium pace, a short pause at every … and a small smile on the last line. Native Pakistani Urdu, not Hindi, no English accent, never a newsreader.",
+ "BRAND_NOTE": "the picture fills the screen; small green badge with the white pin and the page name at the top left; every title arrives the same way, a white pin drops and the 2 to 5 words open beside it on green, gone after 2 seconds; spoken word in the caption on a green slab; creator credit near the bottom",
+ "EXTRA_RULES": "Every reel must compare, connect, rank, send out or ask the map. Any outline of Pakistan is the official Survey of Pakistan one. 3D and map scenes carry علامتی منظر. Shrines and mosques as buildings only. A legend is called a legend (کہا جاتا ہے). Never politics, religion as argument, army, courts, crime, terror, protests, water disputes or borders.",
+ "THEMES": {
+  "0": "naqsha",
+  "2": "banta_yahan",
+  "4": "sab_se_bari"
+ },
+ "STYLE": "pages.reel",
+ "LOOK": {
+  "colour": "#0B4A2F",
+  "on_colour": "#F7FAF7",
+  "soft": "#BFE3CF",
+  "urdu_font": "MarkaziText.ttf",
+  "urdu_weight": 700,
+  "caption_size": 84,
+  "title_size": 104,
+  "badge_height": 86,
+  "title": "pin",
+  "symbol": "mark_white.png",
+  "end_symbol_box": [
+   340,
+   340,
+   740,
+   880
+  ],
+  "sound_sign": {
+   "title": "pin_drop",
+   "answer": "deep_hit",
+   "end": [
+    "pin_drop",
+    "low_note"
+   ]
+  }
+ },
+ "VOICE_ENGINE": "gemini",
+ "VOICES": {
+  "all": [
+   "Sadaltager",
+   "Kore"
+  ]
+ },
+ "BEDS": {
+  "naqsha": [
+   "low_strings_dusk"
+  ],
+  "banta_yahan": [
+   "slow_drum_workshop",
+   "slow_drum_paper"
+  ],
+  "sab_se_bari": [
+   "low_strings_stone",
+   "low_strings_river"
+  ],
+  "calm": [
+   "low_strings_stone"
+  ]
+ },
+ "STYLES": {
+  "naqsha": [
+   "upar_se_neeche",
+   "aamne_saamne",
+   "lafz_tasveer"
+  ],
+  "banta_yahan": [
+   "bante_dekho",
+   "lafz_tasveer",
+   "andar_ka_raaz"
+  ],
+  "sab_se_bari": [
+   "asli_manzar",
+   "andar_ka_raaz",
+   "ginti",
+   "aamne_saamne"
+  ]
+ },
+ "STYLE_LIMITS": {
+  "upar_se_neeche": 5
+ },
+ "SACRED_STYLES": [
+  "asli_manzar"
+ ],
+ "END_CARD_SEC": 1.2,
+ "ONLY_APPROVED": true,
+ "CREDITS_LOG": false,
+ "PERMISSION": "Assalam o Alaikum {creator}! Main Poora Pakistan page chalata hoon, jo har shehr ki sab se bari baat dikhata hai. Aap ki video ka ek chhota hissa hum apni \"{episode}\" reel mein use karna chahte hain, screen par aap ke naam ke credit ke sath. Kya yeh video aap ne khud banayi hai, aur kya hum ise use kar sakte hain? Agar aap na chahein to hum ise nahi lagayenge. Shukriya!"
+}

@@ -1,0 +1,94 @@
+name: City pages reel
+
+# For the pages that share one base (pipeline/pages, cities/PAGES.md). Bahawalpur and Multan have workflows of their own and are not touched.
+# It runs only when cities/run.json is changed on the branch "pages", or by hand. There is no schedule.
+# This repository is public: reels go to a private draft release, and never to a branch or an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      page:
+        description: "The page's folder in cities/, e.g. pakistan"
+        required: true
+      mode:
+        description: "draft (test reel, nothing ticked off), reel (the real one) or pictures (look for free photos)"
+        required: false
+        default: "draft"
+      pick:
+        description: "Which queued scripts, by part of their file names, commas between. For pictures: the searches, | between."
+        required: false
+        default: ""
+  push:
+    branches: [pages]
+    paths: ["cities/run.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-reel
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: What to make
+        env:
+          IN_PAGE: ${{ github.event.inputs.page }}
+          IN_MODE: ${{ github.event.inputs.mode }}
+          IN_PICK: ${{ github.event.inputs.pick }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            IN_PAGE=$(jq -r '.page // ""' cities/run.json)
+            IN_MODE=$(jq -r '.mode // "draft"' cities/run.json)
+            IN_PICK=$(jq -r '.pick // ""' cities/run.json)
+          fi
+          IN_PAGE=$(printf %s "$IN_PAGE" | tr -cd 'a-z')
+          case "$IN_PAGE" in ""|multan|bahawalpur) echo "Not a page of this workflow"; exit 1 ;; esac
+          test -f "cities/$IN_PAGE/city.json"
+          case "$IN_MODE" in reel|pictures) ;; *) IN_MODE=draft ;; esac
+          { echo "CITY=$IN_PAGE"; echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd 'A-Za-z0-9_,|. -')"; } >> "$GITHUB_ENV"
+
+      - name: Install ffmpeg and Urdu text shaping
+        run: |
+          sudo apt-get update -qq -o Acquire::Retries=3
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg libraqm0 libfribidi0 libharfbuzz0b
+
+      - name: Install Python packages
+        run: |
+          pip install -q -r requirements.txt opencv-python-headless
+          python -c "from PIL import features; assert features.check('raqm'), 'Urdu shaping (raqm) missing'"
+
+      - name: Make it
+        timeout-minutes: 45
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PRIVATE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "$MODE" = "pictures" ]; then python -u -m pipeline.pages.pictures "$PICK"
+          elif [ "$MODE" = "reel" ]; then python -u -m pipeline.main
+          else
+            for one in $(echo "$PICK" | tr ',' ' '); do PICK="$one" DRAFT=1 python -u -m pipeline.main; done
+          fi
+
+      - name: Save the result in the private draft release
+        if: success() || failure()
+        env:
+          PRIVATE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: if [ -n "$(ls -A output 2>/dev/null)" ]; then python -u -m pipeline.pages.private save; fi
+
+      - name: Save the history
+        if: env.MODE == 'reel'
+        run: |
+          git config user.name "riyasat-bot"
+          git config user.email "riyasat-bot@users.noreply.github.com"
+          git add "cities/$CITY/data" "cities/$CITY/content"
+          git diff --cached --quiet || git commit -m "$CITY reel log $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break; sleep 5; done
