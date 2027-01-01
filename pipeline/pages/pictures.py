@@ -113,8 +113,11 @@ def fetch(script, folder):
     clips = {c["id"]: c for c in old["clips"]}
     for key, p in want.items():
         names = p["file"] if isinstance(p["file"], list) else [p["file"]]                # the first one that is there
-        found = {g["file"]: g for g in _ask(3840, titles="|".join("File:" + n for n in names))}
-        g = next((found[n] for n in names if n in found), None)
+        for width in (3840, 1920, 1280):                           # Commons hands out these sizes, and refuses an original to a program
+            found = {g["file"]: g for g in _ask(width, titles="|".join("File:" + n for n in names))}
+            g = next((found[n] for n in names if n in found), None)
+            if not g or g["w"] > width:
+                break
         if not g:
             raise SystemExit(f"[pictures] not found on Commons: {p['file']}")
         if not FREE.match(g["license"]):
