@@ -43,13 +43,32 @@ def _info(page):
 
 
 def _ask(width, **more):
-    j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=width, **more).json()
-    pages = [p for p in (j.get("query", {}).get("pages") or {}).values() if p.get("imageinfo")]
-    return [_info(p) for p in sorted(pages, key=lambda p: p.get("index", 0))]
+    """Ask Commons, and go on asking until every photo in the answer has come with its details."""
+    pages, go = {}, {}
+    for _ in range(12):
+        for wait in (5, 15, 30, 0):
+            j = _get(API, action="query", format="json", prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=width, **more, **go).json()
+            if "error" not in j or not wait:
+                break
+            print(f"[pictures] Commons says: {j['error'].get('code')}, trying again", flush=True)
+            time.sleep(wait)
+        if "error" in j:
+            raise RuntimeError(str(j["error"])[:200])
+        for k, p in (j.get("query", {}).get("pages") or {}).items():
+            pages[k] = {**pages.get(k, {}), **p}
+        go = j.get("continue") or {}
+        if "iistart" not in go and "iicontinue" not in go:
+            break
+    return [_info(p) for p in sorted((p for p in pages.values() if p.get("imageinfo")), key=lambda p: p.get("index", 0))]
 
 
 def search(words, limit=18):
     got = _ask(480, generator="search", gsrsearch=words, gsrnamespace=6, gsrlimit=limit)
+    if not got:
+        print(f"[pictures] {words}: Commons found nothing", flush=True)
+    bad = {g["license"] for g in got if not FREE.match(g["license"])}
+    if bad:
+        print(f"[pictures] {words}: left out because of their licence: {sorted(bad)}", flush=True)
     return [g for g in got if g["mime"] in ("image/jpeg", "image/png") and FREE.match(g["license"]) and min(g["w"] or 0, g["h"] or 0) >= 1000]
 
 
