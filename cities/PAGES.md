@@ -33,6 +33,9 @@ Change `cities/run.json` and push:
 
 ## A script
 The same JSON as Bahawalpur's and Multan's, and also:
+- **Every story is explained to its end** (Zee's rule for all seven pages, January 2, 2027). Before the last line the viewer knows why it is so and what it has to do with them. The last line is never a bare number,
+  distance, rank or name. `"meaning"` says in one English sentence what the viewer takes home; the test stops a script without it.
+  A topic with no honest answer is left out. The same rule is in `plan.py` (`PAGES_RULES`) for scripts that are written on GitHub.
 - `"pictures"` and each scene's `"shots"`: free photos (see `pictures.py`). Approved clips work as on Multan.
 - `"sfx"`: a name, or `[{"sound": "sea_wave", "on": "سمندر"}]` to land it on a word
 - `"cuts"` (Asli manzar): the words on which the next picture comes

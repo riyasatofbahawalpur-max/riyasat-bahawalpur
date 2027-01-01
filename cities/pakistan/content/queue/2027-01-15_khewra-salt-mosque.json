@@ -19,6 +19,7 @@
  "free_pictures": [
   "\"Salt Mosque (Khewra Salt Mines)\" and about twenty \"Inside Khewra Salt Mines\" photos on Wikimedia Commons, many 4,000 pixels wide (CC BY-SA; the licence of the mosque photo is still to be read)"
  ],
+ "meaning": "The pink 'Himalayan' salt in kitchens all over the world is mostly this mountain.",
  "scenes": [
   {
    "n": 1,
@@ -75,16 +76,17 @@
   },
   {
    "n": 9,
-   "vo": "کتاب میں نمک ایک لفظ تھا… یہاں پورا پہاڑ ہے۔ اور پہاڑ کے اندر… ایک مسجد۔",
-   "on_screen": "پورا پہاڑ نمک",
-   "visual": "Out through the tunnel mouth, back to the mosque",
+   "vo": "دنیا اسے ہمالیہ کا گلابی نمک کہتی ہے… مگر زیادہ تر نکلتا یہیں سے ہے۔ یعنی دنیا کے کسی باورچی خانے میں… شاید اسی پہاڑ کا ٹکڑا رکھا ہے۔",
+   "on_screen": "دنیا کا گلابی نمک",
+   "visual": "A pinch of pink salt falls in close, then back to the mosque",
    "sfx": "pin_drop"
   }
  ],
  "caption": "ایک پہاڑ… جس کے اندر مسجد کی اینٹیں بھی نمک کی ہیں 🧂\nKhewra, zila Jhelum: 19 manzilein, 40 kilometre surang aur namak ki masjid.\n\n#PooraPakistan #Pakistan #Khewra #KhewraSaltMine #Jhelum #کھیوڑہ #جہلم",
  "sources": [
   "https://www.dawn.com/news/1507289/khewra-mines-a-salt-wonder-for-tourists",
-  "https://en.wikipedia.org/wiki/Khewra_Salt_Mine"
+  "https://en.wikipedia.org/wiki/Khewra_Salt_Mine",
+  "https://tastingtable.com/1157210/the-pakistani-mine-most-of-the-worlds-pink-himalayan-salt-comes-from"
  ],
  "status": "draft, waiting for Zuryab and for the clips"
 }

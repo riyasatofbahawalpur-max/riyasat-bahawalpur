@@ -17,6 +17,7 @@
  "free_pictures": [
   "Free photos of her on Wikimedia Commons are small (768 to 1,241 pixels), so only for a short insert"
  ],
+ "meaning": "She is the sign that the river is healthy, and that river waters the viewer's food.",
  "scenes": [
   {
    "n": 1,
@@ -73,16 +74,17 @@
   },
   {
    "n": 9,
-   "vo": "میں دیکھ نہیں سکتی… مگر دریائے سندھ کو… مجھ سے بہتر کوئی نہیں جانتا۔",
-   "on_screen": "سندھ کی ڈولفن",
-   "visual": "The beak from the first second, then still water",
+   "vo": "میں دیکھ نہیں سکتی… مگر میں ہوں… تو سمجھیں دریا زندہ ہے۔ وہی دریا… جس سے آپ کے کھیت ہرے ہیں۔",
+   "on_screen": "میں ہوں، تو دریا ہے",
+   "visual": "The beak from the first second, then green fields beside the river",
    "sfx": "sonar_click"
   }
  ],
  "caption": "جو دریا کو آنکھ سے نہیں… آواز سے جانتی ہے 🐬\nIndus dolphin: 2001 mein 617, ab taqreeban 2000.\n\n#PooraPakistan #Pakistan #IndusDolphin #Sukkur #Sindh #سکھر #دریائے_سندھ",
  "sources": [
   "https://news.mongabay.com/2026/09/pakistan-expands-protected-habitat-for-indus-river-dolphin-as-recovery-offers-hope/",
-  "https://www.riverdolphins.org/river-dolphins-worldwide/indus-river-dolphin/"
+  "https://www.riverdolphins.org/river-dolphins-worldwide/indus-river-dolphin/",
+  "https://www.dawn.com/news/1881224"
  ],
  "status": "draft, waiting for Zuryab and for the clips"
 }

@@ -17,7 +17,7 @@ def bahawalpur():
 def multan():
     from pipeline import config, plan, voice, qa, footage, main, deliver
     text = plan.SCRIPT_RULES + voice.STYLE + qa.VISUAL_PROMPT + footage.DESCRIBE_PROMPT + footage.MATCH_PROMPT + config.PERMISSION
-    assert "ahawalpur" not in text
+    assert "ahawalpur" not in text and "EXPLAINED TO ITS END" not in text
     assert footage._only_topic("Ghanta Ghar Multan at night", "Ghanta Ghar")
     assert not footage._only_topic("Ghanta Ghar Faisalabad", "Ghanta Ghar")
     assert not footage._only_topic("Noor Mahal Bahawalpur", "Ghanta Ghar")
@@ -185,9 +185,11 @@ def pages():
             assert x.get("visual"), (f.name, x["n"], "says what the picture shows, for the check by eye")
             assert all(sfx.resolve(o) for o in ([own] if isinstance(own, str) else [o["sound"] for o in own]) if o != "none"), (f.name, x["n"])
             assert set(x.get("shots") or []) <= set(s.get("pictures") or {}), (f.name, x["n"])
+        assert s.get("sample") or len(s.get("meaning", "")) > 20, (f.name, "says what the viewer takes home")
         if s.get("hold"):
             assert f not in plan.queued_for(f.name[:10]), f.name
     assert not any("samples" in str(f) for f in plan.queued_for("2027-01-11"))
+    assert "EXPLAINED TO ITS END" in plan.SCRIPT_RULES
 
 
 def page_edits():

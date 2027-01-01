@@ -10,6 +10,7 @@
  "voice": "Sadaltager",
  "bed": "low_strings_dusk",
  "sample": "A short private sample of the edit, cut from the January 18 script. Not for posting.",
+ "meaning": "The nearness explains something people use every day: the words and food they share with Tashkent, and the name of their own language.",
  "pictures": {
   "earth": {
    "file": [
@@ -20,31 +21,84 @@
    "credit": "NASA",
    "what": "The Earth from space, no borders"
   },
-  "isb": {
+  "tash": {
    "map": [
-    33.7295,
-    73.0372
+    41.31,
+    69.24
    ],
    "zooms": [
     4,
     13
    ]
   },
-  "mosque": {
-   "file": "Islamabad - Faisal Mosque.jpg",
+  "air": {
+   "file": "Aerial view of Tashkent, 2026-05-06 (2).jpg",
    "frame": [
     [
-     0.49,
-     0.52,
-     1.55
+     0.5,
+     0.55,
+     1.25
     ],
     [
-     0.49,
+     0.56,
      0.5,
-     1.12
+     1.05
     ]
    ],
-   "what": "Islamabad and the Faisal Mosque from the Margalla Hills"
+   "what": "Tashkent from the air, evening light"
+  },
+  "bazaar": {
+   "file": "20230606 Tashkent213.jpg",
+   "frame": [
+    [
+     0.35,
+     0.5,
+     1.1
+    ],
+    [
+     0.6,
+     0.55,
+     1.1
+    ]
+   ],
+   "what": "Bowls of fruit at Chorsu Bazaar in Tashkent"
+  },
+  "somsa": {
+   "file": "Qatqat somsa.jpg",
+   "frame": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.52,
+     1.2
+    ]
+   ],
+   "what": "Three-cornered somsa on a plate"
+  },
+  "road": {
+   "file": "Indus River - KKH - Nasr Rahman.jpg",
+   "move": "in",
+   "what": "The Indus valley at sunset, where the old road north runs"
+  },
+  "page": {
+   "file": "Diagonal page of nastaliq with floral margins (Museum of Islamic Art, Ident. No. I 4594, fol. 15 verso).jpg",
+   "frame": [
+    [
+     0.5,
+     0.55,
+     1.9
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "what": "An old page written by hand"
   },
   "city": {
    "file": "Islamabad top view from margala hills.jpg",
@@ -202,7 +256,7 @@
   },
   {
    "n": 3,
-   "vo": "تاشقند ازبکستان کا دارالحکومت ہے۔ اور ہمارا دارالحکومت… یہاں ہے۔",
+   "vo": "تو اس سے ہمیں کیا؟ ذرا تاشقند میں اتریں۔",
    "on_screen": "",
    "visual": "The Earth from above, no borders, pins with city names, straight lines between them, moving closer",
    "shots": [
@@ -218,15 +272,15 @@
       2.4
      ],
      [
-      1.8,
+      1.3,
       33.6,
       69.9,
       2.45
      ],
      [
-      "یہاں",
-      33.7295,
-      73.0372,
+      "اتریں",
+      41.31,
+      69.24,
       8.9
      ]
     ],
@@ -262,17 +316,43 @@
   },
   {
    "n": 4,
-   "vo": "پہاڑوں کے ساتھ… سمندر سے بہت دور۔",
-   "on_screen": "اسلام آباد",
-   "visual": "Islamabad and the Faisal Mosque from the Margalla Hills",
+   "vo": "یہاں بازار کو بازار کہتے ہیں… کتاب کو کتاب… اور سموسے کو… سومسا۔",
+   "on_screen": "تاشقند، ازبکستان",
+   "visual": "Tashkent from the air, evening light; then Bowls of fruit at Chorsu Bazaar in Tashkent; then Three-cornered somsa on a plate",
    "shots": [
-    "mosque"
+    "air",
+    "bazaar",
+    "somsa"
+   ],
+   "cuts": [
+    "کہتے",
+    "سموسے"
+   ]
+  },
+  {
+   "n": 5,
+   "vo": "یہ اتفاق نہیں۔ صدیوں تک لوگ… ان شہروں کے بیچ آتے جاتے رہے۔",
+   "on_screen": "",
+   "visual": "The Indus valley at sunset, where the old road north runs",
+   "shots": [
+    "road"
+   ],
+   "cuts": [],
+   "note": "علامتی منظر"
+  },
+  {
+   "n": 6,
+   "vo": "ہماری زبان کا نام… اُردو… خود ایک ترک لفظ ہے۔ مطلب… پڑاؤ۔",
+   "on_screen": "اُردو، یعنی پڑاؤ",
+   "visual": "An old page written by hand",
+   "shots": [
+    "page"
    ],
    "cuts": []
   },
   {
-   "n": 5,
-   "vo": "کراچی اپنا ہے… مگر تاشقند دو سو کلومیٹر سے بھی زیادہ قریب ہے۔",
+   "n": 7,
+   "vo": "اس لیے تاشقند صرف نقشے پر قریب نہیں… ہماری زبان میں بھی قریب ہے۔",
    "on_screen": "",
    "visual": "Islamabad from the hills",
    "shots": [
@@ -283,6 +363,10 @@
  ],
  "caption": "Sample, not for posting.",
  "sources": [
-  "Our own calculation from city coordinates, straight line: Karachi 1,143 km, Tashkent 911 km"
+  "Our own calculation from city coordinates, straight line: Karachi 1,143 km, Tashkent 911 km",
+  "https://cyberleninka.ru/article/n/historical-similarities-between-urdu-and-uzbek-languages",
+  "https://en.wikipedia.org/wiki/Chorsu_Bazaar",
+  "https://www.centralasia-travel.com/en/countries/uzbekistan/cuisine/somsa/",
+  "https://tribune.com.pk/story/241763/is-urdu-a-warlike-word"
  ]
 }

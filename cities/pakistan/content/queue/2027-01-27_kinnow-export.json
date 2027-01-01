@@ -17,6 +17,7 @@
   "https://www.dailymotion.com/video/x7z439i"
  ],
  "free_pictures": [],
+ "meaning": "What the wax is for, where it goes when you peel the fruit, and that the kinnow on your roof has a brother abroad.",
  "scenes": [
   {
    "n": 1,
@@ -68,13 +69,13 @@
   },
   {
    "n": 8,
-   "vo": "یہاں اس کا موسم ہے… دھوپ… چھت… اور اوپر ہلکا سا نمک۔",
-   "on_screen": "دھوپ اور کینو",
-   "visual": "Someone peeling one in the winter sun"
+   "vo": "یہ کوٹ صرف چھلکے پر ہے… لمبے سفر کے لیے۔ چھلکا اترا… تو کوٹ بھی اتر گیا۔",
+   "on_screen": "چھلکے کا کوٹ",
+   "visual": "Someone peels one in the winter sun, the shining skin comes off"
   },
   {
    "n": 9,
-   "vo": "ایک ہی درخت کے دو کینو… ایک نے چھت پر دھوپ سینکی… اور دوسرا… موم کا کوٹ پہن کر سمندر پار گیا۔",
+   "vo": "ایک ہی درخت کے دو کینو… ایک آپ کی چھت پر دھوپ سینکتا ہے… اور دوسرا… موم کا کوٹ پہن کر سمندر پار جاتا ہے۔",
    "on_screen": "ایک درخت، دو سفر",
    "visual": "One fruit in the hand, one in the box, then the spray again",
    "sfx": "deep_hit"

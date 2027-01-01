@@ -16,6 +16,7 @@
   "Gwadar: \"Evening in Gwadar City\" (CC BY-SA 4.0) and \"Sunset from Gwadar Beach\" (licence still to be read) on Wikimedia Commons",
   "Lahore: \"Sunset in Lahore Pakistan\" and others on Wikimedia Commons (CC BY-SA 4.0). A night street clip is still needed: Zee or a friend can film one on a phone"
  ],
+ "meaning": "One clock, but each city has its own evening: another city's sunset time is wrong for yours.",
  "scenes": [
   {
    "n": 1,
@@ -72,7 +73,7 @@
   },
   {
    "n": 9,
-   "vo": "ملک ایک… گھڑی ایک… مگر شام ہر شہر کی اپنی۔ لاہور میں رات… گوادر میں ابھی دھوپ۔",
+   "vo": "اس لیے ایک شہر کے سورج کا وقت… دوسرے شہر میں نہیں چلتا۔ ملک ایک… گھڑی ایک… مگر شام ہر شہر کی اپنی۔",
    "on_screen": "ایک ملک، دو شامیں",
    "visual": "Back to the split screen of the first second",
    "sfx": "deep_hit"

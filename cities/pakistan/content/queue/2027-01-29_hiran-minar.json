@@ -17,6 +17,7 @@
  "free_pictures": [
   "Free photos on Wikimedia Commons: to be picked when it is built (I did not search this one)"
  ],
+ "meaning": "A king's tank for thirsty animals is the same kindness as the bowl of water on your own roof.",
  "scenes": [
   {
    "n": 1,
@@ -73,9 +74,9 @@
   },
   {
    "n": 9,
-   "vo": "بادشاہ مینار فتح کے لیے بناتے تھے… اپنے نام کے لیے بناتے تھے۔ یہ والا… ایک ہرن کے لیے بنا۔",
-   "on_screen": "شیخوپورہ، پنجاب",
-   "visual": "The first view again at sunset",
+   "vo": "بادشاہ مینار فتح کے لیے بناتے تھے… یہ والا ایک ہرن کے لیے بنا۔ گرمیوں میں آپ چھت پر پرندوں کے لیے پانی رکھیں… تو کام وہی ہے… جو اس تالاب کا تھا۔",
+   "on_screen": "وہی پانی، وہی کام",
+   "visual": "The tank at sunset, then a clay bowl of water on a roof",
    "sfx": "deep_hit"
   }
  ],

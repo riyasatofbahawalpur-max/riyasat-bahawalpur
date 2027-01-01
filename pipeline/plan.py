@@ -20,6 +20,15 @@ def today_pk():
     return datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5)
 
 
+# The pages owner's rule of January 2, 2027, for every page on the shared base (not for Bahawalpur and Multan)
+PAGES_RULES = """
+THE STORY IS EXPLAINED TO ITS END. This matters as much as the hook:
+- The surprising fact is only the door. Before the reel ends the viewer knows WHY it is so, and WHAT IT HAS TO DO WITH THEM: their food, language, home, work, weather, family or city.
+- The last line is never a bare number, distance, rank or name. "Tashkent is nearer than Karachi" stops too early; "that is why they say bazaar and kitab there too" is an end.
+- The meaning comes from the SOURCES or follows plainly from them. Never invent one, never preach, never thank or order the viewer. If the sources give no such meaning, return {"skip": true, "reason": "no meaning for the viewer"}.
+- Also return "meaning": one plain English sentence, what the viewer takes home.
+""" if config.STYLE.startswith("pages.") else ""
+
 SCRIPT_RULES = f"""
 You write short vertical-video (Reels/TikTok/Shorts) scripts for "{config.PAGE_NAME}", a page about the city of {config.CITY_NAME}, Pakistan.
 Voice: warm, proud, simple Urdu ({config.FLAVOUR}). Never tabloid, never "breaking news" style.
@@ -43,7 +52,7 @@ Caption: Urdu first line hook, one line of Roman Urdu, then hashtags including {
 Return ONLY JSON:
 {{"episode": str, "theme": str, "scenes": [{{"n": int, "vo": str, "on_screen": str, "visual": str, "search_queries": [str], "instagram_hashtags": [str]}}],
  "caption": str, "sources": [str]}}
-""" + config.EXTRA_RULES
+""" + PAGES_RULES + config.EXTRA_RULES
 
 
 BUSINESS_RULES = """

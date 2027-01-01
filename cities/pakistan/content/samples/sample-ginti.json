@@ -10,6 +10,7 @@
  "voice": "Sadaltager",
  "bed": "low_strings_river",
  "sample": "A short private sample of the edit, from the list of topics, number 35. Not for posting.",
+ "meaning": "The snow on these peaks fills the Indus, and that water grows most of the country's food.",
  "pictures": {
   "range": {
    "file": "Aerial view of Baltoro range.jpg",
@@ -111,6 +112,38 @@
    ],
    "what": "K2 with a cloud round its top, late light"
   },
+  "indus": {
+   "file": "Skardu Valley (Aerial View).jpg",
+   "frame": [
+    [
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     0.62,
+     0.55,
+     1.1
+    ]
+   ],
+   "what": "The young Indus in the Skardu valley from above"
+  },
+  "field": {
+   "file": "Agriculture land of Skardu Valley..JPG",
+   "frame": [
+    [
+     0.35,
+     0.55,
+     1.05
+    ],
+    [
+     0.6,
+     0.55,
+     1.05
+    ]
+   ],
+   "what": "Green fields beside the Indus in Skardu"
+  },
   "k2top": {
    "file": "Last Light on the King.jpg",
    "focus": [
@@ -188,10 +221,35 @@
    "cuts": [
     "دنیا"
    ]
+  },
+  {
+   "n": 7,
+   "vo": "انہی پہاڑوں کی برف پگھل کر… دریائے سندھ کو بھرتی ہے۔",
+   "on_screen": "برف سے دریا",
+   "visual": "The young Indus in the Skardu valley from above",
+   "shots": [
+    "indus"
+   ],
+   "cuts": []
+  },
+  {
+   "n": 8,
+   "vo": "اسی پانی سے ہماری زیادہ تر فصل اُگتی ہے۔ یعنی آپ کی روٹی کا راستہ… انہی چوٹیوں سے شروع ہوتا ہے۔",
+   "on_screen": "",
+   "visual": "Green fields beside the Indus in Skardu; then The top of K2 above the clouds, last light",
+   "shots": [
+    "field",
+    "k2top"
+   ],
+   "cuts": [
+    "انہی"
+   ]
   }
  ],
  "caption": "Sample, not for posting.",
  "sources": [
+  "https://www.dawn.com/news/1527490",
+  "https://icimod.org/importance-of-glaciers-for-water-availability-in-pakistan",
   "https://en.wikipedia.org/wiki/List_of_mountains_in_Pakistan",
   "https://en.wikipedia.org/wiki/Broad_Peak",
   "https://en.wikipedia.org/wiki/Hidden_Peak",
