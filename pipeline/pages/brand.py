@@ -231,7 +231,7 @@ def credit_line(credits):
     return f"{kind}: {got[0]}" if len(got) == 1 else f"Above: {got[0]}   Below: {got[1]}"
 
 
-LEAN = {"سوا", "ساڑھے", "پونے", "تقریباً", "اور", "مگر", "تو", "تاکہ", "جتنا", "ہر", "ایک", "نہ", "اس", "اُس", "یہ", "وہ", "صرف"}     # belongs to the word after it
+LEAN = {"سوا", "ساڑھے", "پونے", "تقریباً", "اور", "مگر", "تو", "تاکہ", "جتنا", "ہر", "ایک", "نہ", "اس", "اُس", "یہ", "وہ", "صرف", "زیادہ"}     # belongs to the word after it
 
 
 def even_lines(sc, most=6):
