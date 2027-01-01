@@ -64,7 +64,10 @@ def _ask(width, **more):
 
 
 def search(words, limit=18):
-    got = _ask(480, generator="search", gsrsearch=words, gsrnamespace=6, gsrlimit=limit)
+    if words.startswith("Category:"):                          # a shelf of Commons, when its name is known: always answers, search often doesn't
+        got = _ask(480, generator="categorymembers", gcmtitle=words, gcmtype="file", gcmlimit=60)
+    else:
+        got = _ask(480, generator="search", gsrsearch=words, gsrnamespace=6, gsrlimit=limit)
     if not got:
         print(f"[pictures] {words}: Commons found nothing", flush=True)
     bad = {g["license"] for g in got if not FREE.match(g["license"])}
@@ -118,6 +121,27 @@ def bare(im):
     return im
 
 
+def satellite(name, p, folder):
+    """Satellite pictures around a place for sky.py, one for each zoom step: Sentinel-2 cloudless 2016 by EOX (CC BY 4.0)."""
+    from .. import mapshot
+    web = requests.Session()
+    web.headers.update(UA)
+
+    def get(url):
+        for wait in (1, 4, 10, 0):
+            r = web.get(url, timeout=40)
+            if r.ok or not wait:
+                break
+            time.sleep(wait)
+        r.raise_for_status()
+        return r.content
+    lat, lon = p["map"]
+    for z in range(p["zooms"][0], p["zooms"][1] + 1):
+        mapshot.shot(z, lat, lon, get).save(folder / f"sat_{name}_z{z:02d}.jpg", quality=93)
+    (folder / f"sat_{name}.json").write_text(json.dumps({"map": [lat, lon], "zooms": p["zooms"]}))
+    print(f"[pictures] satellite pictures of {name}, zoom {p['zooms'][0]} to {p['zooms'][1]}", flush=True)
+
+
 def fetch(script, folder):
     """Download the script's photos into folder and write library.json. Stops if a photo isn't free to use."""
     want = script.get("pictures") or {}
@@ -127,6 +151,9 @@ def fetch(script, folder):
     old = json.loads((folder / "library.json").read_text(encoding="utf-8")) if (folder / "library.json").exists() else {"clips": [], "scenes": {}}
     clips = {c["id"]: c for c in old["clips"]}
     for key, p in want.items():
+        if p.get("map"):
+            satellite(key, p, folder)
+            continue
         names = p["file"] if isinstance(p["file"], list) else [p["file"]]                # the first one that is there
         for width in (3840, 1920, 1280):                           # Commons hands out these sizes, and refuses an original to a program
             found = {g["file"]: g for g in _ask(width, titles="|".join("File:" + n for n in names))}
@@ -142,7 +169,7 @@ def fetch(script, folder):
         im.save(folder / f"{key}.jpg", quality=94)
         clips[key] = {"id": key, "file": f"{key}.jpg", "type": "image", "t": 0, "src_dur": 9999, "platform": "wikimedia",
                       "creator": p.get("credit") or g["creator"][:60], "url": g["page"], "license": g["license"],
-                      **{k: p[k] for k in ("focus", "focus_half", "move", "zoom", "zoom_half", "frame", "what") if p.get(k) is not None}}
+                      **{k: p[k] for k in ("focus", "focus_half", "move", "zoom", "zoom_half", "frame", "close", "what") if p.get(k) is not None}}
         print(f"[pictures] {key}: {g['file']} by {g['creator']} ({g['license']}) {im.width}x{im.height}", flush=True)
         time.sleep(.5)
     scenes = {**old.get("scenes", {}), **{str(s["n"]): s["shots"] for s in script["scenes"] if s.get("shots")}}

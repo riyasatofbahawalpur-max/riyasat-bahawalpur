@@ -500,7 +500,7 @@ def use_library(script):
         return {"type": c.get("type", "video"), "path": str(d / c["file"]), "t": float(c["t"]), "src_dur": float(c.get("src_dur", 9999)),
                 "focus_x": float(c.get("focus_x", 0.5)), "rotate": int(c.get("rotate", 0)),
                 "fit": c.get("fit", "fill"), "band": c.get("band"), "len": c.get("len"), "zoom": c.get("zoom"), "orig": c.get("orig"),
-                **{k: c[k] for k in ("marks", "freeze", "shape", "melt", "frame", "focus_y", "focus", "focus_half", "zoom_half", "move") if c.get(k) is not None},      # for the editing styles
+                **{k: c[k] for k in ("marks", "freeze", "shape", "melt", "frame", "focus_y", "focus", "focus_half", "zoom_half", "move", "close") if c.get(k) is not None},      # for the editing styles
                 "credit": {"platform": c["platform"], "creator": c["creator"], "url": c["url"], **({"license": c["license"]} if c.get("license") else {})}}
     general = list(lib.get("general", []))
     gi = 0

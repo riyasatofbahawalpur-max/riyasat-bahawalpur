@@ -52,10 +52,9 @@ def events(script, durs, taps):
     {"sound", "on": "a word the narrator says"}. The title's own sound comes by itself."""
     ev, t, used = [], 0.0, []
     for i, sc in enumerate(script["scenes"]):
-        for at, what in taps.get(sc["n"], []):
-            name = SIGN.get(what) or ("whoosh-slow-soft" if what == "slide" else None)
-            if name:
-                ev.append((t + max(.02, at), name, GAIN.get(what, 0)))
+        for at, what, *more in taps.get(sc["n"], []):               # the title, a slide, or a sound by its own name; then extra dB
+            name = SIGN.get(what) or ("whoosh-slow-soft" if what == "slide" else what)
+            ev.append((t + max(.02, at), name, GAIN.get(what, 0) + sum(more)))
         own = sc.get("sfx")
         if isinstance(own, str) and own.strip():
             own = [] if own in ("none", SIGN.get("title")) and sc.get("on_screen") or own == "none" else [{"sound": own}]

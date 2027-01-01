@@ -189,6 +189,39 @@ def pages():
     assert not any("samples" in str(f) for f in plan.queued_for("2027-01-11"))
 
 
+def page_edits():
+    """Every edit gives full frames, its cuts are in order, and its sounds exist."""
+    import cv2, tempfile
+    import numpy as np
+    from pathlib import Path
+    from pipeline import config, sfx
+    from pipeline.pages import edits, sky, solid, sounds
+    d = Path(tempfile.mkdtemp())
+    im = np.random.default_rng(1).integers(0, 255, (60, 90, 3), np.uint8)
+    cv2.imwrite(str(d / "a.jpg"), cv2.resize(im, (1800, 1200)))
+    shot = lambda **k: {"path": str(d / "a.jpg"), "type": "image", "credit": {"creator": "x", "license": "CC0", "platform": "wikimedia"}, "dur": 2, **k}
+    for name in sorted(edits.BUILT):
+        mod = __import__(f"pipeline.pages.edits.{name}", fromlist=["scene"])
+        kinds = [{}] + ([{"ink": {"word": "نوری", "for": 1.0, "open": 1.4}}, {"shapes": ["ہم", "علم"]}] if name == "lafz_tasveer" else [])
+        for more in kinds:
+            sc = {"n": 2, "dur": 4.0, "work": "thread_pull", "shots": [shot(close=[[.3, .4, 1.6], [.6, .5, 2]]), shot()], "words": [], **more}
+            shots, picture, close, _ = mod.scene(sc, {"first": False, "k": 1, "start": 3.1, "bed": "slow_drum_workshop", "boxes": [], "issues": [],
+                                                      "mem": {"drawn": np.zeros((config.H, config.W, 3), np.uint8)}})
+            assert shots[0]["a"] == 0 and shots[-1]["b"] == 120 and (name == "aamne_saamne" or all(a["b"] == b["a"] for a, b in zip(shots, shots[1:]))), name
+            for f in (0, 3, 40, 119):
+                fr = picture(f)
+                assert fr.shape == (config.H, config.W, 3) and fr.dtype == np.uint8, name
+            assert all(0 <= at < 4 and sfx.resolve(what) for at, what, *_ in getattr(picture, "taps", [])), name
+            close()
+            if name == "bante_dekho":                                      # every cut is on the drum
+                beat = sounds.BEDS["slow_drum_workshop"]["beat"]
+                assert all(abs((3.1 + s["a"] / 30) / beat - round((3.1 + s["a"] / 30) / beat)) < .05 for s in shots[1:])
+    t = solid.Scene({"n": 1, "dur": 5.0, "graphic": {"open": .8}}, None, lambda sc, x: float(x))
+    assert all(t.frame(f).shape == (config.H, config.W, 3) for f in (0, 40, 149))
+    x, y = sky.spot((33.7, 73.06), 33.7, 73.06, 5)
+    assert abs(x - sky.CX) < 1e-6 and abs(y - sky.CY) < 1e-6
+
+
 def common_letters(brand):
     """The page's font can draw every Urdu letter and number we use."""
     return all(brand.common.clean(w, "page") == w for w in "آ ا ب پ ت ٹ ث ج چ ح خ د ڈ ذ ر ڑ ز ژ س ش ص ض ط ظ ع غ ف ق ک گ ل م ن ں و ہ ھ ء ی ے ئ ؤ ۓ ۰ ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹".split())
@@ -232,5 +265,5 @@ if __name__ == "__main__":
         globals()[sys.argv[1]]()
         print("ok", sys.argv[1])
     else:
-        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", ""), ("scene_cuts", "multan"), ("pages", "pakistan")):
+        for name, city in (("bahawalpur", ""), ("multan", "multan"), ("styles", "multan"), ("sounds", "multan"), ("short_clips", ""), ("scene_cuts", "multan"), ("pages", "pakistan"), ("page_edits", "pakistan")):
             subprocess.run([sys.executable, __file__, name], check=True, env={**os.environ, "CITY": city})

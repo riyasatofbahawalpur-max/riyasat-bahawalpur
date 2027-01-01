@@ -4,7 +4,7 @@ import math
 import cv2
 import numpy as np
 from ..styles.common import FPS, H, W, smooth
-from . import brand
+from . import brand, sky, solid
 
 
 class Earth:
@@ -63,24 +63,16 @@ class Earth:
         im = np.clip((im.astype(np.float32) * 1.25 + 8) * light + warm, 0, 255)
         d = (np.sqrt(up(q)) - 1) * r                            # pixels outside the edge
         disc, glow = np.clip(.5 - d, 0, 1)[..., None], (np.clip(1 - d / 26, 0, 1) ** 2 * .35)[..., None]
-        sky = np.float32(brand.COLOUR) * .55
-        sky = sky * (1 - glow) + np.float32(brand.SOFT) * glow
-        fr = (im * disc + sky * (1 - disc)).astype(np.uint8)
+        space = np.float32(brand.COLOUR) * .55
+        space = space * (1 - glow) + np.float32(brand.SOFT) * glow
+        fr = (im * disc + space * (1 - disc)).astype(np.uint8)
         for p, at in self.pins:
             if t < at:
                 continue
             a, b = math.radians(p["at"][0]), math.radians(p["at"][1] - mid)
             px = self.CX + r * math.cos(a) * math.sin(b)
             py = cy - r * (math.sin(a) * cl - math.cos(a) * sl * math.cos(b))
-            k = min(1.0, (t - at) / brand.LAND)
-            up_ = 1 - k * k
-            brand.pin(fr, px, py - 240 * up_, 92, a=min(1, k * 3))
-            if k >= 1:
-                w = brand.text(p["name"], 66)
-                a_ = smooth((t - at - brand.LAND) / .2)
-                wx = px + 46 if p.get("side", "right") == "right" else px - 46 - w.shape[1]
-                brand.shadow(fr, w, wx, py - 52 - w.shape[0] / 2, a_)
-                brand.over(fr, w, brand.WHITE, wx, py - 52 - w.shape[0] / 2, a_)
+            sky.place(fr, p, px, py, t - at)
         return fr
 
     def sounds(self):
@@ -97,7 +89,7 @@ def _when(sc, on):
     return max(.1, at - .1)
 
 
-KINDS = {"earth": Earth}
+KINDS = {"earth": Earth, "sky": lambda sc, shot: sky.Sky(sc, _when), "tower": lambda sc, shot: solid.Scene(sc, shot, _when)}
 
 
 def make(sc):

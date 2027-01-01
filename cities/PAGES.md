@@ -39,6 +39,16 @@ The same JSON as Bahawalpur's and Multan's, and also:
 - `"graphic"`: a drawn or 3D scene (see `graphics.py`), with `"note": "علامتی منظر"`
 - `"hold"`: a script that has to wait, and why. It is never made while that is there.
 - Any outline of Pakistan must be the Survey of Pakistan's official map.
+- Looking for photos (`"mode": "pictures"`): a shelf of Commons (`Category:Hiran Minar`) always answers; its search is often too busy.
 
 ## Edits
-One file each in `pipeline/pages/edits/`. Built: `asli_manzar`, `aamne_saamne`. Zee sees a sample of every new one before it is used.
+One file each in `pipeline/pages/edits/`. Zee sees a sample of every new one before it is used.
+- `asli_manzar`: the real view, one calm picture after another. The only one for mosques, shrines and graves.
+- `aamne_saamne`: two pictures face each other, the line between them moves.
+- `bante_dekho`: very close, a new picture on every second beat of the drum. `"close": [[x, y, zoom], ...]` on a photo gives several
+  close views of it; `"work"` in a scene is the sound on its cuts; `"beats"` how long a picture stays.
+- `lafz_tasveer`: `"ink"` writes a word with a reed pen and can open it into the picture; `"shapes"` fills a sheet with letters.
+- `upar_se_neeche`: `"graphic": {"kind": "sky"}` (`sky.py`) falls from space to the place in one move, then the real photo. Satellite
+  pictures come with `"pictures": {"name": {"map": [lat, lon], "zooms": [5, 13]}}`. No border is ever drawn.
+- `andar_ka_raaz`: `"graphic": {"kind": "tower"}` (`solid.py`) is our own 3D sketch that opens. A new object is a new list of faces there.
+- `ginti`: `"count"` in a scene puts its number beside the title, and the next picture rolls up like a counter.

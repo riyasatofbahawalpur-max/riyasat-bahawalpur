@@ -114,13 +114,13 @@ def write(x, path, *codec):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(w), *codec, str(path)], check=True)
 
 
-def save_beds(here, beds):
-    """beds: functions that give one round. Its first second is added again at the end, for the blend into the next round."""
+def save_beds(here, beds, beat={}):
+    """beat: name -> seconds, for edits that cut on it. beds: functions that give one round. Its first second is added again at the end, for the blend into the next round."""
     rows = {}
     for fn in beds:
         x = fn()
         write(np.concatenate([x, x[:SR]]), here / "beds" / f"{fn.__name__}.ogg", "-c:a", "libvorbis", "-q:a", "4")
-        rows[fn.__name__] = {"round": round(len(x) / SR, 4), "what": fn.__doc__}
+        rows[fn.__name__] = {"round": round(len(x) / SR, 4), "what": fn.__doc__, **({"beat": beat[fn.__name__]} if fn.__name__ in beat else {})}
     (here / "beds.json").write_text(json.dumps(rows, indent=1) + "\n")
 
 

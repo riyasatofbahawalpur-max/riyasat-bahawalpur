@@ -105,10 +105,16 @@ def _edge(h, by=6):
     return cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * by + 1, 2 * by + 1)))
 
 
+aside = [0]                                             # room kept free beside the title, for a number
+
+
 def _fit(s, size, room):
+    room -= aside[0]
     m = text(s, size)
     f = min(1.0, room / m.shape[1])
     return cv2.resize(m, None, fx=f, fy=f, interpolation=cv2.INTER_AREA) if f < 1 else m
+
+
 
 
 def pin(fr, x, y, h, col=WHITE, edge=COLOUR, a=1.0):
@@ -126,7 +132,7 @@ def pin_title(fr, s, t, cy, size):
     m = _fit(s, size, ROOM - pw - 110)
     h = max(round(size * 1.12), m.shape[0] + 34)
     w = m.shape[1] + 64
-    left = MID - (w + 26 + pw) // 2
+    left = MID + aside[0] // 2 - (w + 26 + pw) // 2
     x, foot = left + w + 26 + pw / 2, cy + h / 2                       # where the pin stands
     gone = smooth((t - STAY) / CLOSE)
     k = ease((t - LAND) / OPEN) * (1 - gone)
@@ -168,7 +174,7 @@ TITLES = {"pin": pin_title, "plain": plain_title}
 
 
 # ---------- caption and name ----------
-def caption(fr, words, t, k):
+def caption(fr, words, t, k, dark=False):
     """One line of the narrator's words, the word being said on the page's colour. words: [(text, start)]"""
     size = L.get("caption_size", 80)
     while True:
@@ -183,14 +189,14 @@ def caption(fr, words, t, k):
     y, x0 = CAP_Y - (top + bot) / 2, MID + full / 2
     now = max((i for i, (_, a) in enumerate(words) if a <= t + .04), default=0)
     x = x0
-    for m, n in got:
+    for m, n in got if not dark else []:
         shadow(fr, m, x - n - 40, y, k)
         x -= n + gap
     x = x0
     for i, (m, n) in enumerate(got):
         if i == now:
             over(fr, slab(int(n + 28), int(bot - top + 26), 14), COLOUR, x - n - 14, y + top - 13, k)
-        over(fr, m, TEXT if i == now else WHITE, x - n - 40, y, k)
+        over(fr, m, TEXT if i == now else COLOUR if dark else WHITE, x - n - 40, y, k)
         x -= n + gap
 
 
@@ -201,8 +207,25 @@ def name(credit):
     return who[:34] + (f", {free}" if free else "")
 
 
+def chip(fr, title_box, number, t, size):
+    """A small number that pops in beside the title, for an edit that counts."""
+    k = ease((t - LAND - .12) / .22) * (1 - smooth((t - STAY) / CLOSE))
+    if k <= .02:
+        return
+    x0, _, _, y1 = title_box
+    h = max(round(size * 1.12), 10)
+    m = text(number, round(size * 1.05))
+    w = max(h, m.shape[1] + 44)
+    cx, cy = x0 - 14 - w / 2, y1 - h / 2
+    sw, sh = max(4, int(w * (.6 + .4 * k))), max(4, int(h * (.6 + .4 * k)))
+    over(fr, slab(sw, sh, 18), SOFT, cx - sw / 2, cy - sh / 2, k)
+    over(fr, m, COLOUR, cx - m.shape[1] / 2, cy - m.shape[0] / 2, k)
+
+
 def credit_line(credits):
     """credits: one, or the upper and the lower picture's. The maker's name is on screen as long as the picture is."""
+    if credits[0].get("line"):                            # a source that isn't a person, such as satellite pictures
+        return credits[0]["line"]
     kind = "Photo" if all(c.get("platform") == "wikimedia" for c in credits) else "Video"
     got = list(dict.fromkeys(name(c) for c in credits))
     return f"{kind}: {got[0]}" if len(got) == 1 else f"Above: {got[0]}   Below: {got[1]}"
@@ -228,15 +251,17 @@ def title_start(first):
     return -.1 if first else .25                         # the first picture already has the title on its way
 
 
-def overlay(sc, ctx, credit_at, title_y=None):
+def overlay(sc, ctx, credit_at, title_y=None, paper=None):
     """draw(fr, f) puts the brand on a full frame. credit_at(f) gives the credits of the pictures in that frame;
-    title_y(f) moves the title, for an edit whose own line runs elsewhere."""
+    title_y(f) moves the title, for an edit whose own line runs elsewhere. paper(f): this frame is the page's own white sheet, so
+    the words are written in its colour and nothing is shaded."""
     n, first, iss = sc["n"], ctx["first"], ctx["issues"]
     groups = [(a, b, [(u, w["start"]) for w in g for u in [common.clean(w["text"], "page", iss, f"scene {n} caption")] if u])
               for a, b, g in even_lines(sc)]
     head = common.clean(sc.get("on_screen") or "", "page", iss, f"scene {n} title")
     a0, size = title_start(first), round(L.get("title_size", 100) * (1.12 if first else 1))
     show, where = TITLES[L.get("title", "plain")], title_y or (lambda f: TITLE_Y)
+    count = common.clean(str(sc["count"]), "page") if sc.get("count") else ""
     small = common.clean(sc.get("note") or "", "page")       # e.g. علامتی منظر on a map or 3D scene
     test = np.zeros((H, W, 3), np.uint8)
     boxes = [("subtitle", box(MID, CAP_Y, ROOM - 40, 120)), ("logo", badge(test)), ("credit", box(MID, CREDIT_Y, 560, 34))]
@@ -250,23 +275,28 @@ def overlay(sc, ctx, credit_at, title_y=None):
     def draw(fr, f):
         t = f / FPS
         light = float(fr[1330:1580:8, 60:1020:8].mean())      # only as much shade as the place behind the words needs
-        q = smooth((light - 60) / 90)
+        sheet = bool(paper and paper(f))
+        q = 0 if sheet else smooth((light - 60) / 90)
         fr[1180:] = (fr[1180:] * (1 - (1 - _dark[1180:]) * q)).astype(np.uint8)
         if head and a0 <= t < a0 + STAY + CLOSE:
-            show(fr, head, t - a0, where(f), size)
+            at = show(fr, head, t - a0, where(f), size)
+            if count:
+                chip(fr, at, count, t - a0, size)
         badge(fr)
         line = text(credit_line(credit_at(f)), 25, True)
         if line.shape[1] > ROOM:
             line = cv2.resize(line, (ROOM, round(line.shape[0] * ROOM / line.shape[1])), interpolation=cv2.INTER_AREA)
-        shadow(fr, line, MID - line.shape[1] / 2, CREDIT_Y - line.shape[0] / 2)
-        over(fr, line, (236, 240, 237), MID - line.shape[1] / 2, CREDIT_Y - line.shape[0] / 2)
+        if not sheet:
+            shadow(fr, line, MID - line.shape[1] / 2, CREDIT_Y - line.shape[0] / 2)
+        over(fr, line, COLOUR if sheet else (236, 240, 237), MID - line.shape[1] / 2, CREDIT_Y - line.shape[0] / 2)
         if small:
             m = text(small, 40)
-            shadow(fr, m, S["right"] - m.shape[1], S["top"] + 52 - m.shape[0] / 2)
-            over(fr, m, SOFT, S["right"] - m.shape[1], S["top"] + 52 - m.shape[0] / 2)
+            if not sheet:
+                shadow(fr, m, S["right"] - m.shape[1], S["top"] + 52 - m.shape[0] / 2)
+            over(fr, m, COLOUR if sheet else SOFT, S["right"] - m.shape[1], S["top"] + 52 - m.shape[0] / 2)
         for a, b, w in groups:
             if a <= t < b and w:
-                caption(fr, w, t, smooth((t - a) / .15 + (.4 if a == 0 else 0)) * (1 - smooth((t - b + .1) / .1)))
+                caption(fr, w, t, smooth((t - a) / .15 + (.4 if a == 0 else 0)) * (1 - smooth((t - b + .1) / .1)), sheet)
                 break
         return fr
     return draw

@@ -206,5 +206,5 @@ SYNC = {"sea_wave": .7, "map_unfold": .25, "train_rail": .2, "stone_slide": .35,
 UNDER = {"pin_drop": -3, "deep_hit": -1, "low_note": -3, "sea_wave": -7, "glass_ring": -6, "train_rail": -5}
 
 if __name__ == "__main__":
-    save_beds(HERE, BEDS)
+    save_beds(HERE, BEDS, {"slow_drum_workshop": .625, "slow_drum_paper": .625})
     save_effects(HERE, EFFECTS, SYNC, UNDER)

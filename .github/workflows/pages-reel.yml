@@ -55,7 +55,7 @@ jobs:
           case "$IN_PAGE" in ""|multan|bahawalpur) echo "Not a page of this workflow"; exit 1 ;; esac
           test -f "cities/$IN_PAGE/city.json"
           case "$IN_MODE" in reel|pictures) ;; *) IN_MODE=draft ;; esac
-          { echo "CITY=$IN_PAGE"; echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd 'A-Za-z0-9_,|. :-')"; } >> "$GITHUB_ENV"
+          { echo "CITY=$IN_PAGE"; echo "MODE=$IN_MODE"; echo "PICK=$(printf %s "$IN_PICK" | tr -cd "A-Za-z0-9_,|. :()'-")"; } >> "$GITHUB_ENV"
 
       - name: Install ffmpeg and Urdu text shaping
         run: |

@@ -13,10 +13,12 @@
  },
  "slow_drum_workshop": {
   "round": 40.0,
-  "what": "A slow, steady drum with low strings holding one note: for hands and machines at work."
+  "what": "A slow, steady drum with low strings holding one note: for hands and machines at work.",
+  "beat": 0.625
  },
  "slow_drum_paper": {
   "round": 40.0,
-  "what": "A soft brushed drum and a few plucked notes: for letters, paper and old pictures."
+  "what": "A soft brushed drum and a few plucked notes: for letters, paper and old pictures.",
+  "beat": 0.625
  }
 }

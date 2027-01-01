@@ -78,7 +78,7 @@ def prepare(script):
     for sc in script["scenes"]:
         start[sc["n"]] = t
         t += round((sc["audio_dur"] + .25) * FPS) / FPS
-    _now.update(mod=importlib.import_module(f".edits.{style}", __package__), start=start, order=[s["n"] for s in script["scenes"]], last={}, taps={})
+    _now.update(mod=importlib.import_module(f".edits.{style}", __package__), start=start, bed=script["bed"], order=[s["n"] for s in script["scenes"]], last={}, taps={})
     names = list(dict.fromkeys(brand.name(s["credit"]) for sc in script["scenes"] for s in sc["shots"]
                                if s.get("credit", {}).get("platform") == "wikimedia"))
     if names and "Wikimedia Commons" not in script.get("caption", ""):
@@ -110,23 +110,33 @@ def open_scene(scene, issues):
         raise RuntimeError(f"scene {n} has no picture")
     k, boxes = _now["order"].index(n), []
     mem = dict(_now["last"].get(_now["order"][k - 1], {})) if k else {}
-    ctx = {"first": k == 0, "k": k, "start": _now["start"][n], "boxes": boxes, "issues": issues, "mem": mem}
+    ctx = {"first": k == 0, "k": k, "start": _now["start"][n], "bed": _now.get("bed"), "boxes": boxes, "issues": issues, "mem": mem}
     taps = []
+    source = None
     if scene.get("graphic"):
-        g = graphics.make(scene)
-        shots, picture, close, title_y = [{**scene["shots"][0], "a": 0, "b": total, "speed": 1.0}], g.frame, lambda: None, None
-        taps, mem = g.sounds(), {}                        # the edit starts afresh after a drawn scene
+        source = g = graphics.make(scene)
+        shots, picture, close, title_y = [{**scene["shots"][0], "a": 0, "b": total, "speed": 1.0}], None, lambda: None, None
+        taps, mem = g.sounds(), {}                        # the edit starts afresh after a drawn scene, but can see how it ended
+
+        def picture(f):
+            im = g.frame(f)
+            if f == total - 1:
+                mem["drawn"] = im
+            return im
     else:
         shots, picture, close, title_y = _now["mod"].scene(scene, ctx)
-        taps = [(at, "slide") for at, *_ in getattr(picture, "steps", [])]
+        source = picture
+        taps = [(at, "slide") for at, *_ in getattr(picture, "steps", [])] + list(getattr(picture, "taps", []))
     share = getattr(picture, "share", None)
 
     def credits(f):
         if share:
             v = share(f)
             return [shots[0]["credit"]] if v > .88 else [shots[1]["credit"]] if v < .12 else [s["credit"] for s in shots]
-        return [next(s for s in shots if f < s["b"])["credit"]]
-    draw = brand.overlay(scene, ctx, credits, title_y)
+        own = getattr(source, "credit", None)                # a drawn scene can name its own source, frame by frame
+        return [own(f)] if own and own(f) else [next(s for s in shots if f < s["b"])["credit"]]
+    brand.aside[0] = 140 if scene.get("count") else 0
+    draw = brand.overlay(scene, ctx, credits, title_y, getattr(source, "paper", None))
     if scene.get("on_screen"):
         taps.append((brand.title_start(k == 0) + brand.LAND, "title"))
     _now["taps"][n] = taps
