@@ -59,15 +59,15 @@
    ],
    "what": "Six pens and their shavings"
   },
-  "hand": {
-   "file": "Carving a Bamboo Calligraphy Pen Nib.jpg",
+  "many": {
+   "file": "Different Kinds of Wooden Calligraphy Pens.jpg",
    "focus": [
-    0.58,
-    0.42
+    0.72,
+    0.6
    ],
    "zoom": 1.1,
-   "move": "in",
-   "what": "A hand carves the nib"
+   "move": "up",
+   "what": "Many pens standing together"
   }
  },
  "scenes": [
@@ -88,7 +88,7 @@
   },
   {
    "n": 2,
-   "vo": "اُس سے پہلے اُردو کے اخبار… ہاتھ سے لکھے جاتے تھے۔ روز… پورا صفحہ۔",
+   "vo": "اُس سے پہلے اُردو کے اخبار… ہاتھ سے لکھے جاتے تھے۔ ہر روز… پورا صفحہ۔",
    "on_screen": "ہاتھ کا اخبار",
    "visual": "Six pens and their shavings; then A written page with flowers round it",
    "shots": [
@@ -96,8 +96,9 @@
     "page"
    ],
    "cuts": [
-    "روز"
-   ]
+    "ہر"
+   ],
+   "note": "علامتی منظر"
   },
   {
    "n": 3,
@@ -155,9 +156,9 @@
    "n": 5,
    "vo": "ایک چینی مشین… ایک پاکستانی ہاتھ… اور کمپیوٹر اُردو لکھنے لگا۔",
    "on_screen": "ایک ہاتھ، ایک خط",
-   "visual": "A hand carves the nib; then An old poem written by hand in nastaliq",
+   "visual": "Many pens standing together; then An old poem written by hand in nastaliq",
    "shots": [
-    "hand",
+    "many",
     "ghazal"
    ],
    "cuts": [

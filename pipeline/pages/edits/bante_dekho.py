@@ -20,18 +20,19 @@ def scene(sc, ctx):
             cuts.append(f)
         k += 1
     cuts.append(total)
-    use, views, r = sc["shots"], [], 0
+    use, views, seen = sc["shots"], [], ctx["mem"].setdefault("seen", {})
     while len(views) < len(cuts) - 1:                           # every picture's first view, then every picture's second ...
         for s in use:
-            near = s.get("close") or [None]
-            views.append({**s, **({"view": near[r % len(near)]} if near[r % len(near)] else {})})
-        r += 1
+            near, r = s.get("close") or [None], seen.get(s["path"], 0)     # also through the whole reel
+            if len(views) < len(cuts) - 1:
+                views.append({**s, **({"view": near[r % len(near)]} if near[r % len(near)] else {})})
+                seen[s["path"]] = r + 1
     shots = []
     for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
         s = dict(views[i])
         if s["type"] == "video":                                # the same clip again goes on where it stopped
-            seen = sum(x["b"] - x["a"] for x in shots if x["path"] == s["path"]) / FPS
-            s["t"] = min(s.get("t", 0) + seen, max(0.0, base.playable(s) - (b - a) / FPS - .2))
+            shown = sum(x["b"] - x["a"] for x in shots if x["path"] == s["path"]) / FPS
+            s["t"] = min(s.get("t", 0) + shown, max(0.0, base.playable(s) - (b - a) / FPS - .2))
         shots.append({**s, "a": a, "b": b, "speed": 1.0})
     pics = {}
 

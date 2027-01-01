@@ -89,7 +89,8 @@
    "visual": "The tower from below, golden light",
    "shots": [
     "tower"
-   ]
+   ],
+   "cuts": []
   },
   {
    "n": 2,
@@ -98,7 +99,8 @@
    "visual": "The tower at the end of the causeway",
    "shots": [
     "far"
-   ]
+   ],
+   "cuts": []
   },
   {
    "n": 3,
@@ -135,7 +137,8 @@
    "visual": "Evening over the water, the tower small at the back",
    "shots": [
     "dusk"
-   ]
+   ],
+   "cuts": []
   }
  ],
  "caption": "Sample, not for posting.",

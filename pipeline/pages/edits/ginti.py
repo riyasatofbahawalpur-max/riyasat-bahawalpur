@@ -1,14 +1,15 @@
 """Ginti, the count: a few places one after another, each with its number beside its name. The next picture rolls up from below,
 like the numbers on a counter. 25 to 30 seconds in all.
-"count" in a scene is its number. A scene has one picture, or two that change half way."""
+"count" in a scene is its number. A scene has one picture, or two: "cuts" says on which word the second one comes."""
 from ...styles.common import FPS, H, W, np, plan
 from .. import brand, camera
+from .asli_manzar import on_words
 
 ROLL, LINE = 11, 10
 
 
 def scene(sc, ctx):
-    shots = plan(sc, 4.6)
+    shots = on_words(sc) if "cuts" in sc else plan(sc, 4.6)
     pics, mem = {}, ctx["mem"]
     was = mem.get("last") if not ctx["first"] else None
     for s in shots:

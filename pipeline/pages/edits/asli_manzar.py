@@ -1,6 +1,7 @@
 """Asli manzar, the real view: the picture fills the screen, one steady shot after another (2.5 to 4 seconds), a slow push in,
 straight cuts. The quietest edit, and the only one for mosques, shrines and graves.
-"cuts" in a scene says where the next picture comes: a word the narrator says, or a second. One fewer than its pictures."""
+"cuts" in a scene says where the next picture comes: a word the narrator says, or a second. One fewer than its pictures;
+"cuts": [] keeps one picture for the whole scene, however long."""
 from ...styles.common import FPS, base, plan
 from ...styles.sounds import _said
 from .. import camera
@@ -26,7 +27,7 @@ def on_words(sc):
 
 
 def scene(sc, ctx):
-    shots = on_words(sc) if sc.get("cuts") else plan(sc, WANT)
+    shots = on_words(sc) if "cuts" in sc else plan(sc, WANT)
     seen = {}
     for i, s in enumerate(shots):                            # the same photo a second time is shown from nearer, moving the other way
         again = seen.get(s["path"], 0)

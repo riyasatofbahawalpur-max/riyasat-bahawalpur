@@ -39,7 +39,7 @@ def _info(page):
     m = i.get("extmetadata") or {}
     v = lambda k: _plain((m.get(k) or {}).get("value"))
     return {"file": page["title"].removeprefix("File:"), "url": i.get("thumburl") or i.get("url"), "w": i.get("width"), "h": i.get("height"),
-            "page": i.get("descriptionurl"), "creator": v("Artist") or v("Credit") or "Wikimedia Commons", "license": v("LicenseShortName"),
+            "page": i.get("descriptionurl"), "creator": re.sub(r"^(Unknown author)( Unknown author)+", r"\1", v("Artist") or v("Credit") or "Wikimedia Commons"), "license": v("LicenseShortName"),
             "about": v("ImageDescription")[:200], "date": v("DateTimeOriginal")[:30], "mime": i.get("mime", "")}
 
 
@@ -128,9 +128,14 @@ def satellite(name, p, folder):
     web.headers.update(UA)
 
     def get(url):
-        for wait in (1, 4, 10, 0):
-            r = web.get(url, timeout=40)
-            if r.ok or not wait:
+        for wait in (1, 4, 10, 30, 0):                         # the tile server sometimes hangs up
+            try:
+                r = web.get(url, timeout=40)
+            except requests.ConnectionError:
+                if not wait:
+                    raise
+                r = None
+            if r is not None and (r.ok or not wait):
                 break
             time.sleep(wait)
         r.raise_for_status()
