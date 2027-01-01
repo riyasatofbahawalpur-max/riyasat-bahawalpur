@@ -12,7 +12,11 @@
  "sample": "A short private sample of the edit, cut from the January 18 script. Not for posting.",
  "pictures": {
   "earth": {
-   "file": "Blue Marble 2002.png",
+   "file": [
+    "Whole world - land and oceans 12000.jpg",
+    "Nasa land ocean ice 8192.jpg",
+    "Land ocean ice 2048.jpg"
+   ],
    "credit": "NASA",
    "what": "The Earth from space, no borders"
   },
