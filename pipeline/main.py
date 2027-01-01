@@ -129,7 +129,7 @@ def run(theme=None, test=False):
         bad = [k for k in ("footage_match", "text_ok", "clean") if v.get(k) is False]
         if bad:
             problems.append(f"scene {n}: {', '.join(bad)} — {v.get('notes', '')}")
-    heard = qa.words(script, work / "voice" / "vo_full.mp3") if C.ONLY_RECORDED and not test else None
+    heard = qa.words(script, work / "voice" / "vo_full.mp3") if (C.ONLY_RECORDED or C.LOOK) and not test and not os.getenv("SILENT_VOICE") else None
     if heard and heard.get("checked") and heard["same"] < .85:
         problems.append(f"the recording differs from the script ({heard['same']:.0%} the same)")
     qa_report = {"technical": tech, "fixed": fixed, "problems": problems, "visual": vis, **({"words": heard} if heard else {})}

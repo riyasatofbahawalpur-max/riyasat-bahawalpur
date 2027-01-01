@@ -35,6 +35,7 @@ Change `cities/run.json` and push:
 The same JSON as Bahawalpur's and Multan's, and also:
 - `"pictures"` and each scene's `"shots"`: free photos (see `pictures.py`). Approved clips work as on Multan.
 - `"sfx"`: a name, or `[{"sound": "sea_wave", "on": "سمندر"}]` to land it on a word
+- `"cuts"` (Asli manzar): the words on which the next picture comes
 - `"graphic"`: a drawn or 3D scene (see `graphics.py`), with `"note": "علامتی منظر"`
 - `"hold"`: a script that has to wait, and why. It is never made while that is there.
 - Any outline of Pakistan must be the Survey of Pakistan's official map.
