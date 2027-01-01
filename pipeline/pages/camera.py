@@ -67,6 +67,10 @@ def full(pic, shot, f, n, k=0):
     z = float(shot.get("zoom") or 1.0) * 1.03
     u = t - d / 2                                              # seconds from the middle of the shot, so a long one isn't faster
     pic.at(f)
+    if shot.get("frame"):                                      # the camera set by hand: [x, y, zoom] at the start and at the end
+        a, b = shot["frame"][0], shot["frame"][-1]
+        q = (1 - np.cos(np.pi * (.12 + .76 * f / max(1, n)))) / 2
+        return pic.region(H, *(x + (y - x) * q for x, y in zip(a, b)))
     if move == "in":
         z *= 1 + .028 * t
     elif move == "out":

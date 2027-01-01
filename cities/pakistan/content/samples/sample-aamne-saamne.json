@@ -111,12 +111,7 @@
     "lahore_night",
     "gwadar_sun"
    ],
-   "share": [
-    [
-     "لمحے",
-     0
-    ]
-   ],
+   "share": 0,
    "sfx": [
     {
      "sound": "sea_wave",
@@ -166,7 +161,7 @@
       ],
       "name": "گوادر",
       "on": "اترتا",
-      "side": "left"
+      "side": "right"
      }
     ]
    }

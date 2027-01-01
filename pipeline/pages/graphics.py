@@ -58,7 +58,7 @@ class Earth:
         s = math.radians(self.sun_lon(hour))
         sun = np.sin(la) * math.sin(self.dec) + np.cos(la) * math.cos(self.dec) * np.cos(lo - s)
         day = np.clip((sun + .07) / .16, 0, 1)
-        light = up((.13 + .87 * day * day * (3 - 2 * day)) * (.72 + .28 * z))[..., None]
+        light = up((.19 + .81 * day * day * (3 - 2 * day)) * (.72 + .28 * z))[..., None]
         warm = up(np.exp(-((sun - .04) / .06) ** 2).astype(np.float32))[..., None] * np.float32([38, 12, -14])     # evening light
         im = np.clip((im.astype(np.float32) * 1.25 + 8) * light + warm, 0, 255)
         d = (np.sqrt(up(q)) - 1) * r                            # pixels outside the edge

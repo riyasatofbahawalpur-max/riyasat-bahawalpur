@@ -9,6 +9,7 @@ A reel can mix both: a creator's approved clips simply stand beside these photos
   CITY=pakistan python -m pipeline.pages.pictures SEARCH [SEARCH ...]     contact sheets to choose from, in output/
 """
 import html, io, json, re, sys, time
+import numpy as np
 import requests
 from PIL import Image, ImageDraw, ImageFont
 from .. import config
@@ -103,6 +104,19 @@ def scout(words, out):
         (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def bare(im):
+    """Without a black frame that someone has put around the photo."""
+    g = np.array(im.convert("L"))
+    rows, cols = np.where(np.percentile(g, 90, axis=1) > 12)[0], np.where(np.percentile(g, 90, axis=0) > 12)[0]
+    edge = lambda a, n: a[0] > n * .02 or n - 1 - a[-1] > n * .02
+    if not len(rows) or not len(cols) or not (edge(rows, im.height) or edge(cols, im.width)):
+        return im
+    solid = lambda part: part.size == 0 or part.std() < 4              # a night sky is dark too, but never this even
+    if solid(g[:rows[0]]) and solid(g[rows[-1] + 1:]) and solid(g[:, :cols[0]]) and solid(g[:, cols[-1] + 1:]):
+        return im.crop((int(cols[0]) + 4, int(rows[0]) + 4, int(cols[-1]) - 3, int(rows[-1]) - 3))
+    return im
+
+
 def fetch(script, folder):
     """Download the script's photos into folder and write library.json. Stops if a photo isn't free to use."""
     want = script.get("pictures") or {}
@@ -123,10 +137,11 @@ def fetch(script, folder):
         if not FREE.match(g["license"]):
             raise SystemExit(f"[pictures] {p['file']} is not free to use: {g['license']}")
         im = Image.open(io.BytesIO(_get(g["url"]).content)).convert("RGB")
+        im = bare(im)
         im.save(folder / f"{key}.jpg", quality=94)
         clips[key] = {"id": key, "file": f"{key}.jpg", "type": "image", "t": 0, "src_dur": 9999, "platform": "wikimedia",
                       "creator": p.get("credit") or g["creator"][:60], "url": g["page"], "license": g["license"],
-                      **{k: p[k] for k in ("focus", "focus_half", "move", "zoom", "zoom_half", "what") if p.get(k) is not None}}
+                      **{k: p[k] for k in ("focus", "focus_half", "move", "zoom", "zoom_half", "frame", "what") if p.get(k) is not None}}
         print(f"[pictures] {key}: {g['file']} by {g['creator']} ({g['license']}) {im.width}x{im.height}", flush=True)
         time.sleep(.5)
     scenes = {**old.get("scenes", {}), **{str(s["n"]): s["shots"] for s in script["scenes"] if s.get("shots")}}

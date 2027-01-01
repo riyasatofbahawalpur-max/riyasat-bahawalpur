@@ -14,11 +14,18 @@
  "pictures": {
   "mosque": {
    "file": "SaltMosque.JPG",
-   "focus": [
-    0.74,
-    0.5
+   "frame": [
+    [
+     0.26,
+     0.5,
+     1.02
+    ],
+    [
+     0.43,
+     0.5,
+     1.06
+    ]
    ],
-   "move": "in",
    "what": "The salt brick mosque, lit from behind"
   },
   "hill": {
@@ -43,10 +50,11 @@
    "file": "Khewra Salt Mine - Crystal Deposits on the mine walls.jpg",
    "focus": [
     0.58,
-    0.5
+    0.7
    ],
    "move": "forward",
-   "what": "A long lit tunnel with a walkway"
+   "what": "A long lit tunnel with a walkway",
+   "zoom": 1.12
   },
   "salt": {
    "file": "Khewra Salt Mine (15481489231).jpg",
@@ -59,22 +67,22 @@
    "what": "Pink and white salt, close"
   },
   "hall": {
-   "file": "Inside Khewra Salt Mines7.jpg",
+   "file": "Khewra Salt Mines4.jpg",
    "focus": [
-    0.45,
+    0.47,
     0.5
    ],
    "move": "forward",
-   "what": "A wide hall held up by salt"
+   "what": "A wide hall held up by salt, nobody in it"
   },
   "bricks": {
-   "file": "Inside Khewra Salt Mines1.jpg",
+   "file": "Khewra Salt Mines3.jpg",
    "focus": [
     0.5,
-    0.5
+    0.55
    ],
-   "move": "in",
-   "what": "An arch of glowing salt bricks"
+   "move": "up",
+   "what": "Salt bricks glowing pink, red and white"
   },
   "mountain": {
    "file": "Khewra Salt Mines landscape IMG 3127.jpg",
@@ -84,6 +92,22 @@
    ],
    "move": "right",
    "what": "The red mountains above the mine"
+  },
+  "mosque_end": {
+   "file": "SaltMosque.JPG",
+   "frame": [
+    [
+     0.42,
+     0.5,
+     1.12
+    ],
+    [
+     0.3,
+     0.5,
+     1.02
+    ]
+   ],
+   "what": "The same mosque, moving back to the arch"
   }
  },
  "scenes": [
@@ -153,7 +177,7 @@
    "visual": "Back to the mosque",
    "shots": [
     "mountain",
-    "mosque"
+    "mosque_end"
    ],
    "sfx": [
     {
