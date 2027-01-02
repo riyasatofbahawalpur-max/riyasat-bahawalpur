@@ -157,7 +157,8 @@ def short_clips():
 
 
 def scene_cuts():
-    """A scene that ends on a short pause (0.3 s) after longer pauses inside it is still cut at its own end."""
+    """A scene that ends on a short pause (0.3 s) after longer pauses inside it is still cut at its own end, also when two
+    clauses are read with no pause between them."""
     from pipeline import voice
     scenes = [{"vo": "a" * 30 + "… " + "b" * 25 + "۔"}, {"vo": "c" * 28 + "… " + "d" * 9 + "… " + "e" * 9 + "۔"},
               {"vo": "f" * 32 + "… " + "g" * 18 + "۔"}]
@@ -168,7 +169,9 @@ def scene_cuts():
             gaps.append((t, t + quiet))
             t += quiet
     assert voice._cuts_by_clause(scenes, lambda noise: gaps, t) == [gaps[1], gaps[4]]
-    assert voice._cuts_by_clause(scenes, lambda noise: gaps[:3], t) is None
+    joined = [(x - .5, y - .5) for x, y in gaps[1:]]                                  # the first two clauses read in one breath
+    assert voice._cuts_by_clause(scenes, lambda noise: joined, t - .5) == [joined[0], joined[3]]
+    assert voice._cuts_by_clause(scenes, lambda noise: gaps[:1], t) is None
 
 
 if __name__ == "__main__":

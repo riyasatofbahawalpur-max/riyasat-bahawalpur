@@ -33,7 +33,7 @@
    "n": 2,
    "vo": "اسے اونٹ کی کھال کا لیمپ کہتے ہیں… مگر اب یہ بھینس کی کھال سے بھی بنتا ہے۔",
    "on_screen": "کھال کا لیمپ",
-   "visual": "Lamps, then a raw hide"
+   "visual": "A painted lamp, then a raw hide"
   },
   {
    "n": 3,
@@ -99,7 +99,7 @@
    "n": 9,
    "vo": "تو ملتان آئیں… تو ایک لیمپ گھر لے جائیں… آپ کا گھر روشن ہوگا… اور کسی کاریگر کا چولہا بھی جلتا رہے گا۔",
    "on_screen": "آپ کا لیمپ، ان کا چولہا",
-   "visual": "Finished lamps glowing in the dark",
+   "visual": "A finished lamp top, then lamps lit from inside",
    "sfx": [
     {
      "sound": "santoor_rise",

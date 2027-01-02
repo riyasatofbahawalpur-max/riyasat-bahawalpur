@@ -296,39 +296,42 @@ def _silences(path, noise="-38dB", d=0.35):
 def _cuts_by_clause(scenes, listen, dur):
     """The pauses that end each scene, found by laying every clause of the words (… ، ۔) on the pauses in order.
     A scene can end on a shorter pause than the ones inside it, so the longest pauses alone are not enough.
-    listen(noise) gives the pauses heard at that level. None when the reading has fewer pauses than clauses."""
+    listen(noise) gives the pauses heard at that level. None when the reading has fewer pauses than scenes.
+    Two clauses of one scene may be read in one breath, with no pause between them."""
     import math, re
+    JOIN = 0.25                                  # the price of two clauses read in one breath
     clauses, ends = [], []
     for sc in scenes:
         clauses += [len(c.strip()) for c in re.split(r"[…،۔؟!]+", sc["vo"]) if c.strip()]
         ends.append(len(clauses) - 1)
     n, INF, found = len(clauses), float("inf"), None
+    first = [next(e for e in [-1] + ends[:-1] if e < i and not any(e < f < i for f in ends)) + 1 for i in range(n)]
     for noise in ("-38dB", "-34dB", "-30dB", "-27dB"):
         gaps = listen(noise)
         m = len(gaps)
-        if m < n - 1:
+        if m < len(scenes) - 1:
             continue
         quiet = sum(y - x for x, y in gaps)
         rate = (dur - quiet) / sum(clauses)
         starts, stops = [0.0] + [y for _, y in gaps], [x for x, _ in gaps] + [dur]
         fit = lambda c, a, b: math.log(max(0.05, stops[b] - starts[a]) / (c * rate + 0.1)) ** 2
-        cost = [[INF] * (m + 1) for _ in range(n)]
-        back = [[-1] * (m + 1) for _ in range(n)]
-        for j in range(m + 1):
-            cost[0][j] = fit(clauses[0], 0, j)
-        for i in range(1, n):
-            for j in range(i, m + 1):
-                for k in range(i - 1, j):
-                    c = cost[i - 1][k] + fit(clauses[i], k + 1, j) - 0.3 * (gaps[k][1] - gaps[k][0])
-                    if c < cost[i][j]:
-                        cost[i][j], back[i][j] = c, k
+        cost = [[INF] * (m + 1) for _ in range(n)]               # clause i ends at pause j (m: the end of the recording)
+        back = [[None] * (m + 1) for _ in range(n)]
+        for i in range(n):
+            for h in range(first[i], i + 1):                     # clauses h to i, all of one scene, read without a pause
+                size, join = sum(clauses[h:i + 1]), JOIN * (i - h)
+                for j in range(m + 1):
+                    for k in range(-1 if h == 0 else 0, 0 if h == 0 else j):
+                        before = 0 if h == 0 else cost[h - 1][k] - 0.3 * (gaps[k][1] - gaps[k][0])
+                        c = before + join + fit(size, k + 1, j)
+                        if c < cost[i][j]:
+                            cost[i][j], back[i][j] = c, (h - 1, k)
         if cost[n - 1][m] < INF and (found is None or cost[n - 1][m] < found[0]):
-            path, j = [m], m
-            for i in range(n - 1, 0, -1):
-                j = back[i][j]
-                path.append(j)
-            path.reverse()
-            found = (cost[n - 1][m], [gaps[path[e]] for e in ends[:-1]])
+            at, i, j = {}, n - 1, m
+            while i >= 0:
+                at[i] = j
+                i, j = back[i][j]
+            found = (cost[n - 1][m], [gaps[at[e]] for e in ends[:-1]])
     return found and found[1]
 
 
@@ -380,7 +383,11 @@ def narrate_whole(scenes, workdir, voice_name, saved=None):
         idx.append(back[i][idx[-1]])
     cuts = [gaps[j] for j in sorted(idx)]
     length = lambda gs: sum(y - x for x, y in gs)
-    if by_clause and length(cuts) < 1.5 * length(by_clause):      # clearly longer pauses elsewhere mean the clauses were laid wrong
+    def off(gs):                                                  # how far the worst scene is from the length its words need
+        t = [0.0] + [(x + y) / 2 for x, y in gs] + [dur]
+        return max(abs(math.log(max(0.05, t[i + 1] - t[i]) / exp[i])) for i in range(n))
+    # clearly longer pauses elsewhere, or much better scene lengths without them, mean the clauses were laid wrong
+    if by_clause and length(cuts) < 1.5 * length(by_clause) and off(by_clause) < off(cuts) + 0.2:
         cuts = by_clause
     if len(cuts) != n - 1:
         raise RuntimeError("could not find scene pauses")
