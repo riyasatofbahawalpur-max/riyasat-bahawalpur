@@ -8,7 +8,7 @@
   "camel skin",
   "اونٹ کی کھال"
  ],
- "careful": "The first lamp in 1910 and the family counts come from the makers, through APP and Dawn.",
+ "careful": "Dawn and APP give the makers' own account of the first lamp (1910; a university paper says 1911), so the script gives no year. About ten families is APP's count, December 2024. The video shows buffalo hide, and sellers say both are used, so the script says so.",
  "links": [
   "https://www.facebook.com/ichthm/videos/malik-abdul-rehman-naqash-makes-camel-skin-lamps-in-multan-pakistan-following-a-/3298874223679027/",
   "https://www.facebook.com/DiscoverPakistan.TV/videos/camel-skin-lamps/534706903973377/",
@@ -27,61 +27,98 @@
    "n": 1,
    "vo": "ملتان کا ایک لیمپ… جو تب بنتا ہے… جب اس کے اندر کا سانچہ توڑ دیا جائے۔",
    "on_screen": "سانچہ توڑنا پڑتا ہے",
-   "visual": "camel skin lamp"
+   "visual": "Lit lamp, then the mould is broken"
   },
   {
    "n": 2,
-   "vo": "یہ شیشہ نہیں… کاغذ بھی نہیں… یہ اونٹ کی کھال ہے۔",
-   "on_screen": "اونٹ کی کھال",
-   "visual": "camel skin lamp"
+   "vo": "اسے اونٹ کی کھال کا لیمپ کہتے ہیں… مگر اب یہ بھینس کی کھال سے بھی بنتا ہے۔",
+   "on_screen": "کھال کا لیمپ",
+   "visual": "Lamps, then a raw hide"
   },
   {
    "n": 3,
-   "vo": "پہلے کھال پانی میں نرم ہوتی ہے… پھر صاف کی جاتی ہے۔",
-   "on_screen": "پہلے صفائی",
-   "visual": "camel skin lamp"
+   "vo": "پہلے کھال کو بھگو کر نرم کرتے ہیں… پھر ایک ایک ٹکڑا ہاتھ سے صاف ہوتا ہے۔",
+   "on_screen": "ہاتھ سے صفائی",
+   "visual": "Skin soaked, cleaned, cut",
+   "sfx": [
+    {
+     "sound": "water_pour",
+     "at": 0.3
+    }
+   ]
   },
   {
    "n": 4,
-   "vo": "کمہار مٹی کا سانچہ بناتا ہے… اور گیلی کھال اس پر لپیٹ دی جاتی ہے۔",
-   "on_screen": "مٹی کا سانچہ",
-   "visual": "camel skin lamp"
+   "vo": "ادھر ایک سفید سانچہ ڈھلتا ہے… اور گیلی کھال اس پر ہاتھوں سے چڑھا دی جاتی ہے۔",
+   "on_screen": "سانچے پر کھال",
+   "visual": "Mould cast, skin laid over it",
+   "sfx": [
+    {
+     "sound": "clay_matka",
+     "on": "سانچہ"
+    }
+   ]
   },
   {
    "n": 5,
-   "vo": "دو دن سوکھنے کے بعد… سانچے کو ڈنڈا مارا جاتا ہے… مٹی ٹوٹ کر گرتی ہے… اور لیمپ بچ جاتا ہے۔",
-   "on_screen": "مٹی ٹوٹی، لیمپ بچا",
-   "visual": "camel skin lamp"
+   "vo": "دھوپ میں یہ سوکھ کر سنہری ہو جاتا ہے… پھر ڈنڈا چلتا ہے… سانچہ ٹوٹ کر باہر… اور لیمپ سلامت۔",
+   "on_screen": "سانچہ باہر، لیمپ سلامت",
+   "visual": "Golden shapes drying, stick breaks the mould",
+   "sfx": [
+    {
+     "sound": "clay_crack",
+     "on": "ٹوٹ"
+    }
+   ]
   },
   {
    "n": 6,
-   "vo": "پھر نقاش کا برش چلتا ہے… پھول، بیلیں، سب ہاتھ سے۔",
+   "vo": "اب نقاش کی باری ہے… پہلے باریک لکیریں… پھر پھول… پھر رنگ… سب ہاتھ سے۔",
    "on_screen": "سب ہاتھ سے",
-   "visual": "camel skin lamp"
+   "visual": "Lines, flowers, blue",
+   "sfx": [
+    {
+     "sound": "brush_sweep",
+     "on": "لکیریں"
+    }
+   ]
   },
   {
    "n": 7,
-   "vo": "پہلا لیمپ انیس سو دس میں بنا… استاد عبداللہ نقاش کے ہاتھوں۔",
-   "on_screen": "پہلا لیمپ، ۱۹۱۰",
-   "visual": "camel skin lamp"
+   "vo": "کہتے ہیں پہلا لیمپ استاد عبداللہ نقاش نے بنایا تھا… آج سے سو سال سے بھی پہلے۔",
+   "on_screen": "سو سال پرانا ہنر",
+   "visual": "Painter at work"
   },
   {
    "n": 8,
-   "vo": "کبھی پچاس سے زیادہ خاندان یہ کام کرتے تھے… آج تقریباً دس رہ گئے ہیں۔",
-   "on_screen": "۵۰ سے ۱۰ خاندان",
-   "visual": "camel skin lamp"
+   "vo": "کبھی پچاس سے زیادہ خاندان یہ کام کرتے تھے… اب تقریباً دس رہ گئے ہیں۔",
+   "on_screen": "اب تقریباً دس خاندان",
+   "visual": "A craftsman alone"
   },
   {
    "n": 9,
-   "vo": "تو اگلی بار ملتان آئیں… ایک لیمپ گھر لے جائیں… آپ کا گھر بھی روشن… اور یہ ہنر بھی زندہ۔",
-   "on_screen": "ہنر زندہ رکھیں",
-   "visual": "camel skin lamp"
+   "vo": "تو ملتان آئیں… تو ایک لیمپ گھر لے جائیں… آپ کا گھر روشن ہوگا… اور کسی کاریگر کا چولہا بھی جلتا رہے گا۔",
+   "on_screen": "آپ کا لیمپ، ان کا چولہا",
+   "visual": "Finished lamps glowing in the dark",
+   "sfx": [
+    {
+     "sound": "santoor_rise",
+     "on": "روشن"
+    }
+   ]
   }
  ],
- "caption": "ملتان کے اونٹ کی کھال کے لیمپ… سانچہ ٹوٹتا ہے، تب روشنی بنتی ہے 🪔\nKabhi 50 se zyada khandan, aaj taqreeban 10. Agli baar Multan aayen to ek lamp zaroor le jayen.\n\n#MultanNagri #Multan #CamelSkinLamp #MultaniHandicrafts #Naqashi #ملتان #نقاشی #Pakistan",
+ "caption": "یہ لیمپ تب بنتا ہے جب اس کا سانچہ ٹوٹ جائے 🪔\nKabhi 50 se zyada khandan ye kaam karte the, ab taqreeban 10. Multan aayen to ek lamp ghar zaroor le jayen.\n\n#MultanNagri #Multan #CamelSkinLamp #MultaniLamp #Naqashi #MultanHandicrafts #ملتان #نقاشی #Pakistan",
  "sources": [
   "https://www.app.com.pk/?p=910143",
-  "https://www.dawn.com/news/1048863"
+  "https://www.dawn.com/news/1048863",
+  "https://journals.sjp.ac.lk/index.php/vjhss/article/view/9115/6409",
+  "https://kraftstore.shop/collections/camel-skin-lamps"
  ],
- "voice": "Elaaf"
+ "voice": "Elaaf",
+ "styles": [
+  "match_cuts",
+  "clean_film"
+ ],
+ "bed": "santoor_tiles"
 }

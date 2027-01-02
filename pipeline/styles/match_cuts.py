@@ -7,7 +7,7 @@ for the same view at another hour. It needs at least two pairs; without them the
 from . import film, clean_film
 from .film import *
 
-WANT, SPEED = 1.9, 0.85
+WANT, SPEED, SLOWEST, LEAST = 1.9, 0.85, 0.5, 0.95
 TARGET = {}
 
 
@@ -43,10 +43,35 @@ def matched(s):
     return keep(at[0] - (spot[0] - .5) / z, at[1] - (spot[1] - .5) / z, z)
 
 
+def turns(sc):
+    """Every clip of the scene once, in its order: an equal turn each, less for a short clip, which also runs slower to last longer.
+    None when the clips can't fill the scene that way; plan() then repeats some."""
+    total = int(round(sc["dur"] * FPS))
+    use = [s for s in sc["shots"] if s["type"] == "video"][:max(1, int(sc["dur"] / LEAST))]
+    room = [max(0.0, base.playable(s) - s.get("t", 0) - .07) for s in use]
+    most, left, dur = [r / SLOWEST for r in room], sc["dur"], {}
+    if len(use) < 2 or len(use) < len(sc["shots"]) and any(s["type"] != "video" for s in sc["shots"]) or sum(most) < sc["dur"]:
+        return None
+    todo = list(range(len(use)))
+    while todo:
+        each = left / len(todo)
+        short = [i for i in todo if most[i] < each]
+        for i in short or todo:
+            dur[i] = most[i] if short else each
+            left -= dur[i]
+        todo = [i for i in todo if i not in dur]
+    out, t = [], 0.0
+    for i, s in enumerate(use):
+        a, t = int(round(t * FPS)), t + dur[i]
+        out.append({**s, "a": a, "b": int(round(t * FPS)), "speed": min(SPEED, room[i] / dur[i])})
+    out[-1]["b"] = total
+    return out
+
+
 def scene(sc, ctx):
     n, mem = sc["n"], ctx["mem"]
     want = max(WANT, min(3.6, sc["dur"] / len(sc["shots"]) + .1))        # never back to the day once it is night
-    shots, takes, state = plan(sc, want, SPEED), {}, {}
+    shots, takes, state = turns(sc) or plan(sc, want, SPEED), {}, {}
     kinds = [mem.get("kind")] + [(s.get("shape") or {}).get("kind") for s in shots]
     mem["kind"] = kinds[-1]
 
@@ -59,7 +84,7 @@ def scene(sc, ctx):
             takes[i] = Slow(s)
             state["old"] = state.get("now") if i else LAST.get(n - 1)
         u = (f - s["a"]) / max(1, s["b"] - s["a"])
-        im = grade(view(takes[i].pic((f - s["a"]) * SPEED), *(matched(s) if s.get("shape") else framing(s, u, (n + i) % 2))))
+        im = grade(view(takes[i].pic((f - s["a"]) * s["speed"]), *(matched(s) if s.get("shape") else framing(s, u, (n + i) % 2))))
         same = kinds[i] and kinds[i] == kinds[i + 1]
         fade = (20 if s.get("melt") else 0) if same else 9
         q = smooth((f - s["a"] + 1) / fade) if fade else 1

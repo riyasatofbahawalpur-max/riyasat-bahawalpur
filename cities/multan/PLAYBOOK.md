@@ -68,7 +68,7 @@ never the one from the reel just before or after (`styles/sounds.py`). `calm` is
 5. **Look at every frame:** `CITY=multan python -m pipeline.vault get scout_<topic-slug> DIR --key vault_key.pem`, then open the
    `sheet_*.jpg` files. Keep only shots that clearly show this place in Multan. No other city, no face filling the frame, no big
    text or logo over the subject, no AI-made pictures.
-6. **Cut each approved shot into its own file of 2 to 5 seconds** (short takes can play a little slower; `fast_moves` changes shots every 1.2 seconds, so takes of 0.5 to 2 seconds are fine there, but give each scene one clip per 1.2 seconds or a clip comes back twice), inside one continuous take of the original, and write
+6. **Cut each approved shot into its own file of 2 to 5 seconds** (short takes can play a little slower; `fast_moves` changes shots every 1.2 seconds, so takes of 0.5 to 2 seconds are fine there, and `match_cuts` gives every clip of a scene one turn, slowed to half speed at most, but give each scene one clip per 1.2 seconds or a clip comes back twice), inside one continuous take of the original, and write
    `library.json` next to them: `clips` (`id`, `file`, `t`, `src_dur`, `focus_x`, `platform`, `creator`, `url`, `orig` = where in the
    creator's video it starts), `scenes` (scene number -> 2 or 3 ids that match the line) and `general`. Use at least 3 creators
    where possible.
